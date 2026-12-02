@@ -1,0 +1,181 @@
+{
+  "stage_index": 4,
+  "stage": "RESEARCH_EBITDA",
+  "timestamp_utc": "2026-10-29T10:18:20.100093+00:00",
+  "duration_seconds": 39.11,
+  "model_requested": "gpt-5.6-terra",
+  "model_reported": "gpt-5.6-terra",
+  "response_status": "completed",
+  "input_sha256": "27b9f3739fb4b0bc7f9478c1a4e7e06eb749f8027b7eeeeb0c9107428ee51fba",
+  "input_char_count": 19896,
+  "output_sha256": "333037416bcd7414feeb65076580858911654c6f9267f9e9eee286ccfce9a475",
+  "output_char_count": 5326,
+  "max_output_tokens": 8000,
+  "max_tool_calls": 8,
+  "observed_tool_call_items": 8,
+  "tool_budget_exceeded_in_output": false,
+  "tool_budget_excess_items": 0,
+  "allowed_tools": [
+    "web_search"
+  ],
+  "input_tokens": 59172,
+  "output_tokens": 2801,
+  "total_tokens": 61973,
+  "reasoning_tokens": 1552,
+  "web_search_calls": 8,
+  "web_requests": 2,
+  "code_interpreter_calls": 0,
+  "code_interpreter_trace": [],
+  "web_call_actions": [
+    {
+      "type": "search",
+      "queries": [
+        "site:sec.gov/Archives/edgar/data/842162 Lear 2026 10-Q Exhibit 10.1 credit agreement",
+        "site:sec.gov/Archives/edgar/data/842162 Lear credit agreement consolidated EBITDA acquisition holiday"
+      ],
+      "query": "site:sec.gov/Archives/edgar/data/842162 Lear 2026 10-Q Exhibit 10.1 credit agreement",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404_htm.xml"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/0000842162-26-000038-index.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404.htm"
+        }
+      ]
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-2026jul4_ex101.htm"
+    },
+    {
+      "type": "search",
+      "queries": [
+        "\"Second Amended and Restated Credit Agreement\" \"Lear Corporation\" July 24 2025 \"Consolidated EBITDA\"",
+        "site:sec.gov/Archives/edgar/data/842162/000084216225000060 \"Second Amended\"",
+        "\"Acquisition Holiday\" \"Lear Corporation\" credit agreement"
+      ],
+      "query": "\"Second Amended and Restated Credit Agreement\" \"Lear Corporation\" July 24 2025 \"Consolidated EBITDA\"",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://fintel.io/doc/sec-lear-corp-842162-ex101-2025-july-25-20294-5356"
+        },
+        {
+          "type": "url",
+          "url": "https://gentherm.gcs-web.com/node/19446/html"
+        },
+        {
+          "type": "url",
+          "url": "https://www.companiesmarketcap.com/gbp/leggett-and-platt/sec-reports-10k/0000058492-26-000107/"
+        },
+        {
+          "type": "url",
+          "url": "https://www.companiesmarketcap.com/lear-corporation/sec-reports-10k/0000842162-26-000011/"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1641002/999999999724003635/filename1.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://contracts.justia.com/companies/lear-corp-7356/contract/766106/"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1708246/000167025424000001/document_4.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1708246/000167025424000001/document_3.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1708246/000170824625000002/document_5.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1708246/000170824625000003/document_6.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1708246/000170824625000002/document_7.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://qdroaz.com/search-for-a-defined-contribution-plan/plan-search-plan-sponsor-l-m/"
+        },
+        {
+          "type": "url",
+          "url": "https://www.lawinsider.com/contracts/aCygJCqGXXb"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000095012309059599/k48499e10vq.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.allstarfordwf.com/x-plan-partner-companies"
+        },
+        {
+          "type": "url",
+          "url": "https://companiesmarketcap.com/lear-corporation/sec-reports-10q/0000950123-09-059599/"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-20065"
+        },
+        {
+          "type": "url",
+          "url": "https://www.gunpowderalerts.com/blog/us-material-events-sec-8k-filings-2026-10-19-1"
+        }
+      ]
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/"
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    },
+    {
+      "pattern": "“Consolidated EBITDA”",
+      "type": "find_in_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-2026apr4_exx101.htm"
+    }
+  ]
+}

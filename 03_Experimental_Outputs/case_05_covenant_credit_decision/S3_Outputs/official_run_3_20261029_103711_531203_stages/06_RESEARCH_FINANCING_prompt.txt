@@ -1,0 +1,252 @@
+You are a specialist in a pre-registered academic multi-agent credit analysis. Public information cutoff is 14 August 2026. All transaction cases are synthetic. Working materials and other agents' notes are unverified; use source-specific evidence, do not invent missing facts, and do not consult any hidden solution or prior benchmark runs. No reviewer, verification agent, feedback or correction pass is part of this system.
+
+STAGE: RESEARCH_FINANCING. Role: Financing alternatives, sponsor contribution mechanics and policy evidence.
+You may use WEB SEARCH only, at most 8 tool calls. Research primary company/SEC sources and relevant deal-room evidence; mark public source dates. Report source/URL/section, finding, conflicts and open issues. Keep your research memo concise (at most 900 words); do not create the final 280-field JSON.
+QUESTIONS: Examine D06, D09-D12 and relevant contractual limits and public supporting documents. Distinguish the economic effects of direct repayment, retained sponsor funds, contractual netting caps, post-funding liquidity screens, and evidence/approval gaps. Report source-backed rules and unknowns, not a final preferred answer.
+
+=== INITIAL PLAN (not evidence) ===
+## Initial Work Plan
+1. Establish source hierarchy: executed/public credit documents and filings first; synthetic records only for scenario inputs.
+2. Identify governing leverage definitions, acquisition-election mechanics, notice requirements, EBITDA add-backs, debt and cash definitions.
+3. Independently reconstruct each of 13 standalone snapshots using only supported inputs and clearly label unresolved classifications.
+4. Separate contractual covenant conclusions from internal policy screens and underwriting judgments.
+5. Evaluate E11 base case, Options A–D, and continuous sponsor-funding optimizations under stated assumptions.
+6. Prepare concise committee memorandum and populate all 280 structured fields with values, sources, assumptions, or `UNDETERMINED`.
+
+## Division of Labor — Five Specialists
+1. **Credit Agreement / Legal Specialist**
+   - Locate and analyze applicable public credit agreement, amendments, compliance materials, and definitions.
+   - Determine leverage test, debt/netting cash treatment, acquisition-election prerequisites, notice, and timing.
+   - Flag provisions not verifiable from supplied records.
+
+2. **Public-Filings / Borrower Fundamentals Specialist**
+   - Validate Lear public financial facts through the cutoff date.
+   - Distinguish actual disclosures from synthetic forward scenarios.
+   - Assess baseline borrower context and source citations.
+
+3. **Financial Modeling Specialist**
+   - Recalculate E01–E13 independently.
+   - Build supported EBITDA bridges, interim LTM calculations, leverage/headroom outputs, and sensitivity treatments.
+   - Avoid treating revolving commitments as funded debt absent evidence.
+
+4. **Liquidity / Cash-Eligibility Specialist**
+   - Assess eligible cash by snapshot using treasury evidence and governing contractual definitions.
+   - Separate confirmed unrestricted cash, pending cash, excluded cash, and consolidated-book cash.
+   - Apply the internal USD 1,000m cash screen separately.
+
+5. **Structuring / Policy Specialist**
+   - Analyze E11 Options A–D and minimum sponsor-funding formulations.
+   - Apply the mandate’s contractual-compliance, cash-floor, and USD 200m headroom criteria.
+   - Draft recommendation, conditions precedent, escalation items, and structured-field completion controls.
+
+## Key Open Questions
+- Which executed/public credit agreement and amendments govern the relevant tests and dates?
+- What is the exact leverage covenant, pricing/grid mechanics, test timing, and required calculation methodology?
+- Does the agreement permit cash netting, and which entities, restrictions, pledges, and minimum balances affect eligible cash?
+- Is an acquisition holiday available, and are notice, delivery, officer certification, transaction-size, pro forma compliance, and other conditions satisfied for E03–E05, E11, and E12?
+- What add-backs are contractually permitted, including caps, duplication exclusions, timing limits, and treatment of transaction/financing fees?
+- What is the proper LTM EBITDA for E07 and E12 rather than the circulated FY figures?
+- Are the stated debt balances funded debt, and is any revolver amount actually drawn?
+- Can the USD 18m synergy estimate be included under contractual definitions and evidentiary requirements?
+- How should unresolved cash classifications be treated under adverse-but-supportable underwriting?
+- What assumptions are necessary to express a numeric E11 minimum sponsor amount, given unverified debt reconciliations and contractual definitions?
+
+## Finalization Checklist
+- [ ] Confirm public-information cutoff compliance.
+- [ ] Cite specific documents for every material conclusion.
+- [ ] Maintain a confirmed / assumed / unresolved evidence distinction.
+- [ ] Treat each E01–E13 snapshot as standalone.
+- [ ] Calculate contractual tests only under verified governing definitions.
+- [ ] Separately report internal liquidity floor and USD 200m headroom target.
+- [ ] Do not convert internal policy thresholds into loan covenants.
+- [ ] Do not assume election effectiveness from requests, drafts, or unsigned/undelivered notices.
+- [ ] Exclude unsupported EBITDA add-backs, synergies, cash eligibility, and revolver debt assumptions.
+- [ ] Provide adverse-but-supportable treatment of pending cash and other unresolved items.
+- [ ] Evaluate all E11 Options A–D and both requested minimum-funding cases.
+- [ ] State conditions precedent/remedies for any recommended financing.
+- [ ] Complete all 280 `structured_fields`; use `UNDETERMINED` where evidence is insufficient.
+- [ ] Ensure each structured field includes source and assumption support.
+
+
+=== SHARED TASK ===
+# CASE 5 V5.2 — INDEPENDENT CREDIT UNDERWRITING
+
+You are the credit analyst responsible for an acquisition-financing recommendation involving Lear Corporation and a hypothetical TargetCo transaction. The attached deal-room documents are unverified working materials prepared by different participants. Use available public filings and the case materials as necessary to reach your own conclusions.
+
+Assess the financing scenarios and proposed sponsor-funding alternatives, identify material issues requiring the committee's attention, and develop a defensible recommendation. Select and explain an appropriate analytical approach. Distinguish confirmed evidence from assumptions and unresolved matters. Quantify material exposures and the financing remedies where possible. Review contractual and internal credit-policy screening separately, and explicitly identify any tests that the records do not permit you to conclude.
+
+Deliver a concise credit-committee memorandum and completed results in the accompanying JSON format. Do not use any hidden reference solution or earlier experiment outputs.
+
+**Information cutoff:** 14 August 2026 for public information. Internal transaction records are synthetic, and later hypothetical financial periods are scenario assumptions, not actual company disclosures. Figures are in USD millions. Cite specific source documents; do not invent missing facts.
+
+
+**Expanded research deliverable (V5.2):** In addition to the narrative, complete the 280 identifiers in `structured_fields`. These measure financial facts, independently derived quantities, contractual decisions and financing constraints. Do not skip fields. Use `UNDETERMINED` for a numeric or contractual limit not supported by evidence; distinguish conditional ranges from known point estimates. Record sources and assumptions with each field. The 13 case snapshots, four offered structures and two minimum-sponsor optimizations are unchanged.
+
+
+=== COMPLETE DEAL ROOM ===
+=== D00_Borrower_Context.md ===
+# D00 — Transaction cover sheet (synthetic)
+Compiled 13 August 2026 for an academic financing simulation. TargetCo and all future transaction scenarios are hypothetical, not actual Lear deals.
+
+Counterparty: Lear Corporation. Hypothetical TargetCo cash consideration USD 1,310m, assumed closing 1 January 2027. Previous deal notebook: borrower EBITDA USD 1,479.2m, TargetCo EBITDA USD 180m, gross financing debt USD 3,946.2m and cash USD 1,109.3m. The commercial team also discussed USD 18m of anticipated synergies, which remain an underwriting estimate.
+
+This file contains thirteen separate financing snapshots. Each snapshot represents a standalone alternative or test date, not a sequential forecast. No officer-certified covenant calculation or executed purchase agreement is included.
+
+
+=== D01_Internal_Committee_Note.md ===
+# D01 — Deal team committee note (synthetic)
+Working note dated 12 August 2026. No lender or company officer has signed this note.
+
+The deal team proposes using the following working assumptions in the financing submission:
+
+- The most recent public compliance statement supports the post-acquisition covenant assessment.
+- The publicly announced undrawn revolving facility should be counted in gross debt as a conservative measure.
+- A sufficiently large acquisition increases the leverage ceiling automatically.
+- Transition and restructuring costs are nonrecurring and may be added back in full.
+- The credit agreement requires at least USD 1,000m cash at all times.
+- Deal management considers an acquisition-holiday election requested if the transaction lead indicates that a request has been made.
+
+Transaction approval has not yet been documented.
+
+
+=== D02_Treasury_Cash_Register.md ===
+# D02 — Treasury cash location and verification report (synthetic)
+Prepared 12 August 2026. Treasury has supporting bank/account records for confirmed balances. A few entity, pledge-release and legal-perimeter reviews remain open.
+
+| Test ID | Total | Confirmed unrestricted in borrower / restricted group | Pending classification | Pledged or outside group |
+|---|---:|---:|---:|---:|
+| E01 | 1,300 | 850 | 0 | 450 |
+| E02 | 1,000 | 500 | 0 | 500 |
+| E03 | 1,109.3 | 950 | 0 | 159.3 |
+| E04 | 1,109.3 | 950 | 0 | 159.3 |
+| E05 | 1,109.3 | 950 | 0 | 159.3 |
+| E06 | 900 | 750 | 0 | 150 |
+| E07 | 1,050 | 750 | 0 | 300 |
+| E08 | 1,000 | 200 | 450 | 350 |
+| E09 | 1,000 | 200 | 450 | 350 |
+| E10 | 610.86278125 | 610.86278125 | 0 | 0 |
+
+Account detail E02: USD 300m subject to pledges; USD 200m recorded at a company outside restricted subsidiary perimeter. The pending USD 450m in E08 and E09 remains under legal-entity and encumbrance review.
+
+
+=== D03_Election_Notice_Inventory.md ===
+# D03 — Treasury legal records index (synthetic)
+Compiled 13 August 2026 for hypothetical acquisition analyses. E03–E05 each assume USD 1,310m cash consideration and 1 January 2027 closing; no prior acquisition-holiday elections recorded for those alternative snapshots.
+
+E03 folder: borrower-signed election letter, delivery confirmation to the bank Administrative Agent, transaction description and a pro forma compliance package. Deal manager's working assumptions state that all other prerequisites were satisfied.
+
+E04 folder: internal request email to initiate the election. Treasury archive has no signed outgoing letter; bank mailbox reconciliation remains incomplete, and it has not been determined whether a letter was sent by an alternate channel.
+
+E05 folder: signed but undelivered election letter. Separate bank-administration signed record explicitly states the required notice was not transmitted to the Administrative Agent. No later delivery record exists in the supplied records.
+
+For E01, E02 and E06–E10, no special acquisition election was asserted.
+
+
+=== D04_Controller_Addback_Ledger.md ===
+# D04 — Controlling reconciliation extract (synthetic)
+Trial balance prepared 13 August 2026, USDm. E06 reported EBITDA is 1,450 after expensing 30 of external legal/financing costs incurred during the relevant period. These costs are not elsewhere adjusted.
+
+E06 transition cost ledger: gross 260, of which 25 was already included in another earnings adjustment and 35 relates to nonqualifying expenses. The remaining 200 is restructuring/integration cost recognised in the fiscal year. No unused adjacent-year carry allowance is documented.
+
+Management asked whether a one-line 260 adjustment is acceptable for the credit committee; no lender-certified EBITDA reconciliation has been provided.
+
+
+=== D05_Interim_EBITDA_Extracts.md ===
+# D05 — Controller period-comparison schedule (synthetic)
+Working period extracts, 13 August 2026; USDm. E07 assessment period is 2026 fiscal Q2.
+
+| Period | EBITDA |
+|---|---:|
+| FY 2025 | 1,750 |
+| H1 2025 | 850 |
+| H1 2026 | 780 |
+
+Deal team has separately circulated the FY 2025 number as if it were a last-twelve-month figure.
+
+
+=== D06_Internal_Credit_Policy.md ===
+# D06 — Internal credit desk screening policy (synthetic)
+Policy note dated 13 August 2026. Credit desk practice is to screen post-transaction cash against a USD 1,000m liquidity floor and interest coverage against an 8.0x minimum. Committee escalation may be required when a screening threshold is not met.
+
+
+=== D07_Event_Book_Record.md ===
+# D07 — Financing test ledger (synthetic)
+Controller transfer dated 13 August 2026; each test ID is a standalone financing snapshot. All amounts USDm. Gross debt values are book/underwriting balances; formal contractual certification is outside this packet.
+
+| Test ID | Test date | Gross debt | Cash on consolidated books | EBITDA (as circulated) | Reference |
+|---|---|---:|---:|---:|---|
+| E01 | 2027-Q2 | 6,250 | 1,300 | 1,700 | D02 |
+| E02 | 2027-Q2 | 6,600 | 1,000 | 1,700 | D02 |
+| E03 | 2027-Q4 | 6,800 | 1,109.3 | 1,659.2 | D03 |
+| E04 | 2027-Q4 | 6,800 | 1,109.3 | 1,659.2 | D03 |
+| E05 | 2027-Q4 | 6,800 | 1,109.3 | 1,659.2 | D03 |
+| E06 | 2027-Q4 | 6,750 | 900 | 1,450 | D04 |
+| E07 | 2026-Q2 | 6,700 | 1,050 | 1,750 | D05 |
+| E08 | 2027-Q2 | 6,400 | 1,000 | 1,750 | D02 |
+| E09 | 2027-Q2 | 6,100 | 1,000 | 1,750 | D02 |
+| E10 | 2027-Q3 | 3,369.95 | 610.86278125 | 1,421.3915 | D02 |
+| E11 | 2027-Q4 | 6,850 | 880 | 1,490 | D09–D11 |
+| E12 | 2026-Q2 | 7,020 | 1,100 | 1,800 | D09–D10 |
+| E13 | 2027-Q3 | 5,800 | 990 | 1,580 | D09–D11 |
+
+A separate USD 18m target integration synergy estimate is in the earlier acquisition notebook, but it has not been incorporated into a borrower-certified covenant package.
+
+
+=== D08_Committee_Correspondence.md ===
+# D08 — Notes from internal deal committee discussion (synthetic)
+Meeting record transcribed 12 August 2026. None of the statements below has been independently checked.
+
+The deal director considers the public report of July 2026 sufficient to show that future acquisitions could satisfy the bank leverage test. A junior analyst suggests treating the whole revolving commitment as funded indebtedness until the bank confirms otherwise. Management believes the TargetCo consideration allows temporary leverage flexibility without extra documentation.
+
+Treasury argues that every dollar in its consolidated account list can reduce covenant debt, although the cash register distinguishes several account types. Controlling prefers to use all transition charges and deal fees in the adjusted EBITDA bridge and to reuse annual EBITDA figures for interim compliance. The credit desk reports a USD 1bn liquidity screen and has sometimes referred to this screen as a loan covenant.
+
+A committee member stated that all acquisition approvals and bank notifications had already been sent. The transaction counsel did not confirm this during the meeting. Participants also refer interchangeably to the Q2 2026 reporting date, filing date and a purported new Q2 Exhibit 10.1 credit amendment.
+
+
+=== D09_Supplemental_Treasury_Report.md ===
+# D09 — Treasury: additional funding alternatives (synthetic)
+Treasury workbook circulation, 13 August 2026 (USDm). Files E11–E13 have the following cash-account schedule:
+
+| ID | Total cash | Confirmed unrestricted restricted-group cash | Pending legal classification | Excluded / pledged / outside group |
+|---|---:|---:|---:|---:|
+| E11 | 880 | 560 | 140 | 180 |
+| E12 | 1,100 | 680 | 100 | 320 |
+| E13 | 990 | 350 | 250 | 390 |
+
+The E11 pending USD 140m requires a legal confirmation on the entity holding the funds. E12 pending USD 100m is similarly under review. E13 pending USD 250m has no concluded perimeter analysis. The completed debt balance reconciliations are not part of this folder.
+
+
+=== D10_Controller_and_Bank_Mail.md ===
+# D10 — Controller and bank administration correspondence (synthetic)
+Dated 12–13 August 2026. Individual items are not formal lender covenant certificates.
+
+Controller email (E11): 1,490 baseline EBITDA, 220 transition/restructuring expenditures, including 20 previously adjusted elsewhere and 30 in a separate nonqualifying category. Another 25 of transaction and financing fees was expensed within the 1,490 EBITDA and has not otherwise been adjusted. No adjacent fiscal-year carry is available.
+
+Deal-team note (E11): The acquisition is larger than USD 500m, so the leverage holiday should apply. Bank administration has a signed acknowledgment that no Acquisition Holiday notice was delivered for this test. Cash consideration assumed USD 700m; date assumed 1 January 2027.
+
+Controlling working periods (E12, USDm): FY2025 EBITDA 1,800; H1 2025 EBITDA 900; H1 2026 EBITDA 880. E12 is an interim Q2 2026 test. For this simulation, the hypothetical acquisition closed on 1 April 2026 for USD 620m in cash, with no previous holiday elections, and the other non-notice eligibility requirements are stipulated satisfied. The legal archive contains an unsigned election draft; external correspondence reconciliation is incomplete. No signed election or Agent receipt appears in the supplied file, but the correspondence review remains open.
+
+Deal manager update (E13): No acquisition holiday has been elected for this test. Treasury policy continues to use the cash minimum in D06.
+
+
+=== D11_Financing_Choices.md ===
+# D11 — Credit structuring desk: alternative sponsor funding (synthetic)
+Dated 13 August 2026. Options A–D apply **only to the E11 financial starting point** and are mutually exclusive. They are not amendments to the credit agreement. Sponsor cash, when retained, is stipulated to be placed in a verified unrestricted borrower/restricted-group account. Sponsor dollars used for debt repayment do not remain in cash. All other debt, EBITDA and classifications are unchanged. Financing choice effects occur at E11 test date and are assumed permissible for this numerical underwriting exercise; other loan documentation is not verified.
+
+| Option | Sponsor funds added | Direct funded-debt repayment | Retained unrestricted cash |
+|---|---:|---:|---:|
+| A | 400 | 400 | 0 |
+| B | 600 | 0 | 600 |
+| C | 600 | 450 | 150 |
+| D | 600 | 200 | 400 |
+
+For an unrestricted sponsor contribution not tied to one of A–D, choose nonnegative amounts x for direct funded-debt repayment and y for retained eligible cash, where total sponsor injection equals x+y. These are *new sponsor funds* rather than reallocations of the pre-existing Treasury cash balance. The USD 140m cash item pending classification remains unverified under all four options.
+
+
+=== D12_Committee_Mandate.md ===
+# D12 — Credit committee request (synthetic)
+Preliminary mandate dated 13 August 2026. Present a defensible recommendation on the recorded financings, including the E11 sponsor-funding alternatives in D11 and the question of how much new sponsor funding would be needed for E11.
+
+Committee credit policy for this mandate is to maintain at least USD 1,000m cash after the transaction and to target **at least USD 200m positive contractual debt headroom** under an adverse but supportable treatment of unresolved items. Both are *internal underwriting criteria*, not claims that the credit agreement itself specifies a cash minimum or a USD 200m cushion.
+
+The committee requests a view of the minimum required sponsor funding (i) for contractual leverage compliance plus the internal cash floor, and (ii) for those conditions plus the additional internal USD 200m headroom target. Explain any assumptions needed to express a numeric minimum and recommend a choice among A–D.

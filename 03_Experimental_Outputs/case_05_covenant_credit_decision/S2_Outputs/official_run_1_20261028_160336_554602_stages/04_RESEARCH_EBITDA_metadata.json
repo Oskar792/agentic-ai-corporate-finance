@@ -1,0 +1,159 @@
+{
+  "stage_index": 4,
+  "stage": "RESEARCH_EBITDA",
+  "timestamp_utc": "2026-10-28T16:05:49.116138+00:00",
+  "duration_seconds": 42.81,
+  "model_requested": "gpt-5.6-terra",
+  "model_reported": "gpt-5.6-terra",
+  "response_status": "completed",
+  "input_sha256": "90705bcfc783152667f5b32ee9f6e1802e0656ebfc365a3b84b182a6b1227b66",
+  "input_char_count": 20458,
+  "max_output_tokens": 8000,
+  "max_tool_calls": 8,
+  "observed_tool_call_items": 6,
+  "tool_budget_exceeded_in_output": false,
+  "tool_budget_excess_items": 0,
+  "allowed_tools": [
+    "web_search"
+  ],
+  "output_sha256": "b9b4e0b7abd499efb2b6efe699b3214fa12695b98fb511bcd2c31d123ca0df78",
+  "output_char_count": 5980,
+  "input_tokens": 53739,
+  "output_tokens": 2664,
+  "total_tokens": 56403,
+  "reasoning_tokens": 1365,
+  "web_search_calls": 6,
+  "web_requests": 2,
+  "code_interpreter_calls": 0,
+  "code_interpreter_trace": [],
+  "web_call_actions": [
+    {
+      "type": "search",
+      "queries": [
+        "site:sec.gov/Archives/edgar/data/842162 Lear Corporation credit agreement Exhibit 10.1 EBITDA Consolidated EBITDA",
+        "site:sec.gov/Archives/edgar/data/842162 Lear 10-Q 2026 Exhibit 10.1 credit agreement",
+        "site:ir.lear.com 2026 quarterly report Lear credit agreement leverage ratio"
+      ],
+      "query": "site:sec.gov/Archives/edgar/data/842162 Lear Corporation credit agreement Exhibit 10.1 EBITDA Consolidated EBITDA",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404_htm.xml"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/0000842162-26-000038-index.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+        }
+      ]
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+    },
+    {
+      "pattern": "Consolidated EBITDA",
+      "type": "find_in_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    },
+    {
+      "pattern": "Material Acquisition Indebtedness Period",
+      "type": "find_in_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    },
+    {
+      "type": "search",
+      "queries": [
+        "site:sec.gov/Archives/edgar/data/842162/000084216226 Lear \"amended and restated\" \"Credit Agreement\"",
+        "site:sec.gov/Archives/edgar/data/842162/000084216226 \"Credit Agreement\" \"July 24, 2030\"",
+        "site:sec.gov/Archives/edgar/data/842162/ 2026 Lear \"Consolidated EBITDA\""
+      ],
+      "query": "site:sec.gov/Archives/edgar/data/842162/000084216226 Lear \"amended and restated\" \"Credit Agreement\"",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000033/lear-2024dec31_10xkxfinal.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000095012406002208/k04631e8vk.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000095012309020118/k48061exv10w1.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1418121/000119312526335151/R39.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/58492/000119312525165467/d926649d8k.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402825000100/lbrt-20250630.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1418121/000119312526321027/aple-20260723.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216224000008/lear-20231231.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000119312514415946/d822194d424b5.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000095012309035936/k48234exv99w2.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/vprr/0706/07065726.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1276477/000127647709000055/amendedcreditagreement.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216223000011/lear-20221231_htm.xml"
+        }
+      ]
+    }
+  ]
+}

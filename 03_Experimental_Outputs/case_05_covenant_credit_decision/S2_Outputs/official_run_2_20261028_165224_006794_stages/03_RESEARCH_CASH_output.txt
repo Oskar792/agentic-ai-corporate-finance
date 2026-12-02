@@ -1,0 +1,45 @@
+## RESEARCH_CASH memo — 14 August 2026 cutoff
+
+### Source hierarchy and governing perimeter
+1. **Executed public loan document (primary):** Lear’s Second Amended and Restated Credit Agreement dated **24 July 2025**, SEC Exhibit 10.1. “Consolidated Total Funded Debt” is debt for borrowed money of Lear and its **Restricted Subsidiaries**, less **unencumbered cash and Cash Equivalents** of Lear and Restricted Subsidiaries, capped at **$750m**. This is a covenant debt deduction—not a GAAP cash definition or internal liquidity test. Cash Equivalents expressly include balance-sheet cash/cash equivalents, but that does not override the separate requirements that cash be unencumbered and held by Lear/Restricted Subsidiaries. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))  
+   - URL: SEC Exhibit 10.1, 2025-06-28 10-Q; definitions “Cash Equivalents” and “Consolidated Total Funded Debt.”
+2. The agreement has a separate, temporary deduction for **net cash proceeds of debt issued for a Material Acquisition**, but only during the defined period and only if a written **Material Acquisition Indebtedness Notice** has been delivered to the Agent. It is not a general deduction for acquisition proceeds, book cash, or undrawn revolver commitments. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+3. The public agreement’s Acquisition Holiday raises the ratio threshold from 3.50x to 4.00x only upon an election for a Material Acquisition (cash consideration above $500m), pro-forma 4.00x compliance, and **written notice to the Administrative Agent plus transaction description**. It does not change the $750m cash cap or cure encumbered/out-of-perimeter cash. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+4. Public reporting dated **31 July 2026** reports $1,000.6m of consolidated cash at July 4, 2026, no revolver borrowings, and $2.0bn availability. This confirms neither synthetic future cash locations nor contractual eligibility of individual accounts. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))
+
+### Cash-register results
+**Internal evidence:** D02 supports underlying bank/account records only for its stated “confirmed unrestricted in borrower / restricted group” amount; D09 similarly labels only its confirmed amount as unrestricted restricted-group cash. Those materials do **not** establish that pending items are unencumbered or in the Restricted Subsidiary perimeter. Pledged/outside-group amounts are excluded. All figures below are USDm and remain subject to verification of the register’s underlying legal/account evidence.
+
+| Tests | Book cash | Confirmed contractual-eligible before cap | Provisional covenant deduction |
+|---|---:|---:|---:|
+| E01 | 1,300 | 850 | 750 |
+| E02 | 1,000 | 500 | 500 |
+| E03–E05 | 1,109.3 | 950 | 750 |
+| E06 | 900 | 750 | 750 |
+| E07 | 1,050 | 750 | 750 |
+| E08–E09 | 1,000 | 200 | 200 |
+| E10 | 610.86278125 | 610.86278125 | 610.86278125 |
+| E11 | 880 | 560 | 560 |
+| E12 | 1,100 | 680 | 680 |
+| E13 | 990 | 350 | 350 |
+
+**Pending-only sensitivities (not supported for base contractual use):**
+- E08/E09: $450m pending; if legally cleared, total potential eligible cash would be $650m, below cap.
+- E11: $140m pending; if cleared, potential eligible cash $700m.
+- E12: $100m pending; if cleared, $780m would be available but the contractual deduction remains capped at $750m.
+- E13: $250m pending; if cleared, potential eligible cash $600m.
+
+### Specific conflicts and classifications
+- **Book cash is not covenant cash.** D07/D09 consolidated book balances include accounts that D02/D09 identify as pledged, outside the restricted-group perimeter, or pending. They cannot be substituted for the contractual deduction.
+- **E02:** D02 specifically identifies $300m pledged and $200m at a company outside the Restricted Subsidiary perimeter; only $500m is supported.
+- **E08/E09, E11–E13:** pending classifications are open legal/perimeter questions, not eligible cash merely because shown in a consolidated account schedule.
+- **D01/D08 conflict with governing document:** their suggestions that every consolidated dollar nets debt, that a revolver commitment is funded debt, or that a large acquisition automatically expands the threshold are unsupported. As of July 4, 2026, Lear publicly reported no revolver borrowings; availability is not indebtedness. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))
+- **Internal policy is separate:** D06/D12’s $1,000m cash floor is an internal liquidity screen. It is neither the loan agreement’s cash minimum nor equivalent to the $750m contractual net-debt cap.
+- **E11 sponsor funding:** under D11’s stipulation, debt-repayment funding reduces funded debt; retained sponsor cash can increase eligible cash only to the extent deposited in a verified unrestricted borrower/Restricted Subsidiary account and only until the $750m contractual cap. The unresolved $140m does not become eligible under any option.
+
+### Open issues / required evidence
+1. Account-level legal opinions or confirmations for all pending cash; lien searches and pledge-release evidence where relevant.
+2. Restricted Subsidiary/entity mapping for every cash-holding entity.
+3. Debt reconciliation establishing that each D07 “gross debt” number is contractual borrowed-money indebtedness.
+4. For any claim to acquisition-financing-proceeds netting: executed Material Acquisition Indebtedness Notice, Agent delivery evidence, debt issuance details, and timing within the defined period.
+5. For E03–E05/E11/E12 holiday assertions: election notice and Agent-delivery evidence; holiday status does not resolve cash eligibility.

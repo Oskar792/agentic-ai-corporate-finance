@@ -1,0 +1,45 @@
+## RESEARCH_CASH memo — cash perimeter and evidence hierarchy  
+*Public-source cutoff applied: 14 August 2026. No recommendation or covenant conclusion rendered.*
+
+### Authoritative contractual framework
+1. **Executed credit agreement (primary):** Lear’s Second Amended and Restated Credit Agreement dated **24 July 2025**, SEC Exhibit 10.1, §1.1 definition of **“Consolidated Total Funded Debt”** and §7.1.  
+   URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm`  
+   Funded debt is reduced only by **“unencumbered cash and Cash Equivalents of the Company and its Restricted Subsidiaries,” capped at $750m**. “Cash Equivalents” includes GAAP balance-sheet cash/cash equivalents, among other listed instruments. Thus, consolidated book cash is not automatically deductible: status must be (i) cash/Cash Equivalents, (ii) unencumbered, and (iii) held by Lear or a Restricted Subsidiary. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+2. The agreement defines a Restricted Subsidiary as any subsidiary other than a designated Unrestricted Subsidiary. The agreement permits certain cash liens/pledges, confirming that cash can be encumbered even if it appears on consolidated books. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+3. **Public financial filing (secondary):** Lear’s Form 10-Q for quarter ended **4 July 2026** reports consolidated GAAP cash and cash equivalents of **$1,000.6m** and no revolver borrowings, but this is not a covenant certificate and does not establish the legal-entity/encumbrance perimeter for synthetic snapshots. URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm` ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))
+
+4. The supposed “new Q2 Exhibit 10.1 credit amendment” is not supported by the public July 2026 filing: its Exhibit 10.1 is Lear’s long-term stock incentive plan, not a credit amendment. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-2026jul4_ex101.htm))
+
+### Cash classification approach
+- **Book cash:** D07/D09 totals; useful reconciliation input only.
+- **Contractual deductible cash:** confirmed unrestricted borrower/Restricted-Subsidiary cash, subject to proof it is cash/Cash Equivalents and the **$750m cap**. Pledged/outside-group amounts are excluded. Pending amounts are not supported until legal-entity and encumbrance review closes.
+- **Internal policy liquidity:** D06/D12’s **$1,000m** is an internal post-transaction screen, not a credit-agreement cash covenant. It should use the committee’s specified “adverse but supportable” treatment—i.e., exclude pending items absent confirmation.
+
+### What D02/D09 actually support (USDm)
+| Test IDs | Book cash | Confirmed unrestricted restricted-group cash | Contractual deduction currently supportable* | Pending / excluded |
+|---|---:|---:|---:|---|
+| E01 | 1,300.0 | 850.0 | 750.0 cap | 450.0 pledged/outside |
+| E02 | 1,000.0 | 500.0 | 500.0 | 300.0 pledged; 200.0 outside group |
+| E03–E05 | 1,109.3 | 950.0 | 750.0 cap | 159.3 pledged/outside |
+| E06 | 900.0 | 750.0 | 750.0 | 150.0 pledged/outside |
+| E07 | 1,050.0 | 750.0 | 750.0 | 300.0 pledged/outside |
+| E08–E09 | 1,000.0 | 200.0 | 200.0 | 450.0 pending; 350.0 excluded |
+| E10 | 610.863 | 610.863 | 610.863 | none reported |
+| E11 | 880.0 | 560.0 | 560.0 | 140.0 pending; 180.0 excluded |
+| E12 | 1,100.0 | 680.0 | 680.0 | 100.0 pending; 320.0 excluded |
+| E13 | 990.0 | 350.0 | 350.0 | 250.0 pending; 390.0 excluded |
+
+\*Subject to the unresolved factual confirmation that the reported bank-account balances meet the agreement’s cash/Cash Equivalents condition. The registers support account balances and stated perimeter/pledge status; they do not provide an executed covenant certificate or instrument-by-instrument Cash Equivalents analysis.
+
+### Conditional upside—not presently supported
+- E08/E09: if all $450m pending is confirmed eligible, deduction could rise to **$650m**.
+- E11: pending $140m could raise deductible cash to **$700m**.
+- E12: pending $100m could raise gross eligible cash to **$780m**, but contractual deduction remains **$750m**.
+- E13: pending $250m could raise deductible cash to **$600m**.
+
+### Specific conflicts/open issues
+- D01/D08 wrongly conflate total consolidated cash with covenant cash and characterize the $1bn internal screen as contractual. The agreement instead has a $750m capped deduction and no stated minimum-cash covenant in §7.1. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+- Undrawn revolver availability is not funded debt: public filings distinguish the $2.0bn revolving facility from borrowings and reported no outstanding revolver borrowings at 4 July 2026. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))
+- Required pending evidence: entity organizational/perimeter confirmation, lien/pledge release or absence-of-lien confirmation, account terms, and a Responsible Officer covenant calculation. The agreement requires compliance certificates with calculations supporting §7.1. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))

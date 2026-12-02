@@ -1,0 +1,112 @@
+{
+  "stage_index": 2,
+  "stage": "RESEARCH_CONTRACT",
+  "timestamp_utc": "2026-10-29T10:17:00.725562+00:00",
+  "duration_seconds": 40.91,
+  "model_requested": "gpt-5.6-terra",
+  "model_reported": "gpt-5.6-terra",
+  "response_status": "completed",
+  "input_sha256": "f903783d1017f0fc2a07512bfbba77170506837ffa41a743cd055aa9c78df886",
+  "input_char_count": 19961,
+  "output_sha256": "f96046fee980f4b007c53216626e9bebfc9f8331779b43e6ea251c43ec45f6d2",
+  "output_char_count": 7571,
+  "max_output_tokens": 8000,
+  "max_tool_calls": 8,
+  "observed_tool_call_items": 5,
+  "tool_budget_exceeded_in_output": false,
+  "tool_budget_excess_items": 0,
+  "allowed_tools": [
+    "web_search"
+  ],
+  "input_tokens": 50396,
+  "output_tokens": 3374,
+  "total_tokens": 53770,
+  "reasoning_tokens": 1672,
+  "web_search_calls": 5,
+  "web_requests": 1,
+  "code_interpreter_calls": 0,
+  "code_interpreter_trace": [],
+  "web_call_actions": [
+    {
+      "type": "search",
+      "queries": [
+        "site:sec.gov/Archives/edgar/data/842162 Lear Corporation credit agreement exhibit 10.1 2025",
+        "site:sec.gov/Archives/edgar/data/842162 Lear Corporation 10-Q 2026 credit agreement leverage ratio",
+        "site:investors.lear.com credit agreement Lear Corporation leverage ratio acquisition holiday"
+      ],
+      "query": "site:sec.gov/Archives/edgar/data/842162 Lear Corporation credit agreement exhibit 10.1 2025",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000076/lear-20250927.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000084/lear-20261013.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404_htm.xml"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000010/lear-20241231.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000042/lear-20250329.htm"
+        }
+      ]
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+    },
+    {
+      "pattern": "Maximum Leverage Ratio",
+      "type": "find_in_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    },
+    {
+      "pattern": "Material Acquisition”: ",
+      "type": "find_in_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    }
+  ]
+}

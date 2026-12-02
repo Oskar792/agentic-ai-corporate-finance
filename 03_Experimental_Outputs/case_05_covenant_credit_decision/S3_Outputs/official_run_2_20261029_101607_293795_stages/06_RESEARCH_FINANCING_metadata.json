@@ -1,0 +1,112 @@
+{
+  "stage_index": 6,
+  "stage": "RESEARCH_FINANCING",
+  "timestamp_utc": "2026-10-29T10:19:40.408640+00:00",
+  "duration_seconds": 46.08,
+  "model_requested": "gpt-5.6-terra",
+  "model_reported": "gpt-5.6-terra",
+  "response_status": "completed",
+  "input_sha256": "366ffff65e46b435e5c44776f1fdc358477434e08a934a9806f681c33eee8bba",
+  "input_char_count": 19905,
+  "output_sha256": "e329da4e864f88b6a245d10167f32fa07add9a795d9f8a2268b9bcc8c028451c",
+  "output_char_count": 6844,
+  "max_output_tokens": 8000,
+  "max_tool_calls": 8,
+  "observed_tool_call_items": 5,
+  "tool_budget_exceeded_in_output": false,
+  "tool_budget_excess_items": 0,
+  "allowed_tools": [
+    "web_search"
+  ],
+  "input_tokens": 50504,
+  "output_tokens": 3590,
+  "total_tokens": 54094,
+  "reasoning_tokens": 1958,
+  "web_search_calls": 5,
+  "web_requests": 1,
+  "code_interpreter_calls": 0,
+  "code_interpreter_trace": [],
+  "web_call_actions": [
+    {
+      "type": "search",
+      "queries": [
+        "site:sec.gov/Archives/edgar/data/842162 Lear Corporation credit agreement 2026 exhibit 10.1",
+        "site:ir.lear.com Lear Corporation 10-Q 2026 credit agreement leverage ratio",
+        "site:sec.gov/Archives/edgar/data/842162 Lear 2025 10-K credit agreement revolving facility leverage"
+      ],
+      "query": "site:sec.gov/Archives/edgar/data/842162 Lear Corporation credit agreement 2026 exhibit 10.1",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000084/lear-20261013.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231_htm.xml"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000076/lear-20250927.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://ir.lear.com/financial-information"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000010/lear-20241231.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/0000842162-26-000011-index.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/0000842162-26-000038-index-headers.html"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/0000842162-26-000027-index.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000095012405004913/k97710e8vk.htm"
+        }
+      ]
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+    },
+    {
+      "pattern": "Acquisition Holiday",
+      "type": "find_in_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    },
+    {
+      "pattern": "Material Acquisition”",
+      "type": "find_in_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    }
+  ]
+}

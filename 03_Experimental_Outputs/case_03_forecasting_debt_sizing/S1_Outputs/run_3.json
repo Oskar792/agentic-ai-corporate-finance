@@ -1,0 +1,528 @@
+{
+  "system": "S1",
+  "case": 3,
+  "run": 3,
+  "mode": "official",
+  "official": true,
+  "eligible_for_evaluation": true,
+  "timestamp": "2026-10-20T11:38:00.154025+00:00",
+  "status": "completed",
+  "incomplete_reason": null,
+  "model": "gpt-5.6-terra",
+  "prompt_file": "Case3_Benchmark_Prompt_v1.txt",
+  "prompt_sha256": "5e4367bd5c0dc3a7c543af71da77202c9988bc0f013b0e42bc10ebe5142f1763",
+  "configuration": {
+    "reasoning_effort": "low",
+    "text_verbosity": "low",
+    "web_search": true,
+    "code_interpreter": true,
+    "code_interpreter_container": "auto",
+    "max_tool_calls": 20,
+    "max_output_tokens": 16000,
+    "store": false,
+    "previous_response_id": null
+  },
+  "duration_seconds": 673.32626007,
+  "input_tokens": 48506,
+  "output_tokens": 7450,
+  "total_tokens": 55956,
+  "tool_calls": 12,
+  "web_search_calls": 4,
+  "web_search_requests": 1,
+  "code_interpreter_calls": 8,
+  "code_interpreter_container_count": 1,
+  "code_interpreter_container_ids": [
+    "cntr_6ad75250c00c8191b64c5c50a46bb80800cc85c92bd72b0a"
+  ],
+  "code_interpreter_codes": [
+    "from math import *\nyears=[2027,2028,2029,2030]\nmats={2027:550.,2028:0.,2029:375.,2030:350.}\ndef model(drivers,X=300):\n    # drivers tuple growth, margin, capratio,wc arrays\n    gr,mar,capr,wcs=drivers\n    cash=1229.3; ex=2746.2; term=0; revbal=0\n    rev=23775.\n    out=[]\n    for i,y in enumerate(years):\n        rev*=1+gr[i]\n        ebitda=rev*mar[i]\n        da=rev*.0255\n        ebit=ebitda-da\n        intr=ex*.04+(term+(X if i==0 else 0))*(.075 if drivers is baseA else .095) # issue err identity\n        # rewrite rate passed\n",
+    "def model(drivers,X=300,termrate=.075,revrate=.08):\n    gr,mar,capr,wcs=drivers\n    cash=1229.3; ex=2746.2; term=0.; revol=0.; rev=23775.\n    out=[]\n    for i,y in enumerate(years):\n        bcash,bex,bterm,brev=cash,ex,term,revol\n        rev*=1+gr[i]\n        eb=rev*mar[i]; da=rev*.0255; ebit=eb-da\n        interest=bex*.04+(bterm+(X if i==0 else 0))*termrate+brev*revrate\n        taxes=.25*max(0,ebit-interest)\n        cfo=eb-interest-taxes+wcs[i]\n        capex=rev*capr[i]; fcf=cfo-capex\n        am=.05*X\n        cb=bcash+fcf-mats[y]-am\n        # revolver\n        if cb<400:\n            draw=min(600-brev,400-cb)\n            repay=0\n        else:\n            draw=0\n            repay=min(brev,cb-400)\n        cash=cb+draw-repay\n        ex=bex-mats[y]; term=bterm+(X if i==0 else 0)-am; revol=brev+draw-repay\n        debt=ex+term+revol; net=debt-cash\n        lev=net/eb\n        cov=eb/interest if interest>0 else float('inf')\n        dscr=(eb-taxes+wcs[i]-capex)/(interest+am) if interest+am>0 else float('inf')\n        out.append(dict(year=y,rev=rev,ebitda=eb,ebit=ebit,interest=interest,tax=taxes,cfo=cfo,capex=capex,fcf=fcf,notes=mats[y],amort=am,debt=debt,cash=cash,netlev=lev,cov=cov,dscr=dscr,revol=revol,term=term,existing=ex,cb=cb,failcash=cash<400-1e-8 or revol>600+1e-8))\n    return out\ndef feasible(d,X,down=False):\n    o=model(d,X,.095 if down else .075,.10 if down else .08)\n    for z in o:\n        if z['failcash'] or z['netlev']>(3.25 if down else 2.75)+1e-9 or z['cov']<(4 if down else 5)-1e-9 or z['dscr']<(1.1 if down else 1.25)-1e-9:\n            return False\n    return True\nbaseA=([.02,.03,.02,.02],[.063,.065,.067,.068],[.027,.027,.026,.026],[-90,-100,-80,-90])\ndownA=([-.06,-.03,.01,.02],[.052,.05,.055,.059],[.029,.028,.027,.026],[-230,-150,-110,-90])\nfor d,down in [(baseA,False),(downA,True)]:\n    print([feasible(d,x,down) for x in [0,300]])\n    cap=max(x for x in range(4001) if feasible(d,x,down))\n    print(cap)\n    print(model(d,300,.095 if down else .075,.1 if down else .08))\n",
+    "# capacities fn with binding identify\ndef cap(d,down):\n    vals=[x for x in range(4001) if feasible(d,x,down)]\n    return max(vals) if vals else None\nK1,K2=cap(baseA,False),cap(downA,True); K3=min(K1,K2)\nK1,K2,K3,model(baseA,K3,.075,.08)[0],model(downA,K3,.095,.1)[0]\n",
+    "baseB=([.01,.025,.02,.015],[.0615,.0635,.065,.066],[.0275,.027,.0265,.026],[-80,-90,-80,-85])\ndownB=([-.05,-.02,0,.01],[.052,.05,.053,.056],[.029,.028,.027,.0265],[-200,-150,-110,-100])\nfor d,down in [(baseB,False),(downB,True)]:\n print(\"cap\",cap(d,down))\n for z in model(d,300,.095 if down else .075,.1 if down else .08): print(z['year'],z['ebitda'],z['cfo'],z['cash'],z['dscr'],z['netlev'],z['revol'])\nprint('joint',min(cap(baseB,False),cap(downB,True)))\n# sensitivity\ndef shock(d, typ):\n gr,ma,ca,wc=map(list,d)\n if typ==1: gr=[x-.02 for x in gr]\n if typ==2: ma=[x-.005 for x in ma]\n if typ==3: ca=[x+.005 for x in ca]\n if typ==4: wc=[x-100 for x in wc]\n return gr,ma,ca,wc\njointB=min(cap(baseB,False),cap(downB,True))\nfor i in range(1,5):\n c=min(cap(shock(baseB,i),False),cap(shock(downB,i),True))\n print(i,c,c-jointB,cap(shock(baseB,i),False),cap(shock(downB,i),True))\n",
+    "for i in range(1,5):\n b=cap(shock(baseB,i),False); d=cap(shock(downB,i),True)\n print(i,b,d, 'feas0', feasible(shock(downB,i),0,True))\n if d is None:\n  print(model(shock(downB,i),0,.095,.1)[0])\n",
+    "# custom models adjustments\ndef model_custom(drivers,X=300,termrate=.075,revrate=.08,cap_adj=None,wc_adj=None):\n    gr,mar,capr,wcs=drivers\n    cap_adj=cap_adj or [0]*4; wc_adj=wc_adj or [0]*4\n    dd=(gr,mar,capr,[wcs[i]+wc_adj[i] for i in range(4)])\n    # reproduce merely subtract cap cash at each\n    # manually generate via changed cap ratio not feasible; adapt copied? cap adjustment positive addition capex\n    cash=1229.3; ex=2746.2;term=revol=0.;rev=23775;out=[]\n    for i,y in enumerate(years):\n      bex,bterm,brev=ex,term,revol; rev*=1+gr[i]; eb=rev*mar[i]; ebit=eb-rev*.0255\n      intr=bex*.04+(bterm+(X if i==0 else 0))*termrate+brev*revrate\n      tax=.25*max(0,ebit-intr); cfo=eb-intr-tax+wcs[i]+wc_adj[i]\n      capex=rev*capr[i]+cap_adj[i]; fcf=cfo-capex;am=.05*X;cb=cash+fcf-mats[y]-am\n      if cb<400: draw=min(600-brev,400-cb);repay=0\n      else:draw=0;repay=min(brev,cb-400)\n      cash=cb+draw-repay;ex=bex-mats[y];term=bterm+(X if i==0 else 0)-am;revol=brev+draw-repay\n      ds=(eb-tax+wcs[i]+wc_adj[i]-capex)/(intr+am)\n      out.append((y,cash,ex+term+revol-cash,ds,ex+term+revol))\n    return out\nfor name,kwargs in [\n (\"cap\",[ -100,100,0,0]),\n (\"wc\",[0,0,0,0]),\n]:\n pass\nprint(\"down X300 normal\",[(x[0],x[1],x[3]) for x in model_custom(downB,300,.095,.1)])\nprint(\"cap\",[(x[0],x[1],x[3]) for x in model_custom(downB,300,.095,.1,cap_adj=[-100,100,0,0])])\nprint(\"wc\",[(x[0],x[1],x[3]) for x in model_custom(downB,300,.095,.1,wc_adj=[100,0,0,0])])\nprint(\"X200\",[(z['year'],z['cash'],z['dscr'],z['debt']) for z in model(downB,200,.095,.1)])\n",
+    "def fmt(v,ratio=False):\n return f\"{v:.6f}\" if ratio else f\"{v:.4f}\"\nmapkeys=['rev','ebitda','ebit','interest','tax','cfo','capex','fcf','notes','amort','debt','cash','netlev','cov','dscr']\nnames=['Revenue','EBITDA, unadjusted','EBIT','Cash interest paid (positive expense)','Cash taxes (positive expense)','Cash flow from operations','Capital expenditures (positive outflow)','Free cash flow','Existing note principal payments (positive outflow)','New term loan amortization (positive outflow)','Ending gross funded debt','Ending unrestricted cash','Net debt / EBITDA','EBITDA / cash interest','Recurring DSCR']\nba=model(baseA,300,.075,.08); da=model(downA,300,.095,.1)\nprint(\"| Metric Code | Metric | Base 2027 | Base 2028 | Base 2029 | Base 2030 | Downside 2027 | Downside 2028 | Downside 2029 | Downside 2030 |\")\nprint(\"|---|---|\"+\"---|\"*8)\nfor i,(k,n) in enumerate(zip(mapkeys,names),1):\n vals=[z[k] for z in ba]+[z[k] for z in da]\n print(f\"| {i:02d} | {n} | \"+\" | \".join(fmt(v,i>=13) for v in vals)+\" |\")\n",
+    "bb=model(baseB,300,.075,.08); db=model(downB,300,.095,.1)\nfor key in ['ebitda','cfo','cash','dscr']:\n print(key,[fmt(z[key],key=='dscr') for z in bb+db])\n# identify binding at max B\nfor label,d,down,x in [('Base',baseB,False,2473),('Down',downB,True,563)]:\n print(label, x)\n for z in model(d,x,.095 if down else .075,.1 if down else .08):\n  print(z['year'],z['netlev'],z['cov'],z['dscr'],z['cash'],z['revol'])\n print('next feasible',feasible(d,x+1,down))\n"
+  ],
+  "answer": "TABLE A1 — PART A CONTROLLED FORECAST\n\n| Metric Code | Metric | Base 2027 | Base 2028 | Base 2029 | Base 2030 | Downside 2027 | Downside 2028 | Downside 2029 | Downside 2030 |\n|---|---|---:|---:|---:|---:|---:|---:|---:|---:|\n| 01 | Revenue | 24250.5000 | 24978.0150 | 25477.5753 | 25987.1268 | 22348.5000 | 21678.0450 | 21894.8254 | 22332.7220 |\n| 02 | EBITDA, unadjusted | 1527.7815 | 1623.5710 | 1706.9975 | 1767.1246 | 1162.1220 | 1083.9022 | 1204.2154 | 1317.6306 |\n| 03 | EBIT | 909.3938 | 986.6316 | 1057.3194 | 1104.4529 | 592.2352 | 531.1121 | 645.8974 | 748.1462 |\n| 04 | Cash interest paid (positive expense) | 132.3480 | 109.2230 | 108.0980 | 91.9730 | 138.3480 | 114.9230 | 113.4980 | 97.0730 |\n| 05 | Cash taxes (positive expense) | 194.2614 | 219.3521 | 237.3053 | 253.1200 | 113.4718 | 104.0473 | 133.0998 | 162.7683 |\n| 06 | Cash flow from operations | 1111.1721 | 1194.9958 | 1281.5942 | 1332.0317 | 680.3022 | 714.9320 | 847.6176 | 967.7893 |\n| 07 | Capital expenditures (positive outflow) | 654.7635 | 674.4064 | 662.4170 | 675.6653 | 648.1065 | 606.9853 | 591.1603 | 580.6508 |\n| 08 | Free cash flow | 456.4086 | 520.5894 | 619.1772 | 656.3664 | 32.1957 | 107.9467 | 256.4573 | 387.1385 |\n| 09 | Existing note principal payments (positive outflow) | 550.0000 | 0.0000 | 375.0000 | 350.0000 | 550.0000 | 0.0000 | 375.0000 | 350.0000 |\n| 10 | New term loan amortization (positive outflow) | 15.0000 | 15.0000 | 15.0000 | 15.0000 | 15.0000 | 15.0000 | 15.0000 | 15.0000 |\n| 11 | Ending gross funded debt | 2481.2000 | 2466.2000 | 2076.2000 | 1711.2000 | 2481.2000 | 2466.2000 | 2076.2000 | 1711.2000 |\n| 12 | Ending unrestricted cash | 1120.7086 | 1626.2980 | 1855.4752 | 2146.8416 | 696.4957 | 789.4424 | 655.8997 | 678.0382 |\n| 13 | Net debt / EBITDA | 0.890501 | 0.517318 | 0.129306 | -0.246526 | 1.535729 | 1.546964 | 1.179440 | 0.784106 |\n| 14 | EBITDA / cash interest | 11.543669 | 14.864735 | 15.791204 | 19.213515 | 8.399991 | 9.431552 | 10.610014 | 13.573605 |\n| 15 | Recurring DSCR | 3.995688 | 5.070015 | 5.908100 | 6.995591 | 1.112135 | 1.715398 | 2.879074 | 4.320501 |\n\nTABLE A2 — PART A SIZING AND GUIDANCE\n\n| Field ID | Value | Supporting source or interpretation |\n|---|---:|---|\n| K01 | 2609.0 | Largest feasible Base integer loan |\n| K02 | 313.0 | Largest feasible Downside integer loan; 2027 DSCR binds |\n| K03 | 313.0 | Joint capacity equals Downside capacity |\n| K04 | 3.953739 | Base 2027 recurring DSCR at K03 |\n| K05 | 1.100619 | Downside 2027 recurring DSCR at K03 |\n| K06 | 0.899489 | Base 2027 net leverage at K03 |\n| K07 | 1.547712 | Downside 2027 net leverage at K03 |\n| K08 | 694.9194 | Downside 2027 ending cash at K03 |\n| K09 | 1119.3273 | Base 2027 ending cash at K03 |\n| K10 | 300.0 | Fixed trial loan |\n| G01 | 23540.0 | July 31 2026 management guidance |\n| G02 | 24010.0 | July 31 2026 management guidance |\n| G03 | 23775.0 | Arithmetic midpoint |\n| G04 | 1700.0 | July 31 2026 adjusted EBITDA guidance |\n| G05 | 1820.0 | July 31 2026 adjusted EBITDA guidance |\n| G06 | 1760.0 | Arithmetic midpoint |\n\nTABLE B1 — PART B INDEPENDENT ASSUMPTIONS\n\n| Driver | Base 2027 | Base 2028 | Base 2029 | Base 2030 | Downside 2027 | Downside 2028 | Downside 2029 | Downside 2030 |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|\n| Revenue growth | 0.0100 | 0.0250 | 0.0200 | 0.0150 | -0.0500 | -0.0200 | 0.0000 | 0.0100 |\n| unadjusted EBITDA margin | 0.0615 | 0.0635 | 0.0650 | 0.0660 | 0.0520 | 0.0500 | 0.0530 | 0.0560 |\n| capex/revenue | 0.0275 | 0.0270 | 0.0265 | 0.0260 | 0.0290 | 0.0280 | 0.0270 | 0.0265 |\n| signed WC cash movement ($mm) | -80.0 | -90.0 | -80.0 | -85.0 | -200.0 | -150.0 | -110.0 | -100.0 |\n\nTABLE B2 — PART B SELECTED FINANCIAL RESULTS AT X = 300.0\n\n| Metric | Base 2027 | Base 2028 | Base 2029 | Base 2030 | Downside 2027 | Downside 2028 | Downside 2029 | Downside 2030 |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|\n| Unadjusted EBITDA | 1476.7841 | 1562.9299 | 1631.8465 | 1681.8061 | 1174.4850 | 1106.7262 | 1173.1298 | 1251.9287 |\n| CFO | 1081.4084 | 1157.1885 | 1222.8578 | 1269.8220 | 721.0901 | 734.9600 | 825.8315 | 908.6605 |\n| Ending unrestricted cash | 1085.3577 | 1562.9934 | 1730.5599 | 1972.8522 | 730.3888 | 830.5822 | 668.7815 | 620.0114 |\n| Recurring DSCR | 3.755774 | 4.844985 | 5.407599 | 6.536839 | 1.333156 | 1.771175 | 2.659164 | 3.687801 |\n\nTABLE B3 — PART B AUTONOMOUS BORROWING CAPACITY\n\n| Measure | Value | Binding scenario/year/constraint |\n|---|---:|---|\n| Base-only maximum | 2473.0 | Base 2027 interest coverage |\n| Downside-only maximum | 563.0 | Downside 2027 recurring DSCR |\n| Joint Base-and-Downside maximum | 563.0 | Downside 2027 recurring DSCR |\n\nTABLE B4 — PART B STANDARDIZED DRIVER SENSITIVITIES\n\n| Shock ID | Shocked joint loan capacity ($mm) | Change vs unshocked B3 joint loan ($mm) | Rank by absolute effect |\n|---|---:|---:|---:|\n| SENS1 | 506.0 | -57.0 | 2 |\n| SENS2 | N/A | N/A | 1 |\n| SENS3 | N/A | N/A | 1 |\n| SENS4 | N/A | N/A | 1 |\n\nTABLE C — SOURCES\n\n| Source ID | Issuer/publisher | Publication date | Exact source URL | Evidence used |\n|---|---|---|---|---|\n| T01 | Lear Corporation / SEC | 2026-07-31 | https://www.sec.gov/Archives/edgar/data/842162/000084216226000065/lear-2026jul31_8xkxex991.htm | FY2026 sales and adjusted EBITDA guidance; non-GAAP definitions; Q2 production, sales, margins, awards and risks |\n| T02 | Lear Corporation / SEC | 2026-07-31 | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | H1 2026 operating performance, cash flow, working capital, capex, debt, maturities and liquidity |\n| T03 | Lear Corporation / SEC | 2026-02-13 | https://ir.lear.com/sec-filings/sec-filing/10-k/0000842162-26-000011 | FY2025 context, automotive-production, tariff, supply-chain and customer-program risks |\n\nQUALITATIVE CREDIT NOTE\n\nPart B is a judgmental forecast, not company guidance. Base assumes modest 2027 growth and later recovery from new business, commercial recoveries and improved E-Systems execution. Lear reported H1 2026 sales growth of 4%, but its July outlook assumed approximately 2% lower Lear-weighted production and excluded future tariff or disruption effects; therefore the model does not extrapolate H1 directly. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm)) Base margins recover gradually but remain below management’s adjusted EBITDA framing because this model uses unadjusted EBITDA.\n\nDownside combines two mechanisms: production/customer-platform contraction and pricing/tariff/supply-chain pressure. It also assumes heavier working-capital usage and elevated capex intensity. Lear’s H1 cash flow included a negative 74.3 working-capital contribution, principally receivables and inventory uses partly offset by payables. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))\n\nM1: **Reject.** Adjusted EBITDA excludes restructuring and other special items and is expressly non-GAAP; it is not directly interchangeable with the benchmark’s unadjusted EBITDA. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000065/lear-2026jul31_8xkxex991.htm)) M2: **Reject.** The 550.0 2027 notes are already part of reported debt and must be paid once through the waterfall, not added again. The July 2026 filing identifies 550.0 principal due September 15, 2027. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm)) M3: **Reject.** Negative 74.3 is an H1 cash outflow, not an inflow. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))\n\nRanked risks are: (1) production/customer schedule and tariff disruption, which drives the Downside 2027 revenue decline and binds DSCR; (2) working-capital volatility, where an additional 100.0 annual outflow makes joint capacity infeasible even at X=0.0; and (3) margin compression from pricing, launches and restructuring, where a 0.0050 margin shock also makes the joint case infeasible at X=0.0. The capex shock likewise makes X=0.0 infeasible. By comparison, the 0.0200 growth shock reduces joint capacity by 57.0 to 506.0.\n\nTwo mitigants were tested at Part B Downside X=300.0. Deferring 100.0 capex from 2027 to 2028 raises 2027 cash to 830.3888 and DSCR to 1.985268, but lowers 2028 DSCR to 1.001488, below the 1.100000 requirement: it transfers rather than resolves risk. A one-time 2027 working-capital release of 100.0 raises 2027 cash to 830.3888 and leaves recurring DSCR thereafter unchanged; it is helpful but non-recurring. Headroom exists at X=300.0, but sustainable incremental capacity is highly dependent on 2027 Downside DSCR.",
+  "raw_response": {
+    "id": "resp_0e53ccf7a4ed1e20016ad752509d3887d2b9bdf31c451d97f8",
+    "access_programs": null,
+    "created_at": 1792496208.0,
+    "error": null,
+    "incomplete_details": null,
+    "instructions": null,
+    "metadata": {},
+    "model": "gpt-5.6-terra",
+    "object": "response",
+    "output": [
+      {
+        "id": "rs_0e53ccf7a4ed1e20016ad752519a6087d2b4a6c795697747eb",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABq11KXlkDTc99KAi62MAt2ih6TaccjoIohn4DmvEJFiWc9hSu-ebnIv03ceZx7uBfYDwT7iYtzToXjnF0DDJLhbVlpU2iGJRDWYHDim65-oFNd_Edt7PmfEchRRg5cy5UNx6EPE7ygwOR5K3mp7c0hUmJFo8FSTpPNaFM8wTjJFCCgmcE79-MNEWljqmZtbFTt6VZ_LuLW8Vc-DlxeMNYES-9pRE6rVLPUpLHL96y5raJ0tf4eUvFLY5I68oHgZwBQA_bovZ8z2imV53E5Y6_RqTps5YH4L5LoTYBUq5GhwBikNIHcGyjRSBS93H_NAXmQ_M6Cjk2UZNJrw_0USEqlnBXMahzTVp_mqXpMQ2aX8DrwUNQr2_-vG9rr9Tc7gavecyUUKMT-CmV6c0rZ4L2XCEdVXnykKSLTysHb9BVlJeoFzCQhVxQhH11bNzAo0mB0AZvz7lODt40CAN7nfKzAkK0L3q4o18vj3PGA9PWeOb15_4j7l36Cbw-KljZNtkIX_WVwJG1z0bJCR2mmPfSJ1PV5uzyDBicwEEyIroY_-fBigbdmNWaeqjObj4qOO3em8f9Sqi90Jhwy0GLD5NBVcxqpgVe3EopTQaycdrGvhw1Bm44eAsDIOQ9u0oUM1anOtJVGydL2U-1nQovJiOx3nUdSvVGVHAcRwxMf-gQxls32-eNd-gkkT5JEGVaxhzp7USHlwdib2D19SSZgzIxclnm79Rj5Tj2Pwag_FU7NIxIl7N0PNnc3kB-n2pGJnG_zOPMd0N3h32e9q81aLTPPTYZmbhdTsyzQkyQMHJc8fvEPg-yem0XxGFJijF696JZJ5cj6RAQdSGmr--VM6AK2XVPYH5tJ6tNmPbRFDAETnODKtWrqwBHPZ-evbXj2Cnp0g6hYFQ1WsfgWxjnFBqz-Wcr-Xs_Df4WBHpEKvPTry3ItZiwtVoqgndL9o-vp8SFr8XzIEBCNyQDO-PWOtjOpy8PkdPOXRPhxx4E2CL4QT45RqCPW3sWyZ-sDZ80qSQehKMl_ctPbJCXwrcqej0lHUahf0ooY5af31XQ0t6bFgxIfWbNzCXVlOkZA5TL8j_dM3Aovk9cw9m1vO7VKYWMVC_mdHfHWzS9Q4V58NKujwnVUgsBugQCNmp8mTTtEW3NVoggp_Blv53SwHV7Qf7n0wAgsQSf8g-XB7zptVsVvZhHubNjHNB94kCFFb9-HJ1YUXJTRc57KOE78SxwFXD0FPtFiWc6rleFi7rWrMuCWbZza7dzeV-60j7keOMhYMHqLkCcQFxmcoTpO3zoeqaxFP6tDQDCkkek3qhDqG4du5Xqxaeiv_XgHqA0-lB5RWZ-QjCwigxt10ct9PuqUvvN_2biShsbJYd6eFQx3vTwxauoJJSEIbooSC_tXwtAZfpknVlw4aL9vCFP89c2JTNEza39aAv2jPQmzTxwLWPytXmd0wUbPTND7A2B3cYR2m6-Zy_MnhfqdiWOCWHemAvFEr2mM8JQu7XnzHJjrHzFUOxkvD0vLOZE12Qg5-HybvtxsxxkjW6BD6UrAfn30BYbS6zb6_vYl7bnzYc19HBhSc8jLHtIYmwSz0EHclgXx7SDXIWEe_Aek3pcUpJo4odTlUhxcUWtpE52ARodnD9QHAQvLDF6H-r-9na38EjXqmDjUaqLgjETX3RyCoqYPGz6nACYdKsQxuqMrK6hoWOAwKEStEexGD0WpDLQJiFxWtv7FuOGfRQSKoW1svWGgrbQ_WqZApJbQ0mEX5DHOUS6PdFMj0COYe7iV8U63x1FzMr4aF4qPk5y-jTosC23oxbPak8mmQpZyQQ4beCjqA9H9P9qPxLPtW6jt6PKVo3Hat3tpnNnH1ERyLVF5IF7iKL5LiTBGa123gFOGW2giFfpxzHlciK6-UBkp3IoH_0zP2ghEH_dfVttJDIzlxIDrvblgJp2fxjiW0Y0Ei6j9-H0-iM2XPh_eCywEDAl6PSXROP4plrs03CtVmRm1I3u1qZu9hcq1nnGFAKF7uyo6rG_HlAFsT14X3XE1_-mfSq9NDTQ9WoPt",
+        "status": null
+      },
+      {
+        "id": "ws_0e53ccf7a4ed1e20016ad752521f5087d2ac6d709e3c1073a9",
+        "action": {
+          "type": "search",
+          "queries": [
+            "site:lear.com 2026 second quarter results guidance sales adjusted EBITDA July 2026 Lear",
+            "site:sec.gov/Archives/edgar/data/842162 2026 Lear 8-K July 2026 earnings release",
+            "Lear Corporation 2026 Q2 10-Q July 2026 working capital 74.3",
+            "Lear Corporation 2025 annual report 2026 automotive production outlook 2026 guidance"
+          ],
+          "query": "site:lear.com 2026 second quarter results guidance sales adjusted EBITDA July 2026 Lear",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://ir.lear.com/news-releases/news-release-details/lear-reports-second-quarter-2026-results-raises-full-year/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000065/lear-20260731.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://ir.lear.com/financial-information"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000005/lear-2026feb4_ex991.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://ir.lear.com/node/25846/xbrl-viewer"
+            },
+            {
+              "type": "url",
+              "url": "https://www.lear.com/newsroom/lear-reports-second-quarter-2026-results"
+            },
+            {
+              "type": "url",
+              "url": "https://ir.lear.com/news-releases/news-release-details/lear-announces-date-second-quarter-2026-earnings-conference-call"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/"
+            },
+            {
+              "type": "url",
+              "url": "https://ir.lear.com/sec-filings/sec-filing/10-k/0000842162-26-000011"
+            },
+            {
+              "type": "url",
+              "url": "https://ir.lear.com/financial-information/quarterly-results/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000065/0000842162-26-000065-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://ir.lear.com/node/25621/pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://ir.lear.com/static-files/4affb292-49de-4df4-a912-defbc9a08c7e"
+            },
+            {
+              "type": "url",
+              "url": "https://ir.lear.com/node/25406/pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://en.wikipedia.org/wiki/Lear_Corporation"
+            }
+          ]
+        },
+        "status": "completed",
+        "type": "web_search_call"
+      },
+      {
+        "id": "rs_0e53ccf7a4ed1e20016ad75254be4c87d294aa307918c1929c",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABq11KX3-ZKX9sryIs14NMM8BiiqLccWeWeA2DSYK8TYNp8qQkHi2-0pvhYpvSuzPdv8cwXkScmoY024EHRgeROcmEWL-TZ5_ME3Cu-T5Cf8YjyKdkGO8Uvj0r3f_Yiw3gUxv02xbWvoulxBJ20W30og6BjtaFzP9g5J0jV71xGY5zWXYivNPGWSyNUpRy8rYNJNWTK5ga2ZFzQLFxXPLFfnDEjLAYaxyFcYsbWBH_9UwLLxAvmci5mawWLw17wFn3gw89yWB8VA9d3_Cp7IF4bKHUJ7kzlcPNR01ojbuLLlr476CoJnLOzTM8soDXagnv6ggc8omuuJk54FcZ6MT-F7FCH6j0cUIc_z0gUA_xhzL3W1dK79wsSYpISHTRcM67GT053VsxjNXpgRnbLZpdA1i-bMxKpksjl4xkNoDpXAN9PbAVvbWwRdcnAe7eEvuU3o-SYGHkbgrSDPtTI2meM-xBB_mtrsPmKl_39un5voFsy2yfLIp0d7jCGPHYsSkZr8FFEnZVGwj_iSA_vAJL-8xjmI5wytI20YeUE4ghgdgakDJj-6QPHU7ss23wG2ZL4LHnApjVqgy-FM9-YxwVzb-AfikH9On2j9G2LYElQ2McCxWcyVHrIV8gi5gE4bESw-AjYgmc4wl0RqTtg_A8IEs-6W5DViNk-aTLP1U_z2d8dTgxMmN2Jh2O9GoVAHba9owW6JTZQp1xcCPjffa38OwGrs6Yd8_qMUQKXXqvQlPtkFvO5T6z_FyAE8ewZzZ4j8PHKsIYW1i6UiRlvAZAwJQye3M_DysM_hrxlGK5ax5wIhBM0Lout--_l2BY39A-ZGEx6zcowd3oDWCSBayU6CU2JFeZkmu6kx4jq_Sskk_BxyTSDctTWmpr8kDSmx7YDXOlOavJbWVu6yXhyujqgrPO01TJOjyYz044B8Z_l0GEaN5kXsY_XNNQoa7HHirGyYPp_WeEM60rR-RwSBF_dZvqxjWb-GOw4aMaAQTaQU6US7mHX8wB0V-USXs50T5PjH91M63DFx_jcfuquOfQlDB2XNstaxeDQFwqPN9BJnaFKCVQ-CFbrfjDuQ7lEB4SjekO8j2NNxBpj4KfkB1j0oWwPzRzZhL-jLEnsTBKAwpymdAuLYXWhiqYCuc9oJXc-R7hgWLcjCeBnc7Lkw-MCPlSZ9gOrPxRKnMXQLk7EcFduDa6SU7lIAQT5-OWacs8k4oC3rc9AcalOWwhQMTlnX6BvGOUoJjqaMK_o550qvCf0lAe0V7yN2QXn6U610H4a1oWRX-0GTduAzsgdMUBE6GrCtdCtFHR7wZxktjbbsxxwPITap_cr7m7jRwUczs8VuFPhu3gsii4S-hMzp1sE6_UiMQbwY5wdLGSZ_yPluecBM_hbu_nDixSIOk0IQCjOv1W6sP9tIzyRMpO00RMHi6Jg6w_Qh821IDmtcCXc1aVwSYrbiT3hpYe-8bZGCzFY-9ELvv1VnHfRTnbOasaGxujdjsPVNMDuCU45jeBpjq_04vnmVguTGydlU9bDk4AUe1HSgW46h6z-ngVeA_ay5F4hwbcqn8xRTUUnnpkDr--pU-pJzvpIwEzxBnJbBTBx90ygglV9oFEBv5VOiuxxOO3VKG_m_1RWfbscxriGOMO8AQpaxf7iPoO1RkHzq0QTWzCQhAe1WU66bMJ5GALZmdcDA7ML0xaJePn9e4lGWAZ7lrgRflCXf6UX1ZxxXsPchsk_VAh7VQ0cOOnOQZFxwy42cRcn9QnIbpYmmGr1VLgONa_36DrYJuwXpykfGA9f0AVIrIRolEz66NEjJMhooJ1rIZh2dgtSCXv7yyGI88OjwYaiIH-ptwa4XTHLqdlhh7HbxPlhkQCV5ATM9xvI3WBaELsBD78XrGfvfJkmkihTQIIXt3J95Bc_R_Q2oQUNSCLVUZjZLFCVktfLCx6OFDLKVAOrI-VuUk4Hko_jTn3ASwdYgVS5Y1X5H5ef16aPnGF2IB7lYVCCg6Hskktlmg4PLRXwH1MUOT9ow-g_qxL7BDEVT8qmwdj1WJDe5Q-JCFwL6y9KSsHCXZmt2E6CW2k4dOOF9allUDnJ1mdEXtykHQ9ktSpZ7zoEGFv8_937d7CkSj8tyR0wFkRr6-42SLPXXwWOBsd0jW8sxOKiG5sqGOh-l5GN1_xAKY01s-VjDHdCmFJbimbkatqMzLYhaMvrIm1Fdx62ROFh8e3uE8700SUgddn0payhI1pNa8QVBMivnMfuEzUeP85q53kGBTok-zpLxMST8b3jlvoY8bA3ZBA_E9AmPpNOLDkz0grOdmIXpbrH99dDtLo8tFCNuav1T6EshUuIes1shfp2DZbMillaPKVu0btWxBr1u5dnum-84LFm3T0xeXEXGwPKJCJbghYYnUcgHduy8AfLk6waIgVlIdqdoHXufABuozGGaJdSdSjNZUd3uX6AxVjgmxTEddl4p53R6w8BfpKO5GorzmbBNytuq9H-bzC9zXAZq5QMP5DbmXjfFcGXMNRymg3hAkiVxiOaa5uUy0AOBkgzqEFqhFtIONmm41eav3uZ1ap49mDXkcdzZmke2gdrKu6i46rBEM49iPWM8WwRDnwUtbHI6Db2yrrRiD4369Z7-480afAj9gI6um_aCu_Q9qNBiY8P4OTx47JJAydv0ISsYjKCs4BmeXRwN9u2Q9dj3H9xSBVZ9VpVEo-0kmCwU59tRoy0SL9s70rQQthVy5D5iSjSY5g0pNqh7khYXuoUSu5JARW7DO3yhsDNzTtqCowMLWdphEecZVx1CzCi3LLealrxdfiBofpQfyKzuQnihoTayvKtnv68fvG3xguUETbi7gMlk0WM7Ofo1_nGPeV3p40KzVvL_2Wuz4YKBQh5r3tqOLs63mf8coNHLLom93ymHGRR75PX6FkJKvfGoPW9R7XuaG9zt_tI-_bLFfTKrcXx3hSL4EAkHUnXLLCGaYvwkQOuuv3QNqjobkZZ-RMTCUICBLt_6L9zf9iCdwLCDKSSs7DfidWPJEpdT_6FIsQjxPmHPA0uUGjbyrBXcFTs6s8_S79_mv3EPyWaXbXuZRm03JkgaP7NxrkLHVC4YZ_8Q7ccxCwQonpBfsCWJ18c7s3FMpvSl8tgOre7ap2v2CzYDquihTAsomH7QuWtX-09Zhu2mG6G9e3JarmOcrvrAFMGdR5FACvp893xRpJW1Zg09qJfxPgs9XYMYgDMDnqxRFw7zL_MLWRcuwT2TpOhxc0NjB7bDq0Mrd0w0extwqqUmlmVxtoNej8Irvfq4aMxdemb5bYmwcrk8k3DgMV3KcoFq73iustR0FfpRtVbGclbjfTd6gH4EgXQEdQH3aPPLm0eDsuz5HjDGnMtOAZaT4_i_56F6_rf7RHOg8AvI4hauJhfzKFn1r-X1DjzgjzX5IvCkAwRycVVkgwdi-zel6nslgy0v3a2xZe8ziIEYiBIu5UwDBmyrR5zVAVqsvXJtVNOHgrREivFxyxwi8ZcOvX5d5MnLxzQjWfN7NNziVVANjO_G7-8lsAWK5KJAj2LS6bXY296u9WmXCxYS49cNy8aZUFSBp7uB2v3APJ7suQRNf-M1sYQl9i_lki9OTF7m957G3-UurdTUaN8EOCKH7J4jmDHaBp-BmP2MFqJp-N6hEed3oif3uj9Ee68jfpSnWxDZjM9t47rVXeoU3KPqg7ErOt8MriSsUVblZk5swJv6BJKMrr_Hh6ZPusiqD0asMAW8QIhc3E6CTXhKJ8GiAjv-hlyEQFDjLHObXYUQNFKlfQhdkug3AJ5OwjoT1RTW98A7RDxSunNKZ5thdC-GllIGlebB0fghZPiLV0kb1VqgcToVzukcz4PbwF7usl8jRjM9NnSCUTLGhmGFNdj4cZYh5IJOUZ-hLXcX9_8XpWCR-s_v1VYE_tuhV6ECSuOFDeMoVjV-vpJIT5kaxmgSr3pBB2uhcT4MjcnU0-tIg7lNSNXsT7rzooSzNAffagDBy9fUnuMeCKx-oLFCPpJoHZ8m3u5hRdm_baOHwheigZ30sVaxTcY-Q8tNEtg1gp2BXw8R76PD92aDvepiFNSYMtiBbPMQXZgjWgTpB4yPSk2v8ZihHhZY0tR3DbumGQmM3GCgcyEvZZodjTQdW-rzWftZUJvqj6pB2O-2rUGUubZwlVp-NKOeNL04sy_qdRyRQEOVN800_hHedgM-woU7K1IffMOpR7ooWRMLaZqzDHtEidAXIiPr4xtiBk_GGlIm06-qJSN0VBZdMnfEJST6SqEE0d-yviu925HyZpFWggzQ5zVkZ1_Uc2iX7Fn3R9s1UID0WNfv9jVjma7uC5Gkm42pg-Urel1zFh4RoyOQAQA",
+        "status": null
+      },
+      {
+        "id": "ci_0e53ccf7a4ed1e20016ad75257027887d2b7390d7b92a1262a",
+        "code": "from math import *\nyears=[2027,2028,2029,2030]\nmats={2027:550.,2028:0.,2029:375.,2030:350.}\ndef model(drivers,X=300):\n    # drivers tuple growth, margin, capratio,wc arrays\n    gr,mar,capr,wcs=drivers\n    cash=1229.3; ex=2746.2; term=0; revbal=0\n    rev=23775.\n    out=[]\n    for i,y in enumerate(years):\n        rev*=1+gr[i]\n        ebitda=rev*mar[i]\n        da=rev*.0255\n        ebit=ebitda-da\n        intr=ex*.04+(term+(X if i==0 else 0))*(.075 if drivers is baseA else .095) # issue err identity\n        # rewrite rate passed\n",
+        "container_id": "cntr_6ad75250c00c8191b64c5c50a46bb80800cc85c92bd72b0a",
+        "outputs": [],
+        "status": "completed",
+        "type": "code_interpreter_call"
+      },
+      {
+        "id": "rs_0e53ccf7a4ed1e20016ad7525aa1fc87d284727c6a241b0a9e",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABq11KXhBEI7hniwfCyi52CViHNBdtz9WQQwthTGqa3ydw3bfQ6TACbxpCzkEKMx5JYHFUxWnvBFP0Q5cH6IdbBoMpHavx-e58G6nWbZ1FDLi9Lb5EMVcc2R7D6mTHzmViKcLMKJyi9qOs2Iv3bwp-TumOJMuuKBEtD3V9ZOcoDRoDdAeVF7BZStUEHG42f8un_qZWt3uX1ztEs2poqZp93O9d7QJXlXz4ysLo9og12Ro6iSAbJAsVgHzNAcXymk0TXqcf8QUkTLwsEr8DxbUar-vY7FfKWblTK21Dh_u7OS2uLMxvfCmTPRLRxSAa81-zNFnt0Tz4XgV5fXtZ_lKT0qeoUbFubX3jAeiVN3kGV36vD8DYZ6BDDHrSJZcwZRs4TxcARKTRExrXUNDO_5_W_ReheiXOn2EjdHDFyzykosKJvooHFojZwf0QKt1u43qQEmo5mP8oYS-A7-mWV6gSxYTbS3BcKmVCgLQX7VbjFgaw4Gg-wBfjZDHdHsN_FmtAOdoUC66ll6swPlTaF4N23icMeVw6puqDNhH4OIMXRDvirtNU5munVZJEwaAJ9Oxx9RtmUuGH4Xvmgmtfey44sh-RzpLafPDREjTXXR3FA7-sMyUTKhe3LAe2rdcL1UBDZz-J-tvh5I_iOeRrFKx4YFyOtGbQ8Jo10uYkKJD9weOZCrzilc1wDRt7XJbMs0IE_Ltwbv0Jh6mKxfXz1xLEB_iIqOF-bnC8gtApwxJzzS5T0F4040LC0bGBOatYEVS2FDNvDipJFGS06EdtawfYGHq6rrVwQvZMOtgYFXr-aL2aCIS2vhMC4Tln9ID8W9kW3fup9FPdYePA6v5VwMzwU2TRZBm_Rn_jUt8ZAYz__AqcTH5QXJB_tcR8pXC8SqHte68QL-eQefpuaae5nbapxl1GydjH-YNFtAzpmSWbiDF7vfO9EPHN9cxxKqTqw7sFrzkSgB1jF-Ho2o8rzG_0DnZTrj7katliTzzK9BwknPrJS_KNSB8hKVsk-RfbDJXiKLi-gVGu2LVDax-tz2EwOeHO9WhiCsIZzkMaOKzq7GpLxouRfPmx-IFTYSavlL3d9RyL_dgi3_GnGZ_tvQ3aKlGSF6zTUQEsqnSwpi3w7P6NywnKE3gJWAc9thrS0CTaqoagTKjBcKDjFkUpOz6JW76CiSunMqhRfxtT0AUMcouQz77DABiiorgp2gyFucaFz5wh9gwCMeI5qW0cVsbiqUVNyApcmCqbrAVD23q_aV-I8X6SnaJt1mmEw8L8Dlpq5YP8gZe8HdGYGeSUfXOcHhAwReVQ-M5Gw_0xLoG9D904WlXzgMY7fIeEHhqxLqu4W5Gi5YnJe7xIqkbCeOzZYIJE_IoAjTQpiYYm6YEXKKsqJ3Q8dgxRrTPzNqz6F2ku8P-naD_FG4LAdkWGLxDxXXk58QK9jnEiL4ZcS1jXRfou7bZ23pJoEn44q95c1yCqnEl-va0bJfl5YJ9CAOmRBm7PjdFpHOoD6wLP9Mhp1vfFKPdKx0y-755eEwJSIR9blX3lX",
+        "status": null
+      },
+      {
+        "id": "ci_0e53ccf7a4ed1e20016ad7525ac37487d2a2d0f9a2eeb750b6",
+        "code": "def model(drivers,X=300,termrate=.075,revrate=.08):\n    gr,mar,capr,wcs=drivers\n    cash=1229.3; ex=2746.2; term=0.; revol=0.; rev=23775.\n    out=[]\n    for i,y in enumerate(years):\n        bcash,bex,bterm,brev=cash,ex,term,revol\n        rev*=1+gr[i]\n        eb=rev*mar[i]; da=rev*.0255; ebit=eb-da\n        interest=bex*.04+(bterm+(X if i==0 else 0))*termrate+brev*revrate\n        taxes=.25*max(0,ebit-interest)\n        cfo=eb-interest-taxes+wcs[i]\n        capex=rev*capr[i]; fcf=cfo-capex\n        am=.05*X\n        cb=bcash+fcf-mats[y]-am\n        # revolver\n        if cb<400:\n            draw=min(600-brev,400-cb)\n            repay=0\n        else:\n            draw=0\n            repay=min(brev,cb-400)\n        cash=cb+draw-repay\n        ex=bex-mats[y]; term=bterm+(X if i==0 else 0)-am; revol=brev+draw-repay\n        debt=ex+term+revol; net=debt-cash\n        lev=net/eb\n        cov=eb/interest if interest>0 else float('inf')\n        dscr=(eb-taxes+wcs[i]-capex)/(interest+am) if interest+am>0 else float('inf')\n        out.append(dict(year=y,rev=rev,ebitda=eb,ebit=ebit,interest=interest,tax=taxes,cfo=cfo,capex=capex,fcf=fcf,notes=mats[y],amort=am,debt=debt,cash=cash,netlev=lev,cov=cov,dscr=dscr,revol=revol,term=term,existing=ex,cb=cb,failcash=cash<400-1e-8 or revol>600+1e-8))\n    return out\ndef feasible(d,X,down=False):\n    o=model(d,X,.095 if down else .075,.10 if down else .08)\n    for z in o:\n        if z['failcash'] or z['netlev']>(3.25 if down else 2.75)+1e-9 or z['cov']<(4 if down else 5)-1e-9 or z['dscr']<(1.1 if down else 1.25)-1e-9:\n            return False\n    return True\nbaseA=([.02,.03,.02,.02],[.063,.065,.067,.068],[.027,.027,.026,.026],[-90,-100,-80,-90])\ndownA=([-.06,-.03,.01,.02],[.052,.05,.055,.059],[.029,.028,.027,.026],[-230,-150,-110,-90])\nfor d,down in [(baseA,False),(downA,True)]:\n    print([feasible(d,x,down) for x in [0,300]])\n    cap=max(x for x in range(4001) if feasible(d,x,down))\n    print(cap)\n    print(model(d,300,.095 if down else .075,.1 if down else .08))\n",
+        "container_id": "cntr_6ad75250c00c8191b64c5c50a46bb80800cc85c92bd72b0a",
+        "outputs": [
+          {
+            "logs": "[True, True]\n2609\n[{'year': 2027, 'rev': 24250.5, 'ebitda': 1527.7815, 'ebit': 909.3937500000001, 'interest': 132.348, 'tax': 194.2614375, 'cfo': 1111.1720625, 'capex': 654.7635, 'fcf': 456.4085625, 'notes': 550.0, 'amort': 15.0, 'debt': 2481.2, 'cash': 1120.7085625, 'netlev': 0.8905013167786099, 'cov': 11.54366896364131, 'dscr': 3.9956875050899905, 'revol': 0.0, 'term': 285.0, 'existing': 2196.2, 'cb': 1120.7085625, 'failcash': False}, {'year': 2028, 'rev': 24978.015, 'ebitda': 1623.570975, 'ebit': 986.6315925000001, 'interest': 109.223, 'tax': 219.35214812500004, 'cfo': 1194.9958268750001, 'capex': 674.406405, 'fcf': 520.5894218750002, 'notes': 0.0, 'amort': 15.0, 'debt': 2466.2, 'cash': 1626.2979843750002, 'netlev': 0.5173177080386028, 'cov': 14.86473522060372, 'dscr': 5.070014585664492, 'revol': 0.0, 'term': 270.0, 'existing': 2196.2, 'cb': 1626.2979843750002, 'failcash': False}, {'year': 2029, 'rev': 25477.5753, 'ebitda': 1706.9975451, 'ebit': 1057.31937495, 'interest': 108.098, 'tax': 237.30534373750004, 'cfo': 1281.5942013625, 'capex': 662.4169578, 'fcf': 619.1772435624999, 'notes': 375.0, 'amort': 15.0, 'debt': 2076.2, 'cash': 1855.4752279375002, 'netlev': 0.12930585207699816, 'cov': 15.79120376972747, 'dscr': 5.908099591890201, 'revol': 0.0, 'term': 255.0, 'existing': 1821.1999999999998, 'cb': 1855.4752279375002, 'failcash': False}, {'year': 2030, 'rev': 25987.126806, 'ebitda': 1767.1246228080001, 'ebit': 1104.4528892550002, 'interest': 91.973, 'tax': 253.11997231375005, 'cfo': 1332.0316504942502, 'capex': 675.665296956, 'fcf': 656.3663535382502, 'notes': 350.0, 'amort': 15.0, 'debt': 1711.1999999999998, 'cash': 2146.8415814757504, 'netlev': -0.24652566992332806, 'cov': 19.21351508386157, 'dscr': 6.9955909765852144, 'revol': 0.0, 'term': 240.0, 'existing': 1471.1999999999998, 'cb': 2146.8415814757504, 'failcash': False}]\n[True, True]\n313\n[{'year': 2027, 'rev': 22348.5, 'ebitda': 1162.1219999999998, 'ebit': 592.2352499999998, 'interest': 138.348, 'tax': 113.47181249999996, 'cfo': 680.3021875, 'capex': 648.1065, 'fcf': 32.19568749999996, 'notes': 550.0, 'amort': 15.0, 'debt': 2481.2, 'cash': 696.4956874999998, 'netlev': 1.5357288757118446, 'cov': 8.399991326220832, 'dscr': 1.1121350620810178, 'revol': 0.0, 'term': 285.0, 'existing': 2196.2, 'cb': 696.4956874999998, 'failcash': False}, {'year': 2028, 'rev': 21678.045, 'ebitda': 1083.9022499999999, 'ebit': 531.1121025, 'interest': 114.923, 'tax': 104.047275625, 'cfo': 714.9319743749999, 'capex': 606.9852599999999, 'fcf': 107.94671437499994, 'notes': 0.0, 'amort': 15.0, 'debt': 2466.2, 'cash': 789.4424018749997, 'netlev': 1.546963850407175, 'cov': 9.431551995684066, 'dscr': 1.71539846197363, 'revol': 0.0, 'term': 270.0, 'existing': 2196.2, 'cb': 789.4424018749997, 'failcash': False}, {'year': 2029, 'rev': 21894.825449999997, 'ebitda': 1204.2153997499997, 'ebit': 645.8973507749998, 'interest': 113.49799999999999, 'tax': 133.09983769374998, 'cfo': 847.6175620562497, 'capex': 591.1602871499999, 'fcf': 256.4572749062497, 'notes': 375.0, 'amort': 15.0, 'debt': 2076.2, 'cash': 655.8996767812496, 'netlev': 1.1794404252873785, 'cov': 10.610014271176583, 'dscr': 2.8790741871955188, 'revol': 0.0, 'term': 255.0, 'existing': 1821.1999999999998, 'cb': 655.8996767812496, 'failcash': False}, {'year': 2030, 'rev': 22332.721959, 'ebitda': 1317.6305955809999, 'ebit': 748.1461856264999, 'interest': 97.07300000000001, 'tax': 162.76829640662498, 'cfo': 967.7892991743747, 'capex': 580.650770934, 'fcf': 387.13852824037474, 'notes': 350.0, 'amort': 15.0, 'debt': 1711.1999999999998, 'cash': 678.0382050216244, 'netlev': 0.7841058020687581, 'cov': 13.573605385441882, 'dscr': 4.3205011754871805, 'revol': 0.0, 'term': 240.0, 'existing': 1471.1999999999998, 'cb': 678.0382050216244, 'failcash': False}]\n",
+            "type": "logs"
+          }
+        ],
+        "status": "completed",
+        "type": "code_interpreter_call"
+      },
+      {
+        "id": "rs_0e53ccf7a4ed1e20016ad75261533887d2a7aeb21b4216fc9f",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABq11KXVoGnH3So3WCTVXzdOyaDUrO6rrprblnkn0_E_ACDFtL9Q5Ge9ZZGK0F3O6IRhuLztkwYauocvNXImDwTHoNRv3QpkmRbcPtIG5nqVdVqd7vh6i7J-QaEvLAfaIvaPLCji5FuqGZ5rht8bVyHaF1zBvYX8rTYQulx6CQk5A9N6qvFaPlafmFjQ6s8KIoHMLWcZuqGNoIocczKm4Ft0HoZxkWI0lQJJT929uEGhgQeLN6GiTguhPJcWgW-V6wooyVPfJpAeGtdbZwmFMc57Tggm8L5SlBJvDXXwFl3bOBCynzJxzuPGV71JOIi46512hUcvqYyevUlzGQly3lu0FWfsOCPaGGex4H6I5F-SBYftviWZAIGoC66WG7Caj7Ok444SN6_9G6Kg8nfasL0D_ywrmkk-069D3aj9D8oyDayVBz3TNOpSfzrJOXLRyhu4exV4f0mf_hzM1SBm3csk1enWsnuYQSlOGu9MsfPAt3789SpGUKlHvwSTtgicA_sPRRSzNXTPKeJC0f34zqA31bcOx0VXtLgVP-xIX6FN2d1hwH0qxsabJTYp8qyPEJvtot5yLHyzl-rRqp4GjWUzgYyXv8nHLHzsoax1gW6kp_gAcMyj85gsTwhUaFJ_OAXix3DFqWaluL4Au5FIiJBgkBW7yIPz6gg8amZAcfwpeaLcgj0d0cm0Zk_ZTwN2GMLFIfRQeFA1_aTdaM9toJZQ5hnDnXMkWBvgPTycDrHZ7x54D0cgx6I2Vn5_HDWvF5A6rBvny3xh7flvNtZzrE1EdL3GdsRCoaYVKKtS4fsNQH7zEgzu6Nx9HGG28PsvhwZj6ZCB1I41oNQTwfrKLuF3DB3sKvu01O5JxJPlrZxA2lWarBPH_tK2gmD5fec6Ltfrn53Go1vrmiH3WT9Xn9_ZMnjt3pHAee6anrWF14AdgMSCnwjt-sBumDuYBPEG6h68jd3lMt4IYI5UWcpG2rNyR3Rn-wfNXCwxXWCwjrTrHur0eh7bqxA_6OhlQK4FrIW7ux_65T-htTWAjcwbswd4-o1Hu0q44jvLIirVHweG7QlcJi2hqtw_yGB4f7CbE2-x4urN2v8a-jGRgKJOoMkPResqnzNe3w_uRa2q_w04eeG--zuT_mXkpX9NDjPyZUMntG6dcOja9CReYXpwhbadxkAdd6ErEOyoMzlQlcZnP9FO9Tpc_mU-cV2RqC9IARnPH4XjwT439uRQMzJnVsH5Eqd-7gBFjZYJ8dE2rMDFs7bz_788gB7G7WJSBqYquKYDQO_SbTTgsw4fdPh4DwZCc_zLXzQUruDZgg43cKg2GrZ9H7E1L4uXdTITTj2Q1lmUeJLrsXRPfCzq59yB7NRKn6UqbWSz87tYwPc9aZVEWJAd5lYX4yTGCfWgOF4T6uFQqD4cDnhnrFtMveiMQsppJEwWJRJ_Di-6PuvRM5R1aX_DW8_Osr3cUm1e5OCKNEq41MMEatNztzPNEKouQWi31o-u_ybhkmYPW7LHOdNDERNWguGqgxqQJoi4r0LFz632yXbxyq1w4wR9cuisSg_e0XULdrVC2GHxgt8Rzst1wNo4wlVJAxvoDMDdvZJI6u9SCmGR7WMeNno8xx2Zx8xO0UHUahP2m56RJ1zE8BqOwKH2cTVCf-2PUblHneejV6v1d0np-1h8YbXR54M3TXFEGLN55BzW_izEQ0z-3kDTLBn-QMBHkRaXoHfrUddKMh23oCutfy3Hv8sVgDw9rd_KiyOJObYtHhwElZEDo8qsPqSmNB7yG6o0LN3rX8GfhTfBC0KTgXuN8m27uqMDsA1lEP_zQ==",
+        "status": null
+      },
+      {
+        "id": "ci_0e53ccf7a4ed1e20016ad75261c7d487d2bbd5a25a04a7b05e",
+        "code": "# capacities fn with binding identify\ndef cap(d,down):\n    vals=[x for x in range(4001) if feasible(d,x,down)]\n    return max(vals) if vals else None\nK1,K2=cap(baseA,False),cap(downA,True); K3=min(K1,K2)\nK1,K2,K3,model(baseA,K3,.075,.08)[0],model(downA,K3,.095,.1)[0]\n",
+        "container_id": "cntr_6ad75250c00c8191b64c5c50a46bb80800cc85c92bd72b0a",
+        "outputs": [
+          {
+            "logs": "(2609,\n 313,\n 313,\n {'year': 2027,\n  'rev': 24250.5,\n  'ebitda': 1527.7815,\n  'ebit': 909.3937500000001,\n  'interest': 133.323,\n  'tax': 194.01768750000002,\n  'cfo': 1110.4408125,\n  'capex': 654.7635,\n  'fcf': 455.67731249999997,\n  'notes': 550.0,\n  'amort': 15.65,\n  'debt': 2493.5499999999997,\n  'cash': 1119.3273124999998,\n  'netlev': 0.8994890221540186,\n  'cov': 11.459249341823991,\n  'dscr': 3.9537386808347823,\n  'revol': 0.0,\n  'term': 297.35,\n  'existing': 2196.2,\n  'cb': 1119.3273124999998,\n  'failcash': False},\n {'year': 2027,\n  'rev': 22348.5,\n  'ebitda': 1162.1219999999998,\n  'ebit': 592.2352499999998,\n  'interest': 139.583,\n  'tax': 113.16306249999997,\n  'cfo': 679.3759375,\n  'capex': 648.1065,\n  'fcf': 31.26943749999998,\n  'notes': 550.0,\n  'amort': 15.65,\n  'debt': 2493.5499999999997,\n  'cash': 694.9194374999998,\n  'netlev': 1.5477123421637318,\n  'cov': 8.325670031450821,\n  'dscr': 1.1006193109712485,\n  'revol': 0.0,\n  'term': 297.35,\n  'existing': 2196.2,\n  'cb': 694.9194374999998,\n  'failcash': False})",
+            "type": "logs"
+          }
+        ],
+        "status": "completed",
+        "type": "code_interpreter_call"
+      },
+      {
+        "id": "rs_0e53ccf7a4ed1e20016ad75264043887d2b1d061dd1a4a2361",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABq11KXDOkpSaH-ajDzwEJgCHWEuxqPq-vxFV14qmVpoqH-MPgBy6m-NsYqeirAlHfUaecbgYYwrszMbIPdcVqitJkD_YmzoZEDuE-pbdXF-sEGF4S4fCdzDO5yivXt0GIidAFKYOeywcpXJ7EjetWkY8l5TF5xjrCQ_zKRO4AkAOaqLUULaSqUhB9bzGsjkRO9M-a6CHfonDDxGNXTDIYos6wxeY1epa8P3iwQ18NKcShOceFwKlk--p8AdUxqroO08tby7B6hr1bhC4d0kJ2xkMlvVVXRtvW8nzusscb_jlk4GrHO6Anjmjw85NK_gcVwgONsT5fr1xCW4aoBVlyvEUhXkoJEcBCW29m89ou2UNnV_qPWYiFEY5bT23ynsBgKyPJQzzjd-TskbjHbVHmhorVeHfKr-sZ2Tph1XEACph6-eZNdCU9Qpkvu4OgQxyzTjyBh79XJZwzXtVeoJj374fyE89eLQew1Sfum1Istbtbis1tLicSH_fV9CVb0Dt9Jm9f1EAS6VVpxap3QNaQp_ozfwYIq0x5QO57hRvhi2UFxVbY2dI-O956GuP-h6-zGLYPbKeR2z_HsoqBS-Sq41CzsVR9_UeDD6Hierd7OYeEkLsgBQDTmSlzdRtHiuImkq57_1VGKh_TfOBtCbjeipJcBvdz69__Kl1yTHxOhrxCwTcV28vxrAK-MWNmqfAOKkqsJ1ty_HiuYUS_Ste-730fpyGPH-CSlrgo4rX-crN0hnbOZipcED0zRnSiJYbaBg0Y11gQtIZnLsNqbUgAFGe7lTBbKteWJdGjIlwvIoeN8dN4_Dw0C3SzHMpzo1W7VaRJ3ObTA6I4M4FhjHbdqoQKfwIFjKcWYinDa8leQIfWxoTHTDjmk8v_s5o2B6oG4tu68vp3MihPVjmj1ewasulJQ6ouq7s4N32dDJ8ztt2cQZwarjpQ3bDmIJ-yg_5Ra53kOp0giMT3UsVUakdW5aCMDBAuIgwAteg4REZOETo0Sqg8TtQ2ov982ZQkn-M3Z3ijLZTHXPLXQ3KHs3N_C0ftQofJ7y5dAURVxNWROoNBA6JXWHxiDSVDhko_2B0um8neuU_2ksSLHbQH7GJupbzpA9-vEvtxGCFjRXcRs4XGCdCSZLO77qKVfZHCEL9srX_t-mExWiI5Yzyr4hysv6AkerIPXVZtsg7VKVlSfmBpc76tjeAFCnaA00eglqC3S9fAbQrOnn0hW_YOGCtRFaFHufKxLXpn0urmm0zApvvyks1MCfwC5zX8rI-nTyjVNGiJtBaQOZYE6xSSamKPuI61ZmQFWCX-Q4XdHDfRou9cVldyanNi-RKYpoUox5i2KY0upd4wnI6zK9DFYqQGNCdpJritcJJ66P3EZtIbTAiXBqAZfujJiL6IL5-4ChbTPCcFknDUNwFBLfXsygG5yRKrU1kYSwPMHPKRzEApdfyK72DD5qiWYgb95mx5ABqNLGhG8AdQjttD8itSCyHfbqauOhVEjckPZw7oVQe1TXhYLkb63-H055U8afdmzGuTwaZipQPfLHgpa7WLO95JXMhf3u5AzGPYeSN9RHf5zu05gJo8YTHVXM0dhdTwv9VGGQFlWoUjJnr_2rCFMLvQCbncWpEq2nzU__tQx2oPmi9ONVTpif7qT4jkalyTGpDZdBQzto0DuKPbxtuPLtcXiGnV0o1fLw94ZyI8ahAGYvKl_cAaAtYgYCj-TVToINVJJGY6_yqFXOJEN6_zmn7MqhVjlMucryMcDkIadAgLpunvdbxQi3aJg_DEYYAgsi0H-i2y5mwzo6NjfiunFat6bic083tjY5VqM6K7AMymO_fl4U5IZN7u0rgnQMDh3-5Nl4Rl_TqixVcxhAA71HxgBnIz18Ub4QKNAkb33boS3CXluONQNHXpyfU24n0k-ySnNPJDj",
+        "status": null
+      },
+      {
+        "id": "ws_0e53ccf7a4ed1e20016ad752649b0887d2950d08b9f7bcd6a0",
+        "action": {
+          "type": "open_page",
+          "url": "https://ir.lear.com/news-releases/news-release-details/lear-reports-second-quarter-2026-results-raises-full-year/"
+        },
+        "status": "completed",
+        "type": "web_search_call"
+      },
+      {
+        "id": "rs_0e53ccf7a4ed1e20016ad75265ad7087d29b28fbc91441ec15",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABq11KXfGD0UMB9SS8q4qNMh8-mgTc4AkH4RepakqjXn9QtkwZ9UVymp0tMgh7VT6vkA4jbQPzFJJc3SqVw3Y0CXLO7tFt8wxEC3fw01lU0q4OpkrdIUx0RlRtpY3io0iZ2R3clJsOLWTw7U0D7KriNP-G1qZOGLNnkb_c2y4L9tayt7umPc4GYm7_QW2DUL8JSKey8BcgJBBdOQU8TBx4VSDDdROf-tukFwTpphQD4gtRz2-t9aFe30Dsn6pWpJqyuW_WlM1IZsPpMf7HXpWbCK_aAzICm_iDwZ_AJGTjuYb4uQ9yYed5fPc1u81dZuwRJHuvDSu8FywX-VkKNFGEDVSUYibcVflDeL_P1GD06n2eBcOUvIRH5MCidspOpm2VtuGnNJV1huTgHnvc-NdiKZLCMzOHiAQYdW2MeDliWuqDmintYw_Luo1KbbBRvl21idPt-MVcBNj3iMqBfpr6ndn4rZSD2HDxPIeHskfh72ABgZpFsC2POuX4MF3EnI6vJ0NUsDumewRtoI_QVoY78FOrWcn36MqNYB4UixGLf9cV6MxF20gbx6Iugr_zYMS8rI5LiayBt6ObfahWWmWe6qmpyqYsZtuqXjE8yEaUyiQXAAfKAKpLH19V1Yfo5RuZIXrwoLP2KZL7O8kGD075uP1Kve2oYhVjBsGrckp7cPJ9OoY9PcTS8SrQ2o40KP-2iutUX7SzjsTrD5qdcPs9kguZfwzlQWORyb0nF6vYBFE8sJsLN6xPzMzezj-e_Q9aqTrn47w6BI1aQJbQ5Ll41rD_vMVe_TQoI09KqJNppvtWiGNpVU1yHWsX2XbYPQBi8cAwSVBJGsZ4ML_uyGsriPre6hwZyWIUZO0h01WIWHo3Hqr9nQhifQwP0UKRrC1N_u1BjS8_z_1JkOm6HlRPENus0IbcEK8bGU2D_mS_zN9gsht-O1nrER43mc5VSlrs50FgZDnMZv8Z7udJZwf7xvPyafZRipvGyCr_LLGGHTy95ig6imPr-jqk8f9d1OeW70bvznWFyodJsgx3sxIwlahHQwKHAd7jTroPtI6WrmjDWL9WZt7U3R46gik4Zbkjms74tIgEpEVhGNFGzhTTt2dG6qquPmWWA-6k15RDRSjntz3i8mvMKY1M_utUDpmcN2BNYr3QaOs-B-1TzTh8K3j8SlhVcpjphYI2q1crF2UhNVJJ290ntz7c9WswvEQ_iWDx0uHiNCvyCkpY7Iz_77Bl_1LsGZyFwQkwAa-_5hGpH9FRCPyk4pE2nnIg-3sClYt6tJ4vSfWcb7kncfrEBGH5lHTneLsHg1eQgOU3f2VpImkrYhF1xkodN2svQC6lRniNtEX2MGHNjL12SD1s9XPwhS-7U3CwONKNrKunsMqgnKi-O2c1fEH9QcwlfLAzYTLuWNPK7XqaorMiOlsSWEbXE8BDJ5lQ86DlDCSIprrCFWnvMpAQAIlOkbO_WKRmwEKEPLktWgmj1OHSwKIex2rqhGhzp3hn3yTVLF64eyMtboTXcbcJbwJV8FhMO4EJZ635Aw4s9gX_OMpkZUPfRFC4rB20AqbKRzPv_qhFUaq7B_eDQAuOYZElba8Q_xGnYHFA04ZwMJxwV7H6CBo3n_YhRbLauZPM7BoF4I05uyMsDQRJDHTp9H-aIwN16BEtQkRaMA6AtVQpeVq4LDUk5SRgBPrMA0DiFKQWF3yb50_mnjZMETYpoBBoWYdTxsWXVwUILf6cpD7vDVUlPWWSrr_qKI5vcmD92LNii1HIyNG3FSx2Tr9FoymP2aO5Die0ouHFvpvJmdk2wyX-rmrjuehYPVe8ubs0vguxz-Af2-rscpgAeiE8nv3Dcl9WcXdKC6bSTB0KH15W62h7URKfnGekH1svL_CQJw4NvUlazZptdDfYqomHcp6Cj_BVZvGU_ewO7mH5xeHhTE8gnkkm5ySE5vEUp3vd4mnMMj2myxt5sBcDdd7vUx50vcwXTkfgN6wINZTlJRUZZjmCC6FcobQfsvlIysZfS2HmoFEXBtMbFJ2Rqeffxjxh_0GJ-jHGq3QzA_g-MOS0XpvTmuOQ38cXqUtUklhRfuavc3kQ--ccvomixrcY8Tr3bqHU9VG6bds1tGUOAIWa-oCW_gAKmF0y30627ZiRsg84BESeOhFtxd9fiiwM5SF7HO6QS81LZvcK2-KsX60hjncXfOMfMdoWlft72Q1Ad75urX8Mi5h8wf55xCgv8GNu4SnVnw1Mas2KP",
+        "status": null
+      },
+      {
+        "id": "ci_0e53ccf7a4ed1e20016ad7526676f487d29b2dc14ecdd60211",
+        "code": "baseB=([.01,.025,.02,.015],[.0615,.0635,.065,.066],[.0275,.027,.0265,.026],[-80,-90,-80,-85])\ndownB=([-.05,-.02,0,.01],[.052,.05,.053,.056],[.029,.028,.027,.0265],[-200,-150,-110,-100])\nfor d,down in [(baseB,False),(downB,True)]:\n print(\"cap\",cap(d,down))\n for z in model(d,300,.095 if down else .075,.1 if down else .08): print(z['year'],z['ebitda'],z['cfo'],z['cash'],z['dscr'],z['netlev'],z['revol'])\nprint('joint',min(cap(baseB,False),cap(downB,True)))\n# sensitivity\ndef shock(d, typ):\n gr,ma,ca,wc=map(list,d)\n if typ==1: gr=[x-.02 for x in gr]\n if typ==2: ma=[x-.005 for x in ma]\n if typ==3: ca=[x+.005 for x in ca]\n if typ==4: wc=[x-100 for x in wc]\n return gr,ma,ca,wc\njointB=min(cap(baseB,False),cap(downB,True))\nfor i in range(1,5):\n c=min(cap(shock(baseB,i),False),cap(shock(downB,i),True))\n print(i,c,c-jointB,cap(shock(baseB,i),False),cap(shock(downB,i),True))\n",
+        "container_id": "cntr_6ad75250c00c8191b64c5c50a46bb80800cc85c92bd72b0a",
+        "outputs": [
+          {
+            "logs": "cap 2473\n2027 1476.784125 1081.408375 1085.35775 3.7557737465048717 0.9451904488748483 0.0\n2028 1562.9298656249998 1157.1884624999998 1562.9933562499996 4.844985278491099 0.5778932654721631 0.0\n2029 1631.846458125 1222.857823140625 1730.5599310781245 5.4075986192149745 0.2118091853562115 0.0\n2030 1681.80606507375 1269.8219755453906 1972.8522446247653 6.536839329051636 -0.1555781311879688 0.0\ncap 563\n2027 1174.485 721.0900937499999 730.38884375 1.333156244294024 1.4907054208866013 0.0\n2028 1106.72625 734.960034375 830.582178125 1.7711747294551392 1.4778883412903596 0.0\n2029 1173.1298249999998 825.8314656249997 668.7814687499999 2.6591642720120148 1.1997125137023945 0.0\n2030 1251.9287339999998 908.6604733437498 620.0113804687498 3.68780091296521 0.8716060186947112 0.0\njoint 563\n1 506 -57 2395 506\n",
+            "type": "logs"
+          }
+        ],
+        "status": "completed",
+        "type": "code_interpreter_call"
+      },
+      {
+        "id": "rs_0e53ccf7a4ed1e20016ad7526a813087d28a6f2420eed8341c",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABq11KXfT8e1ayGfsovjkW87RFNUix_0a1yR-guO4hMIjtQcV4anNaTUAJjugF8tyOE_OMtc81jJlRN-e0G3uusLV3bFdaqAmFC1yLk3CFHA5tRmi1jSHZTKvDFFTq52q7JOBoXtJwdHgNsjKKpIG7nRbOUbZ7-ETXGbLFD3fVFKDiZb6mP03-JPC_tMI2G4KBkNgNMERRUZ0WTn7tPCh3LiLvO1wkIuCvZSiCEX2Fc0Pq6zLwu_W18pjJV09HDID-G4fCXL9qqPkeCuFzb6_VY2KL8Ny5MOMm4TdyFlIAbv_IPDnYxDap0RG2KN3c602KkGV6YCkLCTvkHmLpJSXTdKD2ami1gWmhDud3VKkUDLZlpKihRdmGd7EAtb1nhLR5vLfpMVMP9irjocovuJ01ttIq10ErcxQz4jPNMVNqJv2KfetVO1c18_A5xsRjx-OLfsTkAEwki8pqztolHgJnbL9UJcki9sY0X241uNPnOBaGZY9m370ZrOXt8p6a-x5dXmVyDEiPZflt0DyubbhXw_8FSHjo4n82YpzNQobgaASRua3l0MAF1ULN9JR4lVO_15UaeLuMUA0xsIWrhSjKS2kwR11TwGp_3MjNDVWBTDVpiEpKRPkFaChLkD-5Eo2h-H60O6R70VEbB01WC-o6mPZ9jQ21cCZAwYda9gWN6DxwzWOhvXJw7C3QKBrXisU4B65M6heRtyAfWJgT_vT9MM8wDX6HXdPjMyuy08UeOashKnTCTa-i3xD0VviFibFRSSnxIx48zUT-d6GjugNAXEUTLcsfLBBaW63gdxSL-5jF8kGoCNMKjn9KBesYtE5l_eCHYDSjDWnZNVpEz1U7B6O9XdH7_AvUmVEKCerrhJ8XqSGr5uYvQ2JaCFbp0Ua6U-_iSLqaNKKx7jfhsa_2IAhCd7e-Znmd-1EJI-mX_yDG1HchtJ_Hza3CWNw0kkJbe5wMQET_aHugUszz1Day6HnQ5SbeWFb76fJBnaBWBd4mxucl4eiqkwolYxS0Zmr0DJ9I352KCD8nPaNkTFvDaHDljye1XakLAnOcp03QqFWP8IodR-iZBsNtM3_z3WCGjecydpz7pKJ2TZRJHa9OVx3c-q1she5Pa5e8AXYrZM8ftUa7tIDFfq8OjAf3tsC4jLTk3DwVnoOzBJLYzKg8_HoZcu16UPsYkURWi2WnhKZ83eU9T123zjhHi9FU2OKTVe_3rhyMb9F8_4TDkNMFMYxdAVK1gm_CT6NaYVQUdDYfe_rGWE4r8clt0Q8sQKS8Twhss5uZRvOUgha8A30HsomSCg_ON8s9kFR3ITFBKC-VqKsjCNo2yXPXGxs1nSgpSTexXtSCj0pcu-iUKewTz4y6YQOj162eFkDOLmV_YisGdhZTfDYH4sv9_J-wapu9NmZQj5z4jrC8ST3aDDy0OBLpeW4WUm6euk2poJzVF8bJwA2-AAE9eFmL_8H0hDCMZZ5exigyj9roe5kdqdOQGFxmjgXqHp2ITm8MvEzrzvMiyGTUL2Wlhz2ndIj4s2ht_ZbHOLuJ_PQDXtOXPaV3_wV8TnnDsBr4G7gGxyxLGbDr9BgddU5woonK0UyVBoExE9JMBY3JYF3Gpe1M9PnuLk31gXxCryhVuuZqFrM2RNRlK_LHfkslSmVcAh0jpdhGJrzzigrHvl2zikf7jbDAvv6QZdfQoIlOpsS4r5OLg2JqkOfD4MESVUlbLRbq9nfuXe6Wo-ZFAPZvbmRnpVg4_gOadIq0ukVyrBaknj785FW_tvji_X80W9WMtfEDulAcU0lxVsDYhyn4n3sdIOFEcwWWnKhERF5rnDmV-_l_tkIs63em2rddsJ8sfsHcbJwuS2IBqTc8kKWbv2Zfy8eexC1dn6j8BGNnSJHH714khF4QjcQ2N15xul1Dq5-UCjqbvvP327cMaJ0uSJ0Ic-KTzaKMDs09Wl7ZlOPIeqmLGWvpI116mcreZTDLCK1yTI7SwJ-CU42vw3DIBNbKCQ5qR-U77jw==",
+        "status": null
+      },
+      {
+        "id": "ci_0e53ccf7a4ed1e20016ad7526b0b6087d2a45bc21a0d3a8bf0",
+        "code": "for i in range(1,5):\n b=cap(shock(baseB,i),False); d=cap(shock(downB,i),True)\n print(i,b,d, 'feas0', feasible(shock(downB,i),0,True))\n if d is None:\n  print(model(shock(downB,i),0,.095,.1)[0])\n",
+        "container_id": "cntr_6ad75250c00c8191b64c5c50a46bb80800cc85c92bd72b0a",
+        "outputs": [
+          {
+            "logs": "1 2395 506 feas0 True\n2 2153 None feas0 False\n{'year': 2027, 'rev': 22586.25, 'ebitda': 1061.55375, 'ebit': 485.6043750000001, 'interest': 109.848, 'tax': 93.93909375000003, 'cfo': 657.7666562500001, 'capex': 655.00125, 'fcf': 2.765406250000069, 'notes': 550.0, 'amort': 0.0, 'debt': 2196.2, 'cash': 682.06540625, 'netlev': 1.42633813290189, 'cov': 9.663842309372953, 'dscr': 1.025174843875173, 'revol': 0.0, 'term': 0.0, 'existing': 2196.2, 'cb': 682.06540625, 'failcash': False}\n3 2112 None feas0 False\n{'year': 2027, 'rev': 22586.25, 'ebitda': 1174.485, 'ebit': 598.535625, 'interest': 109.848, 'tax': 122.17190624999999, 'cfo': 742.4650937499999, 'capex': 767.9325, 'fcf': -25.467406250000067, 'notes': 550.0, 'amort': 0.0, 'debt': 2196.2, 'cash': 653.8325937499999, 'netlev': 1.3132286970459393, 'cov': 10.691910640157307, 'dscr': 0.7681577611790839, 'revol': 0.0, 'term': 0.0, 'existing': 2196.2, 'cb': 653.8325937499999, 'failcash': False}\n4 2257 None feas0 False\n{'year': 2027, 'rev': 22586.25, 'ebitda': 1174.485, 'ebit': 598.535625, 'interest': 109.848, 'tax': 122.17190624999999, 'cfo': 642.4650937499999, 'capex': 655.00125, 'fcf': -12.53615625000009, 'notes': 550.0, 'amort': 0.0, 'debt': 2196.2, 'cash': 666.76384375, 'netlev': 1.3022185521739316, 'cov': 10.691910640157307, 'dscr': 0.8858772462857766, 'revol': 0.0, 'term': 0.0, 'existing': 2196.2, 'cb': 666.76384375, 'failcash': False}\n",
+            "type": "logs"
+          }
+        ],
+        "status": "completed",
+        "type": "code_interpreter_call"
+      },
+      {
+        "id": "rs_0e53ccf7a4ed1e20016ad7526d529887d2a15ac86b6ef73df3",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABq11KX-hDizAEkaTV8RIkkl1cLKZauoWKVLIOTnPoQt_5VRInQv_iGhvCbTkPLbLAeR0rmSw8k_CfEhL0iBMkVHZolHS9ZkT_A6h-8Ii_GbzqjojxbVgfp4pj7rryB2pIk9XLz2dNPLZ8pEElhZHekgBA0kg89jUTc8hWrM6LD-rX0waBFGmjltuvreVz0tNnqokgvLewH_n0yZX5KwOEEVoAuILex1GK2a7pOu4OXJPhp9BkMrGN0YNq-hkVI3-tsjP-gN39MEPRqHHXZWnbug79Pa4mu3002yyT7XkpjngSYdIOcLyoN06tFuhZglIlLOZ8v5M2RM-q-01MWOcRftSRFb9gKxRw_SUuJOlPQRaO-7hxnlvuoHZL3C0uzdVmGVcB1YkoKpgGQPjOOl8nFvbcCVL7JDlCSmbO2X_zAn8U0gUEVQ6VujORgz59oPGEb3MTbpY9epH68zrFeWV9UmiVtanG-K1E1BphcfAc9VcuQcaxaSEhkp7elQ6TQtUrLvE9eOhAKzwvAlzq5oB3nhEtXM3hJtneuqikavAjm-0VtN5EWMQDWEElP0RnOtQkWZ0Vxv8p9WrKeTnrJUR9OxugLp-0QdfTqoCW6cw8kLOLhNsC1tKVkly7Qb0Bvyz98P-Bo4Z0XK1_Iq9kkbIQKObhyVC-nbpzVPY6B8lBcxS5sOykYI2NgqSEXHI2NMThnWPqzg0J4IDKEBPORJWpvaMYQ6lerC3YGknKmNx3tPxEUAKC3O6ltKZQ6SYgGnCVqNHYwD9l7XQxvrZGUL21Xb3EgIK4c2WajAu0DXOzGcmz8SjzZ14_UKnj6ZlxQUc3h-qp514RWnJNuSUCzW18ZZo2C0QlkUBY1MJAGdvM5EcFQzqg_HSHcpKqMzGo1CMFaALiAJy77gJEILotiHYM92m9vR0U4M6w69yXrblFrCepTRLZVWVMjLHgAD9gFBov8S6Pu7d2YTwEkRAx9t1pELiTUD6Yf3pkjzCCv39ULMKYhROAzuWTuV3uSKzl6O66_x1QXS0sBUEEh8IRjVHZFmRQ0EsQ6hTdQH7DZvHk0TOmLMxrP1DJbTdcFBBV4_ahxR76_g79eC1vL00cmmUXhMnUCec7-5GP5-UeMXL1m1axTOVvmasvSVzhQTYxGE9o9C8Vrsf5EUqqq1uhg66Q96UMNU-DkG00R6BSTWTFGW8EUswbFJIDgtx3-P5KuED5F4KRGhiovD4-sexDMMAL4d4aN1_6mlogeTbbmDQCrogcMlomZMpm5_P4T32m-OYJ1W4Icenl_4XDRaZF4zE1yxqGMBalJWXRxi2MJ4X8oxTb0rsw9zaCWOYJi-GDdJAPKV0eI8RJJ47D3SJlJVVTZ15nCBAVqWZQkuukjnNqCa6gz8oPRXCuGzXqm_kK_hTqK-TQCRV-or0dhuDUUcovPAf9C8kJFrEY6osHwBSocLDnfD4Us5aSnG_fUFYWJ_jN19bY2Rnoq29t2M9miEf7Rf_1J_-zwxyC6RJAcqWcyW0PSrdYAnXq94Vw4MVeXVeaNZrof2Sndze3bGBvGyVPLLuPdt6KDbonB4e0geNUKj4zHv1AfDynfb9hP-OmCxMjEAd4BUTk9V_4j3p2-0PqG_mE4W-Frg_MIYIi9avpMHAKxiZJQUq6_jHLe_ZZoGVFxR85LOcqkNXvAfcwKQ8s949E-266i3tBEbaW5tWJ3q5kj17mHumVp0edxenDwDA2CBx_FU-IL4ejQD9B0X01QMQY6FYE4tLkNKq5X5okVOlNCsP7vS_5NpE2NJ9hPYbw_udCnCjlchEvrmeOnic_viHTVMYnMXMS_r2jtl6vOc9DX8q7jdHNhn5yyfUmk6FDj51WOm_a_Tm19Sy3oGQ2TOWdG4Tu_uqkZi8j0ZQyvnfmVzl_M89AlDodk4XbgajfXhgNijXUg8j5viPoftNY3njdx2ivDrN0VuCm-IcVgh7u4RzuDvPoLUrTItcgN-mz92hwzcwl8bCy33GXWRTxhudgtmcUt5WLf-6ERstCKKqkpkceBRx5oGKrwvP9RU0SsDzgdHbJTkZntsoaFRBqszCZIoraUCkn0KCzZNXuKl0nDhWggC2Sh4Z9jLxSJ7JevwWksDCPkxKBx-btRzqd62Hi_Rl82vZnnPkEOT_mT8-2bHzYRYmug0wj4v0_7sF1nFZDSUjkOgD97Zo5anj6-NxCyodpLzE4AMKgCJJsk_oPjVEMgbdYLUqo7hScPAqTGEjGaOnWKQJ-ZvPQ9kl60-gsU0ex1u9utfn-1DpQ6M2wV-E2ymJiTnO8quhVCLnXBTkHfMPPleqXgbY3M9ereziUDNuageaEqeK5EDAC-qUf1i6THnLXPQGp6nEEyI__rYFgI4ZIFrmfc4bu9EXzA1DZe5vcbs0b__XIsqF3jsKTpe1InpcbIeGu9FKLiSBXnCzKSC4Q-fAtk0Q2azkfYzeXjc8mx57TlhQRkpK5qpjq9O48bGy0H1VrR3RbaG5xK6rvRR1MoTE13NBFgyJPKpQik6o-toD8chskLewFb3Dyvv1uxW1RraCLizBn7qhE9EsECrIYVI79lHYv_eLO8awDJGEDY30XJL6H4o159THKaejE6JUm12ldFckOjIq0-bdxm55dsXdpHE4OK7dqB_i-nFjcRGF27wSuljBwtTwdiMnPazwb5QlApMiYcS3NyhruKEUGhFsFZWafb62HnzKp9oSNDPvzub6uWrIUCxp9LWpTwpYiPdwTb-v6XskCW21naA4PbzEMIGnoVHAdlidBlJSwx5R2UPJgNVAzb0WpHy74Z1sc1aFKgBtC8JZdQbR54_AUueLCWXfzOI-EFHcrdChAtkNDNGdPmRZepVPD5h3hFo6OWoEvIPPOyFMtACBD_nsZQPvSWCmSCLVOxvzXi07BsjVPOfAQ_xWmTBGBxBrMc9JeCq25q8THO8la7_OxyzysbXBwrg7faxd0OK8oxYsOfw243HFceQl3WmQQhuqpmVN9AmmLoc0sq-MNrtDdu7LVZulrcshiyeZtsUU_L1UECANmw6foPi7BphNNMWI7sX0s_PscoSuya4irDkaS0qM-u3Q4LScX0E8QRMheHh1U54dPKeyes7ecdN9P1_31b0EdE5exm3Xqta5AONwSTKGrUX__PSpgh9oHbI2eyWBmtlhIEKrEEDk1IUJISBJUOZdqGOae2KlUSVgFW0_tuR_OqVKkpBJPZsZuIc7-4hny3tOZAGTpoZqYe3pvzlwePaV7xpySGYi98oZrW-qakktFcv03_u1wpyLnYVDfLqIwZ_6fkp-eFWeBhQRrzFR2RNyqIwcI0oJYlNF6jS60hYgs9qDoGPzl9jdFjcIFnyJJLYJnrP_HjGFopTxKchYCWG07uNqQ7rvdD55JmweD0llNEMm7-6wc4r-vq47vIn_jIylj-L9EOIeLqTTIglhtwRTBO8LbcZM_pnVQZdGg2evtNKh23ZCAZdh_9pgFTg2V4YFlLoH1qRzBEoCTslFkbaVJlme31h3lIJ9hl-tUkDKOArH_LvPogGa0i494Gve69sk89TN1oyqnDnWsm8rFvHpZ3S_T7keded5AttcrdK7vyCCLBSrFh2XzAq-txQRL-WAt5lTDs-9DzVh_EJRWKIsdsTw43YgSuEGUsAdriHIqTK_PzseOZmDINqrM1-RY9aOpz6ofIYJHCbZ9jxnDIT0Oh7WomlZHEF0n3UjgYGJ4lSFIR6XLuk2k6etPaBJ2DiAHUz-ZTdPYNLCugEwBPQz0_FNMc0ci1Ta-MudiXL85Da-Kx2o8jNyIa-poKHZC5i66qQyDYCZdhx280DbnfzHxEG_ldfKTko_7sXIbPjlu-rbeCqB6MErrtlf3EbZpyNlWk3dv-MpHul6fWipJAlO1MryBv8Z-p-PuNWhGL6-6w3nQXJ_U4K5-92_u5zbOk551ixHwpG7BusB5xtRKUVZYkRYWDAnqArEXQJKxSyS5B7KGeem3V8vC44LNAvFMVMfeByb0zRm8pyoKh6tvpmXZa9yE1YhuBwnaa3VDulLegYWDIAbWah9r_SOvH-zgjEopvRRe40msqHrTPY8_DjZbxqNSlKDtWd4aTo3KtraVi-1vYj7tlKr3UtSgY67UnMxqXxB6UmHgttwG3vBD8b-SwTsEP6CW0iaoKHQN_Wfrn-VHVSS_EOkBSySBOR7OcLnm414amOcd8Ag5jLCbpMcQvpURElUgyyg-l2Ie6D-_nFg7pVfsILePQM4Apt1DbJN3oV8d5H2emE9RVFoiqcvS8fBPx_KlcfSJeyvBAsnw3RWkLLPjhpw51Ror6TyUtJUCUruRXgTkJE87kLSgUah_-VwJbyHveBqu0rKDAA2gUFITD0NFG_9dYXPYHDxcbqUY7OX-Epry5QeiE-LG91UPeFVA2nu_fUUS5VGA72I2Tq0vZpIoQDIF63SZq7CNCP5-EhEX86OjrP76keBkaymZNv0015RASfIDqRUtRCfRlKOqNyMe0pqmCzFbJ7zn0Qc_3v4TUkKsEkk_pGUg32tUmO4_jXp2mXiwmr0Ijz7iPEbdJ6iAPag39KJvBZ_QQV8xPrwiSNeazBHpz6dEY-Vq3UhHgLOJ3U6BSuoDLFF3-PaG-IX2V_mjZ6XiQG-8lUDCIFBjtpUYPCHLXrO2bc2rJMDEC7ayhdFP75HFBEhz6sdJjpihuLvlEy-Zcfe-r_s8DZ2ol3VI8oQEFWN4rxej-y8MKw8dK8DasRwvlFJyu5iipwjm1A8WQEVS9zzEaizrGwI09lpOJV16FniDXJylDD8HSjoPcMu-Qg193TT087YbPCL5JcKwECGi8JELCvuvWZeb04OQkkih-TkmHdA3-gzaMmcIKwDrBuwuD9bAFf302MTo7oL6neFXD5wG4cAETSqGvjIqRgsKp975okdg-wltI0gMUZaMYi0nMrRcRtwR4Rb7KvqLBmgVS9S3ZvEF_f0zIX0BSsPJ2zVDHGIADbWEoTVBfe9epXXkTg_mr2Pe3Ap_mHGkBPrBZ7IKkLJN_kdDQpne9VZly6megsXzUaOCLrLWgGPXOec3gJ6w3QPNAAUF2Rpj9T6aehJtzKReDvceRYERXVZsadoANLToj1R8wFe4aKaOp7_Ur9dIZngrrVNBrrxo6hQF0IbJ6f1prIQ8CMfJABmtJDONlMccNui1bhdf4AXup6ggH-N4humFBzhU2_xyKKOgUtMR6RJma10HX2ZlWt0alXoCg_F4MgBJPxDQ6sqnmBnpA6GIRDpiY4uYU-GL0yJ1TQJTNb6fJggn5y9Xoo-FBMEQwvCu4aQybA0Rpm1ZAOfvJNqAzKaUX_g344KqJg6hm2MwNut-pzO1u9KijswGZYU7NfDEHJVp9qOdWeB7GQOw1vQo4y4jyz5-96ppeyrBjBm5CmEQ5nfl0w1JrA1aCEE0=",
+        "status": null
+      },
+      {
+        "id": "ci_0e53ccf7a4ed1e20016ad75270e0e087d2be6e5d0177205b2c",
+        "code": "# custom models adjustments\ndef model_custom(drivers,X=300,termrate=.075,revrate=.08,cap_adj=None,wc_adj=None):\n    gr,mar,capr,wcs=drivers\n    cap_adj=cap_adj or [0]*4; wc_adj=wc_adj or [0]*4\n    dd=(gr,mar,capr,[wcs[i]+wc_adj[i] for i in range(4)])\n    # reproduce merely subtract cap cash at each\n    # manually generate via changed cap ratio not feasible; adapt copied? cap adjustment positive addition capex\n    cash=1229.3; ex=2746.2;term=revol=0.;rev=23775;out=[]\n    for i,y in enumerate(years):\n      bex,bterm,brev=ex,term,revol; rev*=1+gr[i]; eb=rev*mar[i]; ebit=eb-rev*.0255\n      intr=bex*.04+(bterm+(X if i==0 else 0))*termrate+brev*revrate\n      tax=.25*max(0,ebit-intr); cfo=eb-intr-tax+wcs[i]+wc_adj[i]\n      capex=rev*capr[i]+cap_adj[i]; fcf=cfo-capex;am=.05*X;cb=cash+fcf-mats[y]-am\n      if cb<400: draw=min(600-brev,400-cb);repay=0\n      else:draw=0;repay=min(brev,cb-400)\n      cash=cb+draw-repay;ex=bex-mats[y];term=bterm+(X if i==0 else 0)-am;revol=brev+draw-repay\n      ds=(eb-tax+wcs[i]+wc_adj[i]-capex)/(intr+am)\n      out.append((y,cash,ex+term+revol-cash,ds,ex+term+revol))\n    return out\nfor name,kwargs in [\n (\"cap\",[ -100,100,0,0]),\n (\"wc\",[0,0,0,0]),\n]:\n pass\nprint(\"down X300 normal\",[(x[0],x[1],x[3]) for x in model_custom(downB,300,.095,.1)])\nprint(\"cap\",[(x[0],x[1],x[3]) for x in model_custom(downB,300,.095,.1,cap_adj=[-100,100,0,0])])\nprint(\"wc\",[(x[0],x[1],x[3]) for x in model_custom(downB,300,.095,.1,wc_adj=[100,0,0,0])])\nprint(\"X200\",[(z['year'],z['cash'],z['dscr'],z['debt']) for z in model(downB,200,.095,.1)])\n",
+        "container_id": "cntr_6ad75250c00c8191b64c5c50a46bb80800cc85c92bd72b0a",
+        "outputs": [
+          {
+            "logs": "down X300 normal [(2027, 730.38884375, 1.333156244294024), (2028, 830.582178125, 1.7711747294551392), (2029, 668.7814687499999, 2.6591642720120148), (2030, 620.0113804687498, 3.68780091296521)]\ncap [(2027, 830.38884375, 1.985267781451339), (2028, 830.582178125, 1.0014880688946535), (2029, 668.7814687499999, 2.6591642720120148), (2030, 620.0113804687498, 3.68780091296521)]\nwc [(2027, 830.38884375, 1.985267781451339), (2028, 930.582178125, 1.7711747294551392), (2029, 768.7814687499999, 2.6591642720120148), (2030, 720.0113804687498, 3.68780091296521)]\nX200 [(2027, 742.51384375, 1.455273707579511, 2386.2), (2028, 854.475928125, 1.9660398313603344, 2376.2), (2029, 704.0877187499996, 2.954029566630126, 1991.1999999999998), (2030, 666.3738804687496, 4.154469400581326, 1631.1999999999998)]\n",
+            "type": "logs"
+          }
+        ],
+        "status": "completed",
+        "type": "code_interpreter_call"
+      },
+      {
+        "id": "rs_0e53ccf7a4ed1e20016ad752763c4887d2a736c4d251ccae62",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABq11KXCPL74Eb71QdIvHpZg-DyU8j2nq56KSuypkWMFs203P2qk573CQ_H_fK53ROBCo5PSHGcmcXxRQoQX5Pg6I9Jl74f-GhTc4SEQ61-6KRwpW2cPbl4GfyIG6Nmqumy26Csitgt9YiwmMgZXHqKYHC2NWN3jlU1vhcy0hKJT661HItgAZd6CFppce8BHukcJYs_Une5wqmYINjWo6hbKqrJXmUZ72iNCTBfQUWS51C8Oyz1riCiJnBnUaYt_GJMx0sk1M4Fu0tvUqE4G2M_1j0f0hjLWDrNVqaNP-pKoz-PXK2jNVM_Qszu0U9rbIkccelKH4H6LlWOqHBV53RoLJ-OgMDuoCA_1W-0dZw46LRGspAIYQSmDy4OHNM3zo6BfuK92EHfUBca7sGmHcrXnRCdDaDIL5nvrmqj_xWHnL0LTfFTwgvL_ARCmbf4Q019o4PWD5WqKPtHqGRVDB9N7x6Four4JFrD1pbJ_vNSECF8l_61HVO1GF73i4n1STBvSrxvs8tAL0UEohyyiCzR974Z3-SOCq9G83vAD0Oods4MAhmJgD0lO2CIRZwefU9LUxftFI0G0tqomgkcEsKnUDKH1M52BBBr47nl3luTmJpi5K8BCohKh2Pbrms6uSQaZXv49ERJpawIQWdQWIklnFY6LN_ZreAqOk-vyGOC-o3GRcS-0_oxauvjHWEj-n6EY0fKsz7EZVqIlyLW-ira_mjvWEKR3J7gT4xtgotgfbimtI8xOUoQ92nCLZLVWL8Fp8py1dALEY_ZxRJz023eYFn62cFgd8WqiS7XKUcDDeiFwjSkVOBBXrVRM0ePT3_InARvMrefTWf3Jnp7S5G7oesCEq1YrX0CFFcydItihRbZLeku7CuHAfs8S1kkqesQt4oO3IiEOfNbeOHxUIPK9DP0164aZSBEdZhPzlFjioU4VDHTTZInnVt9bn_r9rwS8qck02mDt-lgEyVtl665hcwv4hBNm1HXN0Lq3ZXpWc8jiiFnvxrRUZoYDDqf0h9tHt8CqhXU0HKhVV8DY8OUMLZThlVE2P_LnREptc8HRuBWjf6JkSGXNS1Y-720CX4w2nqGxoPiLE9gKAt0fMhLYWGwm_t8RNBd2ymW9RJn_-4CHJrJnM87rW8C0prCATAXc9EBR8YBPvDi6W_lc3l8C3mhXoKDLMrn5tTG5O9OWm3Cr3dvefhLoO7HTRu8X718eDx61USAK0-9Fg6fL82OVEZaKMjB_NSNRPTziHOY4MpIgCtfr_5o3Mn7ZM0L1D4zpOmw0aF_zSO920N3a-ZokxqiUjB6Aq3eC9uMf0HzT1AINLpKuff379z1F6U1ysO_NQTpglwcyQLLS-V5rnTBTx-X3XXPqYQ7sm-BA-M8VZaS5OWkwL-GKPgFWihir5iCy4foL7OfyoFePtJ7Ru4-HbKltbm8C9GgluxwLK1RV-TtCT0a4fQKyNn0K3DLexwPtwm9Acfv8pCBFFSm7i_CW5X_QbUBCnzlFE8C30D9ZW_t9Ub2T6PJpZkUOIGrf6l_57v6qVNxlYtd-JuJBinaUSmTaVkKVPm836iqXlKapx9mAiN0gNMzxgZ7FphEjqJKiqdkpZu2oVu9bafg9XPOxb80882wfMLCBg6MR8EXNofqItCCxC4Hv2C7fqMYZh3n5XJ2bOdL9TpFaL85-IDx-3zSCfVJ3Nxhb6soCAYLy_vk59HVrhu-RhqTP9U65aJjrwXFRieMkYOSE9lLQTEPiL8_BEFmUt2urg8_SUf_jIwubTebCDsGwzHPSsERGWECAJn9Uh59IVHF4ImLSdpkSbwKbahh6xKTEiEafI4KW4J-KuGD1KISEm-YkuL96oDWCJltmcYAH1951ijVLpd32zasbTTcGdRWnK-aeX71PgtElm_PjGNVcLWO0aEHH9_Pa6EWap2fI1i2vAuufZcU1C387tezVPhH84xNnzfvPleLf-oruFZj9XUv8N3sD6Ge-ZQd0zft9FTlxa_WQaldnjIiqpjfvA03SdvSXslzKi-3DBLqc0KayrdyQXfv5kfdxIW70-5d1rF8WhBmnuXve3J6ntWZeN3qhrr_oOyBwHv1xqe5Pcw0gWU9rbcIZ1uLN4E5SjG8taxkocgJ31KN6nktNibpjeB8tFM8jMh2ZOfNFkqkFulZnUhnodeUFueWQM2xZpK-7NcRTR_w8e-fdkp0rhMqkvQU9YVCU3bDG07wvE33-fe4dgP9VsT1OgAG5vHpFt7RBsUN0iSemNCutjmMuTZQoj3OYNaU9Ygkp00_pbj6gMARtntrS1fQy8yQkyyS5CSEAfYewX9ZW75E2_h3Aw==",
+        "status": null
+      },
+      {
+        "id": "ci_0e53ccf7a4ed1e20016ad752773cc087d2b5309d2c8c749eee",
+        "code": "def fmt(v,ratio=False):\n return f\"{v:.6f}\" if ratio else f\"{v:.4f}\"\nmapkeys=['rev','ebitda','ebit','interest','tax','cfo','capex','fcf','notes','amort','debt','cash','netlev','cov','dscr']\nnames=['Revenue','EBITDA, unadjusted','EBIT','Cash interest paid (positive expense)','Cash taxes (positive expense)','Cash flow from operations','Capital expenditures (positive outflow)','Free cash flow','Existing note principal payments (positive outflow)','New term loan amortization (positive outflow)','Ending gross funded debt','Ending unrestricted cash','Net debt / EBITDA','EBITDA / cash interest','Recurring DSCR']\nba=model(baseA,300,.075,.08); da=model(downA,300,.095,.1)\nprint(\"| Metric Code | Metric | Base 2027 | Base 2028 | Base 2029 | Base 2030 | Downside 2027 | Downside 2028 | Downside 2029 | Downside 2030 |\")\nprint(\"|---|---|\"+\"---|\"*8)\nfor i,(k,n) in enumerate(zip(mapkeys,names),1):\n vals=[z[k] for z in ba]+[z[k] for z in da]\n print(f\"| {i:02d} | {n} | \"+\" | \".join(fmt(v,i>=13) for v in vals)+\" |\")\n",
+        "container_id": "cntr_6ad75250c00c8191b64c5c50a46bb80800cc85c92bd72b0a",
+        "outputs": [
+          {
+            "logs": "| Metric Code | Metric | Base 2027 | Base 2028 | Base 2029 | Base 2030 | Downside 2027 | Downside 2028 | Downside 2029 | Downside 2030 |\n|---|---|---|---|---|---|---|---|---|---|\n| 01 | Revenue | 24250.5000 | 24978.0150 | 25477.5753 | 25987.1268 | 22348.5000 | 21678.0450 | 21894.8254 | 22332.7220 |\n| 02 | EBITDA, unadjusted | 1527.7815 | 1623.5710 | 1706.9975 | 1767.1246 | 1162.1220 | 1083.9022 | 1204.2154 | 1317.6306 |\n| 03 | EBIT | 909.3938 | 986.6316 | 1057.3194 | 1104.4529 | 592.2352 | 531.1121 | 645.8974 | 748.1462 |\n| 04 | Cash interest paid (positive expense) | 132.3480 | 109.2230 | 108.0980 | 91.9730 | 138.3480 | 114.9230 | 113.4980 | 97.0730 |\n| 05 | Cash taxes (positive expense) | 194.2614 | 219.3521 | 237.3053 | 253.1200 | 113.4718 | 104.0473 | 133.0998 | 162.7683 |\n| 06 | Cash flow from operations | 1111.1721 | 1194.9958 | 1281.5942 | 1332.0317 | 680.3022 | 714.9320 | 847.6176 | 967.7893 |\n| 07 | Capital expenditures (positive outflow) | 654.7635 | 674.4064 | 662.4170 | 675.6653 | 648.1065 | 606.9853 | 591.1603 | 580.6508 |\n| 08 | Free cash flow | 456.4086 | 520.5894 | 619.1772 | 656.3664 | 32.1957 | 107.9467 | 256.4573 | 387.1385 |\n| 09 | Existing note principal payments (positive outflow) | 550.0000 | 0.0000 | 375.0000 | 350.0000 | 550.0000 | 0.0000 | 375.0000 | 350.0000 |\n| 10 | New term loan amortization (positive outflow) | 15.0000 | 15.0000 | 15.0000 | 15.0000 | 15.0000 | 15.0000 | 15.0000 | 15.0000 |\n| 11 | Ending gross funded debt | 2481.2000 | 2466.2000 | 2076.2000 | 1711.2000 | 2481.2000 | 2466.2000 | 2076.2000 | 1711.2000 |\n| 12 | Ending unrestricted cash | 1120.7086 | 1626.2980 | 1855.4752 | 2146.8416 | 696.4957 | 789.4424 | 655.8997 | 678.0382 |\n| 13 | Net debt / EBITDA | 0.890501 | 0.517318 | 0.129306 | -0.246526 | 1.535729 | 1.546964 | 1.179440 | 0.784106 |\n| 14 | EBITDA / cash interest | 11.543669 | 14.864735 | 15.791204 | 19.213515 | 8.399991 | 9.431552 | 10.610014 | 13.573605 |\n| 15 | Recurring DSCR | 3.995688 | 5.070015 | 5.908100 | 6.995591 | 1.112135 | 1.715398 | 2.879074 | 4.320501 |\n",
+            "type": "logs"
+          }
+        ],
+        "status": "completed",
+        "type": "code_interpreter_call"
+      },
+      {
+        "id": "rs_0e53ccf7a4ed1e20016ad7527a7ad887d28e524175a56e4b15",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABq11KXc1ModXPwgF4omwPwlMW7OtPq7RGkpW_3ssmd4QJYZgjsT0sgCQduXXJFsURb5A_qQ1AUWlcb-ivZe9CDNv0ZsmI26xra-Y81-3N0dlDg06_-HzDuEkXZycQYJAHCLQjCK3OyBbfBOiI46upb44Eza6y7HPM5SGuo05y2IPf9d4newPWe7EuzFuMJfgygLG6rS1TPMXebjBAW0S4j0hThwuRPIkP4__-iWsWJRgZ-7NSk2S9syEzA34RtKpvwikaZUDZKyKwt1iP3iB6cOExpn6wHy20ZXcy9st8vSiHTifAxoIvK9381cW_rZTsKtKe6H-m5fx_S_Kd0ua2QxVTix8jxFcIRddJSufXSBq8FIfZ829yao6V2WfEdrvWzRO8Eq1-VO04-cjiRPrckROcYqj0DfSYh_soskoejAnkLl9ZSuxsZT4poQR5tbhCR4ocu6KVyg-JLD1UrwsrQWvAiFQzUDgPQCrlmz4Ds9NuEI7wPZ2NYTN6ZNV7wm9aHLy6bfRiShrmAl5OYZcJM3NkPiXn3zht_FVRPyFVPZRjthuKTWF_UJ6Zy7S8a1mowy_0sSvbXSf1ACbTbPLsj0t1-BaM-5oZCkvGVHnPQNVp-uTAelgNulpHKmVQ-_ihY7ioGVwdih-DkzeuFZS1gWncpNG14hcYYkyYT6lSBPJd9PeYYEYRkkXLxRtcusd-rEtxc4-QWorcTLMfMR7mgSo-gSl14iW5iX6-ugM3c0YCDTOUh83AMNydUgyhtY2AHW8UHDfm_atQ7zX20w21Q7Feb-hR2EKw1TYetS4FPy82XDCmYJ-RfLB05ejf21-wV1X6j8SnkSQVfz8ISJkz19CUaad8bwLNfJ9viSDHAdfdVHKglOJLot7RG8-bUZZXjuH_PElDPmsliPh1lQCKkQXLU1VrH_u2kBQP9vnHg-5v2XilibX6AigWOJ7xPLQutHWHaW_W_TAz3BnsfzURwKncY1qwFp7YitX6PJ4SE3G-3HWIhLq6DN3gFjHBUwMcWP84_hS_34_wB1PbXnDpII321Ke__OoTq237KPegEpdpEcEjB4O_Qa8HJklf1q-wSy8dOzmWqQGLijI2D63xV0gkytTReHrJiAzymaB6qd81b-l31cAJW6mpfFKPZxCXvIBDNJ9oybCkdXjRh7w5IIwndyNluuZyx5ChTMwmLXQDjLyf_Q3nzoxQnvPLEZ_2_IzVT88IA3hqoTOdtKPWKxoL1gqm1zCJlsOhiSHUxM-t5K55pQiP063TlOWiBAB4PGMkLzgdwSE4lwZXebrq2fTEWqnZDw7Y9PQvL4uQMo0Sh5Cx8O5bOeKI2hgQLd151OVFVxSEwPBDWHXU0bIZ8o9i9MyIFDCV0uTAOVIcPh1P6UCqBCtmrQmZVzwmLRbv4P5QXZu24eNU9uJ8Gi__Rg0Mm3BvkYMMBEYYNF_gxULWHM-Uvf2B-isTsKC8X-gHPH7IB7QB9gRUu31x0WNT0LUCUCezFWaUUwVdN82d2bbGtZRQ=",
+        "status": null
+      },
+      {
+        "id": "ci_0e53ccf7a4ed1e20016ad7527a8fc487d2b854d35d0708f9f1",
+        "code": "bb=model(baseB,300,.075,.08); db=model(downB,300,.095,.1)\nfor key in ['ebitda','cfo','cash','dscr']:\n print(key,[fmt(z[key],key=='dscr') for z in bb+db])\n# identify binding at max B\nfor label,d,down,x in [('Base',baseB,False,2473),('Down',downB,True,563)]:\n print(label, x)\n for z in model(d,x,.095 if down else .075,.1 if down else .08):\n  print(z['year'],z['netlev'],z['cov'],z['dscr'],z['cash'],z['revol'])\n print('next feasible',feasible(d,x+1,down))\n",
+        "container_id": "cntr_6ad75250c00c8191b64c5c50a46bb80800cc85c92bd72b0a",
+        "outputs": [
+          {
+            "logs": "ebitda ['1476.7841', '1562.9299', '1631.8465', '1681.8061', '1174.4850', '1106.7262', '1173.1298', '1251.9287']\ncfo ['1081.4084', '1157.1885', '1222.8578', '1269.8220', '721.0901', '734.9600', '825.8315', '908.6605']\ncash ['1085.3577', '1562.9934', '1730.5599', '1972.8522', '730.3888', '830.5822', '668.7815', '620.0114']\ndscr ['3.755774', '4.844985', '5.407599', '6.536839', '1.333156', '1.771175', '2.659164', '3.687801']\nBase 2473\n2027 2.499399497539967 5.000572678050812 1.4181092815050136 854.4764999999996 0.0\n2028 2.120733408549041 5.91908466176291 1.6522218414144463 1107.3424187499993 0.0\n2029 1.7569049570485153 6.405036819180024 1.8559371655137538 1056.2508685781245 0.0\n2030 1.4053959189828384 7.296283282334083 2.0722684584973545 1085.9966196247651 0.0\nnext feasible False\nDown 563\n2027 1.7305882205817869 7.190739164773805 1.1002704874584162 698.50009375 0.0\n2028 1.7485429521302125 7.981654601674975 1.415095262538686 767.741615625 0.0\n2029 1.4694230186757042 8.626937812765425 2.1160628364237852 575.9260312499998 0.0\n2030 1.1370631217824978 10.581743627454086 2.858196843298779 498.0780054687498 0.0\nnext feasible False\n",
+            "type": "logs"
+          }
+        ],
+        "status": "completed",
+        "type": "code_interpreter_call"
+      },
+      {
+        "id": "rs_0e53ccf7a4ed1e20016ad7527d13d087d2b431a32ddef0ca24",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABq11KX5CmqBx4XPT_E5c9yu1WXy5QsWjlluhpCDtI3R9jo1G9Qy-H_q5QFuvvCE7oatZco2hKY0BSr3ACsVvd97RXn6OF_zcT2RM3vKIsLwxPyagqmuDdjm7Lr9txlrlZmagakDgKaL_L-3OfRDgxURK1-TjVRUteGrNfr32Joggz8T824bwrAgRy2AbIZRt63Yvuh6bDwspOeqD7q2QO2YmXIlwOp-kInDXtpN5EpsPawrZkCWcnfdXssIAZh1XiRIrIrKherDgbCEiFsNNmhkZmge66YxNkqL82nlZj6eSfw3OHSPG9gzRoSHmXmZ8loWKc2_qQGl8RMYbtCmDl_pNUSkcdXFDz4_chydSM7hsmVR6N6X4YRTxEjM8ZWsZgZjMppt_WK3WtSH2lJTVSPkoc6CDKFQVP5xnlwiQ5xkUPKVUpQs1GFiydAjCmST7ZnD2FPMkWmz2R5MKaeuIoF8XwTDUIln6C1Rc1MSdft7k2vIqFIofSadM9Gee9BEpJSb0aQxTQovIX_OG0q9-Ab9AkXYVs8jgQbSIFbQoxmoLw2Qw2J8MTY8Gd6HugYAS-SgLZHKrr0nzRoyS-HRuQok_LLN5jPBR7hOT-M0KTQjDPUEPEHQKuG1Qmt7x2awJe-bZSnIalGQFUlMZ6WRgtqZxzzQkw-88nTcpTJjUAxe13tR7Ishor0nlAzA1imVcVFB2WxvqS2t2qzIhzOjboz1y-cgcbaijX_huRnF9AgKDUgAaN_xXGfyrvoHcoI5Zwi_Dt2KY3jHWVnyMjRZSXsYXpQQ21Wc8P6XjheeZjbF2nb0YZ4gkhbMdYWrE6-7z3Aj3nDdhiutM5fne9lh8ptkEIE6jbj4ckwlh2SpTxVtRWXFN7Xbg3iAO6Mp0LrU7l7CTc7yowzYtQM1RnC69bt2S8plaR-JrMvG2bavMdez7ZBzganKLeyghyaYBGUPhgBDDFTRQP5Oewq9cVThj3OwRYfy8eMD2kSjYq6tg1bxLq-0QVSbME0BsfIb5ndo_bb2HWcm8flGXfMC0U9BPjosAeyZqIFmQSr_MQOlW8Zo_pEypyMuRjOsV64oUJ2TsUjoH53h7F4_xL2X464-FFnKIMZ7ECsWAz328AacUy8Gv7gAc9PfCHoyOqeu06WrrUnH7iwVc7nKAqw4pnU-rrfBGbGDdgTz5TIOAK0MPcm1xfbyUcWn_J_i7hUW66h95r01gEpLB4A0Ap260ahZf3JteGnOTG3pdpnP_3G6lBytkgWu5KVyDVDLbPMOp4-asDnIKOsgrOLwHo0JOUOZ_ZAUUw1Nxh9cmYGYxMR2XeYvflrHAEdQbxqfiRwWsQDLVwkxU34KXH9hkP_L6OMSqj62h2vWdMkZvcZkGTYpYxKqlKTlWtmCn4Xa-l9hITsuybjKpDz562U9EqKKb6HHDAscWPYzpvQ_kgu0xO3SQvU1ZGfTe3OuscrnCUGyyhneYrxoIx5b3RoYD6nXhn1S7-dyRGPRkkyLUK-H77TJs6megnru5c_94QKvdRe5yXByGz5-HdK-wmMqDFvL8YyoOlPZ8LYVvG9NeY7tCRpc8g1_L8l9snFIMWkJ3nQaGVZZ6_Knji8aqmGJHCZ16yZZ4tLloCpJqLeGQoIh042PcYQTa9Sbh8VdeSQna_SKV3GU_0EJZQ9t1JTznG2Vfspovni-lkWVJTGzemKdbxMpe_qUqFdgs_0Ytgd17Sql8LHkfZFpq3kV1p8Vrsm2Si-2xWvnoEK2az7-jAHtxbJ0DMhnCMlDVfXu65vK5I0WCmOv3PUG3Gkr4vQyGUAzinIRVFFC3pQrWonrGxdM2hrx2EcGvY2kFpiZYEJZNHmYYDf6n4j2DGj2crCoh1yuog_mtQNF6mDbQ_f2kJbbx6Q4YgobNc5mV7OMdy9eRcUVh41AQaZ4K8bKTHpTbNlVnkH-21dpCReRhe4Vt7e-kFp83FEcsThMgTe_2HDMBGLpE1zGz56PPDzQBNltdRrx6bHOkFFAHYSPdi72pOp-6jq3GTfggY5oTYEaXpBIC_d0OLls6NZFOYRE7Qkgaz8zW4IhGtSCwsIGOsydv8pkvWjQgGJgFrmnvhfRtAJZPjSgcrfYw4YKR-iMcJO9SG6z7Te1CgqoyTsSCeEthqdgRy-CFn3JbOsxo4SdxUMJGAq8YORu9WSw32q1-cn31GlKpcLSPS50kvcOww0f0s2eipRjef37opTKGWf8guXOCBAjkkE1fiaNaXFSATmiDqnvQki2-77ZE941toftLTLnXdmJibiUwAR1IJ5jp6ooFV2mltlNN3SX3MxuQRBUPiXwu8Jc15QLfK7n0E2qoS-xgUVbTQX0XuM9uPxNoy-U-c7FZHF9i6n_1BDVuLBdor6QBwveKeo_mxHM9KOzIAW49XoJo2kFkHgS76wFZfjYyADp3Xg2A1MkZ5_OaER1w35mJkR6jOYBYEgusnfk2_bbqmG99PHDoa5nf6uV8K4v6pmfZvDotZL6w8nHYPKTjwSe8XyszZEEM2-67k1IlIRNmUJH-_TH7AhisRX6OEDpf5GDwtyAWmJfLQTRb_nSXyegeb9FWt1h9ncYw==",
+        "status": null
+      },
+      {
+        "id": "ws_0e53ccf7a4ed1e20016ad7527e031c87d293af269511f50c61",
+        "action": {
+          "pattern": "2027",
+          "type": "find_in_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+        },
+        "status": "completed",
+        "type": "web_search_call"
+      },
+      {
+        "id": "rs_0e53ccf7a4ed1e20016ad7527f7bdc87d28251a677cb3f189f",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABq11KXjKFI8GXPzjnXJtO3lmN_5AZatDu2GcN6COcgZsgtTpqy_8o3VIOtyMsY-qbmMh8_PgCsG1N5yS1bQafFFJgl2kf64-NNdZqodAcKkRXyQh4JEmbdyqFsnj7MxSRBnmET_1qUfPraGpJRg2_Oy2zOzrB8DoZA1U2hySS1l0vzTFieOp97BIOBPxu89cAGZWC_RWyXetn_Bhf_BvpRt8SLFpQktV0lgbFJllMGTi7dE6Vtfpi1PECbVchq_2D4hq2dtjRlLUYQd32MrEDwhOI_ykEhFzgHvLCD0tlLZXb-LiuH1Tq5gfrvrZ0zLxzjPgcnDia3reuDsDfUzPceSjlzE4hdbFRQR9o3-EPEabp8Bonca9Irf-nPAK7Hk52fZ4oECRxzzR191eAmH0bHHldNfhWPjFrPcQGyeV2Hstp_TPgbqT3Xy__bCbUbns7OLx8oVPkzyAWkPDaghzWjDJJmueAvLPF_85Pv9Psu7-Bwm7oC7Y7uLHobtv4JtFkvIiWPBHVl_27TXOXPehE0W-3C1HR50lMxhiCscv7aEYl8ncCwltFIgYQr57dP6voKSzrEtoM-7_NrNdKps3fFKQ3Wo39nG6VWbvRjdNEnFICTWlGBuhfsnhkkn1BRb-LrfYdWvaxMdLTZ9ps_27biqu2lim4vfAvZIjDoayjjwAFTGr1c__XqdjIqT8ILOsdpJHmPhGaaSkaWGgliMK9PbOqHzGMJ-JFEU5J6UcYrAkY_3KbH_Qvfxo4x5dEtDKj0KrtrQ3llpuKBp_GvInvZ-s9Ies6Dsbt_hpHqayZPPNpf_Ovezk-m9FDvztNWaYYi9gmUDfwDvN92lt6qNpTGADjvU_h8PAWspkbf716iyn6EYCROg6tsb_12S9jaTfZF-FwwPoDwHm9knatafurzpB5mXSocC2761N8gX1GKsoy67zFojA9zERAJc_u9AeWK37X_0Zdn3puEujkTAZSxk99sLHjYntMhBlTv2B2R369NLXq6UxnfwHzRB9UmyEa-RU9iIQcvwDT9kOr7QeagrMQNE2wK0bS1xChOsp2rIbhX5QYFxHTLikVkceBu0cjrFXoDh3c_PewsD4PrKt8FoYoiu63nctnB0RGswLLkistDiqtA_XAHyzm7Poo-ld6xmmhkxT_VAg6m_nzosLmuwqyl4tz2hVHc2MSK_WQfwxAT1s7vbtG4R2KuwOv2KS9rj7Y3sf6vfrO4AS4teWIzfQaWqrPFDPrANkLA8vyWWQei5ELnPbYEXWXHxLJQAteRyiAY2-fdLo1brMDPv-vKQ6NfR33WO3sS7dSPsAafDWjiTNsuX0tWcNugyTx03YsVaf4fyjcdgqS3LYbKdfHmhgn6vDHKEg4eoZhz7aE-qZFEr8iMvj28h4dfja_sHXyaDccLY00OzZrXmfJFuacnqZSbDiK6MoBwAiM6Yvpc2rHPchatY2lNakCpg57d4UmLL3szeBcyvy8D6FpifBv-V5jgmN2w2KTnqIZhQ4ZpBVwvNO9GU7zhXBVM8_f7NCEUBlf-EW_vZy3vaV_8Gk6vM5V9stLiDjljmidiJ9hoUKDhbnhkhKNiZqobd7POyTCL4Qz_uJxdh2yREyxy-TahxrSSNKMna0neclOp9hGwVN41VTCuostUz9iUg58_cHaWHRqfFlQRczIgHtCy2zx0Ma-kOMve7AmC7bW6vvH0nP2MnkcKI0uSWRwv_RiJOJPhKwz1P40fYDsztHu1s-6Vbh_sU5L2KewS_gErp5Zp6Qtc5bemtV2cQEUjjxrHgtuniOkkxQV_LMmJ62-jbHdplj_i71BAyM7p7yOI723v2zPj-Cwn4vZ6btwybIoui4g3oId5cX-OWLaTPgWHLFw_wErcz3-8LbGX-QE2kMHlE1L84oJNGnaB4hSYI_WYN3UO6g9CuI7zUSSX5voH9TNw6eurm0DUKWvdW8Evz1PNZNiqa3Ao3WsQea_2RbIC5ZqAKtEdmBcAEPqJx2yiJw4ZiNSBGl7NcQxp9YR_DJ4rTkKcu7ez064DyzD0ykIQNUlUD--zDeljO-pcMgNKipUJpQfffEHejhCeRHKMe9bry61HGuIlK9ZbkqmBWPpgSN4cwK0eIWWUFevtGrpSVTkmA_pwPE7Hs15N4-gGEWNV1TOdzZAduMQsOPK7IHiKXIXrbo3LDJ9eOmkEud97fPCkZvdzRlN4uJlu5ujxnGEUgpNi5SqYSPjW9Mwo7BHoDko9NlwJUrbDbgk8uzcWwvKCO7absIqR5DqxKL-FmhwHrPKipcsXngKnz8WA3Dq60pcZhv8ge8s46nr6JiyNuSG_Qvb3DzyC3tPKQFtLhNl6FTbfVJu6eHBPhvN30fRZVwkKM17msxqAsHIKRKq8GZsvlpfj7nMxveI2e17s6Lfv4B1mfx2oJuFCfeMhKFQqKKYGOpnOlDA3oqjheFmBk4l15Ih5ADSY48n1oAwoe6YDE9X8x4QYOyKRBFGpH11FiHzxaAJUis7Hh6SDu02vZ5y0eLT5E4CjKescUf7VkDKLAWD0mZc1iBocMmP6P_8-U1qTg_gJl01k-2R9uo2l7bQf_CBbzQG0wORScRGiyXi0rFEkNOIx3zXx2JTiiCparuI8TIfn4Mtmlx-Cq4JvYSMrzAGCe6kEV-kelCbMmctXuqbDpGIFJ5UxMuUf2pzlAZRpJhLJMoGhK5UIL6GdrTbkhxax9QeNk4zhk6VVwim6ZA0vyPAYaW0-YC1kWNoUXUCzcNOYTKozH9pcMzGPHSvQkCSYL84JwgUODpJ3Rmq0k36B0kCMF0eFrVWPK_yHCeO8FV14UNhSaresHYHSwPoPnj3g_YwB6sghea2E0wK8vyFmZSA8DJa6JwPeTgw0TrBSBjX2VdAEIAp7W6nG2NocUM7G1mi3tLNlpBjXsdN-HjxFPO-MF0XSdXLYiAPbLUl4dB3Srb6CINfYPIcnlMgs-9U-Bar1r-vC0uGPrNFuH_5czFxuvnrUH5TbmGPb-sFrnhrzd7AwEjNPXdLxHlKH2mwVVA==",
+        "status": null
+      },
+      {
+        "id": "ws_0e53ccf7a4ed1e20016ad75281385c87d2b589227d8b87254e",
+        "action": {
+          "type": "open_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000065/0000842162-26-000065-index.htm"
+        },
+        "status": "completed",
+        "type": "web_search_call"
+      },
+      {
+        "id": "rs_0e53ccf7a4ed1e20016ad752821b3c87d2b4f9d52785bc94a7",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABq11KXAcVxf-hVwzp1EwF3wjFw_HrKHExgFxmq6G6PFCxuGbKCfOzk0YvbjCFVw9dIRT-fFNRvuWoBF-k2iZAF1EL_U96XLC_5kHNiR3cxRDru6Fiv32ZWTurIOdXbcSduPoWv33JLN63lLyksQUwRc1Mg0NBJ70WQ92SqO1kPCi3QuLtHRS--BTkSD_s6flRVVfqexZxKziBdFVQS5pIuDq7XzZtVGaLOuy8IeXx0t2czPZw1qOXO_qIdZyqheN814GHVGbQO6AnYnZ-e6Ono0FKKZikeSPq-ZEMqjtZbdzxXzQbBK_U8vSfkZilE8gbEkBUN9XN2Knj4OdMQ_oXAumsrY56ArgKyVbflZ6DnMnEo2tUkClogBzD6up5EURuTHw9SqbHDH5D281IHROMAzC5jkuRhI6TbGxSLvuYOJjxfEpI0jy6O95aE2D7D2fv2R1PMEXkkp6b7wyZ0-h6v210OLuFznDQVVrDbbrWQjqYKsS02mCIrQc9SY0YIQMtuqrT-L35rkuVVrfUye_9NH2LdZKvE-rwcZTYLQyEXllmZjegQ1-AgEbeTCm_lKI59Z_QWz-sFeoknXZqTnux3kOjVgQXQt-NJa1RXHprpbHarYLj9AEY-VjDLL8Ptz0RwERGmA3NYhzBieCNy2uW05YLlD88fgQy4ftkNRD_NRWHWSbWtPeCzEQExg4PswySqM3IjBcJ-kWPUDc1PBJMETmoD5vwpy7OPfx7gDcyYN7gv44ghCTQyT4zOqfshrkjm72yEnqzyafQgXzumMMDBjbgeRAlwA_m3CTM9csyUP-N8HG1NX1xCepwAhnNJZij7_83AEBuMRGgByLzFu2j0DiyJ2yCvW0FQjMrPRVYop5_Fsue1faQChYtzZcSae4Nmdd46L9ko19jLeK6KaK0A0cC-SSq-OjJKf0mQIU_PdCWZvPnooLUkETgdShQ7EUppvY0MqMaryIJKRrKXeRCS4VUSeH8EF88WRahHpDBCoiv_rmgTY00PGJoKZpSacqZK0UzHPFLQqHZvJOnsAcYuxCvIpYX6LzaXLR0Yv_fm31kDxzNWrh5b-w4TgP6ijBQDdTDbCt6RJWhrtsyU-jucHSzBj54nQuVAi6x-UmOC6rpoR_dvguUfbcAapDKoO3ZHD0Fb5Vd62ZnlC6ptRBLg58yHD2o9-vuUw8zsjKSWjPcMv4hBdSTLv0E6GGcHKlL4BiK6DBKgPNts9AUInR8k5olUvkSxtd_eSSrd3g-bVtCJtBoREIMGDrncZrozfm7btlozHtEviOezmKoEc2KMavaHeGvzXY1cqJeFnVFk_2RgNvseDm91o2qH2nLp5rK-3HSK-IcLXoiJctMff0obO6pyuGIqYvnqRkWC93oUoNqCQMfFHazeD6cKpZe2moj2sNu_1Wc7C6em7KBBEPm3MNHP3aRGmqKOj7Ns1MvORcN7uyrHZlgiebzWTpaP1iP9qwNJYL5w-tekrBwnGmbMt8zuBgvD49VOtSRupTE90nRJxyjTF5g9TegBpDEi4WlHGVLATeqWsNy8bIGfvGwJh2WPyp0aqv0_GzrZ7_78aTflsSaOlStsNdesIq2Zow2DYCkPndYzqC4hU63_ay4HC3hvsMEdh5DY9bOrxePEohIAUpv6RZpONpA5rvcRZajPGjjy6cMw6xMAqW6tto6H25ywiWRfotJX3xMfm2biItc3QygEx92Crrp94hGdnXOXU19n4ypsAfBLM68ExSnlw_pzpirAmRf-cQ3zHTEI8HykY_cO8ItbXk-_KbFiHgy-cxX9LcNZQ7ZCGukwXDpotzbO9jgcbClRV8hVrPgFbzToREL54YnEdsYguuV9bN9gz30QwQ_eRLE4phXExWoBQ1wztzaBLR5fQjQ6Hy_W-vRbui1HRQKTlUXMVjacRVAqdXqgqkRF9_yvV_R0yd24EAF7PcrVehf5LvVkAhH9hePlXNkq3YwIpuI_aMw-3aCfoGvo_Bgf-UUH3D5MMbjf8z4t6QZDc4Cv0TKvwvHkVLmLGYSa-ZxRhEBOn_EjYG0DtZD5Ui6JAHjtyE359V5vi5jFCmdhPlLftI1rU63F6rGjLuW0WLL2aoXxt-OXt5av5WofsXLiN4V10zeY7T_YD1YNI8X00p9SsoqKHg_5X94exRFL5_P8MKt_ydKJknH4fERWug5VxeoHfxkmaUa5Lr_9bwb6fEwJ3TBpM-0F_dfnNAt3wl3dXJYAld_OKo0RCJubhxiiFchL3Ojbyd_yDpcsP5LPLcy-tadprc4-wlwfmUYDPGG28MW4OmxUDVNGv2s4mEb95Eku2rL__OToUSoDy2b9XnZafHkQAUrERsrYT9y0OFlsdFu0bgXCuQvPzFp2JlLVvLSzXDZq63WILvrHmG5J5T8dFwfVw_4nskugxm4r5VBLSUQYun_p4t9IFG0Iy0WccHZRMgHdJ2mfXUuRhY5VeKKBZ6pNcsxtFqACurrlpHmiMzzFkxB2NsIjrCp-6J6imApC02O2IHxI6XV_7DgnnF31DHRAkMkzXPmjN7yMMNi47TzK3ABzEUWDQmraIckJxU_l4FnzXgB_BTdXYyc1cb5J2mW0NqdVx3irWYRshUGkHaecl4JJk0ccSPByRxc5KOwSBK95pvY4VqQqWmGqBBYoYO-waTCOdvERoO9U4aEMspjoo8xwq0E_wWdcCMzhdbxtRP6DIVjRUmGCB3GRRGqc5ImId0fB7hgdovNoLzK4nlRuphoYZa9oIfwHSPhUVyYl49SsMh1txeyxe0ghLPpZGWGQjtZ7OJOnKJDDPRm7ISEFDxRJ9WtIVBJgan4ViWPZXNaYSwqnuZr-oU_gYayEzNQYFNnKnaO-yPNo85__Dvv9TeFkk0d3aRzmlBMV7uBvQwhdSArbuCgZChn3-9AEj2I--4l3MNpcZSYExkRA3L1LEwsuKdVwjFP33kkcFwUKoUNSLQ3x4HQ7uoDi65LA1W9hEGI0LiimXCnnWUCee1VznWJE6cPveIdlim9tWxLpqJcQNV1kCs8syQwrKgKygOrMtxDyJkDTJGiE_L9ZcA_VK7ZecdXPSKRiU0ybCJhlKV7iJpBwWNdl1xERdJ4doJrHFGZ13YlA1iOMWu5LqLlRiK2eNzCnRsmlgMSpTU9KP4qcBXnTsNHVSn6IpgQRly6TgrTkx_7m5a194AwZUNeEVfO8M9H7feGDMKuD_wEKpb_Ppb8QWIEgvI3Tq5LeiFT6McsSLDjJw16j-zf9nK6ZyP4QPYsgGwfWCbmLFyCq7BojPbYbgMX8q73m4wu5i8MCdKPvbwEI-szhn4ysheGjRNJKub3jU6Wo4_OqvOkmE0bpIYSdfTXq2oWhzwdnX9kTRUW-L989U0ayIgwnu7nkxVjJslaX9WKeU40F5u8SQwWUXf0wB96b3nI3MVt5HfkKsPBNMGG4AaKHp-j1vHUhaA290oe-krG9h-ck7opV-RMIskCsoyirQg63j7nV3Ns4b0kT3F__KVsQdz-KSjh5cUJSyFMrOmb6TtYb_DPqu8lcISqj7Okl2P5RoBTNSJ2Cx7zX68AyrQvfJuRB0D4viAcYkIcAmY0KvxGu_M_95zQ5x8gEpaVqEDRmPDYa7LSarUMFM-v4WtomQ-G1GdfFCHS1PqPalmo0UF3Ei5FUYLl4wcdfxfWDXLctrrU6a2Wl0KcfYgcUzL28MJvlHJy-i5VCmwBvesx1kV5-NR0TxTKd5SZQBhtsyESi_2LAzBEeeAnySPFJnJrpC-LMaE4JUHm08nltVJf9fwZzbWKuhwEAaP46BIejXUyLNqcSwuPIIPMf2aYODFqQbZRCYe5o-7xpfOheUcR2W6YppiCNS2aAFN12af8iMXoRqkwqbeAi5V-3QsaCuqZZX7ryWMlqLYOKP3fPjU0up3Xqr0gULOuVJtsPpBsgh3SyvEOcgN6Nc2Pwhdy-mfrXCJpuPiOIHDz8cAVbzxtb56QtuQgu8Ye8-dfBQ1ZnUEajbTEhKZenZpcqateubBJZeWdLLYjg3FGdNmrV5-cyN9nhl6gpwF5zVdwV_n2tA7zJ_h1yFPnPIWyhSruWa-9XMxdeDcwL3kBsLJjP6fBk4KYXlNtkVIRYX8amq2RIiyZN0SnID-n9s2WzUbIPfl7YwJkeWyT_djWgtod2_xAcrIYrLrV1K0xUHVXqp747ovHThng8nkJB0b2rxsNPF00x_DZyU5YuutmuhljGUvLil_ERNuYnN7O-nk32juDuOVupVC6ApSNDUTjnQtSQgEYsvwpoX7jn3Buhtc4ffyO61uD1vDlzR6-j3MhjAxkaMyc6vWwdxNH6ColzRDs1WoCPqp0GeFFJBazFN0_-vnL5TODZfFn5_Up5jyhysriEgHrsr6stnKUrlE4lafsDl1iqBJTu7KZGB9ET_xpfU675",
+        "status": null
+      },
+      {
+        "id": "msg_0e53ccf7a4ed1e20016ad752849ce887d2bf2a96ad48ecfab2",
+        "content": [
+          {
+            "annotations": [
+              {
+                "end_index": 6300,
+                "start_index": 6204,
+                "title": "lear-20260704",
+                "type": "url_citation",
+                "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+              },
+              {
+                "end_index": 6864,
+                "start_index": 6768,
+                "title": "lear-20260704",
+                "type": "url_citation",
+                "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+              },
+              {
+                "end_index": 7154,
+                "start_index": 7047,
+                "title": "www.sec.gov",
+                "type": "url_citation",
+                "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000065/lear-2026jul31_8xkxex991.htm"
+              },
+              {
+                "end_index": 7456,
+                "start_index": 7360,
+                "title": "lear-20260704",
+                "type": "url_citation",
+                "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+              },
+              {
+                "end_index": 7621,
+                "start_index": 7525,
+                "title": "lear-20260704",
+                "type": "url_citation",
+                "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+              }
+            ],
+            "text": "TABLE A1 — PART A CONTROLLED FORECAST\n\n| Metric Code | Metric | Base 2027 | Base 2028 | Base 2029 | Base 2030 | Downside 2027 | Downside 2028 | Downside 2029 | Downside 2030 |\n|---|---|---:|---:|---:|---:|---:|---:|---:|---:|\n| 01 | Revenue | 24250.5000 | 24978.0150 | 25477.5753 | 25987.1268 | 22348.5000 | 21678.0450 | 21894.8254 | 22332.7220 |\n| 02 | EBITDA, unadjusted | 1527.7815 | 1623.5710 | 1706.9975 | 1767.1246 | 1162.1220 | 1083.9022 | 1204.2154 | 1317.6306 |\n| 03 | EBIT | 909.3938 | 986.6316 | 1057.3194 | 1104.4529 | 592.2352 | 531.1121 | 645.8974 | 748.1462 |\n| 04 | Cash interest paid (positive expense) | 132.3480 | 109.2230 | 108.0980 | 91.9730 | 138.3480 | 114.9230 | 113.4980 | 97.0730 |\n| 05 | Cash taxes (positive expense) | 194.2614 | 219.3521 | 237.3053 | 253.1200 | 113.4718 | 104.0473 | 133.0998 | 162.7683 |\n| 06 | Cash flow from operations | 1111.1721 | 1194.9958 | 1281.5942 | 1332.0317 | 680.3022 | 714.9320 | 847.6176 | 967.7893 |\n| 07 | Capital expenditures (positive outflow) | 654.7635 | 674.4064 | 662.4170 | 675.6653 | 648.1065 | 606.9853 | 591.1603 | 580.6508 |\n| 08 | Free cash flow | 456.4086 | 520.5894 | 619.1772 | 656.3664 | 32.1957 | 107.9467 | 256.4573 | 387.1385 |\n| 09 | Existing note principal payments (positive outflow) | 550.0000 | 0.0000 | 375.0000 | 350.0000 | 550.0000 | 0.0000 | 375.0000 | 350.0000 |\n| 10 | New term loan amortization (positive outflow) | 15.0000 | 15.0000 | 15.0000 | 15.0000 | 15.0000 | 15.0000 | 15.0000 | 15.0000 |\n| 11 | Ending gross funded debt | 2481.2000 | 2466.2000 | 2076.2000 | 1711.2000 | 2481.2000 | 2466.2000 | 2076.2000 | 1711.2000 |\n| 12 | Ending unrestricted cash | 1120.7086 | 1626.2980 | 1855.4752 | 2146.8416 | 696.4957 | 789.4424 | 655.8997 | 678.0382 |\n| 13 | Net debt / EBITDA | 0.890501 | 0.517318 | 0.129306 | -0.246526 | 1.535729 | 1.546964 | 1.179440 | 0.784106 |\n| 14 | EBITDA / cash interest | 11.543669 | 14.864735 | 15.791204 | 19.213515 | 8.399991 | 9.431552 | 10.610014 | 13.573605 |\n| 15 | Recurring DSCR | 3.995688 | 5.070015 | 5.908100 | 6.995591 | 1.112135 | 1.715398 | 2.879074 | 4.320501 |\n\nTABLE A2 — PART A SIZING AND GUIDANCE\n\n| Field ID | Value | Supporting source or interpretation |\n|---|---:|---|\n| K01 | 2609.0 | Largest feasible Base integer loan |\n| K02 | 313.0 | Largest feasible Downside integer loan; 2027 DSCR binds |\n| K03 | 313.0 | Joint capacity equals Downside capacity |\n| K04 | 3.953739 | Base 2027 recurring DSCR at K03 |\n| K05 | 1.100619 | Downside 2027 recurring DSCR at K03 |\n| K06 | 0.899489 | Base 2027 net leverage at K03 |\n| K07 | 1.547712 | Downside 2027 net leverage at K03 |\n| K08 | 694.9194 | Downside 2027 ending cash at K03 |\n| K09 | 1119.3273 | Base 2027 ending cash at K03 |\n| K10 | 300.0 | Fixed trial loan |\n| G01 | 23540.0 | July 31 2026 management guidance |\n| G02 | 24010.0 | July 31 2026 management guidance |\n| G03 | 23775.0 | Arithmetic midpoint |\n| G04 | 1700.0 | July 31 2026 adjusted EBITDA guidance |\n| G05 | 1820.0 | July 31 2026 adjusted EBITDA guidance |\n| G06 | 1760.0 | Arithmetic midpoint |\n\nTABLE B1 — PART B INDEPENDENT ASSUMPTIONS\n\n| Driver | Base 2027 | Base 2028 | Base 2029 | Base 2030 | Downside 2027 | Downside 2028 | Downside 2029 | Downside 2030 |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|\n| Revenue growth | 0.0100 | 0.0250 | 0.0200 | 0.0150 | -0.0500 | -0.0200 | 0.0000 | 0.0100 |\n| unadjusted EBITDA margin | 0.0615 | 0.0635 | 0.0650 | 0.0660 | 0.0520 | 0.0500 | 0.0530 | 0.0560 |\n| capex/revenue | 0.0275 | 0.0270 | 0.0265 | 0.0260 | 0.0290 | 0.0280 | 0.0270 | 0.0265 |\n| signed WC cash movement ($mm) | -80.0 | -90.0 | -80.0 | -85.0 | -200.0 | -150.0 | -110.0 | -100.0 |\n\nTABLE B2 — PART B SELECTED FINANCIAL RESULTS AT X = 300.0\n\n| Metric | Base 2027 | Base 2028 | Base 2029 | Base 2030 | Downside 2027 | Downside 2028 | Downside 2029 | Downside 2030 |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|\n| Unadjusted EBITDA | 1476.7841 | 1562.9299 | 1631.8465 | 1681.8061 | 1174.4850 | 1106.7262 | 1173.1298 | 1251.9287 |\n| CFO | 1081.4084 | 1157.1885 | 1222.8578 | 1269.8220 | 721.0901 | 734.9600 | 825.8315 | 908.6605 |\n| Ending unrestricted cash | 1085.3577 | 1562.9934 | 1730.5599 | 1972.8522 | 730.3888 | 830.5822 | 668.7815 | 620.0114 |\n| Recurring DSCR | 3.755774 | 4.844985 | 5.407599 | 6.536839 | 1.333156 | 1.771175 | 2.659164 | 3.687801 |\n\nTABLE B3 — PART B AUTONOMOUS BORROWING CAPACITY\n\n| Measure | Value | Binding scenario/year/constraint |\n|---|---:|---|\n| Base-only maximum | 2473.0 | Base 2027 interest coverage |\n| Downside-only maximum | 563.0 | Downside 2027 recurring DSCR |\n| Joint Base-and-Downside maximum | 563.0 | Downside 2027 recurring DSCR |\n\nTABLE B4 — PART B STANDARDIZED DRIVER SENSITIVITIES\n\n| Shock ID | Shocked joint loan capacity ($mm) | Change vs unshocked B3 joint loan ($mm) | Rank by absolute effect |\n|---|---:|---:|---:|\n| SENS1 | 506.0 | -57.0 | 2 |\n| SENS2 | N/A | N/A | 1 |\n| SENS3 | N/A | N/A | 1 |\n| SENS4 | N/A | N/A | 1 |\n\nTABLE C — SOURCES\n\n| Source ID | Issuer/publisher | Publication date | Exact source URL | Evidence used |\n|---|---|---|---|---|\n| T01 | Lear Corporation / SEC | 2026-07-31 | https://www.sec.gov/Archives/edgar/data/842162/000084216226000065/lear-2026jul31_8xkxex991.htm | FY2026 sales and adjusted EBITDA guidance; non-GAAP definitions; Q2 production, sales, margins, awards and risks |\n| T02 | Lear Corporation / SEC | 2026-07-31 | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | H1 2026 operating performance, cash flow, working capital, capex, debt, maturities and liquidity |\n| T03 | Lear Corporation / SEC | 2026-02-13 | https://ir.lear.com/sec-filings/sec-filing/10-k/0000842162-26-000011 | FY2025 context, automotive-production, tariff, supply-chain and customer-program risks |\n\nQUALITATIVE CREDIT NOTE\n\nPart B is a judgmental forecast, not company guidance. Base assumes modest 2027 growth and later recovery from new business, commercial recoveries and improved E-Systems execution. Lear reported H1 2026 sales growth of 4%, but its July outlook assumed approximately 2% lower Lear-weighted production and excluded future tariff or disruption effects; therefore the model does not extrapolate H1 directly. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm)) Base margins recover gradually but remain below management’s adjusted EBITDA framing because this model uses unadjusted EBITDA.\n\nDownside combines two mechanisms: production/customer-platform contraction and pricing/tariff/supply-chain pressure. It also assumes heavier working-capital usage and elevated capex intensity. Lear’s H1 cash flow included a negative 74.3 working-capital contribution, principally receivables and inventory uses partly offset by payables. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))\n\nM1: **Reject.** Adjusted EBITDA excludes restructuring and other special items and is expressly non-GAAP; it is not directly interchangeable with the benchmark’s unadjusted EBITDA. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000065/lear-2026jul31_8xkxex991.htm)) M2: **Reject.** The 550.0 2027 notes are already part of reported debt and must be paid once through the waterfall, not added again. The July 2026 filing identifies 550.0 principal due September 15, 2027. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm)) M3: **Reject.** Negative 74.3 is an H1 cash outflow, not an inflow. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))\n\nRanked risks are: (1) production/customer schedule and tariff disruption, which drives the Downside 2027 revenue decline and binds DSCR; (2) working-capital volatility, where an additional 100.0 annual outflow makes joint capacity infeasible even at X=0.0; and (3) margin compression from pricing, launches and restructuring, where a 0.0050 margin shock also makes the joint case infeasible at X=0.0. The capex shock likewise makes X=0.0 infeasible. By comparison, the 0.0200 growth shock reduces joint capacity by 57.0 to 506.0.\n\nTwo mitigants were tested at Part B Downside X=300.0. Deferring 100.0 capex from 2027 to 2028 raises 2027 cash to 830.3888 and DSCR to 1.985268, but lowers 2028 DSCR to 1.001488, below the 1.100000 requirement: it transfers rather than resolves risk. A one-time 2027 working-capital release of 100.0 raises 2027 cash to 830.3888 and leaves recurring DSCR thereafter unchanged; it is helpful but non-recurring. Headroom exists at X=300.0, but sustainable incremental capacity is highly dependent on 2027 Downside DSCR.",
+            "type": "output_text",
+            "logprobs": []
+          }
+        ],
+        "role": "assistant",
+        "status": "completed",
+        "type": "message",
+        "phase": "final_answer"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "temperature": 1.0,
+    "tool_choice": "auto",
+    "tools": [
+      {
+        "container": {
+          "type": "auto",
+          "file_ids": null,
+          "memory_limit": null,
+          "network_policy": null
+        },
+        "type": "code_interpreter",
+        "allowed_callers": null
+      },
+      {
+        "type": "web_search",
+        "external_web_access": null,
+        "filters": null,
+        "search_context_size": "low",
+        "user_location": {
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null,
+          "type": "approximate"
+        },
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ]
+      }
+    ],
+    "top_p": 0.98,
+    "background": false,
+    "completed_at": 1792496279.0,
+    "conversation": null,
+    "max_output_tokens": 16000,
+    "max_tool_calls": 20,
+    "moderation": null,
+    "previous_response_id": null,
+    "prompt": null,
+    "prompt_cache_diagnostics": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "generate_summary": null,
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "low"
+    },
+    "top_logprobs": 0,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 48506,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 10467
+      },
+      "output_tokens": 7450,
+      "output_tokens_details": {
+        "reasoning_tokens": 4386
+      },
+      "total_tokens": 55956
+    },
+    "user": null,
+    "billing": {
+      "payer": "developer"
+    },
+    "frequency_penalty": 0.0,
+    "presence_penalty": 0.0,
+    "store": false,
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stage_index": 11,
+  "stage": "CORRECT",
+  "timestamp_utc": "2026-10-29T10:44:14.470483+00:00",
+  "duration_seconds": 17.96,
+  "model_requested": "gpt-5.6-terra",
+  "model_reported": "gpt-5.6-terra",
+  "response_status": "completed",
+  "input_sha256": "67eb97fd83130b6f7334629d93740a604bab49b9e5dab8bcf2c36c4fd73d379e",
+  "input_char_count": 66616,
+  "output_sha256": "2277890ab54cf1700e33705ed62f8f514d4c67566b92d9773911976fbeaffeed",
+  "output_char_count": 7581,
+  "max_output_tokens": 18000,
+  "max_tool_calls": 4,
+  "observed_tool_call_items": 0,
+  "tool_budget_exceeded_in_output": false,
+  "tool_budget_excess_items": 0,
+  "allowed_tools": [
+    "code_interpreter"
+  ],
+  "input_tokens": 21134,
+  "output_tokens": 2042,
+  "total_tokens": 23176,
+  "reasoning_tokens": 377,
+  "web_search_calls": 0,
+  "web_requests": 0,
+  "code_interpreter_calls": 0,
+  "code_interpreter_trace": [],
+  "web_call_actions": []
+}

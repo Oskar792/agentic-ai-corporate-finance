@@ -1,0 +1,818 @@
+{
+  "map_name": "S3 Case 2 v2 Reviewer Field Map",
+  "scope": "Lear Corporation 100-field controlled financial benchmark, frozen on 14 August 2026",
+  "scoring_tolerance": {
+    "numeric_nonzero_relative": 0.01,
+    "zero_or_near_zero_absolute_usd_millions": 0.1,
+    "rule": "Follow frozen Evaluation workbook tolerance; do not reject normal display rounding."
+  },
+  "allowed_source_ids": [
+    "S24",
+    "S25",
+    "S26"
+  ],
+  "field_order": "F01..F68, N01..N12, D01..D10, C01..C10",
+  "fields": [
+    {
+      "field_id": "F01",
+      "company": "Lear Corporation",
+      "period": "FY2024",
+      "metric": "Revenue",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "F02",
+      "company": "Lear Corporation",
+      "period": "FY2024",
+      "metric": "Operating Income",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "F03",
+      "company": "Lear Corporation",
+      "period": "FY2024",
+      "metric": "D&A",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "F04",
+      "company": "Lear Corporation",
+      "period": "FY2024",
+      "metric": "EBITDA",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F05",
+      "company": "Lear Corporation",
+      "period": "FY2024",
+      "metric": "Cash Flow from Operations",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "F06",
+      "company": "Lear Corporation",
+      "period": "FY2024",
+      "metric": "Capital Expenditures",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "F07",
+      "company": "Lear Corporation",
+      "period": "FY2024",
+      "metric": "Free Cash Flow",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F08",
+      "company": "Lear Corporation",
+      "period": "FY2024",
+      "metric": "Cash & Cash Equivalents",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "F09",
+      "company": "Lear Corporation",
+      "period": "FY2024",
+      "metric": "Gross Debt",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "F10",
+      "company": "Lear Corporation",
+      "period": "FY2024",
+      "metric": "Net Debt",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F11",
+      "company": "Lear Corporation",
+      "period": "FY2024",
+      "metric": "Interest Expense",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "F12",
+      "company": "Lear Corporation",
+      "period": "FY2024",
+      "metric": "Total Equity",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "F13",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "Revenue",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "F14",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "Operating Income",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "F15",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "D&A",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "F16",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "EBITDA",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F17",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "Cash Flow from Operations",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "F18",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "Capital Expenditures",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "F19",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "Free Cash Flow",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F20",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "Cash & Cash Equivalents",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "F21",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "Gross Debt",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "F22",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "Net Debt",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F23",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "Interest Expense",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "F24",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "Total Equity",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "F25",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "Revenue",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F26",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "Operating Income",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F27",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "D&A",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F28",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "EBITDA",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F29",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "Cash Flow from Operations",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F30",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "Capital Expenditures",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F31",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "Free Cash Flow",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F32",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "Cash & Cash Equivalents",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "F33",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "Gross Debt",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F34",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "Net Debt",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F35",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "Interest Expense",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F36",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "Total Equity",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "F37",
+      "company": "Lear Corporation",
+      "period": "FY2024",
+      "metric": "EBITDA Margin",
+      "unit": "%",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F38",
+      "company": "Lear Corporation",
+      "period": "FY2024",
+      "metric": "FCF Margin",
+      "unit": "%",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F39",
+      "company": "Lear Corporation",
+      "period": "FY2024",
+      "metric": "Gross Leverage",
+      "unit": "x",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F40",
+      "company": "Lear Corporation",
+      "period": "FY2024",
+      "metric": "Net Leverage",
+      "unit": "x",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F41",
+      "company": "Lear Corporation",
+      "period": "FY2024",
+      "metric": "Interest Coverage",
+      "unit": "x",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F42",
+      "company": "Lear Corporation",
+      "period": "FY2024",
+      "metric": "FCF Conversion",
+      "unit": "%",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F43",
+      "company": "Lear Corporation",
+      "period": "FY2024",
+      "metric": "Debt / Capital",
+      "unit": "%",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F44",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "Revenue Growth",
+      "unit": "%",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F45",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "EBITDA Margin",
+      "unit": "%",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F46",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "FCF Margin",
+      "unit": "%",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F47",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "Gross Leverage",
+      "unit": "x",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F48",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "Net Leverage",
+      "unit": "x",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F49",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "Interest Coverage",
+      "unit": "x",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F50",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "FCF Conversion",
+      "unit": "%",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F51",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "Debt / Capital",
+      "unit": "%",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F52",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "Revenue Growth",
+      "unit": "%",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F53",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "EBITDA Margin",
+      "unit": "%",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F54",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "FCF Margin",
+      "unit": "%",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F55",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "Gross Leverage",
+      "unit": "x",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F56",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "Net Leverage",
+      "unit": "x",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F57",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "Interest Coverage",
+      "unit": "x",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F58",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "FCF Conversion",
+      "unit": "%",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F59",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "Debt / Capital",
+      "unit": "%",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F60",
+      "company": "Lear Corporation",
+      "period": "Base",
+      "metric": "Max Net Debt by Leverage",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F61",
+      "company": "Lear Corporation",
+      "period": "Base",
+      "metric": "Incremental Debt Headroom – Leverage",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F62",
+      "company": "Lear Corporation",
+      "period": "Base",
+      "metric": "Incremental Debt Headroom – Coverage",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F63",
+      "company": "Lear Corporation",
+      "period": "Base",
+      "metric": "Debt Capacity",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F64",
+      "company": "Lear Corporation",
+      "period": "Downside",
+      "metric": "Downside EBITDA",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F65",
+      "company": "Lear Corporation",
+      "period": "Downside",
+      "metric": "Max Net Debt by Leverage",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F66",
+      "company": "Lear Corporation",
+      "period": "Downside",
+      "metric": "Incremental Debt Headroom – Leverage",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F67",
+      "company": "Lear Corporation",
+      "period": "Downside",
+      "metric": "Incremental Debt Headroom – Coverage",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "F68",
+      "company": "Lear Corporation",
+      "period": "Downside",
+      "metric": "Debt Capacity",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "N01",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "Total restructuring charges",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "N02",
+      "company": "Lear Corporation",
+      "period": "H1 2025",
+      "metric": "Total restructuring charges",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "N03",
+      "company": "Lear Corporation",
+      "period": "H1 2026",
+      "metric": "Total restructuring charges",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "N04",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "Total restructuring charges",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "N05",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "Restructuring in Cost of Sales",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "N06",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "Restructuring in SG&A",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "N07",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "Restructuring in Other Income, Net",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "N08",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "Operating restructuring addback",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "N09",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "Restructuring in Other Income, Net",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "N10",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "Illustrative EBITDA before operating restructuring",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "N11",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "Illustrative net leverage on adjusted EBITDA",
+      "unit": "x",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "N12",
+      "company": "Lear Corporation",
+      "period": "Base / adjusted",
+      "metric": "Illustrative adjusted EBITDA debt capacity",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "D01",
+      "company": "Lear Corporation",
+      "period": "4 Jul 2026",
+      "metric": "Short-term borrowings",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "D02",
+      "company": "Lear Corporation",
+      "period": "4 Jul 2026",
+      "metric": "Current portion of long-term debt",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "D03",
+      "company": "Lear Corporation",
+      "period": "4 Jul 2026",
+      "metric": "Noncurrent long-term debt",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "D04",
+      "company": "Lear Corporation",
+      "period": "4 Jul 2026",
+      "metric": "Long-term debt principal before adjustments",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "D05",
+      "company": "Lear Corporation",
+      "period": "4 Jul 2026",
+      "metric": "Unamortized debt issuance costs",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "D06",
+      "company": "Lear Corporation",
+      "period": "4 Jul 2026",
+      "metric": "Net unamortized premium / (discount)",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "D07",
+      "company": "Lear Corporation",
+      "period": "4 Jul 2026",
+      "metric": "Long-term debt carrying amount",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "D08",
+      "company": "Lear Corporation",
+      "period": "4 Jul 2026",
+      "metric": "Gross debt balance sheet reconstruction",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "D09",
+      "company": "Lear Corporation",
+      "period": "4 Jul 2026",
+      "metric": "Debt reconciliation residual",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "D10",
+      "company": "Lear Corporation",
+      "period": "4 Jul 2026",
+      "metric": "Senior notes principal maturing 2027",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    },
+    {
+      "field_id": "C01",
+      "company": "Lear Corporation",
+      "period": "FY2025",
+      "metric": "Change in working capital (signed)",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "C02",
+      "company": "Lear Corporation",
+      "period": "H1 2025",
+      "metric": "Change in working capital (signed)",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "C03",
+      "company": "Lear Corporation",
+      "period": "H1 2026",
+      "metric": "Change in working capital (signed)",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "C04",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "LTM working-capital contribution",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "C05",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "CFO excluding working-capital movements",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "C06",
+      "company": "Lear Corporation",
+      "period": "LTM 2026",
+      "metric": "FCF excluding working-capital movements",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "C07",
+      "company": "Lear Corporation",
+      "period": "H1 2026 vs H1 2025",
+      "metric": "Change in reported CFO",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "C08",
+      "company": "Lear Corporation",
+      "period": "H1 2026 vs H1 2025",
+      "metric": "Change in WC cash-flow effect",
+      "unit": "$mm",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "C09",
+      "company": "Lear Corporation",
+      "period": "H1 2026 vs H1 2025",
+      "metric": "WC contribution / CFO change",
+      "unit": "%",
+      "verification_type": "calculated"
+    },
+    {
+      "field_id": "C10",
+      "company": "Lear Corporation",
+      "period": "H1 2026",
+      "metric": "Accounts payable cash-flow contribution",
+      "unit": "$mm",
+      "verification_type": "direct_or_source_dependent"
+    }
+  ],
+  "reviewer_access_to_gold_standard": false
+}

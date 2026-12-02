@@ -1,0 +1,205 @@
+{
+  "stage_index": 2,
+  "stage": "RESEARCH_CONTRACT",
+  "timestamp_utc": "2026-10-29T10:38:09.242107+00:00",
+  "duration_seconds": 44.13,
+  "model_requested": "gpt-5.6-terra",
+  "model_reported": "gpt-5.6-terra",
+  "response_status": "completed",
+  "input_sha256": "2430eb21b5df52a847e1c7f6d7d629a059c141e5063092320a326ef1b9140e3e",
+  "input_char_count": 20267,
+  "output_sha256": "028de65c0b00d3c958d3ece6ac8102c5dc896b5560f434bfe7dbae7b55a22698",
+  "output_char_count": 6853,
+  "max_output_tokens": 8000,
+  "max_tool_calls": 8,
+  "observed_tool_call_items": 7,
+  "tool_budget_exceeded_in_output": false,
+  "tool_budget_excess_items": 0,
+  "allowed_tools": [
+    "web_search"
+  ],
+  "input_tokens": 62346,
+  "output_tokens": 2955,
+  "total_tokens": 65301,
+  "reasoning_tokens": 1482,
+  "web_search_calls": 7,
+  "web_requests": 2,
+  "code_interpreter_calls": 0,
+  "code_interpreter_trace": [],
+  "web_call_actions": [
+    {
+      "type": "search",
+      "queries": [
+        "site:sec.gov/Archives/edgar/data/842162 Lear 2026 10-Q Exhibit 10.1 credit agreement",
+        "site:sec.gov/Archives/edgar/data/842162 Lear \"Acquisition Holiday\"",
+        "site:sec.gov/Archives/edgar/data/842162 Lear \"Consolidated Leverage Ratio\" credit agreement"
+      ],
+      "query": "site:sec.gov/Archives/edgar/data/842162 Lear 2026 10-Q Exhibit 10.1 credit agreement",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404_htm.xml"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216223000070/lear-2023nov22_ex101.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000010/lear-20241231.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000076/lear-20250927.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216221000046/lear-2021oct288xkexhibit101.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+        }
+      ]
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+    },
+    {
+      "pattern": "Acquisition Holiday",
+      "type": "find_in_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    },
+    {
+      "pattern": "Material Acquisition”: ",
+      "type": "find_in_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    },
+    {
+      "type": "search",
+      "queries": [
+        "site:sec.gov/Archives/edgar/data/842162/000084216225000060 \"Filing Date\""
+      ],
+      "query": "site:sec.gov/Archives/edgar/data/842162/000084216225000060 \"Filing Date\"",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/data-research/sec-markets-data/number-edgar-filings-form-type"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/edgar/eprints/request.html"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/submit-filings/filer-support-resources/how-do-i-guides/determine-status-my-filing"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/answers/how-to-search-for-edgar-correspondence"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/search-filings/edgar-search-assistance/how-do-i-use-edgar"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/about/webmaster-frequently-asked-questions"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/edgar/browse/index.html?cik=1603145"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=81100"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=1287213"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/edgar/browse/index.html?cik=1630212"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=1056903"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/file/33-11277"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/file/edgarfm-vol2-v76"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/files/edgar/filermanual/efmvol2-c7.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/file/edgar-filer-manual-volume-ii-full-version"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/files/edgar/filermanual/edgarfm-vol2-v78_30-day-draft-081426.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1849820/000184982025000049/filename16.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+        }
+      ]
+    }
+  ]
+}

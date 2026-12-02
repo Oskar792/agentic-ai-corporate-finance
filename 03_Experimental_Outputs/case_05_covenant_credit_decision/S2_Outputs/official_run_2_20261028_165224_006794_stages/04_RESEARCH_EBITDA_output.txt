@@ -1,0 +1,40 @@
+## RESEARCH_EBITDA memo — 14 August 2026 cutoff
+
+### Controlling public source
+**Lear Second Amended and Restated Credit Agreement, dated 24 July 2025, SEC Exhibit 10.1**  
+URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm`  
+Relevant sections: definition of **Consolidated EBITDA** (p. 13 / §1.1); **Consolidated Leverage Ratio** and **Consolidated Total Funded Debt** (p. 13 / §1.1); §7.1 Financial Covenant (pp. 76–77). The 2026 Q2 Form 10-Q was filed 31 July 2026 and its filing index includes an Exhibit 10.1, but the supplied materials do not identify it and I could not verify its operative provisions. Therefore, the July 2025 agreement is the evidenced definition, subject to confirmation that no later amendment changed it. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm?utm_source=openai))
+
+### Findings: EBITDA adjustments and limits
+1. **No duplication.** Consolidated EBITDA is expressly “calculated without duplication.” Thus an expense already included in another earnings adjustment cannot be claimed again. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+2. **Restructuring / transition category.** Clause (h) permits unusual/infrequent items and restructuring, restructuring-related and similar expenses, expressly including integration, transition, executive severance, facility closing, accruals/reserves, relocation and certain write-down/start-up costs. The limit is **$200m per fiscal year**, with only **up to $25m** carried forward one fiscal year or back one fiscal year. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+3. **Deal and financing costs.** Clause (i) separately permits fees, costs, charges, commissions and expenses incurred during the period in connection with the agreement, an acquisition, or debt financing permitted under the agreement, whether or not consummated. This clause has **no stated dollar cap** in the definition. It remains subject to the global no-duplication condition and requires a factual nexus to the specified transaction/financing. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+4. **Other potentially relevant categories.** The definition separately covers non-cash items, stock compensation, deferred financing fees, goodwill write-offs, FX gains/losses, casualty expenses and state/local taxes; it also adds back interest, taxes, depreciation/amortization, minority interests and certain affiliate equity earnings if deducted in Consolidated Net Income. These categories should not be presumed from labels in a working ledger. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+5. **Synergies unsupported.** The public definition does not expressly add projected operating synergies. D00/D07’s $18m TargetCo synergy estimate is an underwriting estimate, not a borrower-certified adjustment, and should receive **no contractual EBITDA credit** on this record. An acquired restricted subsidiary’s EBITDA is included for the relevant fiscal period, but that is not an authorization for forecast synergies. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+### Case-ledger application
+All deal-room documents below are synthetic and unverified.
+
+- **E06 (D04):** Of $260m transition costs, $25m is duplicated and $35m nonqualifying. The remaining **$200m** is within clause (h)’s annual cap; no incremental carry is supported because D04 says no unused adjacent-year carry allowance is documented. The separately expensed **$30m external legal/financing cost** may be clause (i)-eligible, but only conditionally: D04 does not establish its connection to the agreement, a permitted acquisition, or permitted debt financing. Thus supportable adjustment is **$200m confirmed on stated ledger facts; $230m conditional**. The proposed one-line $260m addback is unsupported.
+
+- **E11 (D10):** $220m transition/restructuring costs less $20m duplicated and $30m nonqualifying equals **$170m** potentially eligible under clause (h), below the $200m cap. The separate **$25m transaction/financing fees** may qualify under clause (i), provided their requisite transaction/financing nexus is substantiated and they are not duplicated. Thus **$195m is conditional**, not certified. No carry is available or needed. The resulting working EBITDA would be $1,685m only on that conditional treatment; it is not a contractual conclusion.
+
+- **Unsupported adjustments:** the duplicated items in E06/E11, nonqualifying categories identified by D04/D10, E06’s excess $60m over the net eligible transition amount, and the $18m synergy estimate. Any addback not reconciled to actual Consolidated Net Income and the agreement’s definitions remains unproven.
+
+### LTM period bridge
+The leverage covenant uses **Consolidated EBITDA for four consecutive fiscal quarters**, tested at each fiscal quarter end—not an interchangeable annual number. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+- **E07 Q2 2026 (D05):** FY2025 $1,750 − H1 2025 $850 + H1 2026 $780 = **$1,680m LTM EBITDA**. The circulated $1,750m FY2025 figure is not LTM and is unsupported for the Q2 2026 test.
+- **E12 Q2 2026 (D10):** FY2025 $1,800 − H1 2025 $900 + H1 2026 $880 = **$1,780m LTM EBITDA**. The circulated $1,800m is likewise not LTM.
+
+These bridges are arithmetic based solely on synthetic schedules; they do **not** establish contractual Consolidated EBITDA, since no complete four-quarter Consolidated Net Income-to-EBITDA reconciliation or compliance certificate is supplied. The agreement requires a responsible-officer compliance certificate with reasonably detailed §7.1 calculations alongside financial statements. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+### Conflicts / open issues
+- D01/D08’s assertion that all transition costs are fully addbackable conflicts with the $200m cap and no-duplication rule.
+- D01/D08’s annual-EBITDA use conflicts with the trailing-four-quarter requirement.
+- Confirm the content/effectiveness of the 31 July 2026 Exhibit 10.1 before relying definitively on the July 2025 agreement.
+- Obtain fiscal-year utilization of clause (h), evidence for clause (i) nexus, complete EBITDA reconciliation, and officer certificate.

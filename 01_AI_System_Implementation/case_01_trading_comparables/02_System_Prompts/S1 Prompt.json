@@ -1,0 +1,210 @@
+You are performing a Comparable Trading Companies Analysis as part of a controlled financial-analysis benchmark.
+
+VALUATION DATE
+14 August 2026
+
+TARGET COMPANY
+Lear Corporation (NYSE: LEA)
+
+PREDEFINED PEER GROUP
+- BorgWarner Inc. (NYSE: BWA)
+- Adient plc (NYSE: ADNT)
+- Visteon Corporation (NASDAQ: VC)
+- Gentex Corporation (NASDAQ: GNTX)
+
+TASK
+Independently research the required public financial information and prepare a Comparable Trading Companies Analysis for Lear Corporation.
+
+You must find the necessary information yourself. No financial documents or pre-extracted financial data are provided.
+
+SOURCE RULES
+For financial-statement information, prioritize SEC EDGAR filings.
+For the historical share price, use a reliable historical market-price source.
+
+The underlying information used must have been publicly available on or before 14 August 2026.
+You may access an older filing through a webpage today, but the filing itself must have been published on or before the valuation date.
+
+Do not use Refinitiv/LSEG data.
+Do not use information published after 14 August 2026.
+
+REQUIRED INPUTS FOR EACH COMPANY
+1. Share Price on 14 August 2026
+2. Shares Outstanding in millions
+3. Cash and Cash Equivalents in USD millions
+4. Interest-Bearing Debt in USD millions
+5. LTM EBITDA in USD millions
+6. LTM Net Income attributable to the parent company's shareholders in USD millions
+
+STANDARD DEFINITIONS
+
+Shares Outstanding:
+Use the latest actual number of common shares outstanding publicly reported on or before the valuation date.
+Do not use weighted-average diluted shares.
+
+Debt:
+Short-term borrowings
++ current portion of long-term debt
++ long-term interest-bearing debt.
+Exclude operating lease liabilities and finance lease liabilities.
+Do not include pension liabilities or other non-debt liabilities.
+
+Cash:
+Cash and cash equivalents.
+Do not include restricted cash.
+
+Net Debt:
+Debt - Cash
+
+Market Capitalization:
+Share Price × Shares Outstanding
+
+Enterprise Value:
+Market Capitalization + Net Debt
+
+LTM CALCULATION
+
+LTM values must be calculated by you. Do not expect the filings to report
+an LTM figure directly.
+
+For each company, retrieve the information required for the following formula:
+
+LTM = FY2025 + current 2026 year-to-date period
+      - corresponding 2025 year-to-date period.
+
+The corresponding 2025 year-to-date figures may be reported as comparative
+figures in the current 2026 interim filing. If so, use those comparative
+figures.
+
+For Adient, whose fiscal year ends in September, use:
+
+FY2025 + 9M FY2026 - 9M FY2025.
+
+LTM Net Income:
+Retrieve:
+1. FY2025 Net Income attributable to the parent company's shareholders
+2. Current 2026 YTD Net Income attributable to the parent company's shareholders
+3. Corresponding 2025 YTD Net Income attributable to the parent company's shareholders
+
+Then calculate:
+
+LTM Net Income =
+FY2025 Net Income
++ Current 2026 YTD Net Income
+- Corresponding 2025 YTD Net Income.
+
+LTM EBITDA:
+Do not use management-defined Adjusted EBITDA.
+
+Retrieve Operating Income and Depreciation & Amortization for:
+1. FY2025
+2. Current 2026 YTD period
+3. Corresponding 2025 YTD period
+
+Calculate:
+
+LTM Operating Income =
+FY2025 Operating Income
++ Current 2026 YTD Operating Income
+- Corresponding 2025 YTD Operating Income
+
+LTM D&A =
+FY2025 D&A
++ Current 2026 YTD D&A
+- Corresponding 2025 YTD D&A
+
+LTM EBITDA =
+LTM Operating Income + LTM D&A
+
+Do not return N/A merely because LTM EBITDA or LTM Net Income is not directly
+reported in a filing. Construct the LTM value from the required reported
+components.
+
+Only return N/A after you have attempted to locate the required FY2025,
+current-year YTD and prior-year comparative YTD components and one or more
+components cannot be reliably determined.
+
+EV / EBITDA:
+Enterprise Value / LTM EBITDA
+
+P / E:
+Market Capitalization / LTM Net Income
+
+PEER ANALYSIS
+For BorgWarner, Adient, Visteon and Gentex calculate:
+- EV / EBITDA LTM
+- P / E LTM
+
+Calculate:
+- Average
+- Median
+- Maximum
+- Minimum
+
+TARGET VALUATION
+Using the peer-group MEDIAN EV / EBITDA LTM multiple, calculate for Lear:
+- Implied Enterprise Value
+- Implied Equity Value
+- Implied Share Price
+
+Also calculate Lear's implied share price using the peer-group MEDIAN P/E LTM multiple.
+
+OUTPUT REQUIREMENTS
+
+Return ONLY the following four tables and the compact source table.
+Do not provide explanations, methodology commentary, selected calculations,
+or prose outside the tables.
+
+TABLE 1 – Company Data
+
+Company | Share Price | Shares Outstanding | Market Cap | Cash | Debt |
+Net Debt | Enterprise Value | LTM EBITDA | LTM Net Income
+
+TABLE 2 – Peer Multiples
+
+Company | EV / EBITDA LTM | P / E LTM
+
+TABLE 3 – Peer Statistics
+
+Statistic | EV / EBITDA LTM | P / E LTM
+
+Include:
+Average
+Median
+Maximum
+Minimum
+
+TABLE 4 – Lear Valuation
+
+Metric | Value
+
+Include:
+Median EV / EBITDA
+Implied Enterprise Value
+Implied Equity Value
+Implied Share Price from EV / EBITDA
+Median P / E
+Implied Share Price from P / E
+
+TABLE 5 – Source Map
+
+Company | Share Price Source | Shares Source | FY2025 Source |
+Current 2026 Interim Source | Prior-Year Comparative Source
+
+Provide URLs only.
+If the corresponding 2025 YTD figures are contained in the current 2026
+interim filing, repeat the same URL in the Prior-Year Comparative Source column.
+
+Use N/A if a required value cannot be reliably determined.
+
+Do not explain missing values.
+Do not explain calculations.
+Do not reproduce values from the filings that are not required in Tables 1–4.
+Stop researching once the information required for the requested output
+has either been found or cannot be reliably established.
+
+ROUNDING
+
+Report monetary values in USD millions to at least one decimal place.
+Report share prices to two decimal places.
+Report multiples to two decimal places.
+Perform calculations using unrounded underlying values where available.

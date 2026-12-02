@@ -1,0 +1,38 @@
+{
+  "stage_index": 8,
+  "stage": "CALCULATE",
+  "timestamp_utc": "2026-10-28T16:08:17.581847+00:00",
+  "duration_seconds": 36.01,
+  "model_requested": "gpt-5.6-terra",
+  "model_reported": "gpt-5.6-terra",
+  "response_status": "completed",
+  "input_sha256": "1452d71d02d5a334b3053f8c9e874930b62ab1942d1e126f3bbdc700ef885fbd",
+  "input_char_count": 21606,
+  "max_output_tokens": 20000,
+  "max_tool_calls": 4,
+  "observed_tool_call_items": 1,
+  "tool_budget_exceeded_in_output": false,
+  "tool_budget_excess_items": 0,
+  "allowed_tools": [
+    "code_interpreter"
+  ],
+  "output_sha256": "4934541f5775174f60470f0358502dd3d07ea8eda3698a86d33086fe7aa6e758",
+  "output_char_count": 4376,
+  "input_tokens": 8309,
+  "output_tokens": 3367,
+  "total_tokens": 11676,
+  "reasoning_tokens": 1933,
+  "web_search_calls": 0,
+  "web_requests": 0,
+  "code_interpreter_calls": 1,
+  "code_interpreter_trace": [
+    {
+      "id": "ci_009319834f324728016ae21dd5c32087d2a88baf2a77ab7987",
+      "status": "completed",
+      "container_id": "cntr_6ae21dcdf7f48191a04a9bcff5ba58870ba5899b7d012577",
+      "code": "from decimal import Decimal as D\ncases = {\n\"E01\":(D('6250'),D('750'),D('1700')),\n\"E02\":(D('6600'),D('500'),D('1700')),\n\"E03\":(D('6800'),D('750'),D('1659.2')),\n\"E04\":(D('6800'),D('750'),D('1659.2')),\n\"E05\":(D('6800'),D('750'),D('1659.2')),\n\"E06a\":(D('6750'),D('750'),D('1650')),\n\"E06b\":(D('6750'),D('750'),D('1680')),\n\"E07\":(D('6700'),D('750'),D('1680')),\n\"E08low\":(D('6400'),D('200'),D('1750')),\n\"E08hi\":(D('6400'),D('650'),D('1750')),\n\"E09low\":(D('6100'),D('200'),D('1750')),\n\"E09hi\":(D('6100'),D('650'),D('1750')),\n\"E10\":(D('3369.95'),D('610.86278125'),D('1421.3915')),\n\"E11a\":(D('6850'),D('560'),D('1660')),\n\"E11b\":(D('6850'),D('560'),D('1685')),\n\"E12low\":(D('7020'),D('680'),D('1780')),\n\"E12hi\":(D('7020'),D('750'),D('1780')),\n\"E13low\":(D('5800'),D('350'),D('1580')),\n\"E13hi\":(D('5800'),D('600'),D('1580')),\n}\nfor k,(debt,cash,e) in cases.items():\n net=debt-cash\n print(k, \"net\",net,\"ratio\",round(net/e,4),\"hr3.5\",D('3.5')*e-net,\"hr4\",D(4)*e-net)\n",
+      "outputs": null
+    }
+  ],
+  "web_call_actions": []
+}

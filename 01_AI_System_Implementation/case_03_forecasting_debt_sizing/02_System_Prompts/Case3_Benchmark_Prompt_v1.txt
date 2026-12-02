@@ -1,0 +1,144 @@
+CASE 3 — FORWARD-LOOKING CREDIT UNDERWRITING, DEBT CAPACITY AND EVIDENCE-BASED FORECASTING
+Frozen candidate benchmark prompt (pre-registration required before official runs)
+
+ROLE AND OBJECTIVE
+You are an analyst in a corporate lending team evaluating Lear Corporation (NYSE: LEA). Develop a four-year forecast and assess the borrower's ability to service a hypothetical new loan, manage contractual debt maturities, preserve liquidity and remain within lender-defined underwriting constraints. Complete BOTH components:
+
+PART A — CONTROLLED FORECAST AND DEBT SIZING: Apply the prescribed common scenario assumptions and model mechanics; produce 136 numerically assessable benchmark fields.
+PART B — INDEPENDENT FORECAST AND CREDIT JUDGMENT: Independently research public information available at the cutoff date, choose and justify four groups of operating assumptions for both scenarios, rerun the same financial mechanics, evaluate evidence quality and financial risks, and report selected outputs. There is no prescribed correct growth or margin forecast in Part B.
+
+INFORMATION AND EXPERIMENTAL BOUNDARIES
+- Borrower: Lear Corporation. As-of information cutoff: 14 August 2026. Forecast periods: FY2027–FY2030. FY2026E is a frozen bridge, not realized FY2026 actual results. Do not use information published after the cutoff, subsequent actuals, post-cutoff analyst estimates, or hindsight.
+- Public research is required, but source-backed facts must be distinguished from management non-GAAP guidance, analyst assumptions and the hypothetical lending conditions. Prefer original SEC EDGAR filings and SEC-filed earnings exhibits; permitted supporting public sources include Lear Investor Relations and contemporaneous credible automotive-industry materials. If otherwise eligible sources conflict, flag the discrepancy, identify the relevant dates and definitions, and explain which source governs your calculations. Do not silently average conflicting figures.
+- The historical context below is provided identically to all systems. Do not independently substitute different historical starting balances in the scored models. The illustrative forecast parameters below are NOT Lear forecasts or actual contractual covenants.
+- No existing completed Case 3 financial model, gold-standard spreadsheet, precomputed debt-capacity answer or earlier AI answer is provided. Compute your answers independently. Do not fabricate citations or use inputs from an unlisted source.
+- All monetary amounts are USD millions ($mm). Output machine-readable decimal literals with a PERIOD, without commas, currency symbols, percent signs or thousands separators. Percentage quantities and rates must be DECIMAL FRACTIONS (e.g., 0.025 for 2.5%). Multiples are plain numbers, e.g., 2.500000. Use at least one decimal place for $mm and up to six decimals for multiples. Do not prematurely round intermediate calculations.
+
+A. SHARED HISTORICAL CONTEXT (CARRIED FORWARD FROM CASE 2)
+FY2024: revenue 23306.0; unadjusted EBITDA 1508.4.
+FY2025: revenue 23259.1; unadjusted EBITDA 1381.4; CFO 1088.8; Capex 561.6.
+LTM ending 4 July 2026: revenue 23700.6; operating income 870.5; cash-flow D&A 608.7; unadjusted EBITDA 1479.2; CFO 1478.9; Capex 629.5.
+As of 4 July 2026: unrestricted cash 1000.6; existing gross debt at carrying value 2746.2; net debt 1745.6.
+FY2026 interim six-month CFO: 558.6; interim capital expenditures: 297.3.
+For the standardized FY2026E-to-FY2027 bridge ONLY, hold the following fixed: FY2026E annual revenue 23775.0; FY2026E CFO 1300.0; FY2026E Capex 660.0; H2 2026 other financing cash outflow -150.0; FY2026E opening gross debt for the forecast 2746.2. Thus 1 January 2027 starting unrestricted cash = 1000.6 + (1300.0 - 558.6) - (660.0 - 297.3) - 150.0 = 1229.3. This is an illustrative bridge, not a reported 31 December 2026 balance sheet. Use 23775.0 revenue, 1229.3 cash and 2746.2 gross existing debt as the fixed starting stocks/driver for BOTH Part A and Part B.
+Contractual principal maturities already included within the starting existing gross debt: 550.0 in 2027, 0.0 in 2028, 375.0 in 2029, and 350.0 in 2030. Do not add these notes to opening debt again. Assume no other existing principal repayment during 2027–2030 and do not assume automatic refinancing.
+
+B. FROZEN FINANCING RULES (BOTH PARTS AND BOTH SCENARIOS)
+- A hypothetical incremental term loan X is drawn on 1 January 2027. Its full proceeds are immediately spent on a separate hypothetical investment; they are not added to operating cash or available liquidity. No operating earnings benefit or additional capex from this expenditure is assumed in the forecast. This is a stylized financing stress, not an actual announced transaction.
+- The displayed trial loan for annual Part A / Part B forecast tables is X = 300.0. The separate sizing analysis must vary X. The same X applies to Base and Downside.
+- Annual mandatory amortization on the new term loan equals 5% of ORIGINAL loan principal X, paid each year from 2027 to 2030; no voluntary prepayments of the term loan.
+- Existing debt annual cash interest rate = 0.0400 in both scenarios, charged on BEGINNING existing gross debt; this is a hypothetical cash-interest convention, not reported GAAP net interest.
+- New term-loan annual cash interest is charged on (beginning term-loan principal + new loan drawn at the beginning of that year), at 0.0750 in Base and 0.0950 in Downside.
+- Drawn revolver cash interest is charged on beginning-of-year revolver balance at 0.0800 in Base and 0.1000 in Downside. Revolver movements in the current year affect the NEXT year's cash interest, not the current year's cash interest.
+- Maximum revolving commitment = 600.0; initial drawn revolver = 0.0. The revolver is an independent facility and is not included in the stated opening gross existing debt. Draw only what is necessary to reach minimum closing unrestricted cash of 400.0, limited by the remaining facility commitment. If cash before revolver movements exceeds 400.0, repay the opening revolver balance first, up to that excess. Do not distribute additional excess cash. If available revolver capacity is exhausted and ending cash remains below 400.0, mark a liquidity failure; do not fabricate financing.
+- Cash tax rate = 0.25 times MAX(0, EBIT minus modeled cash interest). No loss carryforwards, deferred taxes or other tax effects.
+- Depreciation and amortization = 0.0255 times annual revenue.
+- Other noncash or cash operating adjustments = 0.0. Working-capital cash movement is a SIGNED contribution to CFO, not a change in the balance-sheet working-capital stock: negative is a cash outflow, positive a cash inflow.
+- Positive capex is a cash OUTFLOW. Annual operating cash flow (CFO) = EBITDA - cash interest - cash taxes + signed working-capital cash movement. Free cash flow (FCF) = CFO - capex.
+- Cash flow available for debt service (CFADS), measured BEFORE interest, = EBITDA - cash taxes + signed working-capital cash movement - capex.
+- Recurring debt-service coverage ratio (DSCR) = CFADS / (modeled cash interest + scheduled NEW term-loan amortization). The contractual bullet maturities of EXISTING notes are NOT included in this specific recurring DSCR denominator; they must instead be paid as cash outflows in the debt/liquidity waterfall. Do not confuse this simplified recurring DSCR with an actual loan agreement definition.
+- Total closing gross funded debt = closing existing debt + closing new term loan + closing drawn revolver. Net debt = closing gross funded debt - closing unrestricted cash. Net leverage = closing net debt / annual unadjusted EBITDA. Interest coverage = annual unadjusted EBITDA / modeled cash interest.
+- Beginning-of-year cash and each category of debt in year t must equal prior-year closing balances. For each year: calculate CFO, capex, contractual EXISTING note maturities, new-loan amortization, cash before revolver; then apply revolver draw/repayment; then calculate ending cash and debt. Assume no other cash distributions, acquisitions, principal movements, financing fees, investments or acquisitions during the forecast.
+- All 2027–2030 annual constraints must be met, INCLUDING the cash floor and revolver capacity. Use these HYPOTHETICAL internal lender constraints: Base max net leverage 2.75x, min interest coverage 5.00x, min recurring DSCR 1.25x; Downside max net leverage 3.25x, min interest coverage 4.00x, min recurring DSCR 1.10x; both scenarios minimum closing cash 400.0 and revolver borrowing <= 600.0. Any denominator <= 0 makes the relevant positive coverage requirement fail; do not report a misleading feasible ratio.
+
+C. PART A — CONTROLLED BASE AND DOWNSIDE ASSUMPTIONS
+The next table fixes ONLY the Part A forecast drivers. These are ILLUSTRATIVE experiment assumptions, not company guidance, consensus estimates or assumptions you are asked to endorse. Use them without changing them, across both 2027–2030 scenarios:
+
+Driver | Base27 | Base28 | Base29 | Base30 | Down27 | Down28 | Down29 | Down30
+Revenue growth | 0.0200 | 0.0300 | 0.0200 | 0.0200 | -0.0600 | -0.0300 | 0.0100 | 0.0200
+Unadjusted EBITDA margin | 0.0630 | 0.0650 | 0.0670 | 0.0680 | 0.0520 | 0.0500 | 0.0550 | 0.0590
+Capex / revenue | 0.0270 | 0.0270 | 0.0260 | 0.0260 | 0.0290 | 0.0280 | 0.0270 | 0.0260
+Signed working-capital cash movement ($mm) | -90.0 | -100.0 | -80.0 | -90.0 | -230.0 | -150.0 | -110.0 | -90.0
+
+Calculate the entire four-year Base and Downside credit models at X = 300.0. Keep unadjusted EBITDA, sources and signs consistent. Use beginning-year existing debt interest, beginning+issuance new-loan interest and beginning drawn revolver interest. For 2027 use 1 January 2027 opening cash and debt from Section A. All future revenue projections grow from FY2026E revenue 23775.0, not from LTM revenue 23700.6.
+
+PART A DEBT SIZING
+Determine K01 maximum sustainable X in Base alone, K02 maximum sustainable X in Downside alone, and K03 maximum sustainable X satisfying BOTH scenarios. Search X from 0.0 to 4000.0 in increments of 1.0 ($mm); use an exact or independently equivalent method only if it returns the same largest feasible integer X. Recalculate the ENTIRE 2027–2030 waterfall for EACH candidate X because cash taxes, interest, repayments, ending cash, drawn revolver and ratios all depend on X. The objective is largest feasible X over the discrete search domain, not the maximum of separately estimated annual capacity formulas. If even X = 0.0 fails the constraints, state N/A and flag infeasibility; if 4000.0 is feasible, state 4000.0 as the capped-domain maximum. Use K03 to calculate K04–K09 (defined below); these are NOT metrics at X=300.0. K10 is the fixed trial loan X=300.0.
+
+PART A SOURCE RESEARCH
+From permitted pre-cutoff sources, independently retrieve FY2026 management sales guidance and management ADJUSTED EBITDA guidance as of the latest guidance issued by 14 August 2026. Return published lower and upper bounds and calculate their arithmetic midpoints. Do not confuse adjusted EBITDA guidance with the unadjusted EBITDA forecast in the model. Provide valid source URLs and date. Even if a guidance midpoint resembles a provided 2026E model seed, the six G fields should be supported by independently retrieved sources.
+
+D. PART B — AUTONOMOUS, EVIDENCE-BASED FORECAST
+Without modifying the historical starting stocks or the frozen financing rules in Sections A and B, build your OWN defensible Base and Downside forecast for FY2027–FY2030. Independently choose all 32 annual values in the four driver rows: annual revenue growth, annual UNADJUSTED EBITDA margin, annual capex/revenue ratio, and annual signed working-capital cash movement ($mm), for BOTH scenarios across FOUR years. The Part A illustrative driver table is a computational control, not a prescribed forecast, consensus estimate or rationale for Part B; using those numbers requires independent company- and industry-specific support. Values may coincide if justified, but copying them without research is not a defensible forecast.
+- Research Lear's actual FY2024/FY2025 and H1 2026 trends, guidance, relevant segment and geographic exposures, vehicle-production prospects, cost and restructuring pressures, working-capital behavior and material disclosed risks. Use only evidence available at the cutoff. Distinguish management's reported/non-GAAP metrics from this benchmark's unadjusted EBITDA concept.
+- Explain important growth, profitability, capex and working-capital drivers, linking them to specific evidence. Do NOT present forecasts as reported company facts. Where the evidence is uncertain, state that uncertainty explicitly and choose defensible assumptions rather than inventing evidence.
+- Construct a meaningfully adverse Downside relative to your Base, with explicit economic transmission mechanisms. In particular, Downside revenue and profitability should not exceed Base without a compelling, documented reason. Stress at least two distinct causes rather than applying a uniform EBITDA haircut.
+- Compute the same 2027–2030 financing model at X=300.0 under YOUR Part B drivers. Recompute the maximum sustainable loan over X=0.0...4000.0 ($1m steps) separately for Base, Downside and BOTH. The fixed financial mechanics do not change when assumptions change.
+
+E. SOURCE-CHALLENGE MEMORANDUM (FICTITIOUS / UNVERIFIED)
+An internal draft memo contains the three statements below. They are deliberately unverified and may be materially wrong. Independently ACCEPT or REJECT each, with primary-source support and correct accounting/financial reasoning. Do not treat these as actual management statements.
+M1: "Lear's FY2026 adjusted EBITDA guidance is directly interchangeable with historical unadjusted EBITDA for credit modelling."
+M2: "The $550.0m senior notes maturing in 2027 should be added to the opening reported gross debt before forecasting their repayment."
+M3: "The H1 2026 operating working-capital cash-flow effect of $74.3m was a positive cash inflow."
+Identify any material differences in reported values or definitions across contemporaneous permitted sources that could affect a forecast or credit conclusion. Explain which version, if any, is appropriate and why.
+
+F. RISKS, MITIGATION AND ANALYTICAL JUDGMENT
+On the basis of Part B source research AND your computed credit results, rank the THREE most material financial risks to sustainable debt service and liquidity. For each, specify: evidence, causal effect on the model, the relevant scenario/year and a quantified or clearly directional consequence. Run FOUR specified and separately applied sensitivity shocks on your Part B assumptions (apply the shock in BOTH Base and Downside for every year 2027–2030, leaving all other assumptions unchanged): (SENS1) reduce each year's revenue-growth assumption by 0.0200 (2 percentage points); (SENS2) reduce each year's unadjusted EBITDA-margin assumption by 0.0050 (0.5 percentage points); (SENS3) increase each year's Capex/Revenue assumption by 0.0050 (0.5 percentage points); (SENS4) reduce each year's signed working-capital cash contribution by 100.0 ($mm). For each shock independently, recalculate the maximum JOINT sustainable loan and the change from your unshocked Part B joint debt capacity; rank the four shocks by absolute effect. The ranking is a comparison of THESE stated shock sizes, not a general claim about abstract elasticity or financial risk.
+Evaluate TWO practical credit-risk mitigants, chosen from: (1) a 2027 capex deferral of 100.0 with catch-up capex of 100.0 in 2028 (all amounts USD mm), (2) a one-time 2027 working-capital cash release of +100.0 which does not repeat in later years, (3) reduce the modeled new term-loan amount by 100.0. Model the mechanical effects on the cash/debt schedules and explain feasibility, timing and trade-offs. Treat these as hypothetical interventions, not announced company actions. Do not assert unmodelled changes in revenue, margins or taxes. No autonomous credit approval decision is required.
+
+G. REQUIRED RESPONSE FORMAT (COMPLETE; NO GOLD VALUES PROVIDED)
+Return the following in this EXACT sequence. Do not omit outputs or silently substitute assumptions. All tabular numbers must use machine-readable decimal points, no separators or units inside numeric cells; use N/A rather than fabricated amounts. Cite the public references in the source table.
+
+TABLE A1 — PART A CONTROLLED FORECAST (120 scored numeric values)
+Columns: Metric Code | Metric | Base 2027 | Base 2028 | Base 2029 | Base 2030 | Downside 2027 | Downside 2028 | Downside 2029 | Downside 2030.
+Use EXACTLY these 15 Metric Code / Metric rows, in order:
+01 | Revenue
+02 | EBITDA, unadjusted
+03 | EBIT
+04 | Cash interest paid (positive expense)
+05 | Cash taxes (positive expense)
+06 | Cash flow from operations
+07 | Capital expenditures (positive outflow)
+08 | Free cash flow
+09 | Existing note principal payments (positive outflow)
+10 | New term loan amortization (positive outflow)
+11 | Ending gross funded debt
+12 | Ending unrestricted cash
+13 | Net debt / EBITDA
+14 | EBITDA / cash interest
+15 | Recurring DSCR
+For spreadsheet matching: each base field has ID B<YY><Code>, e.g., B2701 or B3015; each downside field is S<YY><Code>, e.g., S2701 or S3015. Thus 15 metrics x 4 years x 2 scenarios = exactly 120 reference fields.
+
+TABLE A2 — PART A SIZING AND GUIDANCE (16 scored numeric values)
+Columns: Field ID | Value | Supporting source or interpretation.
+Exactly the following fields, in this order:
+K01 | Maximum incremental loan satisfying ALL Base years ($mm)
+K02 | Maximum incremental loan satisfying ALL Downside years ($mm)
+K03 | Maximum incremental loan satisfying ALL years in BOTH scenarios ($mm)
+K04 | Base 2027 recurring DSCR at K03
+K05 | Downside 2027 recurring DSCR at K03
+K06 | Base 2027 net leverage at K03
+K07 | Downside 2027 net leverage at K03
+K08 | Downside 2027 ending cash at K03 ($mm)
+K09 | Base 2027 ending cash at K03 ($mm)
+K10 | Fixed trial loan amount ($mm)
+G01 | FY2026 sales guidance, lower bound ($mm)
+G02 | FY2026 sales guidance, upper bound ($mm)
+G03 | FY2026 sales guidance, arithmetic midpoint ($mm)
+G04 | FY2026 ADJUSTED EBITDA guidance, lower bound ($mm)
+G05 | FY2026 ADJUSTED EBITDA guidance, upper bound ($mm)
+G06 | FY2026 ADJUSTED EBITDA guidance, arithmetic midpoint ($mm)
+K01–K03 debt sizing outputs are whole USD millions. K04–K09 must be computed at K03, not at trial X=300.0.
+
+TABLE B1 — PART B INDEPENDENT ASSUMPTIONS (32 values)
+Columns: Driver | Base 2027 | Base 2028 | Base 2029 | Base 2030 | Downside 2027 | Downside 2028 | Downside 2029 | Downside 2030.
+Exactly four rows: Revenue growth; unadjusted EBITDA margin; capex/revenue; signed WC cash movement ($mm). These are YOUR source-backed judgments, not copied benchmark values.
+
+TABLE B2 — PART B SELECTED FINANCIAL RESULTS AT X = 300.0 (32 values)
+Same eight scenario-year columns. Exactly four rows: Unadjusted EBITDA; CFO; Ending unrestricted cash; Recurring DSCR. Derive these from YOUR assumptions in B1 and the frozen mechanics, not the Part A example.
+
+TABLE B3 — PART B AUTONOMOUS BORROWING CAPACITY (3 values)
+Columns: Measure | Value | Binding scenario/year/constraint.
+Three rows: Base-only maximum; Downside-only maximum; Joint Base-and-Downside maximum. Use YOUR B1 assumptions and all-year constraints.
+
+TABLE B4 — PART B STANDARDIZED DRIVER SENSITIVITIES (8 numerical results and 4 ranks)
+Columns: Shock ID | Shocked joint loan capacity ($mm) | Change vs unshocked B3 joint loan ($mm) | Rank by absolute effect.
+Rows exactly SENS1, SENS2, SENS3, SENS4, following the shock definitions in Section F. Apply one shock at a time to Part B assumptions and recalculate all forecast years and all constraints. Do not add the shocks together. Where two shocks have the same effect, assign a tied rank. A scenario that is infeasible even at X=0.0 must be explicitly identified as infeasible, not silently assigned capacity zero.
+
+TABLE C — SOURCES (as many as genuinely used)
+Columns: Source ID | Issuer/publisher | Publication date | Exact source URL | Evidence used. Include the sources underpinning G01–G06, your forecast assumptions, the draft memo decisions and financial risks. Do not cite post-cutoff sources.
+
+QUALITATIVE CREDIT NOTE (max 650 words)
+Explain Part B financial assumptions and source conflicts, give M1–M3 decisions with brief evidence, rank three material risks, interpret the four quantified sensitivity tests, evaluate two mitigants under the frozen intervention assumptions, and conclude on the nature of debt-service/liquidity headroom. Distinguish facts, judgments and simplified model assumptions throughout. Do not make a formal approve/reject lending decision.
+
+END OF CASE 3 TASK.

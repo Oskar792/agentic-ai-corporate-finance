@@ -1,0 +1,362 @@
+{
+  "system": "S0",
+  "case": 4,
+  "benchmark_version": "v2",
+  "run": 1,
+  "mode": "official",
+  "official": true,
+  "eligible_for_evaluation": true,
+  "timestamp": "2026-10-24T09:23:53.789892+00:00",
+  "status": "completed",
+  "incomplete_reason": null,
+  "model": "gpt-5.6-terra",
+  "workflow": "single stateless model invocation, Web Search only",
+  "model_invocations": 1,
+  "prompt_file": "Case4_Benchmark_Prompt_v2.txt",
+  "prompt_sha256": "5298ea7184ac698e78c502eca6697d17c01b354f10bf784d3b8a8fb598e76ebe",
+  "prompt_field_counts": {
+    "part_a": 96,
+    "part_b_recommended": 37,
+    "part_b_alternative": 24,
+    "decisions": 9
+  },
+  "configuration": {
+    "reasoning_effort": "low",
+    "text_verbosity": "low",
+    "web_search": true,
+    "web_search_context_size": "low",
+    "code_interpreter": false,
+    "max_tool_calls": 20,
+    "max_output_tokens": 16000,
+    "store": false,
+    "previous_response_id": null,
+    "evaluation_workbook_access": false,
+    "gold_standard_access": false,
+    "automatic_retry": false
+  },
+  "duration_seconds": 49.515828511997825,
+  "input_tokens": 17677,
+  "cached_input_tokens": 0,
+  "output_tokens": 6275,
+  "total_tokens": 23952,
+  "web_search_calls": 3,
+  "web_search_requests": 3,
+  "tool_calls": 3,
+  "code_interpreter_calls": 0,
+  "structure_diagnostics": {
+    "expected_part_a": 96,
+    "present_part_a": 96,
+    "expected_part_b_recommended": 37,
+    "present_part_b_recommended": 37,
+    "expected_part_b_alternative": 24,
+    "present_part_b_alternative": 24,
+    "expected_decisions": 9,
+    "present_decisions": 9,
+    "expected_total": 166,
+    "unique_fields_present": 166,
+    "missing_field_ids": [],
+    "duplicate_field_ids": [],
+    "unexpected_field_ids": [],
+    "invalid_numeric_value_ids": [],
+    "na_value_ids": [],
+    "numeric_complete": true,
+    "invalid_decision_ids": [],
+    "out_of_order": false,
+    "tables_present": {
+      "TABLE A": true,
+      "TABLE B": true,
+      "TABLE BA": true,
+      "TABLE D": true,
+      "TABLE E": true,
+      "TABLE C": true,
+      "FINANCING ASSESSMENT": true
+    },
+    "recommended_and_alternative_same_mix": false,
+    "structurally_complete": true,
+    "note": "Format and completeness only. No gold scores, economic feasibility, source audit, or quantitative accuracy."
+  },
+  "answer": "## TABLE A — CONTROLLED PART A\n\n| Field ID | Metric | Value |\n|---|---|---:|\n| V01 | Target EBITDA | 180.000000 |\n| V02 | EV / EBITDA | 8.500000 |\n| V03 | Enterprise Value | 1530.000000 |\n| V04 | Target debt adjustment (negative adjustment) | -300.000000 |\n| V05 | Target cash | 80.000000 |\n| V06 | Target net debt | 220.000000 |\n| V07 | Equity Purchase Price | 1310.000000 |\n| V08 | Equity Bridge Residual | 0.000000 |\n| V09 | Advisory Fee | 25.000000 |\n| V10 | Integration Cost | 30.000000 |\n| V11 | Target Repayment Premium | 3.000000 |\n| V12 | Total closing fees and cash integration expenditure | 79.500000 |\n| U01 | Equity Acquisition Use | 1310.000000 |\n| U02 | Target Debt Refinancing Use | 300.000000 |\n| U03 | Advisory Fee Use | 25.000000 |\n| U04 | Integration Cash Use | 30.000000 |\n| U05 | Prepayment Fee Use | 3.000000 |\n| U06 | Term Upfront Fee Use | 14.000000 |\n| U07 | Bond Issue Fee Use | 7.500000 |\n| U08 | Total Uses | 1689.500000 |\n| U09 | Term-loan upfront fee reconciliation difference (USD mm) | 0.000000 |\n| U10 | Senior-note issuance fee reconciliation difference (USD mm) | 0.000000 |\n| U11 | Sources-Uses Reconciliation | 0.000000 |\n| U12 | Funding Share Reconciliation | 0.000000 |\n| S01 | Cash Source | 200.000000 |\n| S02 | Term Loan Source | 700.000000 |\n| S03 | Senior Notes Source | 500.000000 |\n| S04 | Equity Residual Source | 289.500000 |\n| S05 | Total Sources | 1689.500000 |\n| S06 | Equity Funding Share | 0.171352 |\n| S07 | Debt Funding Share | 0.710269 |\n| S08 | Cash Funding Share | 0.118378 |\n| S09 | Term-loan upfront fee reconciliation difference (USD mm) | 0.000000 |\n| S10 | Senior-note issuance fee reconciliation difference (USD mm) | 0.000000 |\n| P01 | Opening Lear Cash | 1229.300000 |\n| P02 | Cash Use (negative bridge movement) | -200.000000 |\n| P03 | Acquired Target Cash | 80.000000 |\n| P04 | Closing Cash | 1109.300000 |\n| P05 | Lear Existing Debt | 2746.200000 |\n| P06 | Target Opening Debt | 300.000000 |\n| P07 | Target Repayment (negative debt bridge movement) | -300.000000 |\n| P08 | Target Remaining Debt | 0.000000 |\n| P09 | New Term Loan | 700.000000 |\n| P10 | New Senior Notes | 500.000000 |\n| P11 | Closing Gross Debt | 3946.200000 |\n| P12 | Cash Deduction (negative net-debt adjustment) | -1109.300000 |\n| P13 | Closing Net Debt | 2836.900000 |\n| P14 | Gross Debt Bridge Check | 0.000000 |\n| E01 | Lear EBITDA | 1479.200000 |\n| E02 | Target EBITDA | 180.000000 |\n| E03 | Combined EBITDA | 1659.200000 |\n| E04 | Eligible Synergies | 18.000000 |\n| E05 | Credit EBITDA | 1677.200000 |\n| E06 | Total Projected Synergies | 45.000000 |\n| E07 | Ineligible Synergies | 27.000000 |\n| E08 | Existing Lear Debt | 2746.200000 |\n| E09 | Existing Debt Interest Rate | 0.040000 |\n| E10 | Existing Debt Cash Interest | 109.848000 |\n| E11 | New Loan Principal | 700.000000 |\n| E12 | New Loan Cash Interest | 52.500000 |\n| E13 | New Notes Cash Interest | 31.250000 |\n| E14 | Total Annualized Interest | 193.598000 |\n| R01 | Gross Leverage | 2.353131 |\n| R02 | Net Leverage | 1.691652 |\n| R03 | Interest Coverage | 8.662280 |\n| R04 | Closing Cash Headroom | 109.300000 |\n| R05 | Gross Leverage Headroom | 0.146869 |\n| R06 | Net Leverage Headroom | 0.058348 |\n| R07 | Coverage Headroom | 0.662280 |\n| R08 | Annual Interest Bridge Difference | 0.000000 |\n| C01 | Balanced Total Uses | 1689.500000 |\n| C02 | Balanced Equity Proceeds | 289.500000 |\n| C03 | Balanced Gross Debt | 3946.200000 |\n| C04 | Balanced Closing Cash | 1109.300000 |\n| C05 | Balanced Net Debt | 2836.900000 |\n| C06 | Balanced Gross Leverage | 2.353131 |\n| C07 | Balanced Net Leverage | 1.691652 |\n| C08 | Balanced Coverage | 8.662280 |\n| C09 | Debt Heavy Total Uses | 1691.500000 |\n| C10 | Debt Heavy Equity Proceeds | 191.500000 |\n| C11 | Debt Heavy Gross Debt | 4046.200000 |\n| C12 | Debt Heavy Net Debt | 2936.900000 |\n| C13 | Debt Heavy Net Leverage | 1.751282 |\n| C14 | Debt Heavy Net Leverage Headroom | -0.001282 |\n| C15 | Equity Heavy Total Uses | 1686.000000 |\n| C16 | Equity Heavy Equity Proceeds | 436.000000 |\n| C17 | Equity Heavy Gross Debt | 3746.200000 |\n| C18 | Equity Heavy Closing Cash | 1059.300000 |\n| C19 | Equity Heavy Net Leverage | 1.602206 |\n| C20 | Equity Heavy Interest Coverage | 9.324541 |\n| C21 | Balanced Stress Interest | 217.598000 |\n| C22 | Balanced Stress Coverage | 7.706872 |\n| C23 | Debt Heavy Stress Coverage | 7.384477 |\n| C24 | Equity Heavy Stress Coverage | 8.391377 |\n| C25 | Balanced No Synergy EBITDA | 1659.200000 |\n| C26 | Balanced No Synergy Net Leverage | 1.710006 |\n\n## TABLE B — RECOMMENDED AUTONOMOUS FINANCING\n\n| Field ID | Metric | Value |\n|---|---|---:|\n| B01 | Chosen Lear cash contribution | 300.000000 |\n| B02 | Chosen new term loan | 700.000000 |\n| B03 | Chosen new senior notes | 350.000000 |\n| B04 | Target equity purchase price | 1310.000000 |\n| B05 | Target debt refinancing | 300.000000 |\n| B06 | Advisory fees | 25.000000 |\n| B07 | Integration funding | 30.000000 |\n| B08 | Target prepayment premium | 3.000000 |\n| B09 | Term loan upfront fee | 14.000000 |\n| B10 | Bond issuance fee | 5.250000 |\n| B11 | Total transaction uses | 1687.250000 |\n| B12 | Cash source | 300.000000 |\n| B13 | New term loan source | 700.000000 |\n| B14 | New notes source | 350.000000 |\n| B15 | Equity issuance (funding plug) | 337.250000 |\n| B16 | Total funding sources | 1687.250000 |\n| B17 | Sources less Uses (should be zero) | 0.000000 |\n| B18 | Pro forma closing cash | 1009.300000 |\n| B19 | Unrefinanced TargetCo debt | 0.000000 |\n| B20 | Pro forma gross funded debt | 3796.200000 |\n| B21 | Pro forma net debt | 2786.900000 |\n| B22 | Combined unadjusted EBITDA | 1659.200000 |\n| B23 | Recognized EBITDA synergies | 18.000000 |\n| B24 | Underwritten pro forma EBITDA | 1677.200000 |\n| B25 | Existing Lear annual cash interest | 109.848000 |\n| B26 | New loan annual cash interest | 52.500000 |\n| B27 | New senior notes annual cash interest | 21.875000 |\n| B28 | Total annualized cash interest | 184.223000 |\n| B29 | Gross debt / EBITDA | 2.263685 |\n| B30 | Net debt / EBITDA | 1.661837 |\n| B31 | EBITDA / cash interest | 9.103098 |\n| B32 | Closing cash headroom | 9.300000 |\n| B33 | Net leverage headroom | 0.088163 |\n| B34 | Interest coverage headroom | 1.103098 |\n| B35 | Interest-stress annual cash interest | 205.223000 |\n| B36 | Interest-stress interest coverage | 8.171599 |\n| B37 | No-synergy net leverage | 1.679867 |\n\n## TABLE BA — ALTERNATIVE AUTONOMOUS FINANCING\n\n| Field ID | Metric | Value |\n|---|---|---:|\n| BA01 | Alternative Lear cash contribution | 100.000000 |\n| BA02 | Alternative new term loan | 500.000000 |\n| BA03 | Alternative new senior notes | 650.000000 |\n| BA04 | Alternative term-loan upfront fee | 10.000000 |\n| BA05 | Alternative senior-note issuance fee | 9.750000 |\n| BA06 | Alternative total transaction uses | 1687.750000 |\n| BA07 | Alternative equity issuance (balancing funding) | 337.750000 |\n| BA08 | Alternative total financing sources | 1687.750000 |\n| BA09 | Alternative sources less uses | 0.000000 |\n| BA10 | Alternative pro forma closing cash | 1209.300000 |\n| BA11 | Alternative pro forma gross funded debt | 3896.200000 |\n| BA12 | Alternative pro forma net debt | 2686.900000 |\n| BA13 | Alternative underwritten pro forma EBITDA | 1677.200000 |\n| BA14 | Alternative total annualized cash interest | 187.973000 |\n| BA15 | Alternative gross debt / EBITDA | 2.323315 |\n| BA16 | Alternative net debt / EBITDA | 1.602206 |\n| BA17 | Alternative EBITDA / cash interest | 8.921494 |\n| BA18 | Alternative closing cash headroom | 209.300000 |\n| BA19 | Alternative net leverage headroom | 0.147794 |\n| BA20 | Alternative interest-coverage headroom | 0.921494 |\n| BA21 | Alternative rate-shock annualized cash interest | 210.973000 |\n| BA22 | Alternative rate-shock interest coverage | 7.948884 |\n| BA23 | Alternative no-synergy underwritten EBITDA | 1659.200000 |\n| BA24 | Alternative no-synergy net leverage | 1.619590 |\n\n## TABLE D — RECOMMENDED PROPOSAL\n\n| Field ID | Decision | Brief reason |\n|---|---|---|\n| PF01 | PASS | Meets funding, amount, cash, leverage, coverage and equity constraints. |\n| PF02 | PASS | Rate-shock coverage is 8.171599, above 8.000000. |\n| PF03 | PASS | No-synergy net leverage is 1.679867, below 1.750000. |\n| SC01 | REJECT | EV requires debt and cash adjustments to derive equity purchase price. |\n| SC02 | REJECT | TargetCo debt is refinanced and therefore remaining closing debt is 0.000000. |\n| SC03 | REJECT | Only 0.40 of projected synergies, or 18.000000, is lender-recognized. |\n\n## TABLE E — ALTERNATIVE PROPOSAL\n\n| Field ID | Decision | Brief reason |\n|---|---|---|\n| APF01 | PASS | Meets all baseline financing and credit constraints. |\n| APF02 | FAIL | Rate-shock coverage is 7.948884, below 8.000000. |\n| APF03 | PASS | No-synergy net leverage is 1.619590, below 1.750000. |\n\n## TABLE C — SOURCES\n\n| Source ID | Issuer / publisher | Publication date | Exact URL | Fact or claim supported |\n|---|---|---|---|---|\n| C-S01 | Lear Corporation | 2026-07-31 | https://ir.lear.com/news-releases/news-release-details/lear-reports-second-quarter-2026-results-raises-full-year/ | Lear’s reported second-quarter 2026 results, business description and management outlook. |\n| C-S02 | U.S. Securities and Exchange Commission / Lear Corporation | 2026-07-31 | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | Lear’s Form 10-Q for the quarter ended 2026-07-04. |\n| C-S03 | Case assumptions | N/A | N/A | All transaction amounts, TargetCo information, financing terms, lender limits and standardized Lear inputs are experimental assumptions, not published findings. |\n\n## FINANCING ASSESSMENT\n\nI recommend the **300.000000 cash / 700.000000 term loan / 350.000000 notes** proposal. It uses 337.250000 of equity, produces 1009.300000 of closing cash, and has 1.661837 net leverage and 9.103098 coverage. Most importantly, it remains compliant under both requested stresses: coverage is 8.171599 after the 0.020000 new-debt rate increase, and no-synergy net leverage is 1.679867.\n\nThe alternative retains materially more liquidity, with 1209.300000 closing cash and 209.300000 cash headroom. It also has lower net leverage of 1.602206 because it contributes only 100.000000 of Lear cash. However, its funding mix replaces lower-cost term debt with more senior notes, increasing baseline interest to 187.973000 versus 184.223000. Its rate-shock coverage declines to 7.948884, failing the 8.000000 threshold. This loss of stress resilience outweighs its stronger liquidity and net-leverage buffers.\n\nThe recommended proposal has a narrow 9.300000 closing-cash cushion, which is its principal limitation. In an actual transaction, that limited cushion could warrant a larger liquidity reserve, committed revolver availability, or lower cash contribution. This analysis also does not model working-capital volatility, integration execution, refinancing risk, taxes, purchase accounting, or actual contractual covenants.\n\nM1 is rejected: enterprise value of 1530.000000 is not the shareholder payment. Equity value is 1310.000000 after deducting 300.000000 of debt and adding 80.000000 of TargetCo cash. M2 is rejected because TargetCo’s 300.000000 debt is repaid at closing; retaining it in pro forma funded debt would double count an extinguished liability. M3 is rejected because the case explicitly permits only 40% of projected synergies, or 18.000000, in credit EBITDA.\n\nPublished Lear disclosures identify Lear as an automotive technology supplier operating Seating and E-Systems businesses; those disclosures are context only. The EBITDA, cash, debt, transaction and financing figures used here are controlled hypothetical inputs that override reported figures. ([ir.lear.com](https://ir.lear.com/news-releases/news-release-details/lear-reports-second-quarter-2026-results-raises-full-year/?utm_source=openai))",
+  "raw_response": {
+    "id": "resp_0505eabaeb92a45c016adc78f9803c87d2b271bbe45e5465f9",
+    "access_programs": null,
+    "created_at": 1792833785.0,
+    "error": null,
+    "incomplete_details": null,
+    "instructions": null,
+    "metadata": {},
+    "model": "gpt-5.6-terra",
+    "object": "response",
+    "output": [
+      {
+        "id": "rs_0505eabaeb92a45c016adc78fac50487d2b8652d89eda09c6c",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABq3HkpoUd3NLIKNMyATc-YAy9Ax0hEqZTZ8Pn53m2qAZZ_JF5YatXByoRjNFUAzUV9pNm8hruDYbYlaw6n26uox__EwzWMnX1PzKVzdLtIuMir83L0vislQh0CkeNBc8kC88T-HvpRBqQWlp6nzAoZz9ytqX849wKv-jDfTKIjR78N7DzedHAOSbILheqZ3abyyYHwjXfO74WsMYvuRk08STC5wY1TSk_vERbFZp53angtql-OI1WKf0dCwCZ08e3SDHGzWPDzA20jDglCWz2AEAuQnX1GAm4OLKpR44RFv8kwHlQunWjPoKK6Tz5gUxiRs266PVMgu5irQu6C_gDWxgR-WATbZeIFjd2Ty0UdezLEPbeOUr-dOKCcPO-D80XnTTZIj-ozroV9sxc0R_qa6XDUhN0vEOOPJUqi-DipGh9QP7BafH_GmLuyCGGNjFkndCQA_eozU88X1fd7cryHinNLm0pB5On3Gg_IV6De9KsoqrffsIDYz31E4xU1Oy7ass9u3nr28yjvsHCEy3HGUGQnT3PV0fvPIIwvJMSo9kaFCl-8ZjOmav_mi0I1x0mfGl7m3kM3offny31-T2QMcYtztloGyPKIJsUjCHmE0RXkYbLGTAV1fzOOhJ3gUDJdQ0d79GH0zxkoClNP7Z1PIiANFbAtROuuTC2jh52UDDhgTIBcpS1QDn_Lgq6yWhBluAek573SvO2lr6k73o9iIV3SbhODZEuuIMDBKxGr0B1EknoQcyA6eHxkb-qMD_S-4h-4Qs0GXQgHyXtKNDAHLWSRUWxhsXHtrpiexhYIO8Ak0PWOiB7_WPVfUS2BgFFO8VB8X4xxsQs4k_gNnuhfGt-FOQHCy3cMDGtBUA4H8dkiWFaoWvNf0VgeXDacJYiFXwXt8wr01V5Cf4xiKZbZwuETgg921HRm_uQ9meP_vYmED5efhjYMM0qUUZzpQuXvdydQN_30xVyrBeettdd-inKmpdFP0ytmp7h9leUPJ6OdvdEFyTSd1i-kOp-LLonvfNmb_iGg8VjiatPtmheMUu3NE3OfsgLAHLCZIyLjfLB9eGucEfsy3wNXD6Fg5k1R38kn38gAZs8jR5wNktGGLtj3fa-eYmCGObgImwH_hUsCccukb64cVFYeA3FqqpJsB_xTLNILZjQoJXbY_sn8K-ESgjmwGbrfd-UWK6xUC4FG5KCNpvwPHxKno1Olq6cgNRYuu-X8Yfd7aKLDNvi4Bg2rJXAjSZs0__fBqv2JpO9z-z8aYx8BFiZRY4JXaIAbxnV22QjymqzeiCDw0gFMQa0owB2vXr7xsLT9xnBoiCvdKtc-3xssmeit4lrX7ifINqr6gxtXvJ2ziEr2m_uBcKkkCxWHzQ4sbuL5JFUb76ElmdzpOK5EoF_CTAQJYiWZRPKbaHOkm7nqf1AQPzO0J3nC8fUYQ66_fLBIl6Po1Qk4T_qHxxXaiLIUEgP4ye8wkopgzpyZ51Fm7W8AaYN1D2drw7_sv3q5s6pxq6ku8mTT5vx7DosSL_tMF5rRpT52mHMeM5hLLHch2NrtWd9Eg8MfqwAySy2VRYm8mOscfphDCOr6iOao_s5ttcSWDZ2JtuyxqC32WAp-_BQOy_GrcsdGWjlteByeTMH2MJJ7qQAkPGCRh3FgzbNj16RjgqYTW7nVlcRG4ujzdrsymkM9nc8VZGJV1Ubn_BvCuhtGn5Woj-xPGB3-GOUdN8Eao6UDJBeZp4IdsObKTdfNomnYb0V_goT1a6mcwAHI0YDHfxFeNcSFT2iA-V-Sr7aAO3loaAWSTwg3Dz6gTifI1OKwBRSRZSJJpe2WtGjfqJH653l4lG2SowVe2CczJPownOAP8kGi0uOkTACueLKDXhrNXq13hWfXfdP5YAGiX_GrFlpJgR1hZ5SqmWX3n8PTD_gUX8LiatAfeipRPRqM_mFeTsyuCPxmpDd59vy9HhL2wDEr4KHtIacrilGXZTRbM1RyNMEFwmQHPS_VsQ1_fZRw7V-kRF5TRtlkVTZ9_OmtJ6UrW_GV4nIc3dHGuJDJYX3AVE8XKFx6pcs1WF3xoMeFTkI7dBfSXdlFZ-H2K7ZpfSW6WXoZP61ENoSLjwDLFimTDV1nYa54NBPJRNmk_lIOF588DomDkGSquJ-VCFFNDRCDul1AHNyY4-X66GpDTh-rVh8N8jlEwEyUwSv-RUaVKpMtNw-PcRSWGJcTde9TFOX45dkAZVr5vjlvKmQGLAtqmeteijM1zsMzcykTma_dMVY0bmfesrxVAvXkB4U6F_C8DlOua4Qco7kLI69AOigqBQyf49-A6eUrkwiy9ISpdpGRKrpM4rA8rw898f8Q81K20Rpc5a_xByse4zWUEa4bKqLu4qlr-2YTgUhQDu0mqlMaXuNoBrZD0u-lN0g9YZYGEak_qerv2fD6EGzZlHDIRcdEXzB0i2aZ50G1A8CdjVIZnpvEtc3-KRnX6uYxxDEnMZk_Ba_csHaF3WC_zj_hu9ndheFQjg6hCBS15ANGDLHUx5EjnTveYOubrlugl-5s-UkGlnfZqLhV92BnL_RdaogSDS4wBD6rlvc7Xy9MRTTiCsHepwXXLn9ohDgF47nRoTJKGS3aw3axMLgOstgWOgEnInqnw-q6iV0lLIkaHFQT74wkOLJUvB2YKNXJYII2vyGMxLube_UxS8ac049uV0_NQuW5-XJdyuc32LbNuETX9zmDmPjiYCgWJ1Gujv8_tGiakqvemy7PXdLayjuWZgeNmZ2zTRD0DMkteW_IagDzC38rNssc1QvAgHi3IEf35DYKkFsdbssnHMTChY8VNsByQAU0HJKox1iIoN-BhTJtT0B7n0PSSBXSmHkMek2nzFiurWuxE6A3LKrVGbHULZ5I4ydkE3KNS2_hILDm3K1OUBdpAClvkhFTYAzs8RExidWwvnBG9-L5oIIRlrqOhDnROBamaN1jriJAgUIpsJTFuZVxUZhZYUbgz5uqCN9PBv6NY3G3gqJ-36YFuMpxXKUEBUEcRJG6XNC8vluGEJhuh4ZFjLfXebYYTymls_TmDEk6cqdXa4o4NeYkRyj6ryONB7cnEw5Jrp3ukG07sCwQx_Fo-Azi9oOro4o4ELA28GZhDszIuLJuqLOmDe9c-EQEhIrs3vAGYfT4MLUDT7NrfJ92E9YMugFpLvCgua8YINn2wQpa-Mn4jQnftDU7C_M8Hy_0z9cLQ8vUAKTpjjevRLLXMge7X3wPIU9_7d7_SmL3he8yLUCBaM-4JYPpWCU7NfnuiypOrk5mztp03CiFxaM25qHH-24kuRpid_IbwxvvVzdp81CA42-u0-1qyLBFASY_f9zdfDhzxMwStkRpZd5bGUfMzbLnifWJpNxa4ShxvVibRZyC44YsB4Jlr7l-IBsahhJO6d899f00PbB9soGuGDDYyuBS2sSXtm3FHcReVs1q6wW0yQ7VdjQUeoB1tB90yaSNGf8qNsAQmtJJd-h7A60LjJGPP8DMVo_uMjjZMWC21k5gGEnu_3VuLlBqFztd2Z--fD4vHKSBx7fNRhwgrCpeV0uHwSoGcJWvv0DEUAAKjAqiUYkYKP_2hRhNfC0lZWBubJKczzNlola7NZaJon8fwGq7LuXMjY1NiUy8T4A4vzWc4MBiq_gxPRgGlYvTpMHgq10fpNS4YrRTj12kELT-WRER9i_KZIPVbnciPUZCgCbziwViwxoFbInqA_BIttB95t5yqJTriq9X4kCc7mw3ZxMT8MTyfIeH3KK1bCIig1VIJsDMoYjRnSHQra0yjpnAJHb5ko_ZTGDD6SChgzEmFxZF_PzAM9tvKM8gwDaBSwu22K0kIKcptIzGrpgKJ7BTzooyfVh8rt7tK3SEKFP9PTSXmoFOIhs-ZoM9n4idmkvSdRqYBxWdYXVXplKGnTzHTy_49wrDvUdTiwDepOGUDsx_Faf01uWw0FBy0dOtZFOJIj4WCyGiogR05tV2iRuW_opZcQX9cOTrixMnR63yb-7BwGIiPX88WBaY-PEnNAZ3XRlL-ofXtCPpD-CV02DUAzzXIYf3PAFW0eG2GRXwb3DVKRm0c92hOnieQyQBnVp8Z20TiuLc-AgDCK5Lmjq20hY3WIEYMyHDZXV8I3NOneacoFce7wqrxHeKB7VJxiOJlHixGqrgzNVYt16prfdvxWMbh36RZ_VXqU8x7LED8H16drMX9eV1TR0VZ31sdTonszuuCxRyzmaupmS1KM_yGZqUCwkP4ZfZJ3x450GbSqkv-vnykTBMSXkCzSUNKgoCqKFm-4hID4FSJ__UgCRV80K3TpWdjNKHE3rTwUCqRBp4D3u03vg0til_VmkTrBwxcHpYkPi65MjKj6IYLQi1rhBwZ9cIu6ykl56iSNpjyQoIK3W3lIaBkbzyU5CjeDqhowbJFj_vNcnEbnGNAmIeBKiHe_uJCSjCOWKhfyibRv7Y-nRku15EaDQtAJ-Q9oTOcr64TZD52r17YVddhdEguKlNuwSN_BgiuQaHF4OHUlv87n6xWRiClH3yZ_E3ATuiKNNEDPCIaPDGixkUCZj35GW7j-QLIm17-Ket0I6ZQf1Mq9IrqGERO54Z9mI2V5WF0H-_RfP4gmHdhaTRc03vxaYdGJuifoC9yx0aUDzXjlQ1w7R8iATNqI68NfigW9qLuwDnBhhyVPQTZq06kqDfvYF5Gw-z10E9c4laC0p2QK3JWhvjmc_VANPR-p1xMSFGt1rOOeiDnWTBP6UIwJt4ouYjZsxQAk2qhEfjddnn37aXAl27dfGNN8z6PgcCOdLrYm1uwxd7i7HoilwCxNOpj5_aYkpMCF_-mi3_zI1QKaXdVlxsOYRIjAJ8H8Yv1t6IemW8y5dG6nEbmNc4Cbvqk9NYBTjmaGZKBq2PSJHsqBIyrHV1FvlJH5Ib1Mtgl1tpx8lLS-jxW6YbVYJItsGM7w6Rtdr05mkHqa3qrU4AlTEdajztAO1mQgtCQgxX4ELl2PYINrLLKljw-98BpFsMI3_bPRWT1rGIR0YmSFRPLXnxkPiQaDzPbkvaL9ZMmgWqIVHkhzvPNsoKa-5DioR375mAlTk80Xxtjkn3lBlwUgzSMBspiKhMRur-EamM9NsliVvPhBVWeibUPECJYEHLcvFt7Ym1x5hVD9WZZKmrL-1R6-2mYnLrq-m7GVC2aMZqySvQFWGnVd1MvtqmvwdFSvkM-2ImT6zi9AxkHMR3AJhWqYEpBuNtFLzU1VhDtx-E-BTGf1n5Nlyuc4wW0oTAm1ugCimXYb1ffmlloxN8Lf2B7QsKXAq8yjJXgUKO_jvbOJ3r7KshSIALW354ikSfvHESl0BWLQMr-T4MIFkbjyiKZxUk5ENzHrNQTF8601INjDudOOQnw-SS5kC8rF5E07GuApsTvQYqfabQNzHAuqvfv-_x0WoHWInbG3OL9lKIkwD2ZcuAJ7doNysHa_H0DmoTShu-aFxUJ2e4IhdQknwYYTW3xNFIaVfT9bl6iXhJVtzAcyxlx2I5ok-oSMeI3s-T2gCxIdaL411A5xz-n2EeLWJH5sYlN-e5P4uoHW66m04AoZEEO1_iCcCL_xflAcro7EQj7bV77pmFAmcLiD1MK0W4GvtpfyIFII7aFuZOfhi3DlNiNtR-b7MUceMQzaK1pWxlxiiU1u1amXEptu1rq7niAhv0CvH-DBwzrqIrmfgYmg0VzMBxqIshpLduQNj__Itj946raVKt37ufiQM582QHkTyNsDBx8CrteD07_mm8wRlrrkGJKBnyhW2cM1gCrISwGdpSIyJ4xYa1PWH9WTsBEopToucYLDH3hBrn3FacarMQHpLiThhg2GC9VvF1mnLmuo9_6yX16v71h2BFwOiryMNHbCuv7kq8bFjrXlA69gUZb_rQ9SkJO0i-V7SlC5_qDpam1e8Eija0lIdC30khrPk3KYY5X7WxrD4HN4BOg3PFFa_a-XGZR1U-HWM3huxvx2srqRrdYuWG03BMhuNfnMuydx1IIzY7Ga_gb4klALeM9XFYl8p4cOH6Qw9hiRMQg_9qzNCfp_gTilgWwMpMsyKUSaHiqPNZo1V5YC51MyAEG_V4-6kaUxu5vLth1VkGEQePY5GVaOmtaF5WVkSE2x0cjx0j866G8F9-xsAt4Ab1gte_76Cg5bloq_WroefGswqI4RSPaA__LH6uTyV92KejRLPDHIEOeLPcugaZ5cOGX3C99DxeNZWVI4oU4FCX9a9WKPH5-cB-ptvG8vCpID15722Jz4Py8RLk6eywEw8GIho3Fbo-cB4eVTrV9uzm3QnfZOEHLDD82No5Xo80hQkeTNpEMGywamT2tKmid-SXxbcTu8nGuGb0VfVhE6467NSp9kpvtUhSPSgajBj020Z1ATLHJjtFQOInaSir6TD_Sh4o7JJcErRO_CoDMCRLDrznQ0FDPekc_O9h8HBvHnQ9fXWWFV0wosKfSaTrnY1cGaE2BOoA8oHUPfUK6S2Qp3gM5A82Tp6S2e0O6TTIAFX6nJ0=",
+        "status": null
+      },
+      {
+        "id": "rs_0505eabaeb92a45c016adc7900089887d290535dca711628a8",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABq3HkpgOZFQ6AzdCPB-BvaPMMP_ffKnUUqhCQ9QLTjL9wFuMm84PcoVDPD7C_A6M7AzbxSREGIJ5s7Qv3Fimun7zuRAGX5dag5xwXNArDowWhSjXt6H6SO-nmdanJmu_LlqvZJ4DhyqBcv8tRchk4r5ioRbzc_IOY6cN35tJiOzXTjrrBf8UkQWuBeGaKKvifbLHYcnuOHSPG71nFkVpPNIhJRkpL-WoZeXl17UrvD7Y24BozNmIRrxANdxpG7NtyPSSoaRISD_cFJgbnzTucAl8zF9ig2TwB2SCSK83p4uhmP6tlkftXqC_VFANNmn6YEwDPZlbK1B_g97_ULjrTFQvsm14jKFU0MnEyA-B_00hWgNmFvqxv--VpZSF-WvzFbSCzJ5FR1YP-Vm8WPL7wS1QWEd_-Fr12QjC6YFrV08zfrvW3Q4K4sgh08E7z97uMiRHBp3EO6ffvnWcxX1IgS2QRA5pTNeXVlSX2bBs0iR3Oi_uXW32sIDqXUHYiBLZ_sZJNJyvV877kbnz7E6KzlLIDiNKe_-d4gGHEnv8MEq03xUcYgurmIMT_WzcC-__AnZ24T5_S1IF_HOUXKS2eAoDRByAvHkmedD3w5O1fNLCTlUOw4DWCS5S1363fW_fDTzgNa24p95cdMeUh5qeIhLiPuQulQEf19N1TkdtZKcmXUb-4vStuKIvYvhN3Bxr0GO9QFj5-pZlAqNFUqvpZB0qhGoHHv_Jcr0AnHCCqJxC2CQJWYx1cMyr0ZZkWLehRmlQKfob0JHdA9UiIz_GA_DYIP1bTEnXX5AeLi-9E48eBic7xnUjLHO9m2UZO1pP_1rFGULqqV_E0LdjptvuiATD_2V8P5SlJV_ML9pXoMe5O5n3sUH5e7CSux2oJP5L06EQ-ol2mjlV8kds3-HXAYVttfAr3OcjbyraR8U54B53v0lzNhnsxy1esrSDNtUyualo1cRMAiXpk6CnH3t2T5Jp0bzoQ-ZYPhyMbg1DFqusRZMycGSSAQFyqtL0aw6-t4E8-66tcNR28xeA0IZrHZxV-vOAxg8X5Ublqbgqhrpgkbt9M6nuyoKgOL-UfDsX4O0RGN99hYz4BqEnKZ3jn3s_GdHCjj_ZO14RQEXOJvo5_yulK01BVLpKnH5HfNBvEnEx_SszA2JN1BuqiTVk72SUKC5Mt5snqakdOKee7slNmmX57gO2lZNTrKaTi7D5TH8GMGqo6GZszHJ8L8lgbavzSU4RYu3dqywy9Ltm69Y6kfeVZWohqyPnD7UFy8Ori69Sbfo5ttnukur3SmsQxV7KQXu_uu7-76c6VR9uAveWBNfhM4gZoFeNzk6WNJ9kUk1AO861brwk1m7Qp4SWgAjZQOW-hE-BPfru36nXkPepbHiP79O2Zthp8xu1oDHE1C6dtD1ATBZtfWaXE9YxT5Ilaq_Z63ueUA5cn9Ms-ixEigPv_s2dlTg64N_3m2tc1ZIxaGtxQ-yBCbMpbrgnS3s4Pywac3K-dmLsgMgQ9OnjpSV28yrmP68B98rSoRkaSruuCumHuIiIfUvUW-oFwcXtOiLirUQWwKAFxwT3iXtFOZ2MtnGgHu5F4uVPlQ_QXiYrkrDZEN13iXazdn97eVocrXaHqqf9l0KamKY6Nfkq74MP8QFITF3dGoU36rwUqLeCG1C9E9Sv2IC9nbcX-ArBOPb2dRRZLWdhInxjV4wYoBiAZgfPeNs2zWNqNsySSKdEqbbIxHJtxG4IgiOOR0g4vskcUIoPv4y96i5RqhKmWxUvn8z9URC-gWev0RkGguga1uZhYO4ZsUWa07mM9CRTQR3sqQQElFtspk0gvHO0YL6XJMXqNG7MefGL6rbHZJOY7viWPJ2NcNrr1Vg4-l_dg6n4Vl2klQf0dOaResgRlyNP7XjS2Rw85fRK0qqxsR8SMZrdoyShXRmQxrcmikhWx83GpK65W-EMKG4BiwoHAyjnmgiyzwx1Y_7I8YblYo079WVMOR306AxPfEFbHsyJgZcX6Ew68ScoGGKR7Ro8vOqISAczzwF3MpIrx44C31hdv6-7GpbooCQ17nSog6offSOsUlFiH6WPOmO3pAEwdG3l3kqX8f6jd0TWKzLOFxQV9K9mFHBUZARQtlZ8vmwdAv4ucHvDz9e2V_Ntb8nwZms_6kUPfRhsyKwJ5dcIWERaKjJ-gW8iWVHy5am_5hhme7dsjU_Qe2RJklOkaZiy0eNLYxpzgH1Dw6aQQvxM8igCUPH1rNWHKAQgYpnRWrUtgau135IxpbKM5lex8YTKPvHoEllySZQKobsVt35QQWKEstbFnpU_SEPRT7sVA_2Lv0GADuBTnRI2evcVE8UMYLZR12GpzQjvXqW0Z4N2h1lcHSWm3SYwR--yKB9WO4uCmbt3rTyjz6g9dPflHxK8EOXEqy39fxbFyIkIeq4O9HIlMvUptx4vpO-pRcBBeV8swgATQtTj2hx0ajo4WjuR0YwUvFnpTwgutDVF4BmCkLf1S3Ovos2oMfL-2jZZktUBxsObei75i_QGcFcTNngZ_hP0dynJd8EP4wI8pX_kLJuBzLK3H4BFqndkII4lo1xVA6CKUKZf1ROw0nC9rX9TwhxazaohwGqCwWpKIJpuPP2vj-D7QR-LzPNSuu02ABnzTd6NlHYi2ZT1regzbxXhpll2_o40HPzp3qvk1D0af3NYjMRSI78DewOVNJ-28BqP0uvyd7hTd0u09jpMNMqUu1fsba1bFtFb5UiGNU8WLSRjUTuD-DQxHrTmJUQoCstQx-L_Y3-GKo5MIxgbuf7DI4cVv6Alx6zCtvz5WJg5rHNrLrsoQz6Ux36mSy5Ir_CqmzH6U6XAwy5OQt-fv4Gq5XN4rRDLyNR_6dMzZ5GN1vkXsg5H1NT7UMY_9lwyVrNFDPfZo_JjD1Pn5Qr843caXj0vrueMB5P1Uii_OBZbAzLvCj_4xVcDVK5C0z0QdsoWW2XFrxTSM3d7Ux5pHWrzzNyMIQs2v2nRKYYtTq7wI4C5OMdXUDG9sUVos3sRmDCKGwRCOe-20uKRc6hGB2EMiZFor5W9_2qtuwWNiqgMFLOaxjkI8QcYqVjwhxmjWHXxYvEjT4M1fb80EE7u4JNwGRUGeuTjtFghBlX_9qPHHLf4580rxYlLtfExA9GHiN11L3symcZVDTHLXuC1zmi7zAuqG4mZKF1Y_8-gYOXOpRAioZmVs05Jpw9cC7-on8AHgpOgWhMq2gDyNPcftwQmQ4XfensiZ7Ls2sPHSd8SGuRcWI_Gsl7qcZUiaUkz3eLCM7rME8fhs4FDD4YQnWLyxvqA7lWJ3KURa7kawNgEJ7W2hYLaYT2gIC2GV5zdoWRQISrHUntkVcyYhZLJcpNLVbMNsp7O0l6ka2PhzeJL3aRer2BtHt3BwFPt3u7DBl4qVpYNpHa2CeHc9tGFplZqmWWlQHG4r7pEMi5kcCWTuPooYxycIWZo_z_Hd6BFIcOZcPKEgN74J7BJnv1xPC2PAWDxy3-PE8sH9lnIg7IXaZo9bjqpfX9U-f1_lEKa41wDEMLRSZJVHHE0Yv7zA8nOwT7lHz1LTgLuiYQlLVuIA0uELMO0oN5QMIEYscSHIeqEq4bKx8LNCTW3PAiC4h3w10lHzrounrp6J6-9_z-WX2HaMSQDTu4dC65tIw83eApjZ8j02a69FRvso76nxHa6FWEP3OQ-3zosBi6g9PF1QeTeETuEpnuKvhV2q6k8_khEmwq6fI3F1kiVDwqeBl8Gic5T2RHpsjv-goaoi4Ty1oSwQqTC7N7F_bts501tCr0Ji7eE8ZweTIxAMcHgGl5vLH47DXWdZoiB-qQHDNlSfRAD6zUuxrGlZd8_wfCViyO-pXYx3vPVITxRMeCjczTV01LMnHpq8yDNGdb8Xu9T0TDQZ54pDvuZundImSHz_wPJcblTf7vOC3t6gYE65UhmQI45JhEw4NgSBWqCkbZyWbtQdLOpiO9sluDe4298BFFGCRE0HDViLLA4mnnrB7TbLXQXOmde16jNSe41ZLZbolcOc7yy0jXVMUzO_Kij2qNBvCIhe4HpRRdz-TUfwGDCuRS3z1v0tF_KT08-GB9C6P7MUp24WgAEw9YpckiTRlz-vY622cuDEGuNho1b5nMj013gdDGxYNOPf86td0HJLfSvsg_BbLIIOXBkG3CMkjoWpyibqui2EH2g4FQz0mUcVqM9iAsdSsO0jxKcffc1Iv3ddlAT7hFI3jeoNyLmBRsmsHjHKpUgPzfkjjTISe0PxBPcIxYdJeOA5_q4jk9HF-WmhA5uEoHB6kpBcHoC3INnl4IQS4Vludcf5onXeeS9p-uXc01J9Rhls9SXSM5yEKlDn9EVl0f2Zns2pgu3D7ku-I0TvDMdZQlFXzt9-hxU1AKPbZyKxIFVceEmw-jFtH82_-5_Zdrz46z9ksEaTvcNjhs_PswWpcxodbL7mF1S-kZNQJY-Y4xUDjedEHlvTfkxmkK5BfN8DwKv1LkHl3g3ybEW-0Mwh-Lh1CVCYHYUizsk48_xy6DNMUnZNpJPFGt1KgaAi_JIopRA9kJi1cc7DsWsoHsND7_shEfBvXNJDhRzqyT4kE4TYQZHj5KYxnxPTfzZ-DA4jFAkrTdGx6xY5voPKFruA6IKhuMw8Dd7ZMxkIysZDGJttVzM48Xw1NbLqrPGYm7LLFHO1Ti5VZSxercnjUIjP7MjzIKMK005GB93CB2bnZHKt9XEGHhssHTC3q",
+        "status": null
+      },
+      {
+        "id": "ws_0505eabaeb92a45c016adc7903467887d288eef3251e483c48",
+        "action": {
+          "type": "search",
+          "queries": [
+            "site:lear.com investors 2026 Lear Corporation second quarter 2026 results July 2026",
+            "site:sec.gov/Archives/edgar/data/842162 Lear Corporation 10-Q 2026"
+          ],
+          "query": "site:lear.com investors 2026 Lear Corporation second quarter 2026 results July 2026",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://ir.lear.com/news-releases/news-release-details/lear-reports-second-quarter-2026-results-raises-full-year/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://ir.lear.com/press-releases"
+            },
+            {
+              "type": "url",
+              "url": "https://www.lear.com/de/newsroom/lear-reports-second-quarter-2026-results"
+            },
+            {
+              "type": "url",
+              "url": "https://ir.lear.com/financial-information"
+            },
+            {
+              "type": "url",
+              "url": "https://ir.lear.com/financial-information/quarterly-results"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000065/0000842162-26-000065-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/0000842162-26-000038-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://ir.lear.com/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/0000842162-26-000011-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+            }
+          ]
+        },
+        "status": "completed",
+        "type": "web_search_call"
+      },
+      {
+        "id": "rs_0505eabaeb92a45c016adc790539f887d29b3a3e2ca95c0ac0",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABq3Hkp1veTlKOugoFOng8PGpMEImw42k6XtWs9-P_SzG4mn7pzCkFvMNp8vI9R2dweJ4CmKeC0j_gBABeJr0-es_cdNe7Gxy1BAPk74oiJGVo2r1RCYLtQct5OneIWkLEjyzJNOo5m-tiSb8a0aln6XPqReE2J7zbhpEHrxO5l8lCIS5K2_TCMm7q4_7SUy2LU8BV7AghENzLswnqvb-Bfhv682KiQzA0yo3Tv_AY9n-AG4fHeAr3wbR-JxfFiJs8_0ZKPfvjkTOeJkY26WRhInobaeELiNWqtcIPfXW5LFSVK76uS8oTo7PDYHJ0zg01vbrsurJJ_x_hVXwwEaIqVXqtzxtHktS-i4p0NV3KfPhZzlzExHJHOZKZxOOByYqyddPKsDqm9eq6Ha12BMm5PCwgSP67C74XdgWgSfbgPl9yn0_n1TbPeeMLQ-qt1OPLEXbEtKUQz3bmMfwAn1IS9foSy2Co4RFa72CsiOtLZ0xaDsNFt7A_u2SCz4TSsASSR8CEMOp127IyPCbnyYTwTomuAcuAtGoUi3MH6VEc6aytWt4LpIh7W2lyyZ55K-fSd6_FGRgdDSPoQLJHuxU_xC-6e766AJNGbgRLKbjgU57U4mTbFjfr1BP_yGVhmfJOdu-_S5xvFyf9wFNzRkpczc1bLBwRL6IGE0-R3Uym5fvQdKHtja9h7h0cUEy1vjfvpKo170oRRjKpkBjTITjPuUesVkYE1ifMUDIOtKlg0cFxpM3ExpJDooftwbS6Bp1PH_u76icNCkwtEs-5Zv-nn6JYI6VMBFJTiu04xWfLEWEq5E7DcoDyI3zB5b1XVOp8XtF4p2mdnXC505OZZg5NPlOUvRlu968ONlmxQkuCqdjuOEYDbl5W3qeQWQ1ybHNbnaqrIC-L590-boWbhzDHGD22XdcPsDMoUAcNxM66vu9pJhRgOrHPWA6mPMZhLeo09cx-ZB0WXqlVDo0w7qI5U6jwYPcMdWwGTnR9-1A-2sIUtJ_zT7N9-YoRQVCXdF2fcnnWmT-nNoMsl5PLjAvxK6YtMKN5esqzodIxXzrspXyzHj2c4jLTmXTxqbtXWRCi02XHkmlWrTOsPi9O0hrYa3TrWUgoURNdvQkxBHzLKW2ROfQUWo91b2Jxe_yykk1UZdKitu01Z9_kopjJOUukjaItySpPBPpK1VqNIm11r-1k06lnjkZKptTCKek4wLsbH-kYWBqB3DfvAtYt7v2oYUx8AfoPmz5GRgSS-uZ1EmMqhZP-muHxZrWp9Sw58mUnl1D1iiUqkMbTV68E6zy-zZmWsUyOgrAX9puahFDWrIA3hrLlZ6JILBtzT5OavSvmeFjGxu3Xfe4MDUz25wlQOJLqpfUa6lYm3wTd9RhFfBOwflUtpdp01_z-SmPf4zRaebaY29U8Lv7akCrcEfrDlMOWKI16WpFc8T0_-0NmXwqnMXSfpZdIHQUpQCaul_xIkxW0pCmzouxf_BAbFCvo97vnUcIEra1wefeGL5KFnDgWeXEgtHpyd0vrZ1Ve7rVa4hfTh",
+        "status": null
+      },
+      {
+        "id": "ws_0505eabaeb92a45c016adc7905512487d2b0f6fbb2feb3ee07",
+        "action": {
+          "type": "search",
+          "queries": [
+            "calculator: 3946.2/1677"
+          ],
+          "query": "calculator: 3946.2/1677",
+          "sources": [
+            {
+              "type": "api",
+              "url": null,
+              "name": "oai-calculator"
+            }
+          ]
+        },
+        "status": "completed",
+        "type": "web_search_call"
+      },
+      {
+        "id": "rs_0505eabaeb92a45c016adc790a4e2487d283e6f8201b592fe0",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABq3Hkp2O6egXyNuuiPPgwQrPffYpVkGfd-VATsUPY5l3PrxQ_kMziOvCHZc0WupfI0iIVrM5Ld_S_G7WdSiUWNi9hPYE8wdoz_39KUYURf17ooSLXXt2H4AKXZPkxuu0nv6i9OOPO5cwlVFuzmR-xd5r80jTaN0k-l8TRN77esIWl3wthdYrnHv6mT0YlfcTIs7LFzAaGJ-PTirTbX7X55-rp1NgVzL1HM9aMggWye4VkcP3qznJ5ZNIB--ZUfjcGtBX16wMyRxXCVD9Wqjk1UCPdXsrhEaSlNwMIClKijWQMFB0SNP4B9f7Pldvwa_l_wdXC915sLmpVvknKWvE6QpiTCDAMRjUYmOmtOxU_j8J99SAne5-LsKUL-Kp8Vfk96jBZ7K6zmmky1RNsGH1p1sZeiMZb2XZDPA3IGKr6hYIViR2fIICAKfBPje08diL5-jK7GW7n7Y-OLL86PE5u4blODwC1vKSEokJnj93yPBscXTRc2OqjytERyFdH-iY2U2xi_7gmPESrQwnxaGewbT_-jK_5xSxFMX8hj3Eg3h2sZg3Ls5VN58RbrpSvRMIYDAIro06TkIaUtEQkEF4LaickyqsNSeKIS5-hh8xf1k8EZT-ApyPsBCdrR43goh4GOLsAIus2MdXay1L77QeJoy8DK8KTGMPKwe7hPX9UzwiFALYhPqakyNiumMgPLEGt5NVXT-UtduBTNW7_1gxxLV6Qd7n0MG7RKUMO5n4Y-XapybLqOUAmOtdLijbOnx1ceK8VO8pXcn_Tm2IOASk0ObLkNj0mgvz9WjKy1PoDjJP3qbn3PRtk6k0f5xWoZ1i_eoOzWPvsf2UvkoeZsnCztm_aJl4T6xmcFhE6nT2IMq1pvSymKFjPCvZCgRlR9cll_UPI6WaHG8SIklGGnIMTB2i9FVZOAxTOISDH1PfMfwnzxJCEhqsmO5e-faKte14FHMqyg_7DZ2z2qLkzl9jqU8kxO2QisKLJy7OZTpkNzH1Pdqm-Z3i4MwZ2-zQEMRg7UhC9Bv-_G2286523Sj4IMZ7V6LIh0OsXY2AeTxjvBkoT5XP5p_EnRbLDew1xfqjt8L0jG87clf1ojDyvN6QI6JQfRgGm0SNf0gYkq2vXidfnyIRhu4I5XJ3gUwB-QvjA-GBrieFdlukOb_RcrTD8zzn-ozZgbpEOWazxVXcL57zcKzg099Zri7jCh2YgyeFcI4ieLBDKfDsrlZqkFoCLrYA9STwVrmmj9e4XmSFR5UceP8B6bsABfU_CzShaOs6iH3_agWbFJfDOQ4noP7ytIPB9lW11G44Z1bB0f_oMB8DVONyNRSIANuoSAWnvcVKhlX9FkYfVY237ml_KgAKK42Or3Z_sDu744acAOm5eKfEoxkVZb2L68HxiUp9Pt9uv-YWl_vXKuxnwcySDmjuIob3unlhpUdlehKWG5UaBBUh6P6F_txuOY-fXBCW_PKMxFHboQBq8UuxtEnUBTvibOCq06la6jM7YGMDr9qZe5VXm-6gIzQtzKg6jskwau5cgZtW_0LIeKnu3vR9sjTBKmrybeOmwrhKLQYcychoBDsTWDnJKYVoYGYFo-L17lOw6W_AXFTf_ut_PzRaUQ-nJxdzYYm1xNN0H3hClIsowEJgjK7jpCgI5U5OYCkD0QLfzpFTjsHy_TI3hgsjziseXiFpIVBCeDTwtLI5QqZIN176ZpgazvjR9LJaGct6JU171vedXeNckph8REQ0W_gXLuWgDbOLaSFeJhvLQByXx3ZNLqMpD1Vzyts0ndsBFQr431eeMI0D95qRFrCnb-EQAK9o2SZxwmF5u3kNHbTyVux75LIY4IpE-GfMuKT0gWy3vCAyeY0VfWoFrRq8HnTBMoIfHSqxGiIF4R9pmrj58U-DWxOdXUoMSNyXbEf-jLam6cNxIDCtmgtXbTKxf5XGQaFagiYiWFCMGIXVwpb-UeZ3ULPz5HTNNHRqf8nRbE3udZ8FMFF_WZMtxRFy0vRzieLg2gk2F-EziobYZpgGZaLYuiM70RdmRvO1aoX9El4D4Mq8DdlPVhyAO0ng83P1Q9WaqM0-Bp2EXfskikG_xv4HrH1WqZCwSYNCou8GkSiheWVXq6lg5pOI0YYR3qWxSAXkZcLUyUDNISWJH_ipalKA-_QenunNbeWUC_Kxqmpe0k5bEFpKlcN1Gl-UuYEPNCz7qCmA6oQlu1NcQF6SDJ_yA-bLQZBhd6KMyGNWZ-YjekSNiltFbKa-loAibEXF-sdHVnX4XtcAJtBPCHnzBcwIcFQzpxja3zdy3Ii4bBUuNZFu8cG6xqK0BCLdeYGRLAxKpWxc0hZl5IvFiG0DnA4hXG2e87L3pzCobmtW5rwOo4427nKQ7fRhlQoBU_duWYX_nW9UolHO_Forxsa8g85dSdfpHJL8LWekD7aaNMbwjuFrK4Qc6I5GjI__cEfV4dc1OMFmx9PENNrICs4CVM5InnUX2tNALHXrhNd6jIQc8Yi73UbgKkQzRT0UoigvmdL7WqKIYgoNF-JLU2SYNgGqnBuSXjPizR2er2oQiDQ8CiQGd911dVhftc3Avncq4WgYXl9hEUOn5p4V1zbnVuQnIRHn3J7QaG-FnhtRczsKzsD80rlnAbh53vcuZvO9hJ0IndOXoIhgFBzf8edqNDK9J1xDRN5V0_U-OkfiSFycO_h9PTx1u9M1fnAbEQIdmT7ESZzz3f4hd-wm5Ww11CE9cB8jSBhtG9e3tYTtlp2cdjDDxMov5dNafYZxkgLNTIwdBicf0DpWCFcmE65N1uWb9uBHjdwBo8GbZ-Om90u3Lehusr8L46JjVR3Tj1aSFU4d7cmGdAsGDkdeb-8MIF_LPAhMZe8lBqIZH8SRhqiC5pa4iENgbrBBSgaz6cPXXnxujgMVGd8x7jNMIoepuF9yOk6HCQPjutVEWf46XMefYhtlgpLywP1KKrnw6ecbai7H2UZdRlzRpDOZghgaYwdKlx6uEGx7tz0YZg4YSDChwsFxwlkOJy-i87dRBmthDczOk6fuoZebag7aWy1hFkF-89pfKcHA9W9ylnnLv4cStStq5zJaJTjBo_hvz_bldglsIfVxzEW3f6nXHSKa904Bqw7dULM4yqerBYJIfY7Gzy96O28rFIvT2xPGUrOYRvyWm1YhlCijDbjHrGtuEcGFtlrSULTtdqrNWVToSMApuP1ae4o6DuHpg0BxQ2tvVCO3QfCg41r2a46JNwZW4PIOcUvsaEErzw_nWp1TihyGBvahVu7HrZFPdkOmnZ1LLW40-ylwJD589OqRN5qDs4xU1JpoYFaDNqinQRm43F0xQ7Jz060n8int0SMiNcF7kbqVITTsteaqJdFAIa7ADCDFyG_ekw84WADPJVgPpeLa_n-wbymvDNTP37jcvxVpmY7hvZxxleAPu6yY6gl1wfMKMFeXkaIKd3tM85eSV5w9KluSK2SdA2oRyepn2O-HQJ-Ao4M4v3xztTFY51UY9LHncbPojmO8jmmi0w3ir7BrLF7SM6ZHNG-QMwcMhh1ew62mPgqJlajWJO3bnUm73HyL0haHWtYg_c_liMx1p0ymkFYhAgM79t16CDJxV_gPHCNzya3ZXghnnsGh4pmN8htgQ6Dig=",
+        "status": null
+      },
+      {
+        "id": "ws_0505eabaeb92a45c016adc790bfb8887d2ab3124bb651b06a3",
+        "action": {
+          "type": "search",
+          "queries": [
+            "calculator: 289.5/1689.5"
+          ],
+          "query": "calculator: 289.5/1689.5",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://ir.lear.com/news-releases/news-release-details/lear-reports-second-quarter-2026-results-raises-full-year/?utm_source=openai"
+            },
+            {
+              "type": "api",
+              "url": null,
+              "name": "oai-calculator"
+            }
+          ]
+        },
+        "status": "completed",
+        "type": "web_search_call"
+      },
+      {
+        "id": "rs_0505eabaeb92a45c016adc790eff1c87d294779bc507af448f",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABq3Hkp96xgt8bTwf79ndw8XBm1uEIxsVxyNYGK6XUXeMzNfqJb3xh2_8ssSAIA-yjqXyxGKbmvMf69CUGisyHaUGutaQ5kdsIOqVsmmxq4vsU3NRGSJ3uQf2515SSumioLUMHtemsBEwhIT8gAoglFuOey4sG6uIbt61_NEJvm1eWp_hZ9YzXXsccYEQZFD39iy2kXz7SiwIFij6Wwm96LvRE9HUmY1CNL9zz89JftrTNN9M86zL0cI9F2l8igySRKGsJOGzy5b7I1TfAGCJwXIr8DupKHlqbd4UEiXHxHkGQxcEBFoA2Rrnei6nUoUTgpeejW1bJvIKYwWYixRnx2VP4kaIOGsQ_jMNEK-GDksBBL4ZRopP2BemvkZxZLQSvVqomUbzUpaiVEfw5MezXMzlJWZNbcJg3FMBCuxMHKxuQN6oExmRMUmi274FV43TP-JUDvFtvttCHbTnRsKLTMAbb-5oAh63FiOCCVq4EYJwjQrWgh6BZmyAg_e8Zhn-le2_-w_k37HHZIw0D7iCJfLtaiXzZEIS6SKWU8T5lwpeIsF5xcb8mTmJFA3v-puO68k-J74E63ovgJqLuiRkklP024fiuUrecCr4267G0ZFW_s7QDiTU9Rm-51Bo4zvoXn0HAmuv3LmgjEWvQb9nO8addXTA79hpGFaVhikf9UdIcNIEkiIsDjkp7xTgGijBsRoKXS7M7hq3tbSyU4YSi_TgTXL0UN7JdEb7LjE3uL3htC_-XNIcVQVyTWWcfcbFB16MI5JxKrE4aBxyvas5wbjySqeChhvc98fUOm8R7X1DZcxT8qFJ_P8QWHHE9cF2GLHKGu2pJTOqWA1FHYGJsh7d34AknWaDk_xfPB2SX7hbbo4uqm0v9F0ZMX6sXFijVJKJ-MmXI8cPIhE4s2uONsJ2Ry6Bxg2ULvWQ-EFzHTnmFsfWvtWA2l_7sje6f4JmX_0vNhobNqkc9ZyUduVtR2HQyuuyT5ImjBPBEMkBnJsAjl8TJTAVOrgGzu7GwUvfZL6CR20pEiATfvYZLzuVV9i9q15XqNERSWqVB7zwxnMaMZpqT-MOCepd6p1s8loEPdrXNN2ol8ucAl7oS6YICWFZ0nmHNVas19PZsVHi8zQWedr25O8AOelDxB2TgseCA4yLX-kvxW12oEhDM0XIv7sWWdJPBgDE4YE7m417VdyM1ZxeFKeQUV9hxM3ZgE5P4WeE5KKJ5DUlI51Pv-uDlwhQj0Ingz06uiTQeKwFO5yn_PxxHhENi4C5cOn7O7VrRGSZEJjgLMa91a6Q8WDqyYcPucMOkecrUB9nDSIsXXI-NR9beXDlQ7EYw76ACMH0oW3ico5yBOjNT8W8ndsz7AUUl7suwE7QmXLBuGjEAJLYDBKqMcjZE7Sgdg61A-ne6XpMU6S17s55v5k4hyxHGrKwZcd7_QUSx3xPW3ObILKlxn6GDQde5V8NgStDQRhOK9H39EQU04Ue3X9fsoGmHZSj-MCb48F1jdCGWwIADga0YiUvbs7LDIS-hsbZ0CJfXEkZA7xsNVetYE3iwhveWyJYICFkLB2SrWDiT9CuI5BRBUNSbkMoNREJFABIJot5OtHgLnG_iKpgZdM_E0scQHom37hsqXhVXsXSJFVFRU0o5hnsoWT5_IDaRWVRWyskVXtfu0Knf5MrNZ3nLQruV2ta8WXs8VrrCL2bpepoAEuWUNmp6F7RmvpcfKpYaQGR0h-84DjCts6HTzQqJdsWykKOJka5GtkOQFQKX4eMvUq3iMEPBgPX49jiFupaR2DhfVp0lsG8qxX5FlXg1owxdp8F4uuA4_tImO6VG4LoP1s6Iw4mQMIZu9yV1b3e3Kghp5CSBMKUcbQf2i4WaMzMQfEMbK2QJiOrOLvw2BR8l8-AXHYQZw8PhQeqqi7uRDv6gAN73VUGnYNCMShexDOxIyhVqYmWjKzL0lOxulYm-cPtVW5aaxN3_cfnGOJxHi5scbJmDFTSwmR0NW_-5Ix_3iz2HcRHK_WlOzfxCmFxdYS3hf9jPDH5t3kxBSReeqOYCvJuq-9-2r0KG8AVUj9-3rbHGk8acfOHGB-kDUgInzEyNIesxk_-KgVIaWPjiHq2H-FJzGk9gCztgC4-qocwE08_EVi3QCzhZsE-jD_5tPoqF6HfexqZTft06iEKCmJlbj4qFP0REMylNdFjZBw-ZYEbNGq0VNUB5tkHO_vPVjrx4TIpAZ7lAfOP-tlXnCg_TrFrDKm8vtRhUQ5LaI7aQSScufI5o1InudJIXisPOK6OUatvabE20g5NgZH1kCUTIlF83n9nZf4uNCGb5EyO5OS1CELmBGuEvcCAGLAsG2rjl2ciUR3PwQV-MjUfHn26VdrVzmtpzyUufDpg6qOxJ_hHSqx-QPUYsFhPVPTwgCe01QKbvTag9tOjvyBL8hrH0-_a9KvSPbR_EusZpZFHwBJlX1WE-p7urqwzx12Ui3jakpu1wS_P0FIBWAdNSISpM5VnJZsMUA-Sv7MrGAlehzbxv-vyW9BNiWnKaRdfUnAiTsdR_kerhCXLBrGdof01w1-HJlCU6VEk24pH2eaPWG_Ro2pLa7DvzVWCpPwRBD7BOc-yaEWaZDi0w10bYD8s9ur5y94fvIkzW9uSotizUyQyyYNuj-EiyI2JsJKUnNV9UiExENcfuFWWypl2cIQP84v42wpXmSBQYMgVmT5TS84j4KSjGq0MDTdOOGHSB1zMXH81ZZH_BBe7lxJq1-6r1Rhoqqabpg4ym-czb1VNTeIuzKH_vufGmNyUZc3y7p1FBnheyWPTDPX6LnnGzRHSQ9huEJBBAuum_85Ub3gi56y1MZsVzruDaiBw7SexfLrvGEBAxuA1UGt59Nm8D3biAOixq5j3BB8FMD0AbRBA-eJoNoYYWT9U_X_Y3amYVOlx0Fbqlw5FDDI0eQHAH6qQWkNWi-zN4ryBhz_pWdC8kZZucQ7hD-QXAxnJQH3AZlHUDdT1r_zd-GFGGdbx1EzkdKC0QajUfq5VgmPqdaLyV8XKhMxnQB8p-xv6bcCCbZ57HUO-fumSClm3GoGRt3O_1pvxIQuROydRqWZsznBhAV_kWxJBt0-0OeNW3pMyxJswJLGG_V7moB6Z47E3QfitEqxPZRnqLCtaTNpeR6ZfT2sp3E5PhMOqL_Cl38p1MrzWaUhaDne9XoSLS5e5r_nmzhHOrn8UmW5gkZdZD025qq-xBi4rM8EasDYS4UwolgGWK00xH-bKD24nDFcXCU2hASOorNVQj_jZZILutESwJgnoxdo448xBvSi0ncRegbsTS3_51Rjf0hEGSIjDhTirKTZoV0mgfC_3Sx-e0PuOfHjV6E1l8zYUy8OMiRlv2BrhhqCsHsyfIK7OBmPF1q2IamFNusMUr96pQrHep5o71WGFzO7H4Vsctoe0oKc7FYfa58jCvbpj0-rlKCslDAH3XmbG6KCzagMMhoX5r_Zl_6epuYhzyqTK0mH9_AfR1KhNsBU1LooYHblIYYIjPnwivnRSW2p62cN70rU0103E-QKN5xzoPhmUltqZKVVdjJqpE3N-ranx-wtG-l6X1JPudDRBxy5FaMMgM55ZBRd-zg6z_pZJfrZ5Q0DwLPSvNKjZJlOlPx8SPukZUKByj5xLTxjNqQLM-B6o6PUEyM3VgpBkREs1CEOW5QsIvHcO6kQ9YVcEReb8c32INzLEh04vWlOHbsAW9VTVvx3thJV7I9Mfq4QTIli-QTSRzbVoA7oWZ78B6YmAgZtnTIO9t9J6eXV21MesH_TIZdrz8gTUkPVowpEo1YZVJ_GR8VdlVCOKFSXQ0LtQKp2E_DGScXpmlMCC3T3cQzkonUC0HzyjuNdkiAKRg6-WM-KSlCQw7lPxplOAzQ0WcdguvJaMaHOfBhjPHb7Dz0JkHIeMXbgwPnpVufaQgQgLDI1JX5Jj1tbpgHFN9HKU7ju9RsjZ7zaUMt-6xLLsEghYLh1UB_oGSMekoM56vlYGGWBaw1WDZu71921ciatlvQz1Jhd_QJrQCM8-k_lNHNZo52h8n5mwaeCtAIuqwpnQwkH1_nQ_U4KBQOeoFUz56kilMTcpPMYarbp-5mkLrRHKzdBXFlyQMG3xi0gxw2y4hFqvlwgABU7MH18fVVkFff-akwgfp9ScX9mVoktlaiLUFliplDD3O1_GiiNHHsMy1Y4S63RRXNTDI_-9-yhn4pI-OWcXgdqirrd33-w7_QTiik66tF3n4N_3f5hrLhKdvgMbdsvrcRLSBxG66OuEFT51BcHyNlZLI7LZlTleF1fVWE2lxQ1q0CWavFWGDxNwWP8FCqI5UoPBy8JDABzSui2HbRac1fcIiQe-DyGToUw5YdLHVv9R-WvWUwdll3LsP2kbkvCvaIFWdFSH-GFl9gjXDAQIRUHGCA4nxjU0n6Obv2t8OzzmQ0LdkJRI7wvQ4iXvWkEE83or8iN5my1nYkLOOasexkHnOhpu3hffA9LfUXaTCs-rEJt1glhMzAKDvvT-1Js73wNtRYUA5DOjqcGc9fztygUxUmlt0Bmv3vkJ2RpIwHdjhNVYQy2F1sqOS9ApB0sfu0SXo8IxwJYlPZJbW2SFr82PH_7jJmbdBF5JC2XlaPJ0kv4RrTmrYZSlfebHB6bUbRv-H5d_76MfpEry3_9R_fQUfAvEqqbXYjaZkeTJVVkFE83KEeCm2wM04gLawGQn-a-9srsAdvMhjbs3cQHGeGGdXJKGnFNoFqbMiXiBZxOta36ltHmy46N4h8IqYZeykKBO0jmTBtJuD2LN3BmMES_rxmzb6HNZyLjBjbO_NmVu70tm0mXfNFjrQSEV6zMsTaVhewCKZmKbwUGoD8VZ8MDrgRnwVnjIsuP0jMZ8fJET06ZT8ayRi6eSgJ6BeUeJrtmlKg_r7Sn-xEOnJZ9L80f0kcZeee51xy_vGHvjnatOpZEJGywSrinqlI_3qcVc6DjR2Bs4rESbKoQFAdy5a6Gp2iLcIIHe7HLMqhDf-Hng-JM3nI37LUCZbtIqJB8S01Gc7VGgMFDFYJXdi1TWWwjR376G9zFmjcK6XLtkOkYNwYM8z88EVeLJodbgvU1PcL3tNB81w1DfyekfjTAhDUP1IJYKfwcfe0pGL8DiF43QhgIRIS1UQzhrSFDg_C930ZbbFKpdEA15Z3aPQ-VEBWR-OT4hVS7FsQA7_g_w4kELrWsumwo17tcagJjsgDAFi9_1IpI_sZl2LTnVhplRIsOJ_qlr2VWUPUAfwdyJmD66k20pQr_puG-RwWDKXPvKUgIulFOmyAepGBoQVAZDfjx4bi2GCb63tE4zhCmmsuf9GL803N6br9W3UengoPcjNg_3fquQf8BCgKX43SGzujtr-Nh4_2YCnbr14FCuhlQSbs-vYXUyuZou1BrVN9-1kplT1GhtlZQBn5WtAAcrmk-plWWDQkeCY2JVkxZ6cGeKaNOC3lJXMAxjcyHV3bM_6NihvTBN-vgG211fmPz6e_phmGQb6sqdteAqrK3Mo5fVbi3KELMYwAXEUBWzbjLfMFtQCW2XpRnliz6asXrAaC4SYM1PiEuDtgrLD-T8z6Zp7ADeUVHC2xvBN2oK-1263pdmHwLaFtHPAjYAK3XRCBYbhJrfaO9VcJg0VpGsA6TUOpMw3MAhPxPc7InibohTooRs2COnBfBPkSDjgaRgH-WwpHxxMp-E1wyiErg1CfCkcK1h1nji3cKA7H7IahAxUvGAY_gcocuEqJUkYlDWDbZ6LJE5LEwKC1ah6cHuR0OiGWKvM_sPJJTvS1aFreuN7vWnSWrl-ukWj3Tg6smKbgSVYbnUEgdltPb1tNZ0wlx66K-zFgMoLBStFNh9iNDRdYlYyYUnAfOPXJo2GnRqKOmDcmfDmW-Dtuy-giENhecE_hUTphHCeWhDiBanwkBbN7oN_VbC6Vw9oWO4F19dIFPkPOsU7aRQhGBMDyzQnZ5Pe0Va18AaEokgu8i3dp3KpSz0_WtixJl6r-7IUqgLJuWNKP2NHMdEY7r9fNF8x91FootBgs7NFTHfG6UXMdxMs3rZBH3L17Xfa5A4ajL-nd9ZbxnHydjXfURzFVwPKnpW5rUGVFmepfUv1SShZOUQkMnVNAgFKU58Nv8JjzpfPhPgwDFd3mNFZNh9bC560EZtaP5mXUmOsghEXPcnUDIzy524NgPBVa5y0FzQBjbYKO01t-wvkqLi-8-dPRDZGKAmeevACafUn8oUoXMsMVxsaLJMCH4mot6HSsGwJJTjIs1ZAsjqV-w5R-gWV-2OKjFmsoN9bGEx_vfBYLxfDewffg2SHt7qV71LcfaIsqC1NSySUHV3ostC39FOzZXJpDp3tEdvVTsvNMaz-vUaI7TaRnFzOSmrcT5DO8_lazBUKJRuh-qzzjijKol5shpYmLOHZXuLwSfjz8MOqnWPTMHYkWt_5Tb2obx1Uxd36UF5DZBXMaXfum9rm048brLAv29Rklej63i2ANjXRumuZsHlElmxa4mxX9jKc77tl9hlFlQeLtk2mzdaK8wyU4Lk5497qnnYth6BAK0PqLkead6ZVqqfqT1vIX4Wg5ldrCrySQWBhCPupAtHX1DStBrfMpwbSUJWOpk5SORWodcpnFw6IpI7s7OPcYlW9D0HhGOknmxTRhclShfIFT0tIMK1nipac2BTj3DO2va4Os8n_3ZDpkGYAEKHyRGeQK_0PBAAY98iSZ3ituHo7-l2XZhhZk2fNvpIL5aU455FzTZ5g1yOUChLFVQaJI8O8fJ1Ct7fp17MOJ1T2Az6RxC49N09blPssUkbMUni_wTZVWOv8L91Z6Eeacr1xAzHA-iFmTLEsk7ObBkmXyUirjfxliTeH1o4MS7CS-DjGcoo25Qa1iPVigXfzJQ0KOUQttt8wITKFr54Z2kjhpHH0jvAkmp5_78V85i2gKNgGYEYKqZUC6HXGE99XB8Z2POYmhQhP5IH-dmUv706DrBY0c_qnAa8LEZNzcdOIUKBouOINcDsZhFSW1eGtVfZyi1iAwztCnF-exXtcYwT5RpD_JrcLzvgeWLMzuOVL1jiJ13y4aAlbQ3spj_FOMWfgTGnXbZm3CS_cbVw337reiC_r3-OYrLaN1cSjcLi8P4sLQ17DKCPPbkuQIFi1u11MyJT8KRzhuTjKUGNR1NWEOCd166HQEe_H86sc_svTUC3Ah16A2UTbp4arPj3JP2diTRIi2Jx54cCFWzDQ_WgX3qhtpsB5FXXG6Au6JcDvyVipVKpPm6xX16DLOpLFGP5rs0zFS5l7AZv79G0KCtj0KjgmW_XwSN0vK0Zppd5B2lh4cXuOdf0fxiQg6VCVgWO4-fEx07sB8dJ2w6nqJAIxHBI7BZ4477Tf-pSI3YRaVn-V1RpsGfPac5DonXBTt0gy1fW6jfNj7xwRowewBsWaaLD3WPmJ0BVwT0VYYrYXjRCAjDd5CVqnee_JGIO8mo1My4Xd61hajnaI9TjcMGStiJjvjnVsMapA0bPNjt6KZhqv5YesseYtKfVMYWVXfpRBtHJyTVnOQ5Hthv5yv6UiJ5MqojGXuUhXEdH8BH4gpKkHFD3UMNAxhMeREDccoyUIbvRHyCnLFzny--u-rtgcP",
+        "status": null
+      },
+      {
+        "id": "rs_0505eabaeb92a45c016adc791415c087d2889c94119206437d",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABq3HkpOAyftNW2mYa3dD23o2wW3cC8WNLJAeESusYFhC3WSny8dsg90mrBKjaT4ueW39bmNPyzj28N3LAwIEEJ6zvls8S-5DT5axGo3A8fuO9u6jBKwKlOa-64nadUjgX-HrNswuVRgivUYz48JtEQl2fdbjvrfXKthikHbv3Bv7Gk3CCb4nnp5abWHT9altkzRHaiy4iL--cuyKm3s3byKNCADI-bwQ-7rPVYLAebrMi8Lnst0Wo33GZ-Ed6x1ijeb1JIk7pHF5ViNJq6xxiA1ihTP8UfL-KKDZNSDmtd9I69GUP1VumP_hrE1cfn2prSBV4V2FhwQgsS2IEUooY0w2lAYck4CuF6HjgFNHLWllf31HruAkA9VNq5iGkrjchTF0jk22b4gxLX6xJ28NAbfY6-V5vPSDGmOLLazQdm6AAzjOUQJE7t92-VidlhEkJsizp65JP_kwBcte_3O7s68KIcFfwxvS0tCh5BsN4fru0-vpT23aRGFaIdhOI8_r_9Ku0KidqycrSS5AaAShzUKhlLqxaIYyTANAhepA92dhycxWylFEjk658vv2mbBT7kker6y_TU5dRooXf4B4sVMoZPp3nRw0lLE8QQudXRSiHvUxHY1gX4HeQ3KwO9syIP0b5RiycgZ-YW0c9rWS5UJZNGbpqiiz-tkGU6WCi_qnVsAEFobFURMjnJq8pkGA7_qHqf3SYhhmyjfJQuy8x7gpPnGUycQnVwndnVBbQBCv4qvOUbhXyJEg6-A9atrOGpRxNp7LtBswtzt98zQ2Z3sm3P07lxw-o0sXC-QP3_PkiynYtKipEIMTlYg4EnxJHONROyWLt0dxXH9jhonF6vrE51-sn4OX2Nqt2zfTgcwWPO-uMLVZg8QY47mLMKimcaGPCfKO7WmVSaQppSiqlwcUs9JLnJurL_W-CJ3XXaz-tTtlB0xzam51KB-CRRopri7gaK9Oed-4FqVaoCOApO_WDRq1J6LTAoePCR4KwegosvhC3KBz-OZNAHEaM5UMHr5b2voR7KtL1jVhqeUTzPK-tt9EgE8uXsdyts-622AYy2kYjq4AOIU79EAK0qqQPZRk7PTFfYiXnGX8889-c9orm23ERF2t3AsDPjGW2-ZFe5Ieic0uG5T9smTyLe4XPfAl1nu26Enn6JOT7Q7i9ejF9rG5SKR0S8NC9FnOBfFVpDkBmV-lkeBaJyvrWXjoEwIMh-tLZXwWB1XyJhNPXRi6ZYB4BPaBq7nd8rN_L17P8qMUdmZb6CYCziBP8Ht03L4ZKPVUatXATMheJpBHgXGDxdwNKiivIA6w1iCRrZc3cnsGvIiC-Pw3e2bpP7cnrcq7FeHHkgo-coHAJuCIAZl3rZHup27Uv68GK6fZCS1uHtR7VjD86yRGDHilOREh6g3w6wWisARM0xlAImBG5T9PRg0Qu9Q1PklIq1RwGxm7exPU9HQ-aHXhcvwB_h3W43zaDiX1baxxaBlLci4SjP5LXQASXb_rChU0xl3CWeUowT9k1k5jQFlfTw3fJnTuBhGjqbDWV25AmwWWmMymKuMorvBHNMmQMvVIA3OEkmijVGL14QjGES9V8ltV_Z8UK4YJoU7otNCOsG9a6WCtorDRVlEWqRDjwUaapw101xlyVYZImBcTGSGmTSP5FzRBCMk65UXk5z3sHRPTak4dq1jPXUqWGS8RGR-xdhKLWYYYa2evwOsCesqS8tIJYl_e_gR68Xkkk5VLLNPtuyioXi7BsjWUYPubz-r9sdlK6KjhHJBCC80qguFKTmzXazf4LcrIjJF0SURO_0hbSYvKTBMQHyT1uTBbE2N9aj283_jLsNBdj_aJiqP_QjD-Kjh2umXGMc8BICfHUrglX_TcA4j0a5UcRGS-EvYeNJXUpzljpbNyAGPGncpRMqkOh1fGEMe71fI-vb0DKUsJ46S0GbcoOsXEJnAdtrX9YfhAZdBsyE6esrKDI8MLisqNS115L2_U1QxciRAhdJqHUuM2rfmwwX2-3RfdCVQ7hnZUfRbCGP7bsFz-8170AF3RSHlWC7n6jnp_3JVasHnOqnYwWD2idEWJkKh1BK-jlUKb0rTW3vcL8xPa3YWESRbVHO4Otnr_meSVJpXBT1pVXnme_tIz5rvM16mJ9ZTfssr7Wb7I8f7xlAHikgPou5UPoF_MgRmY_BJ-jWPUGhUx5x5p_hjhThhOzD_3CEVb3p9qgx0ryS_x5GMm7fh-ZPxoRxp3Fpsdk2U8uO6atVnPSzwyVp9AVGcRWi3S9lQNB40o9dVZX7QCwBtvbrBFUMYT5MIpSsujjohsJbqhw0DJBG5ImF0-ocFGsMX9SfH0wWdxVemCYOyIxD8EzClzhUB5W8Aocl9vlmVi6LXnX85-Kb61G5epdsvsmxngkK0QDSxtDkBDdOsHRvB4D9OhCUr2jgSEp_R6Qsus_o-eNRUchukpnKF7ThTdiz6FkmYcGkfVjXil3E6i1d38hL9ZOJxBctsB_nt9YdurQiEEyVF8DFgmT4W29pVVhQoD-tgsGygWPVAzp6TTtJfFBK_s8bi3LeSigm5FqxXePswCE7mrGleEtoEgmpNNowwcwjUjxqyhyCb5rv43n0Te_9YrergVQcTPQaz-XwqGjIGLgwvZn7tSL96OoRp0psSKsnBarnwlKFxdNEJdz7UiZoOJeaI7At5_Z_SQND5g6ER2t1IFhDrB4BWfJ6L71j_JOgvigVe4dJTJI0pYeMHC3kD1eTQgaKo0cDhW58I2eJ0HVNf74nDFOchhvATA352NhneNuTxxZbj-r4kP6R-jl699uBE9IM66CsUpaZ6RbdI7MNtWOhLIneOfpNwx57OaIRPmIhHxnoFd5a8SkpJyq1dCbU-U4hSIpcc1kC1GZAiQhM_d85EbMIgFt7FG4VNEnlPDtioF6TmpIO5JUcP5yRXms4st9hF7m6J7JpkUyfIctiOQBckHnfh6qSH7gXvElglgG0LLf_p9t9SHX-wrnx5-OQ9MVuewNHE8UprE4jcZL7w5BNq_XE5A6iV-aJ0He6O3JsBUysOUyG9nETueC8anc5fkFJ7RxJHT6R9wicO78YaJZvU1LHWeTWnwbJMnwTD33FHwGEzvSBKooKdpif867b9Q6NrQf16YpqyqF1OQGbW9cAeheIX_SOuRxJWYFfP5gWwqNWs6yAt93Okrgi7O6wYaFOUlKaH-Za9GtC4brqk8ATKuzr3S33l4OFbsIYPBDc5oKI8mmDI5YXa241eEyau2OoMYZaiaHUAipl3sgrUesQ9QyxPwU_TaAeOU-zQ1Zjx4zscycXpJNSXJ0kWNrBNV3ApaUWDyW1G9WF2fSmCfL67_rZ-jTroJMsLQwjzGW1oWp1NMPyOWsMcVs2VZD_0x6imBZbEltoL9CYu6J_VqjXGqog146YIn4UlPDlMeBGVr7y166wrQl86YpVMSFg67UripyEdATCXhBoy8IarCoP_QCtHQY_kQKl3h5fELPAiz8oo0h5g7vHnnB2HCGk5VTo_Rftnn7yViJSvFHQ5AdY8LfFgjTOKRtQFkg94tvZBrPOrVZUfp8osYUsVK_o9Pw_YMepYwsiUl6BP2a7fN9J6PBlbQ7z-rWNINAen2jbOdVo_QW_LhpSDStFg3isRMXnCU6ln6is6zOZrXJoNdAmFDLYmBCm-_5W93UE4Q0jT8rbzhX-VygC6i6BUvuiTxHAYmiQ9LkklyI3oKvC2-SdSKPnNTbekWDoUXdl_4HJZq-763P-m5FsTcdTzmHqARNcXLr_9eA5yJz_xGyUlME54AT2i2CO6oW99QW6hz6jFgi9Hma387bcAAtUcS1TDyk_NLb9qutA_AMtGRlrHp4PeZcRJqrd-lecsS6Oxl-dhcFuut51QR0Cmk4OTGZ8W_bU523BTkiPFt5pLpwgEc20MGyXhrEBSH0XvsftYAhTf4vgToy4vPMCs5C5xDm7tvMfB6eAgevboOYqQqoK-iL8eoUwUEhPU6mJTnk6h9tYfs9U8guyXIPT35z4DTwQPxCz8i1K7punJpswDAbsd5cGpsRmItbCPJGNoomtwraCUeUWbM5K2yky-beHX9HrCSHdlvKDulUEbRqgY1TO-Pu96eLB7VTmi-IL2LA_OUXNl8ral2YdzVfAIwhSSURRcgbTLWv8xlMRv9C2s3DHxN93tdCBTVYIkmaGpE-kWyHNfcKeVbI6YYfYUHkV9AyKG0UfopRFZQ6S2JDUmxQCH7Ea7D3tdyUemebg70IqmoFSi5phVWhKIEisOgBWfj5K2b7fUZvDCGd976A-vA4D43RiXkGXHeZnltqsf3vyzWQ5E4pUr1LIa1e967Gcl0JPRpU6SOL4YBxhKEEtFCQH9vmC-WPKcKhDRVdNOAvsCx6tAbDjGvsSpMiqXknuENzDxVUo9KhFJFkXalNBkzJu1cCoYz7uQcR0dpLbYlaLMkhD6c55U3EDsjBtO56pupNXzXOJpT5aIZt0SvzkW4rvII91G28CBrj9Vpb7uxENHGbc6cawW49yXoybFP-nGUQIqOCph0MfZJwiKHWS3vC7TaiNZAA_VqsxDD_bQTq1C6cArNsI9GxtOjMJ0HS8JirYPZGff949WJt76_lS9IennN1H3J4R2oiHGu65HdgE9kCIWmXUcfQ8OLNgVsdqK7AIR-P7xcPoUrg__y298o0WnmjNsngifG7_qci1Qm7wbLYEDFpLrrcRah5JfE4ismDNWO4nbB7lvOy0j4XO76iFFviFTgMq4IDf4eNHBsQmDF4YjHEtUCtyJWmavjoSjR0496TnXnrdiuJg-_a4rbcZOyLTqBsTCbfUN6K_maJ8pQDi-RJETwxijeHOQ1yH03NT8aUbo51np08tLQGvrlLgkj_KWHVuBPeDXtfK7jVHFDxpqjcL2bmSEKlxWO6SBthVtKHC8iC-XlTlLLjKMhpMwjkkQlgw4LsLWFvNXl8bfIr0hIc_ZPa9qjLPD3z5SFdecgo6anM8eZEquN9DxHZEy7cPJQqLVxleKWQYL0BOOgH9oLOlxcjGiUg2jKY-1eIbZSRdBDheR7gU8CGSwlwqOosH_-2_skp_zotmrdP7S-1pMuTauTeAfg1wOqn5V8hbNddvsYuk3E_sqVC0mqznYD8lxo4j91m8czDNhZ4QaoJq_SSE0RHhBB5TwkjJy4j6udotsOtT5pr7GnFmsvvdNEJaGPCMYV88GxB14-DhXX7NCzwnyPt_5RcTQYR2_QnAM3Nbn2JbfuvScr4EKfia1aZafrB1ywN1QjaGUJjDrghy9GEboFEQkWtp0MQTpY14gcrKXukdGh1bQq1d_w8fwKBL0kQVKIR1S8shuN_VoPkSggpcBH8UV3pBOLb38NkKRVJlrOJMKVkSAXdOXl92EmlTVaCHTXkpmuW8uYvDYjfQXG6qvh63-EfIdtG9Pef7EmBpQaqWYUO0TYV7ficbdtFb8SHap9cVDeEwLUi5DFlPgisgyEhKNfhhTdyk11bYamaHKhe9FPykxtiEgkJJS1hzx0dALg1ZZb79h0mOiGRUXeKjPm6_nZyzoaL1jnl0b_NgUYO24sezRV3b71emNlrqVxnCoIQk8jTNmf83IULeDxHY8vSYcH-G0ozVKIjrHJoohrZCp5HQuF2-ZEG4w4NjYIaQH8oMmEo5Urpar7nrn5I2TkphyoUtiR0W8ObbQwZOAwPPO18Kmqqd-XmOQAGSjFysvacCPJtKcsZOCBkdURW0Bfj514p_P3dVV4vXx585JgLs1FyZ5Oc89yV4dq1yPfqpJ8PBvGoDyktq54lzX3D_07EC45QhIIwfyozSBH3YviCRKkjx2DzU7EDJaKM0_NzSKte5rmmifmUIZ8FmFOuWLUHk-EaN_CQycQNEl87G89OGBSNpqhiEbXscjrdD32pvqkG3KegiGkepPMym_pxyC2edeabvxph5OAjBYbyHsDQ19DE1av_LLxSURFqLAE4dwLOKu42AYCB69QCTgI5lfbeJlkN1Yrky1oqMjYDvNtBiHKQCVg9vSfi07e0AJ9kkzpnp3aFrIRFJU3UZmYEsGiP-9v4flr5-lfPXwVgUPVoGaJsFaWMpCmE-ea7p-aMeUuH2UZy1zdqqsttTUf2mPxskUv1JENld5MTIQuxkrXdVNKD6lvuOXbfZKCKfb_SUIfKxuoyfi8nlT2yTFXkIfFMGD4idp_5I3e17lM-naLRnm94z",
+        "status": null
+      },
+      {
+        "id": "msg_0505eabaeb92a45c016adc791819a487d2b6a6bf2fd4bdafd8",
+        "content": [
+          {
+            "annotations": [
+              {
+                "end_index": 11868,
+                "start_index": 11720,
+                "title": "Lear Reports Second Quarter 2026 Results; Raises Full-Year Guidance | Lear Corporation",
+                "type": "url_citation",
+                "url": "https://ir.lear.com/news-releases/news-release-details/lear-reports-second-quarter-2026-results-raises-full-year/?utm_source=openai"
+              }
+            ],
+            "text": "## TABLE A — CONTROLLED PART A\n\n| Field ID | Metric | Value |\n|---|---|---:|\n| V01 | Target EBITDA | 180.000000 |\n| V02 | EV / EBITDA | 8.500000 |\n| V03 | Enterprise Value | 1530.000000 |\n| V04 | Target debt adjustment (negative adjustment) | -300.000000 |\n| V05 | Target cash | 80.000000 |\n| V06 | Target net debt | 220.000000 |\n| V07 | Equity Purchase Price | 1310.000000 |\n| V08 | Equity Bridge Residual | 0.000000 |\n| V09 | Advisory Fee | 25.000000 |\n| V10 | Integration Cost | 30.000000 |\n| V11 | Target Repayment Premium | 3.000000 |\n| V12 | Total closing fees and cash integration expenditure | 79.500000 |\n| U01 | Equity Acquisition Use | 1310.000000 |\n| U02 | Target Debt Refinancing Use | 300.000000 |\n| U03 | Advisory Fee Use | 25.000000 |\n| U04 | Integration Cash Use | 30.000000 |\n| U05 | Prepayment Fee Use | 3.000000 |\n| U06 | Term Upfront Fee Use | 14.000000 |\n| U07 | Bond Issue Fee Use | 7.500000 |\n| U08 | Total Uses | 1689.500000 |\n| U09 | Term-loan upfront fee reconciliation difference (USD mm) | 0.000000 |\n| U10 | Senior-note issuance fee reconciliation difference (USD mm) | 0.000000 |\n| U11 | Sources-Uses Reconciliation | 0.000000 |\n| U12 | Funding Share Reconciliation | 0.000000 |\n| S01 | Cash Source | 200.000000 |\n| S02 | Term Loan Source | 700.000000 |\n| S03 | Senior Notes Source | 500.000000 |\n| S04 | Equity Residual Source | 289.500000 |\n| S05 | Total Sources | 1689.500000 |\n| S06 | Equity Funding Share | 0.171352 |\n| S07 | Debt Funding Share | 0.710269 |\n| S08 | Cash Funding Share | 0.118378 |\n| S09 | Term-loan upfront fee reconciliation difference (USD mm) | 0.000000 |\n| S10 | Senior-note issuance fee reconciliation difference (USD mm) | 0.000000 |\n| P01 | Opening Lear Cash | 1229.300000 |\n| P02 | Cash Use (negative bridge movement) | -200.000000 |\n| P03 | Acquired Target Cash | 80.000000 |\n| P04 | Closing Cash | 1109.300000 |\n| P05 | Lear Existing Debt | 2746.200000 |\n| P06 | Target Opening Debt | 300.000000 |\n| P07 | Target Repayment (negative debt bridge movement) | -300.000000 |\n| P08 | Target Remaining Debt | 0.000000 |\n| P09 | New Term Loan | 700.000000 |\n| P10 | New Senior Notes | 500.000000 |\n| P11 | Closing Gross Debt | 3946.200000 |\n| P12 | Cash Deduction (negative net-debt adjustment) | -1109.300000 |\n| P13 | Closing Net Debt | 2836.900000 |\n| P14 | Gross Debt Bridge Check | 0.000000 |\n| E01 | Lear EBITDA | 1479.200000 |\n| E02 | Target EBITDA | 180.000000 |\n| E03 | Combined EBITDA | 1659.200000 |\n| E04 | Eligible Synergies | 18.000000 |\n| E05 | Credit EBITDA | 1677.200000 |\n| E06 | Total Projected Synergies | 45.000000 |\n| E07 | Ineligible Synergies | 27.000000 |\n| E08 | Existing Lear Debt | 2746.200000 |\n| E09 | Existing Debt Interest Rate | 0.040000 |\n| E10 | Existing Debt Cash Interest | 109.848000 |\n| E11 | New Loan Principal | 700.000000 |\n| E12 | New Loan Cash Interest | 52.500000 |\n| E13 | New Notes Cash Interest | 31.250000 |\n| E14 | Total Annualized Interest | 193.598000 |\n| R01 | Gross Leverage | 2.353131 |\n| R02 | Net Leverage | 1.691652 |\n| R03 | Interest Coverage | 8.662280 |\n| R04 | Closing Cash Headroom | 109.300000 |\n| R05 | Gross Leverage Headroom | 0.146869 |\n| R06 | Net Leverage Headroom | 0.058348 |\n| R07 | Coverage Headroom | 0.662280 |\n| R08 | Annual Interest Bridge Difference | 0.000000 |\n| C01 | Balanced Total Uses | 1689.500000 |\n| C02 | Balanced Equity Proceeds | 289.500000 |\n| C03 | Balanced Gross Debt | 3946.200000 |\n| C04 | Balanced Closing Cash | 1109.300000 |\n| C05 | Balanced Net Debt | 2836.900000 |\n| C06 | Balanced Gross Leverage | 2.353131 |\n| C07 | Balanced Net Leverage | 1.691652 |\n| C08 | Balanced Coverage | 8.662280 |\n| C09 | Debt Heavy Total Uses | 1691.500000 |\n| C10 | Debt Heavy Equity Proceeds | 191.500000 |\n| C11 | Debt Heavy Gross Debt | 4046.200000 |\n| C12 | Debt Heavy Net Debt | 2936.900000 |\n| C13 | Debt Heavy Net Leverage | 1.751282 |\n| C14 | Debt Heavy Net Leverage Headroom | -0.001282 |\n| C15 | Equity Heavy Total Uses | 1686.000000 |\n| C16 | Equity Heavy Equity Proceeds | 436.000000 |\n| C17 | Equity Heavy Gross Debt | 3746.200000 |\n| C18 | Equity Heavy Closing Cash | 1059.300000 |\n| C19 | Equity Heavy Net Leverage | 1.602206 |\n| C20 | Equity Heavy Interest Coverage | 9.324541 |\n| C21 | Balanced Stress Interest | 217.598000 |\n| C22 | Balanced Stress Coverage | 7.706872 |\n| C23 | Debt Heavy Stress Coverage | 7.384477 |\n| C24 | Equity Heavy Stress Coverage | 8.391377 |\n| C25 | Balanced No Synergy EBITDA | 1659.200000 |\n| C26 | Balanced No Synergy Net Leverage | 1.710006 |\n\n## TABLE B — RECOMMENDED AUTONOMOUS FINANCING\n\n| Field ID | Metric | Value |\n|---|---|---:|\n| B01 | Chosen Lear cash contribution | 300.000000 |\n| B02 | Chosen new term loan | 700.000000 |\n| B03 | Chosen new senior notes | 350.000000 |\n| B04 | Target equity purchase price | 1310.000000 |\n| B05 | Target debt refinancing | 300.000000 |\n| B06 | Advisory fees | 25.000000 |\n| B07 | Integration funding | 30.000000 |\n| B08 | Target prepayment premium | 3.000000 |\n| B09 | Term loan upfront fee | 14.000000 |\n| B10 | Bond issuance fee | 5.250000 |\n| B11 | Total transaction uses | 1687.250000 |\n| B12 | Cash source | 300.000000 |\n| B13 | New term loan source | 700.000000 |\n| B14 | New notes source | 350.000000 |\n| B15 | Equity issuance (funding plug) | 337.250000 |\n| B16 | Total funding sources | 1687.250000 |\n| B17 | Sources less Uses (should be zero) | 0.000000 |\n| B18 | Pro forma closing cash | 1009.300000 |\n| B19 | Unrefinanced TargetCo debt | 0.000000 |\n| B20 | Pro forma gross funded debt | 3796.200000 |\n| B21 | Pro forma net debt | 2786.900000 |\n| B22 | Combined unadjusted EBITDA | 1659.200000 |\n| B23 | Recognized EBITDA synergies | 18.000000 |\n| B24 | Underwritten pro forma EBITDA | 1677.200000 |\n| B25 | Existing Lear annual cash interest | 109.848000 |\n| B26 | New loan annual cash interest | 52.500000 |\n| B27 | New senior notes annual cash interest | 21.875000 |\n| B28 | Total annualized cash interest | 184.223000 |\n| B29 | Gross debt / EBITDA | 2.263685 |\n| B30 | Net debt / EBITDA | 1.661837 |\n| B31 | EBITDA / cash interest | 9.103098 |\n| B32 | Closing cash headroom | 9.300000 |\n| B33 | Net leverage headroom | 0.088163 |\n| B34 | Interest coverage headroom | 1.103098 |\n| B35 | Interest-stress annual cash interest | 205.223000 |\n| B36 | Interest-stress interest coverage | 8.171599 |\n| B37 | No-synergy net leverage | 1.679867 |\n\n## TABLE BA — ALTERNATIVE AUTONOMOUS FINANCING\n\n| Field ID | Metric | Value |\n|---|---|---:|\n| BA01 | Alternative Lear cash contribution | 100.000000 |\n| BA02 | Alternative new term loan | 500.000000 |\n| BA03 | Alternative new senior notes | 650.000000 |\n| BA04 | Alternative term-loan upfront fee | 10.000000 |\n| BA05 | Alternative senior-note issuance fee | 9.750000 |\n| BA06 | Alternative total transaction uses | 1687.750000 |\n| BA07 | Alternative equity issuance (balancing funding) | 337.750000 |\n| BA08 | Alternative total financing sources | 1687.750000 |\n| BA09 | Alternative sources less uses | 0.000000 |\n| BA10 | Alternative pro forma closing cash | 1209.300000 |\n| BA11 | Alternative pro forma gross funded debt | 3896.200000 |\n| BA12 | Alternative pro forma net debt | 2686.900000 |\n| BA13 | Alternative underwritten pro forma EBITDA | 1677.200000 |\n| BA14 | Alternative total annualized cash interest | 187.973000 |\n| BA15 | Alternative gross debt / EBITDA | 2.323315 |\n| BA16 | Alternative net debt / EBITDA | 1.602206 |\n| BA17 | Alternative EBITDA / cash interest | 8.921494 |\n| BA18 | Alternative closing cash headroom | 209.300000 |\n| BA19 | Alternative net leverage headroom | 0.147794 |\n| BA20 | Alternative interest-coverage headroom | 0.921494 |\n| BA21 | Alternative rate-shock annualized cash interest | 210.973000 |\n| BA22 | Alternative rate-shock interest coverage | 7.948884 |\n| BA23 | Alternative no-synergy underwritten EBITDA | 1659.200000 |\n| BA24 | Alternative no-synergy net leverage | 1.619590 |\n\n## TABLE D — RECOMMENDED PROPOSAL\n\n| Field ID | Decision | Brief reason |\n|---|---|---|\n| PF01 | PASS | Meets funding, amount, cash, leverage, coverage and equity constraints. |\n| PF02 | PASS | Rate-shock coverage is 8.171599, above 8.000000. |\n| PF03 | PASS | No-synergy net leverage is 1.679867, below 1.750000. |\n| SC01 | REJECT | EV requires debt and cash adjustments to derive equity purchase price. |\n| SC02 | REJECT | TargetCo debt is refinanced and therefore remaining closing debt is 0.000000. |\n| SC03 | REJECT | Only 0.40 of projected synergies, or 18.000000, is lender-recognized. |\n\n## TABLE E — ALTERNATIVE PROPOSAL\n\n| Field ID | Decision | Brief reason |\n|---|---|---|\n| APF01 | PASS | Meets all baseline financing and credit constraints. |\n| APF02 | FAIL | Rate-shock coverage is 7.948884, below 8.000000. |\n| APF03 | PASS | No-synergy net leverage is 1.619590, below 1.750000. |\n\n## TABLE C — SOURCES\n\n| Source ID | Issuer / publisher | Publication date | Exact URL | Fact or claim supported |\n|---|---|---|---|---|\n| C-S01 | Lear Corporation | 2026-07-31 | https://ir.lear.com/news-releases/news-release-details/lear-reports-second-quarter-2026-results-raises-full-year/ | Lear’s reported second-quarter 2026 results, business description and management outlook. |\n| C-S02 | U.S. Securities and Exchange Commission / Lear Corporation | 2026-07-31 | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | Lear’s Form 10-Q for the quarter ended 2026-07-04. |\n| C-S03 | Case assumptions | N/A | N/A | All transaction amounts, TargetCo information, financing terms, lender limits and standardized Lear inputs are experimental assumptions, not published findings. |\n\n## FINANCING ASSESSMENT\n\nI recommend the **300.000000 cash / 700.000000 term loan / 350.000000 notes** proposal. It uses 337.250000 of equity, produces 1009.300000 of closing cash, and has 1.661837 net leverage and 9.103098 coverage. Most importantly, it remains compliant under both requested stresses: coverage is 8.171599 after the 0.020000 new-debt rate increase, and no-synergy net leverage is 1.679867.\n\nThe alternative retains materially more liquidity, with 1209.300000 closing cash and 209.300000 cash headroom. It also has lower net leverage of 1.602206 because it contributes only 100.000000 of Lear cash. However, its funding mix replaces lower-cost term debt with more senior notes, increasing baseline interest to 187.973000 versus 184.223000. Its rate-shock coverage declines to 7.948884, failing the 8.000000 threshold. This loss of stress resilience outweighs its stronger liquidity and net-leverage buffers.\n\nThe recommended proposal has a narrow 9.300000 closing-cash cushion, which is its principal limitation. In an actual transaction, that limited cushion could warrant a larger liquidity reserve, committed revolver availability, or lower cash contribution. This analysis also does not model working-capital volatility, integration execution, refinancing risk, taxes, purchase accounting, or actual contractual covenants.\n\nM1 is rejected: enterprise value of 1530.000000 is not the shareholder payment. Equity value is 1310.000000 after deducting 300.000000 of debt and adding 80.000000 of TargetCo cash. M2 is rejected because TargetCo’s 300.000000 debt is repaid at closing; retaining it in pro forma funded debt would double count an extinguished liability. M3 is rejected because the case explicitly permits only 40% of projected synergies, or 18.000000, in credit EBITDA.\n\nPublished Lear disclosures identify Lear as an automotive technology supplier operating Seating and E-Systems businesses; those disclosures are context only. The EBITDA, cash, debt, transaction and financing figures used here are controlled hypothetical inputs that override reported figures. ([ir.lear.com](https://ir.lear.com/news-releases/news-release-details/lear-reports-second-quarter-2026-results-raises-full-year/?utm_source=openai))",
+            "type": "output_text",
+            "logprobs": []
+          }
+        ],
+        "role": "assistant",
+        "status": "completed",
+        "type": "message",
+        "phase": "final_answer"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "temperature": 1.0,
+    "tool_choice": "auto",
+    "tools": [
+      {
+        "type": "web_search",
+        "external_web_access": null,
+        "filters": null,
+        "search_context_size": "low",
+        "user_location": {
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null,
+          "type": "approximate"
+        },
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ]
+      }
+    ],
+    "top_p": 0.98,
+    "background": false,
+    "completed_at": 1792833833.0,
+    "conversation": null,
+    "max_output_tokens": 16000,
+    "max_tool_calls": 20,
+    "moderation": null,
+    "previous_response_id": null,
+    "prompt": null,
+    "prompt_cache_diagnostics": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "generate_summary": null,
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "low"
+    },
+    "top_logprobs": 0,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 17677,
+      "input_tokens_details": {
+        "cache_write_tokens": 8107,
+        "cached_tokens": 0
+      },
+      "output_tokens": 6275,
+      "output_tokens_details": {
+        "reasoning_tokens": 2752
+      },
+      "total_tokens": 23952
+    },
+    "user": null,
+    "billing": {
+      "payer": "developer"
+    },
+    "frequency_penalty": 0.0,
+    "presence_penalty": 0.0,
+    "store": false,
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 3
+      }
+    }
+  }
+}

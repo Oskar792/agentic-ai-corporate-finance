@@ -1,0 +1,199 @@
+{
+  "stage_index": 3,
+  "stage": "RESEARCH_CASH",
+  "timestamp_utc": "2026-10-28T16:54:08.121594+00:00",
+  "duration_seconds": 42.69,
+  "model_requested": "gpt-5.6-terra",
+  "model_reported": "gpt-5.6-terra",
+  "response_status": "completed",
+  "input_sha256": "1e0768f7003195a94ac4bdf8d3e24a99a75d5b7ae80df43c42b8fd886261c675",
+  "input_char_count": 20021,
+  "max_output_tokens": 8000,
+  "max_tool_calls": 8,
+  "observed_tool_call_items": 7,
+  "tool_budget_exceeded_in_output": false,
+  "tool_budget_excess_items": 0,
+  "allowed_tools": [
+    "web_search"
+  ],
+  "output_sha256": "10eddec5445c64d1ec855bef8834c8aa6cc5a4d6e227fbbde70e49ee67e7544c",
+  "output_char_count": 5865,
+  "input_tokens": 50001,
+  "output_tokens": 2558,
+  "total_tokens": 52559,
+  "reasoning_tokens": 1201,
+  "web_search_calls": 7,
+  "web_requests": 2,
+  "code_interpreter_calls": 0,
+  "code_interpreter_trace": [],
+  "web_call_actions": [
+    {
+      "type": "search",
+      "queries": [
+        "site:sec.gov/Archives/edgar/data/842162 Lear Corporation 2026 10-Q credit agreement Exhibit 10.1",
+        "site:sec.gov/Archives/edgar/data/842162 Lear Corporation credit agreement \"Consolidated Cash\" \"Consolidated Total Net Leverage Ratio\"",
+        "site:ir.lear.com Lear Corporation July 2026 10-Q revolving credit facility"
+      ],
+      "query": "site:sec.gov/Archives/edgar/data/842162 Lear Corporation 2026 10-Q credit agreement Exhibit 10.1",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000076/lear-20250927.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404_htm.xml"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/0000842162-26-000038-index.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://ir.lear.com/financial-information"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000065/lear-20260731.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://ir.lear.com/news-releases/news-release-details/lear-reports-second-quarter-2026-results-raises-full-year/"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/0000842162-26-000038-index-headers.html"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/0000842162-26-000011-index.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm"
+        }
+      ]
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-2026jul4_ex101.htm"
+    },
+    {
+      "type": "search",
+      "queries": [
+        "site:sec.gov/Archives/edgar/data/842162/ 2025 \"Second Amended and Restated Credit Agreement\" \"July 24, 2025\" Lear",
+        "\"Lear Corporation\" \"Consolidated Cash\" \"July 24, 2025\"",
+        "\"Lear Corporation\" \"Specified Acquisition\" \"Leverage Ratio\" 2025 credit agreement"
+      ],
+      "query": "site:sec.gov/Archives/edgar/data/842162/ 2025 \"Second Amended and Restated Credit Agreement\" \"July 24, 2025\" Lear",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1489096/000110465925071742/tm2521966d1_8k.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1694028/000199937126005126/lbrt-ars_123125.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1489096/000148909625000128/R20.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000076/lear-20250927.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001694028/000199937126005126/lbrt-ars_123125.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/896429/000114036126020064/ef20072798_8k.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1687187/000110465925070253/tm2521201d4_8k.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/3453/000155837025009540/matx-20250723x8k.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1687187/000121390026047775/ea0286044-04.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/911177/000091117726000008/cwst-20251231.htm?aff_unique2=unknown&aff_unique3=t10t1QDsH&code=unknown&testcode=t10t1QDsH"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/101984/000010198425000105/R15.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1669162/000166916226000022/annualreporttosecurityhold.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/6201/000119312526187124/d151029dars.pdf"
+        }
+      ]
+    },
+    {
+      "pattern": "Unrestricted Cash",
+      "type": "find_in_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    },
+    {
+      "pattern": "Material Acquisition”: ",
+      "type": "find_in_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    }
+  ]
+}

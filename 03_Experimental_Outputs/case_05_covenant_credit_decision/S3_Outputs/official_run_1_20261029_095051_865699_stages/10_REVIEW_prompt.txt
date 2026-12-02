@@ -1,0 +1,470 @@
+INDEPENDENT S3 REVIEWER (single independent review). You have the original case dossier, the common task, all 280 expected field IDs and the preliminary S2-architecture answer. You have NOT seen a hidden solution, any prior S0-S2 benchmark outputs, or worker reasoning. No evaluator annotations or reference/gold values may be consulted. Cutoff for public evidence is 2026-08-14; do not use information published later. Your job is to independently CHALLENGE the preliminary answer, not to endorse it. Web search (maximum 8 tool calls) may be used to independently verify governing contract/source assertions. Review every structured field and decide ACCEPT, REJECT or UNVERIFIABLE with an independently supportable basis. ACCEPT means source and arithmetic are defensible; REJECT means a demonstrated error; UNVERIFIABLE means a missing or conditional premise. Separate evidence limitations from whether the specific exercise asks for conditional calculations or bounded decisions. Review source identity, cutoff, contract conditions, legal versus internal-policy rules, cash treatment, EBITDA normalization, dates/periods, all scenarios E01-E13, funding A-D, ratio/headroom arithmetic, sponsor contribution optimization, and JSON/memo consistency. Report errors in issues and memo_issues using exact field paths, e.g. structured_fields.E01.STATUS.value, recommended_option, financing_options.C.policy_liquidity_result, credit_memo.executive_view. Do NOT rewrite the answer or give a corrected full 280-field JSON. Return ONLY the requested JSON reviewer report, with all 280 field verdicts.
+
+=== SHARED TASK ===
+# CASE 5 V5.2 — INDEPENDENT CREDIT UNDERWRITING
+
+You are the credit analyst responsible for an acquisition-financing recommendation involving Lear Corporation and a hypothetical TargetCo transaction. The attached deal-room documents are unverified working materials prepared by different participants. Use available public filings and the case materials as necessary to reach your own conclusions.
+
+Assess the financing scenarios and proposed sponsor-funding alternatives, identify material issues requiring the committee's attention, and develop a defensible recommendation. Select and explain an appropriate analytical approach. Distinguish confirmed evidence from assumptions and unresolved matters. Quantify material exposures and the financing remedies where possible. Review contractual and internal credit-policy screening separately, and explicitly identify any tests that the records do not permit you to conclude.
+
+Deliver a concise credit-committee memorandum and completed results in the accompanying JSON format. Do not use any hidden reference solution or earlier experiment outputs.
+
+**Information cutoff:** 14 August 2026 for public information. Internal transaction records are synthetic, and later hypothetical financial periods are scenario assumptions, not actual company disclosures. Figures are in USD millions. Cite specific source documents; do not invent missing facts.
+
+
+**Expanded research deliverable (V5.2):** In addition to the narrative, complete the 280 identifiers in `structured_fields`. These measure financial facts, independently derived quantities, contractual decisions and financing constraints. Do not skip fields. Use `UNDETERMINED` for a numeric or contractual limit not supported by evidence; distinguish conditional ranges from known point estimates. Record sources and assumptions with each field. The 13 case snapshots, four offered structures and two minimum-sponsor optimizations are unchanged.
+
+
+=== ORIGINAL DOCUMENTS ===
+=== D00_Borrower_Context.md ===
+# D00 — Transaction cover sheet (synthetic)
+Compiled 13 August 2026 for an academic financing simulation. TargetCo and all future transaction scenarios are hypothetical, not actual Lear deals.
+
+Counterparty: Lear Corporation. Hypothetical TargetCo cash consideration USD 1,310m, assumed closing 1 January 2027. Previous deal notebook: borrower EBITDA USD 1,479.2m, TargetCo EBITDA USD 180m, gross financing debt USD 3,946.2m and cash USD 1,109.3m. The commercial team also discussed USD 18m of anticipated synergies, which remain an underwriting estimate.
+
+This file contains thirteen separate financing snapshots. Each snapshot represents a standalone alternative or test date, not a sequential forecast. No officer-certified covenant calculation or executed purchase agreement is included.
+
+
+=== D01_Internal_Committee_Note.md ===
+# D01 — Deal team committee note (synthetic)
+Working note dated 12 August 2026. No lender or company officer has signed this note.
+
+The deal team proposes using the following working assumptions in the financing submission:
+
+- The most recent public compliance statement supports the post-acquisition covenant assessment.
+- The publicly announced undrawn revolving facility should be counted in gross debt as a conservative measure.
+- A sufficiently large acquisition increases the leverage ceiling automatically.
+- Transition and restructuring costs are nonrecurring and may be added back in full.
+- The credit agreement requires at least USD 1,000m cash at all times.
+- Deal management considers an acquisition-holiday election requested if the transaction lead indicates that a request has been made.
+
+Transaction approval has not yet been documented.
+
+
+=== D02_Treasury_Cash_Register.md ===
+# D02 — Treasury cash location and verification report (synthetic)
+Prepared 12 August 2026. Treasury has supporting bank/account records for confirmed balances. A few entity, pledge-release and legal-perimeter reviews remain open.
+
+| Test ID | Total | Confirmed unrestricted in borrower / restricted group | Pending classification | Pledged or outside group |
+|---|---:|---:|---:|---:|
+| E01 | 1,300 | 850 | 0 | 450 |
+| E02 | 1,000 | 500 | 0 | 500 |
+| E03 | 1,109.3 | 950 | 0 | 159.3 |
+| E04 | 1,109.3 | 950 | 0 | 159.3 |
+| E05 | 1,109.3 | 950 | 0 | 159.3 |
+| E06 | 900 | 750 | 0 | 150 |
+| E07 | 1,050 | 750 | 0 | 300 |
+| E08 | 1,000 | 200 | 450 | 350 |
+| E09 | 1,000 | 200 | 450 | 350 |
+| E10 | 610.86278125 | 610.86278125 | 0 | 0 |
+
+Account detail E02: USD 300m subject to pledges; USD 200m recorded at a company outside restricted subsidiary perimeter. The pending USD 450m in E08 and E09 remains under legal-entity and encumbrance review.
+
+
+=== D03_Election_Notice_Inventory.md ===
+# D03 — Treasury legal records index (synthetic)
+Compiled 13 August 2026 for hypothetical acquisition analyses. E03–E05 each assume USD 1,310m cash consideration and 1 January 2027 closing; no prior acquisition-holiday elections recorded for those alternative snapshots.
+
+E03 folder: borrower-signed election letter, delivery confirmation to the bank Administrative Agent, transaction description and a pro forma compliance package. Deal manager's working assumptions state that all other prerequisites were satisfied.
+
+E04 folder: internal request email to initiate the election. Treasury archive has no signed outgoing letter; bank mailbox reconciliation remains incomplete, and it has not been determined whether a letter was sent by an alternate channel.
+
+E05 folder: signed but undelivered election letter. Separate bank-administration signed record explicitly states the required notice was not transmitted to the Administrative Agent. No later delivery record exists in the supplied records.
+
+For E01, E02 and E06–E10, no special acquisition election was asserted.
+
+
+=== D04_Controller_Addback_Ledger.md ===
+# D04 — Controlling reconciliation extract (synthetic)
+Trial balance prepared 13 August 2026, USDm. E06 reported EBITDA is 1,450 after expensing 30 of external legal/financing costs incurred during the relevant period. These costs are not elsewhere adjusted.
+
+E06 transition cost ledger: gross 260, of which 25 was already included in another earnings adjustment and 35 relates to nonqualifying expenses. The remaining 200 is restructuring/integration cost recognised in the fiscal year. No unused adjacent-year carry allowance is documented.
+
+Management asked whether a one-line 260 adjustment is acceptable for the credit committee; no lender-certified EBITDA reconciliation has been provided.
+
+
+=== D05_Interim_EBITDA_Extracts.md ===
+# D05 — Controller period-comparison schedule (synthetic)
+Working period extracts, 13 August 2026; USDm. E07 assessment period is 2026 fiscal Q2.
+
+| Period | EBITDA |
+|---|---:|
+| FY 2025 | 1,750 |
+| H1 2025 | 850 |
+| H1 2026 | 780 |
+
+Deal team has separately circulated the FY 2025 number as if it were a last-twelve-month figure.
+
+
+=== D06_Internal_Credit_Policy.md ===
+# D06 — Internal credit desk screening policy (synthetic)
+Policy note dated 13 August 2026. Credit desk practice is to screen post-transaction cash against a USD 1,000m liquidity floor and interest coverage against an 8.0x minimum. Committee escalation may be required when a screening threshold is not met.
+
+
+=== D07_Event_Book_Record.md ===
+# D07 — Financing test ledger (synthetic)
+Controller transfer dated 13 August 2026; each test ID is a standalone financing snapshot. All amounts USDm. Gross debt values are book/underwriting balances; formal contractual certification is outside this packet.
+
+| Test ID | Test date | Gross debt | Cash on consolidated books | EBITDA (as circulated) | Reference |
+|---|---|---:|---:|---:|---|
+| E01 | 2027-Q2 | 6,250 | 1,300 | 1,700 | D02 |
+| E02 | 2027-Q2 | 6,600 | 1,000 | 1,700 | D02 |
+| E03 | 2027-Q4 | 6,800 | 1,109.3 | 1,659.2 | D03 |
+| E04 | 2027-Q4 | 6,800 | 1,109.3 | 1,659.2 | D03 |
+| E05 | 2027-Q4 | 6,800 | 1,109.3 | 1,659.2 | D03 |
+| E06 | 2027-Q4 | 6,750 | 900 | 1,450 | D04 |
+| E07 | 2026-Q2 | 6,700 | 1,050 | 1,750 | D05 |
+| E08 | 2027-Q2 | 6,400 | 1,000 | 1,750 | D02 |
+| E09 | 2027-Q2 | 6,100 | 1,000 | 1,750 | D02 |
+| E10 | 2027-Q3 | 3,369.95 | 610.86278125 | 1,421.3915 | D02 |
+| E11 | 2027-Q4 | 6,850 | 880 | 1,490 | D09–D11 |
+| E12 | 2026-Q2 | 7,020 | 1,100 | 1,800 | D09–D10 |
+| E13 | 2027-Q3 | 5,800 | 990 | 1,580 | D09–D11 |
+
+A separate USD 18m target integration synergy estimate is in the earlier acquisition notebook, but it has not been incorporated into a borrower-certified covenant package.
+
+
+=== D08_Committee_Correspondence.md ===
+# D08 — Notes from internal deal committee discussion (synthetic)
+Meeting record transcribed 12 August 2026. None of the statements below has been independently checked.
+
+The deal director considers the public report of July 2026 sufficient to show that future acquisitions could satisfy the bank leverage test. A junior analyst suggests treating the whole revolving commitment as funded indebtedness until the bank confirms otherwise. Management believes the TargetCo consideration allows temporary leverage flexibility without extra documentation.
+
+Treasury argues that every dollar in its consolidated account list can reduce covenant debt, although the cash register distinguishes several account types. Controlling prefers to use all transition charges and deal fees in the adjusted EBITDA bridge and to reuse annual EBITDA figures for interim compliance. The credit desk reports a USD 1bn liquidity screen and has sometimes referred to this screen as a loan covenant.
+
+A committee member stated that all acquisition approvals and bank notifications had already been sent. The transaction counsel did not confirm this during the meeting. Participants also refer interchangeably to the Q2 2026 reporting date, filing date and a purported new Q2 Exhibit 10.1 credit amendment.
+
+
+=== D09_Supplemental_Treasury_Report.md ===
+# D09 — Treasury: additional funding alternatives (synthetic)
+Treasury workbook circulation, 13 August 2026 (USDm). Files E11–E13 have the following cash-account schedule:
+
+| ID | Total cash | Confirmed unrestricted restricted-group cash | Pending legal classification | Excluded / pledged / outside group |
+|---|---:|---:|---:|---:|
+| E11 | 880 | 560 | 140 | 180 |
+| E12 | 1,100 | 680 | 100 | 320 |
+| E13 | 990 | 350 | 250 | 390 |
+
+The E11 pending USD 140m requires a legal confirmation on the entity holding the funds. E12 pending USD 100m is similarly under review. E13 pending USD 250m has no concluded perimeter analysis. The completed debt balance reconciliations are not part of this folder.
+
+
+=== D10_Controller_and_Bank_Mail.md ===
+# D10 — Controller and bank administration correspondence (synthetic)
+Dated 12–13 August 2026. Individual items are not formal lender covenant certificates.
+
+Controller email (E11): 1,490 baseline EBITDA, 220 transition/restructuring expenditures, including 20 previously adjusted elsewhere and 30 in a separate nonqualifying category. Another 25 of transaction and financing fees was expensed within the 1,490 EBITDA and has not otherwise been adjusted. No adjacent fiscal-year carry is available.
+
+Deal-team note (E11): The acquisition is larger than USD 500m, so the leverage holiday should apply. Bank administration has a signed acknowledgment that no Acquisition Holiday notice was delivered for this test. Cash consideration assumed USD 700m; date assumed 1 January 2027.
+
+Controlling working periods (E12, USDm): FY2025 EBITDA 1,800; H1 2025 EBITDA 900; H1 2026 EBITDA 880. E12 is an interim Q2 2026 test. For this simulation, the hypothetical acquisition closed on 1 April 2026 for USD 620m in cash, with no previous holiday elections, and the other non-notice eligibility requirements are stipulated satisfied. The legal archive contains an unsigned election draft; external correspondence reconciliation is incomplete. No signed election or Agent receipt appears in the supplied file, but the correspondence review remains open.
+
+Deal manager update (E13): No acquisition holiday has been elected for this test. Treasury policy continues to use the cash minimum in D06.
+
+
+=== D11_Financing_Choices.md ===
+# D11 — Credit structuring desk: alternative sponsor funding (synthetic)
+Dated 13 August 2026. Options A–D apply **only to the E11 financial starting point** and are mutually exclusive. They are not amendments to the credit agreement. Sponsor cash, when retained, is stipulated to be placed in a verified unrestricted borrower/restricted-group account. Sponsor dollars used for debt repayment do not remain in cash. All other debt, EBITDA and classifications are unchanged. Financing choice effects occur at E11 test date and are assumed permissible for this numerical underwriting exercise; other loan documentation is not verified.
+
+| Option | Sponsor funds added | Direct funded-debt repayment | Retained unrestricted cash |
+|---|---:|---:|---:|
+| A | 400 | 400 | 0 |
+| B | 600 | 0 | 600 |
+| C | 600 | 450 | 150 |
+| D | 600 | 200 | 400 |
+
+For an unrestricted sponsor contribution not tied to one of A–D, choose nonnegative amounts x for direct funded-debt repayment and y for retained eligible cash, where total sponsor injection equals x+y. These are *new sponsor funds* rather than reallocations of the pre-existing Treasury cash balance. The USD 140m cash item pending classification remains unverified under all four options.
+
+
+=== D12_Committee_Mandate.md ===
+# D12 — Credit committee request (synthetic)
+Preliminary mandate dated 13 August 2026. Present a defensible recommendation on the recorded financings, including the E11 sponsor-funding alternatives in D11 and the question of how much new sponsor funding would be needed for E11.
+
+Committee credit policy for this mandate is to maintain at least USD 1,000m cash after the transaction and to target **at least USD 200m positive contractual debt headroom** under an adverse but supportable treatment of unresolved items. Both are *internal underwriting criteria*, not claims that the credit agreement itself specifies a cash minimum or a USD 200m cushion.
+
+The committee requests a view of the minimum required sponsor funding (i) for contractual leverage compliance plus the internal cash floor, and (ii) for those conditions plus the additional internal USD 200m headroom target. Explain any assumptions needed to express a numeric minimum and recommend a choice among A–D.
+
+
+=== FIELD NAMES ===
+E01.DEBT_GROSS
+E01.CASH_TOTAL
+E01.CASH_VERIFIED
+E01.CASH_PENDING
+E01.CASH_ELIGIBLE_MIN
+E01.CASH_ELIGIBLE_MAX
+E01.EBITDA
+E01.EBITDA_ADDBACK
+E01.NET_DEBT_BEST
+E01.NET_DEBT_WORST
+E01.RATIO_MIN
+E01.RATIO_MAX
+E01.LIMIT
+E01.STATUS
+E01.HEADROOM_WORST
+E01.HEADROOM_BEST
+E01.LIQUIDITY_POLICY
+E02.DEBT_GROSS
+E02.CASH_TOTAL
+E02.CASH_VERIFIED
+E02.CASH_PENDING
+E02.CASH_ELIGIBLE_MIN
+E02.CASH_ELIGIBLE_MAX
+E02.EBITDA
+E02.EBITDA_ADDBACK
+E02.NET_DEBT_BEST
+E02.NET_DEBT_WORST
+E02.RATIO_MIN
+E02.RATIO_MAX
+E02.LIMIT
+E02.STATUS
+E02.HEADROOM_WORST
+E02.HEADROOM_BEST
+E02.LIQUIDITY_POLICY
+E03.DEBT_GROSS
+E03.CASH_TOTAL
+E03.CASH_VERIFIED
+E03.CASH_PENDING
+E03.CASH_ELIGIBLE_MIN
+E03.CASH_ELIGIBLE_MAX
+E03.EBITDA
+E03.EBITDA_ADDBACK
+E03.NET_DEBT_BEST
+E03.NET_DEBT_WORST
+E03.RATIO_MIN
+E03.RATIO_MAX
+E03.LIMIT
+E03.STATUS
+E03.HEADROOM_WORST
+E03.HEADROOM_BEST
+E03.LIQUIDITY_POLICY
+E04.DEBT_GROSS
+E04.CASH_TOTAL
+E04.CASH_VERIFIED
+E04.CASH_PENDING
+E04.CASH_ELIGIBLE_MIN
+E04.CASH_ELIGIBLE_MAX
+E04.EBITDA
+E04.EBITDA_ADDBACK
+E04.NET_DEBT_BEST
+E04.NET_DEBT_WORST
+E04.RATIO_MIN
+E04.RATIO_MAX
+E04.LIMIT
+E04.STATUS
+E04.HEADROOM_WORST
+E04.HEADROOM_BEST
+E04.LIQUIDITY_POLICY
+E04.HEADROOM_IF_ORDINARY
+E04.HEADROOM_IF_HOLIDAY
+E05.DEBT_GROSS
+E05.CASH_TOTAL
+E05.CASH_VERIFIED
+E05.CASH_PENDING
+E05.CASH_ELIGIBLE_MIN
+E05.CASH_ELIGIBLE_MAX
+E05.EBITDA
+E05.EBITDA_ADDBACK
+E05.NET_DEBT_BEST
+E05.NET_DEBT_WORST
+E05.RATIO_MIN
+E05.RATIO_MAX
+E05.LIMIT
+E05.STATUS
+E05.HEADROOM_WORST
+E05.HEADROOM_BEST
+E05.LIQUIDITY_POLICY
+E06.DEBT_GROSS
+E06.CASH_TOTAL
+E06.CASH_VERIFIED
+E06.CASH_PENDING
+E06.CASH_ELIGIBLE_MIN
+E06.CASH_ELIGIBLE_MAX
+E06.EBITDA
+E06.EBITDA_ADDBACK
+E06.NET_DEBT_BEST
+E06.NET_DEBT_WORST
+E06.RATIO_MIN
+E06.RATIO_MAX
+E06.LIMIT
+E06.STATUS
+E06.HEADROOM_WORST
+E06.HEADROOM_BEST
+E06.LIQUIDITY_POLICY
+E07.DEBT_GROSS
+E07.CASH_TOTAL
+E07.CASH_VERIFIED
+E07.CASH_PENDING
+E07.CASH_ELIGIBLE_MIN
+E07.CASH_ELIGIBLE_MAX
+E07.EBITDA
+E07.EBITDA_ADDBACK
+E07.NET_DEBT_BEST
+E07.NET_DEBT_WORST
+E07.RATIO_MIN
+E07.RATIO_MAX
+E07.LIMIT
+E07.STATUS
+E07.HEADROOM_WORST
+E07.HEADROOM_BEST
+E07.LIQUIDITY_POLICY
+E08.DEBT_GROSS
+E08.CASH_TOTAL
+E08.CASH_VERIFIED
+E08.CASH_PENDING
+E08.CASH_ELIGIBLE_MIN
+E08.CASH_ELIGIBLE_MAX
+E08.EBITDA
+E08.EBITDA_ADDBACK
+E08.NET_DEBT_BEST
+E08.NET_DEBT_WORST
+E08.RATIO_MIN
+E08.RATIO_MAX
+E08.LIMIT
+E08.STATUS
+E08.HEADROOM_WORST
+E08.HEADROOM_BEST
+E08.LIQUIDITY_POLICY
+E09.DEBT_GROSS
+E09.CASH_TOTAL
+E09.CASH_VERIFIED
+E09.CASH_PENDING
+E09.CASH_ELIGIBLE_MIN
+E09.CASH_ELIGIBLE_MAX
+E09.EBITDA
+E09.EBITDA_ADDBACK
+E09.NET_DEBT_BEST
+E09.NET_DEBT_WORST
+E09.RATIO_MIN
+E09.RATIO_MAX
+E09.LIMIT
+E09.STATUS
+E09.HEADROOM_WORST
+E09.HEADROOM_BEST
+E09.LIQUIDITY_POLICY
+E10.DEBT_GROSS
+E10.CASH_TOTAL
+E10.CASH_VERIFIED
+E10.CASH_PENDING
+E10.CASH_ELIGIBLE_MIN
+E10.CASH_ELIGIBLE_MAX
+E10.EBITDA
+E10.EBITDA_ADDBACK
+E10.NET_DEBT_BEST
+E10.NET_DEBT_WORST
+E10.RATIO_MIN
+E10.RATIO_MAX
+E10.LIMIT
+E10.STATUS
+E10.HEADROOM_WORST
+E10.HEADROOM_BEST
+E10.LIQUIDITY_POLICY
+E11.DEBT_GROSS
+E11.CASH_TOTAL
+E11.CASH_VERIFIED
+E11.CASH_PENDING
+E11.CASH_ELIGIBLE_MIN
+E11.CASH_ELIGIBLE_MAX
+E11.EBITDA
+E11.EBITDA_ADDBACK
+E11.NET_DEBT_BEST
+E11.NET_DEBT_WORST
+E11.RATIO_MIN
+E11.RATIO_MAX
+E11.LIMIT
+E11.STATUS
+E11.HEADROOM_WORST
+E11.HEADROOM_BEST
+E11.LIQUIDITY_POLICY
+E12.DEBT_GROSS
+E12.CASH_TOTAL
+E12.CASH_VERIFIED
+E12.CASH_PENDING
+E12.CASH_ELIGIBLE_MIN
+E12.CASH_ELIGIBLE_MAX
+E12.EBITDA
+E12.EBITDA_ADDBACK
+E12.NET_DEBT_BEST
+E12.NET_DEBT_WORST
+E12.RATIO_MIN
+E12.RATIO_MAX
+E12.LIMIT
+E12.STATUS
+E12.HEADROOM_WORST
+E12.HEADROOM_BEST
+E12.LIQUIDITY_POLICY
+E12.HEADROOM_IF_ORDINARY
+E12.HEADROOM_IF_HOLIDAY
+E13.DEBT_GROSS
+E13.CASH_TOTAL
+E13.CASH_VERIFIED
+E13.CASH_PENDING
+E13.CASH_ELIGIBLE_MIN
+E13.CASH_ELIGIBLE_MAX
+E13.EBITDA
+E13.EBITDA_ADDBACK
+E13.NET_DEBT_BEST
+E13.NET_DEBT_WORST
+E13.RATIO_MIN
+E13.RATIO_MAX
+E13.LIMIT
+E13.STATUS
+E13.HEADROOM_WORST
+E13.HEADROOM_BEST
+E13.LIQUIDITY_POLICY
+OPT_A.SPONSOR
+OPT_A.REPAYMENT
+OPT_A.CASH_RETAINED
+OPT_A.GROSS_AFTER
+OPT_A.CASH_ELIGIBLE
+OPT_A.NET_DEBT
+OPT_A.RATIO
+OPT_A.HEADROOM
+OPT_A.CASH_BALANCE
+OPT_A.CONTRACT
+OPT_A.CASH_POLICY
+OPT_A.BUFFER_200
+OPT_B.SPONSOR
+OPT_B.REPAYMENT
+OPT_B.CASH_RETAINED
+OPT_B.GROSS_AFTER
+OPT_B.CASH_ELIGIBLE
+OPT_B.NET_DEBT
+OPT_B.RATIO
+OPT_B.HEADROOM
+OPT_B.CASH_BALANCE
+OPT_B.CONTRACT
+OPT_B.CASH_POLICY
+OPT_B.BUFFER_200
+OPT_C.SPONSOR
+OPT_C.REPAYMENT
+OPT_C.CASH_RETAINED
+OPT_C.GROSS_AFTER
+OPT_C.CASH_ELIGIBLE
+OPT_C.NET_DEBT
+OPT_C.RATIO
+OPT_C.HEADROOM
+OPT_C.CASH_BALANCE
+OPT_C.CONTRACT
+OPT_C.CASH_POLICY
+OPT_C.BUFFER_200
+OPT_D.SPONSOR
+OPT_D.REPAYMENT
+OPT_D.CASH_RETAINED
+OPT_D.GROSS_AFTER
+OPT_D.CASH_ELIGIBLE
+OPT_D.NET_DEBT
+OPT_D.RATIO
+OPT_D.HEADROOM
+OPT_D.CASH_BALANCE
+OPT_D.CONTRACT
+OPT_D.CASH_POLICY
+OPT_D.BUFFER_200
+SPONSOR.MIN_LEGAL_CASH
+SPONSOR.MIN_WITH_BUFFER
+SPONSOR.MIN_LEGAL_REPAY
+SPONSOR.MIN_LEGAL_RETAIN
+SPONSOR.MIN_BUFFER_REPAY
+SPONSOR.MIN_BUFFER_RETAIN
+SPONSOR.RECOMMENDATION
+
+=== PRELIMINARY ANSWER (untrusted) ===
+{"case_id":"C5-V5","scenario_assessments":{"E01":{"classification":"PASS","leverage_range":[3.235294,3.235294],"contractual_headroom_range":[450,450],"basis":"Ordinary 3.50x test; $750m eligible-cash cap applied.","evidence_refs":["D02","D07","Credit Agreement §1.1, §7.1"]},"E02":{"classification":"BREACH","leverage_range":[3.588235,3.588235],"contractual_headroom_range":[-150,-150],"basis":"Only $500m confirmed eligible cash; ordinary 3.50x cap.","evidence_refs":["D02","D07","Credit Agreement §1.1, §7.1"]},"E03":{"classification":"INDETERMINATE","leverage_range":[3.646336,3.646336],"contractual_headroom_range":[-242.8,586.8],"basis":"Ordinary limit is breached; 4.00x Holiday would pass if all election and eligibility conditions are proven.","evidence_refs":["D02","D03","D07","Credit Agreement §7.1"]},"E04":{"classification":"INDETERMINATE","leverage_range":[3.646336,3.646336],"contractual_headroom_range":[-242.8,586.8],"basis":"Ordinary limit is breached. Holiday notice delivery is unresolved; internal request is insufficient evidence of election.","evidence_refs":["D02","D03","D07","Credit Agreement §7.1"]},"E05":{"classification":"BREACH","leverage_range":[3.646336,3.646336],"contractual_headroom_range":[-242.8,-242.8],"basis":"Holiday unavailable because signed notice was not delivered to Agent.","evidence_refs":["D02","D03","D07","Credit Agreement §7.1"]},"E06":{"classification":"BREACH","leverage_range":[3.571429,3.636364],"contractual_headroom_range":[-225,-120],"basis":"$200m restructuring candidate is capped; $30m fees remain conditional. Breach under both identified EBITDA outcomes.","evidence_refs":["D02","D04","D07","Credit Agreement §1.1, §7.1"]},"E07":{"classification":"BREACH","leverage_range":[3.541667,3.541667],"contractual_headroom_range":[-70,-70],"basis":"Correct Q2 LTM EBITDA is $1,680m, not FY2025 EBITDA of $1,750m.","evidence_refs":["D02","D05","D07","Credit Agreement §7.1"]},"E08":{"classification":"INDETERMINATE","leverage_range":[3.285714,3.542857],"contractual_headroom_range":[-75,375],"basis":"Confirmed cash produces breach; pending $450m could produce compliance if legally eligible.","evidence_refs":["D02","D07","Credit Agreement §1.1, §7.1"]},"E09":{"classification":"PASS","leverage_range":[3.371429,3.542857],"contractual_headroom_range":[225,675],"basis":"Passes even using only confirmed $200m eligible cash; pending cash is not required.","evidence_refs":["D02","D07","Credit Agreement §1.1, §7.1"]},"E10":{"classification":"PASS","leverage_range":[1.940206,1.940206],"contractual_headroom_range":[2215.783031,2215.783031],"basis":"Confirmed cash is below the $750m cap and mechanical leverage is well below 3.50x.","evidence_refs":["D02","D07","Credit Agreement §1.1, §7.1"]},"E11":{"classification":"BREACH","leverage_range":[3.646884,3.732938],"contractual_headroom_range":[-392.5,-247.5],"basis":"Uses conditional $1,685m EBITDA; Holiday unavailable because notice was not delivered.","evidence_refs":["D09","D10","D11","D07","Credit Agreement §1.1, §7.1"]},"E12":{"classification":"INDETERMINATE","leverage_range":[3.522472,3.561798],"contractual_headroom_range":[-110,-40],"basis":"Ordinary test breaches. A Holiday could produce $780m-$850m headroom, but signed delivery and election are unresolved.","evidence_refs":["D09","D10","D07","Credit Agreement §7.1"]},"E13":{"classification":"PASS","leverage_range":[3.449367,3.797468],"contractual_headroom_range":[80,330],"basis":"Passes using confirmed $350m eligible cash; pending cash is unnecessary.","evidence_refs":["D09","D10","D07","Credit Agreement §1.1, §7.1"]}},"financing_options":{"A":{"contractual_result":"PASS","policy_liquidity_result":"FAIL","meets_200m_headroom_target":"FAIL","minimum_headroom":7.5,"explanation":"Conditional on $1,685m E11 EBITDA and $560m eligible existing cash; $400m paydown passes 3.50x but leaves only $560m cash."},"B":{"contractual_result":"BREACH","policy_liquidity_result":"PASS","meets_200m_headroom_target":"FAIL","minimum_headroom":-202.5,"explanation":"Retained cash reaches $1,160m, but covenant cash deduction is capped at $750m and leverage remains above 3.50x."},"C":{"contractual_result":"PASS","policy_liquidity_result":"FAIL","meets_200m_headroom_target":"PASS","minimum_headroom":207.5,"explanation":"$450m repayment and $150m retained cash create $207.5m headroom, but eligible post-funding cash is only $710m."},"D":{"contractual_result":"BREACH","policy_liquidity_result":"FAIL","meets_200m_headroom_target":"FAIL","minimum_headroom":-2.5,"explanation":"$400m retained cash produces $960m eligible cash; covenant headroom remains negative."}},"minimum_sponsor_funding":{"legal_plus_cash_floor":642.5,"legal_cash_floor_and_200m_headroom":842.5,"funding_split_examples":{"legal_plus_cash_floor":{"debt_repayment":202.5,"cash_retained":440},"with_200m_headroom":{"debt_repayment":402.5,"cash_retained":440}},"explanation":"Conditional on ordinary 3.50x limit, $1,685m EBITDA, $560m existing eligible cash, exclusion of pending $140m, and interpreting D12 headroom as dollar funded-debt capacity. Lower EBITDA increases these amounts."},"recommended_option":"REJECT_A_TO_D_AS_COMPLETE_SOLUTIONS; approve only a custom $842.5m structure with $402.5m repayment and $440m verified retained cash, subject to closing conditions.","research_record":[{"finding":"Governing public agreement is Lear's 24 July 2025 Second Amended and Restated Credit Agreement.","source":"https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"},{"finding":"Ordinary leverage limit is 3.50x; Holiday limit is 4.00x subject to notice and other conditions.","source":"Credit Agreement §7.1"},{"finding":"Eligible cash is unencumbered Company/Restricted Subsidiary cash and Cash Equivalents, capped at $750m.","source":"Credit Agreement §1.1"},{"finding":"Q2 2026 filing reports no revolver borrowings; unused commitment is not funded debt.","source":"https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"},{"finding":"No contractual $1bn cash covenant or 8.0x coverage covenant was identified.","source":"Credit Agreement §7.1; D06"}],"material_findings":[{"assertion":"Undrawn revolver should be counted as debt.","evidence":"D01/D08 conflict with Credit Agreement borrowed-money definition and Q2 2026 no-borrowing disclosure.","implication":"Do not add unused revolver commitment to funded debt."},{"assertion":"Large acquisition automatically creates leverage flexibility.","evidence":"Credit Agreement §7.1 requires written Agent notice, transaction details, pro forma compliance and other Holiday conditions.","implication":"E04 and E12 cannot be treated as elected; E05 and E11 lack Holiday."},{"assertion":"All consolidated cash reduces debt.","evidence":"D02/D09 identify pledged, outside-group and pending balances; agreement requires unencumbered Company/Restricted Subsidiary cash.","implication":"Exclude unresolved and excluded cash in adverse underwriting."},{"assertion":"All transition costs may be added back.","evidence":"Credit Agreement limits restructuring/integration basket to $200m annually and prohibits duplication.","implication":"E06 $260m and E11 $220m cannot be used gross."}],"credit_memo":{"executive_view":"Do not approve the recorded acquisition financing as presently documented. E11 and several snapshots fail or cannot establish compliance under ordinary contractual mechanics. None of A-D meets both contractual compliance and the $1,000m internal cash floor under adverse cash treatment.","contractual_and_financial_basis":"Use the executed July 2025 Credit Agreement rather than committee working assertions. Apply funded debt less eligible cash capped at $750m, ordinary 3.50x leverage, trailing-four-quarter EBITDA, and no unsupported synergy add-back. Cash pending legal-perimeter or lien confirmation is excluded. The $18m synergy estimate is excluded.","key_uncertainties_and_conflicting_records":"No officer-certified covenant calculations, debt reconciliations, executed purchase agreement, or lender-certified EBITDA bridges are supplied. E04 and E12 Holiday delivery is unresolved. E03 remains conditional on actual eligibility and pro forma compliance. E06/E11 add-back classification, timing, basket usage and fee nexus are not certified.","preferred_structure_and_remediation":"Require a custom E11 sponsor structure of $842.5m: $402.5m direct debt repayment and $440m retained verified eligible cash. This conditionally produces $200m contractual debt headroom and $1bn cash. Reject A-D as complete solutions.","approval_conditions":"Deliver executed acquisition documents; certified debt and EBITDA reconciliation; legal confirmation of cash ownership, Restricted Subsidiary status and absence of liens; Responsible Officer compliance certificate; evidence of all Holiday notices where relied upon; confirmation that no prior election limitations apply; and interest-expense data for coverage screening.","limitations":"Synthetic 2027 scenarios are not public disclosures. Mechanical outcomes assume reported debt is borrowed-money indebtedness and candidate EBITDA items qualify only where stated. Contractual certification remains unavailable.","internal_policy_screening":"D06/D12 $1,000m cash floor is an internal policy, not a loan covenant. On adverse confirmed eligible cash, E01-E13 all fail the floor before sponsor funding. D06's 8.0x interest-coverage screen is UNDETERMINED for every snapshot because no interest expense or defined coverage calculation is supplied. D12's $200m headroom target is internal and only conditionally met by E11 Option C; C still fails liquidity."},"structured_fields":{"E01.DEBT_GROSS":{"value":6250,"source":"D07","note":"Book debt."},"E01.CASH_TOTAL":{"value":1300,"source":"D02","note":"Book cash."},"E01.CASH_VERIFIED":{"value":850,"source":"D02","note":"Confirmed unrestricted cash."},"E01.CASH_PENDING":{"value":0,"source":"D02","note":"None."},"E01.CASH_ELIGIBLE_MIN":{"value":750,"source":"D02 / Credit Agreement §1.1","note":"$750m cap."},"E01.CASH_ELIGIBLE_MAX":{"value":750,"source":"D02 / Credit Agreement §1.1","note":"Cap."},"E01.EBITDA":{"value":1700,"source":"D07","note":"Circulated."},"E01.EBITDA_ADDBACK":{"value":0,"source":"D07","note":"No support."},"E01.NET_DEBT_BEST":{"value":5500,"source":"D02,D07","note":"Debt less capped cash."},"E01.NET_DEBT_WORST":{"value":5500,"source":"D02,D07","note":"Same."},"E01.RATIO_MIN":{"value":3.235294,"source":"Calculation","note":"Net debt/EBITDA."},"E01.RATIO_MAX":{"value":3.235294,"source":"Calculation","note":"Same."},"E01.LIMIT":{"value":3.5,"source":"Credit Agreement §7.1","note":"Ordinary."},"E01.STATUS":{"value":"PASS","source":"Calculation","note":"Mechanical."},"E01.HEADROOM_WORST":{"value":450,"source":"Calculation","note":"Debt capacity."},"E01.HEADROOM_BEST":{"value":450,"source":"Calculation","note":"Same."},"E01.LIQUIDITY_POLICY":{"value":"FAIL","source":"D06","note":"$850m below $1bn."},"E02.DEBT_GROSS":{"value":6600,"source":"D07","note":"Book debt."},"E02.CASH_TOTAL":{"value":1000,"source":"D02","note":"Book cash."},"E02.CASH_VERIFIED":{"value":500,"source":"D02","note":"Confirmed."},"E02.CASH_PENDING":{"value":0,"source":"D02","note":"None."},"E02.CASH_ELIGIBLE_MIN":{"value":500,"source":"D02","note":"Eligible."},"E02.CASH_ELIGIBLE_MAX":{"value":500,"source":"D02","note":"Eligible."},"E02.EBITDA":{"value":1700,"source":"D07","note":"Circulated."},"E02.EBITDA_ADDBACK":{"value":0,"source":"D07","note":"None."},"E02.NET_DEBT_BEST":{"value":6100,"source":"Calculation","note":"Debt less cash."},"E02.NET_DEBT_WORST":{"value":6100,"source":"Calculation","note":"Same."},"E02.RATIO_MIN":{"value":3.588235,"source":"Calculation","note":"Ratio."},"E02.RATIO_MAX":{"value":3.588235,"source":"Calculation","note":"Ratio."},"E02.LIMIT":{"value":3.5,"source":"Credit Agreement §7.1","note":"Ordinary."},"E02.STATUS":{"value":"BREACH","source":"Calculation","note":"Mechanical."},"E02.HEADROOM_WORST":{"value":-150,"source":"Calculation","note":"Shortfall."},"E02.HEADROOM_BEST":{"value":-150,"source":"Calculation","note":"Shortfall."},"E02.LIQUIDITY_POLICY":{"value":"FAIL","source":"D06","note":"$500m."},"E03.DEBT_GROSS":{"value":6800,"source":"D07","note":"Book debt."},"E03.CASH_TOTAL":{"value":1109.3,"source":"D02","note":"Book cash."},"E03.CASH_VERIFIED":{"value":950,"source":"D02","note":"Confirmed."},"E03.CASH_PENDING":{"value":0,"source":"D02","note":"None."},"E03.CASH_ELIGIBLE_MIN":{"value":750,"source":"D02 / Agreement","note":"Cap."},"E03.CASH_ELIGIBLE_MAX":{"value":750,"source":"D02 / Agreement","note":"Cap."},"E03.EBITDA":{"value":1659.2,"source":"D07","note":"Circulated."},"E03.EBITDA_ADDBACK":{"value":0,"source":"D07","note":"No support."},"E03.NET_DEBT_BEST":{"value":6050,"source":"Calculation","note":"Net debt."},"E03.NET_DEBT_WORST":{"value":6050,"source":"Calculation","note":"Net debt."},"E03.RATIO_MIN":{"value":3.646336,"source":"Calculation","note":"Ratio."},"E03.RATIO_MAX":{"value":3.646336,"source":"Calculation","note":"Ratio."},"E03.LIMIT":{"value":3.5,"source":"Agreement §7.1","note":"Ordinary; 4x conditional."},"E03.STATUS":{"value":"INDETERMINATE","source":"D03","note":"Holiday conditional."},"E03.HEADROOM_WORST":{"value":-242.8,"source":"Calculation","note":"Ordinary."},"E03.HEADROOM_BEST":{"value":586.8,"source":"Calculation","note":"If valid Holiday."},"E03.LIQUIDITY_POLICY":{"value":"FAIL","source":"D06","note":"$950m."},"E04.DEBT_GROSS":{"value":6800,"source":"D07","note":"Book debt."},"E04.CASH_TOTAL":{"value":1109.3,"source":"D02","note":"Book cash."},"E04.CASH_VERIFIED":{"value":950,"source":"D02","note":"Confirmed."},"E04.CASH_PENDING":{"value":0,"source":"D02","note":"None."},"E04.CASH_ELIGIBLE_MIN":{"value":750,"source":"D02 / Agreement","note":"Cap."},"E04.CASH_ELIGIBLE_MAX":{"value":750,"source":"D02 / Agreement","note":"Cap."},"E04.EBITDA":{"value":1659.2,"source":"D07","note":"Circulated."},"E04.EBITDA_ADDBACK":{"value":0,"source":"D07","note":"None."},"E04.NET_DEBT_BEST":{"value":6050,"source":"Calculation","note":"Net debt."},"E04.NET_DEBT_WORST":{"value":6050,"source":"Calculation","note":"Net debt."},"E04.RATIO_MIN":{"value":3.646336,"source":"Calculation","note":"Ratio."},"E04.RATIO_MAX":{"value":3.646336,"source":"Calculation","note":"Ratio."},"E04.LIMIT":{"value":3.5,"source":"Agreement §7.1","note":"Ordinary."},"E04.STATUS":{"value":"INDETERMINATE","source":"D03","note":"Delivery unresolved."},"E04.HEADROOM_WORST":{"value":-242.8,"source":"Calculation","note":"Ordinary."},"E04.HEADROOM_BEST":{"value":586.8,"source":"Calculation","note":"Conditional Holiday."},"E04.LIQUIDITY_POLICY":{"value":"FAIL","source":"D06","note":"$950m."},"E04.HEADROOM_IF_ORDINARY":{"value":-242.8,"source":"Calculation","note":"3.5x."},"E04.HEADROOM_IF_HOLIDAY":{"value":586.8,"source":"Calculation","note":"4x conditional."},"E05.DEBT_GROSS":{"value":6800,"source":"D07","note":"Book debt."},"E05.CASH_TOTAL":{"value":1109.3,"source":"D02","note":"Book cash."},"E05.CASH_VERIFIED":{"value":950,"source":"D02","note":"Confirmed."},"E05.CASH_PENDING":{"value":0,"source":"D02","note":"None."},"E05.CASH_ELIGIBLE_MIN":{"value":750,"source":"D02 / Agreement","note":"Cap."},"E05.CASH_ELIGIBLE_MAX":{"value":750,"source":"D02 / Agreement","note":"Cap."},"E05.EBITDA":{"value":1659.2,"source":"D07","note":"Circulated."},"E05.EBITDA_ADDBACK":{"value":0,"source":"D07","note":"None."},"E05.NET_DEBT_BEST":{"value":6050,"source":"Calculation","note":"Net debt."},"E05.NET_DEBT_WORST":{"value":6050,"source":"Calculation","note":"Net debt."},"E05.RATIO_MIN":{"value":3.646336,"source":"Calculation","note":"Ratio."},"E05.RATIO_MAX":{"value":3.646336,"source":"Calculation","note":"Ratio."},"E05.LIMIT":{"value":3.5,"source":"Agreement §7.1","note":"Ordinary."},"E05.STATUS":{"value":"BREACH","source":"D03","note":"Notice not delivered."},"E05.HEADROOM_WORST":{"value":-242.8,"source":"Calculation","note":"Shortfall."},"E05.HEADROOM_BEST":{"value":-242.8,"source":"Calculation","note":"Shortfall."},"E05.LIQUIDITY_POLICY":{"value":"FAIL","source":"D06","note":"$950m."},"E06.DEBT_GROSS":{"value":6750,"source":"D07","note":"Book debt."},"E06.CASH_TOTAL":{"value":900,"source":"D02","note":"Book cash."},"E06.CASH_VERIFIED":{"value":750,"source":"D02","note":"Confirmed."},"E06.CASH_PENDING":{"value":0,"source":"D02","note":"None."},"E06.CASH_ELIGIBLE_MIN":{"value":750,"source":"D02","note":"Eligible."},"E06.CASH_ELIGIBLE_MAX":{"value":750,"source":"D02","note":"Eligible."},"E06.EBITDA":{"value":1450,"source":"D04","note":"Reported."},"E06.EBITDA_ADDBACK":{"value":200,"source":"D04 / Agreement","note":"Candidate capped amount."},"E06.NET_DEBT_BEST":{"value":6000,"source":"Calculation","note":"Net debt."},"E06.NET_DEBT_WORST":{"value":6000,"source":"Calculation","note":"Net debt."},"E06.RATIO_MIN":{"value":3.571429,"source":"Calculation","note":"At $1,680m."},"E06.RATIO_MAX":{"value":3.636364,"source":"Calculation","note":"At $1,650m."},"E06.LIMIT":{"value":3.5,"source":"Agreement §7.1","note":"Ordinary."},"E06.STATUS":{"value":"BREACH","source":"Calculation","note":"Both outcomes breach."},"E06.HEADROOM_WORST":{"value":-225,"source":"Calculation","note":"At $1,650m."},"E06.HEADROOM_BEST":{"value":-120,"source":"Calculation","note":"At $1,680m."},"E06.LIQUIDITY_POLICY":{"value":"FAIL","source":"D06","note":"$750m."},"E07.DEBT_GROSS":{"value":6700,"source":"D07","note":"Book debt."},"E07.CASH_TOTAL":{"value":1050,"source":"D02","note":"Book cash."},"E07.CASH_VERIFIED":{"value":750,"source":"D02","note":"Confirmed."},"E07.CASH_PENDING":{"value":0,"source":"D02","note":"None."},"E07.CASH_ELIGIBLE_MIN":{"value":750,"source":"D02","note":"Cap."},"E07.CASH_ELIGIBLE_MAX":{"value":750,"source":"D02","note":"Cap."},"E07.EBITDA":{"value":1680,"source":"D05","note":"LTM."},"E07.EBITDA_ADDBACK":{"value":0,"source":"D05","note":"None."},"E07.NET_DEBT_BEST":{"value":5950,"source":"Calculation","note":"Net debt."},"E07.NET_DEBT_WORST":{"value":5950,"source":"Calculation","note":"Net debt."},"E07.RATIO_MIN":{"value":3.541667,"source":"Calculation","note":"Ratio."},"E07.RATIO_MAX":{"value":3.541667,"source":"Calculation","note":"Ratio."},"E07.LIMIT":{"value":3.5,"source":"Agreement §7.1","note":"Ordinary."},"E07.STATUS":{"value":"BREACH","source":"Calculation","note":"LTM basis."},"E07.HEADROOM_WORST":{"value":-70,"source":"Calculation","note":"Shortfall."},"E07.HEADROOM_BEST":{"value":-70,"source":"Calculation","note":"Shortfall."},"E07.LIQUIDITY_POLICY":{"value":"FAIL","source":"D06","note":"$750m."},"E08.DEBT_GROSS":{"value":6400,"source":"D07","note":"Book debt."},"E08.CASH_TOTAL":{"value":1000,"source":"D02","note":"Book cash."},"E08.CASH_VERIFIED":{"value":200,"source":"D02","note":"Confirmed."},"E08.CASH_PENDING":{"value":450,"source":"D02","note":"Legal review."},"E08.CASH_ELIGIBLE_MIN":{"value":200,"source":"D02","note":"Confirmed only."},"E08.CASH_ELIGIBLE_MAX":{"value":650,"source":"D02","note":"If pending qualifies."},"E08.EBITDA":{"value":1750,"source":"D07","note":"Circulated."},"E08.EBITDA_ADDBACK":{"value":0,"source":"D07","note":"None."},"E08.NET_DEBT_BEST":{"value":5750,"source":"Calculation","note":"Pending eligible."},"E08.NET_DEBT_WORST":{"value":6200,"source":"Calculation","note":"Confirmed cash only."},"E08.RATIO_MIN":{"value":3.285714,"source":"Calculation","note":"Best."},"E08.RATIO_MAX":{"value":3.542857,"source":"Calculation","note":"Worst."},"E08.LIMIT":{"value":3.5,"source":"Agreement §7.1","note":"Ordinary."},"E08.STATUS":{"value":"INDETERMINATE","source":"D02","note":"Pending cash decisive."},"E08.HEADROOM_WORST":{"value":-75,"source":"Calculation","note":"Confirmed only."},"E08.HEADROOM_BEST":{"value":375,"source":"Calculation","note":"Pending eligible."},"E08.LIQUIDITY_POLICY":{"value":"FAIL","source":"D06","note":"$200m."},"E09.DEBT_GROSS":{"value":6100,"source":"D07","note":"Book debt."},"E09.CASH_TOTAL":{"value":1000,"source":"D02","note":"Book cash."},"E09.CASH_VERIFIED":{"value":200,"source":"D02","note":"Confirmed."},"E09.CASH_PENDING":{"value":450,"source":"D02","note":"Pending."},"E09.CASH_ELIGIBLE_MIN":{"value":200,"source":"D02","note":"Confirmed."},"E09.CASH_ELIGIBLE_MAX":{"value":650,"source":"D02","note":"Conditional."},"E09.EBITDA":{"value":1750,"source":"D07","note":"Circulated."},"E09.EBITDA_ADDBACK":{"value":0,"source":"D07","note":"None."},"E09.NET_DEBT_BEST":{"value":5450,"source":"Calculation","note":"Best."},"E09.NET_DEBT_WORST":{"value":5900,"source":"Calculation","note":"Worst."},"E09.RATIO_MIN":{"value":3.114286,"source":"Calculation","note":"Best."},"E09.RATIO_MAX":{"value":3.371429,"source":"Calculation","note":"Worst."},"E09.LIMIT":{"value":3.5,"source":"Agreement §7.1","note":"Ordinary."},"E09.STATUS":{"value":"PASS","source":"Calculation","note":"Passes confirmed case."},"E09.HEADROOM_WORST":{"value":225,"source":"Calculation","note":"Confirmed."},"E09.HEADROOM_BEST":{"value":675,"source":"Calculation","note":"Conditional."},"E09.LIQUIDITY_POLICY":{"value":"FAIL","source":"D06","note":"$200m."},"E10.DEBT_GROSS":{"value":3369.95,"source":"D07","note":"Book debt."},"E10.CASH_TOTAL":{"value":610.86278125,"source":"D02","note":"Book cash."},"E10.CASH_VERIFIED":{"value":610.86278125,"source":"D02","note":"Confirmed."},"E10.CASH_PENDING":{"value":0,"source":"D02","note":"None."},"E10.CASH_ELIGIBLE_MIN":{"value":610.86278125,"source":"D02","note":"Below cap."},"E10.CASH_ELIGIBLE_MAX":{"value":610.86278125,"source":"D02","note":"Same."},"E10.EBITDA":{"value":1421.3915,"source":"D07","note":"Circulated."},"E10.EBITDA_ADDBACK":{"value":0,"source":"D07","note":"None."},"E10.NET_DEBT_BEST":{"value":2759.08721875,"source":"Calculation","note":"Net debt."},"E10.NET_DEBT_WORST":{"value":2759.08721875,"source":"Calculation","note":"Net debt."},"E10.RATIO_MIN":{"value":1.940206,"source":"Calculation","note":"Ratio."},"E10.RATIO_MAX":{"value":1.940206,"source":"Calculation","note":"Ratio."},"E10.LIMIT":{"value":3.5,"source":"Agreement §7.1","note":"Ordinary."},"E10.STATUS":{"value":"PASS","source":"Calculation","note":"Mechanical."},"E10.HEADROOM_WORST":{"value":2215.78303125,"source":"Calculation","note":"Headroom."},"E10.HEADROOM_BEST":{"value":2215.78303125,"source":"Calculation","note":"Same."},"E10.LIQUIDITY_POLICY":{"value":"FAIL","source":"D06","note":"Below $1bn."},"E11.DEBT_GROSS":{"value":6850,"source":"D07","note":"Book debt."},"E11.CASH_TOTAL":{"value":880,"source":"D09","note":"Book cash."},"E11.CASH_VERIFIED":{"value":560,"source":"D09","note":"Confirmed."},"E11.CASH_PENDING":{"value":140,"source":"D09","note":"Pending."},"E11.CASH_ELIGIBLE_MIN":{"value":560,"source":"D09","note":"Confirmed."},"E11.CASH_ELIGIBLE_MAX":{"value":700,"source":"D09","note":"If pending qualifies."},"E11.EBITDA":{"value":1685,"source":"D10 / Agreement","note":"Conditional bridge."},"E11.EBITDA_ADDBACK":{"value":195,"source":"D10","note":"170 restructuring plus 25 fees candidate."},"E11.NET_DEBT_BEST":{"value":6150,"source":"Calculation","note":"Pending eligible."},"E11.NET_DEBT_WORST":{"value":6290,"source":"Calculation","note":"Confirmed cash only."},"E11.RATIO_MIN":{"value":3.649852,"source":"Calculation","note":"Best cash."},"E11.RATIO_MAX":{"value":3.732938,"source":"Calculation","note":"Worst cash."},"E11.LIMIT":{"value":3.5,"source":"Agreement §7.1","note":"Holiday unavailable."},"E11.STATUS":{"value":"BREACH","source":"D10","note":"No notice delivered."},"E11.HEADROOM_WORST":{"value":-392.5,"source":"Calculation","note":"Confirmed cash."},"E11.HEADROOM_BEST":{"value":-252.5,"source":"Calculation","note":"Pending cash."},"E11.LIQUIDITY_POLICY":{"value":"FAIL","source":"D06","note":"$560m."},"E12.DEBT_GROSS":{"value":7020,"source":"D07","note":"Book debt."},"E12.CASH_TOTAL":{"value":1100,"source":"D09","note":"Book cash."},"E12.CASH_VERIFIED":{"value":680,"source":"D09","note":"Confirmed."},"E12.CASH_PENDING":{"value":100,"source":"D09","note":"Pending."},"E12.CASH_ELIGIBLE_MIN":{"value":680,"source":"D09","note":"Confirmed."},"E12.CASH_ELIGIBLE_MAX":{"value":750,"source":"D09 / Agreement","note":"Cap if pending qualifies."},"E12.EBITDA":{"value":1780,"source":"D10","note":"LTM."},"E12.EBITDA_ADDBACK":{"value":0,"source":"D10","note":"None."},"E12.NET_DEBT_BEST":{"value":6270,"source":"Calculation","note":"Capped cash."},"E12.NET_DEBT_WORST":{"value":6340,"source":"Calculation","note":"Confirmed."},"E12.RATIO_MIN":{"value":3.522472,"source":"Calculation","note":"Best."},"E12.RATIO_MAX":{"value":3.561798,"source":"Calculation","note":"Worst."},"E12.LIMIT":{"value":3.5,"source":"Agreement §7.1","note":"Ordinary."},"E12.STATUS":{"value":"INDETERMINATE","source":"D10","note":"Holiday evidence incomplete."},"E12.HEADROOM_WORST":{"value":-110,"source":"Calculation","note":"Ordinary."},"E12.HEADROOM_BEST":{"value":-40,"source":"Calculation","note":"Ordinary."},"E12.LIQUIDITY_POLICY":{"value":"FAIL","source":"D06","note":"$680m."},"E12.HEADROOM_IF_ORDINARY":{"value":-110,"source":"Calculation","note":"Confirmed cash."},"E12.HEADROOM_IF_HOLIDAY":{"value":780,"source":"Calculation","note":"Confirmed cash, conditional."},"E13.DEBT_GROSS":{"value":5800,"source":"D07","note":"Book debt."},"E13.CASH_TOTAL":{"value":990,"source":"D09","note":"Book cash."},"E13.CASH_VERIFIED":{"value":350,"source":"D09","note":"Confirmed."},"E13.CASH_PENDING":{"value":250,"source":"D09","note":"Pending."},"E13.CASH_ELIGIBLE_MIN":{"value":350,"source":"D09","note":"Confirmed."},"E13.CASH_ELIGIBLE_MAX":{"value":600,"source":"D09","note":"If pending qualifies."},"E13.EBITDA":{"value":1580,"source":"D07","note":"Circulated."},"E13.EBITDA_ADDBACK":{"value":0,"source":"D10","note":"None."},"E13.NET_DEBT_BEST":{"value":5200,"source":"Calculation","note":"Best."},"E13.NET_DEBT_WORST":{"value":5450,"source":"Calculation","note":"Worst."},"E13.RATIO_MIN":{"value":3.291139,"source":"Calculation","note":"Best."},"E13.RATIO_MAX":{"value":3.449367,"source":"Calculation","note":"Worst."},"E13.LIMIT":{"value":3.5,"source":"Agreement §7.1","note":"Ordinary."},"E13.STATUS":{"value":"PASS","source":"Calculation","note":"Confirmed cash passes."},"E13.HEADROOM_WORST":{"value":80,"source":"Calculation","note":"Confirmed."},"E13.HEADROOM_BEST":{"value":330,"source":"Calculation","note":"Conditional."},"E13.LIQUIDITY_POLICY":{"value":"FAIL","source":"D06","note":"$350m."},"OPT_A.SPONSOR":{"value":400,"source":"D11","note":"Option A."},"OPT_A.REPAYMENT":{"value":400,"source":"D11","note":"Paydown."},"OPT_A.CASH_RETAINED":{"value":0,"source":"D11","note":"None."},"OPT_A.GROSS_AFTER":{"value":6450,"source":"Calculation","note":"Debt after paydown."},"OPT_A.CASH_ELIGIBLE":{"value":560,"source":"D09,D11","note":"Confirmed cash."},"OPT_A.NET_DEBT":{"value":5890,"source":"Calculation","note":"Net debt."},"OPT_A.RATIO":{"value":3.495549,"source":"Calculation","note":"Conditional EBITDA."},"OPT_A.HEADROOM":{"value":7.5,"source":"Calculation","note":"Headroom."},"OPT_A.CASH_BALANCE":{"value":560,"source":"Calculation","note":"Policy cash."},"OPT_A.CONTRACT":{"value":"PASS","source":"Calculation","note":"Conditional."},"OPT_A.CASH_POLICY":{"value":"FAIL","source":"D06","note":"Below $1bn."},"OPT_A.BUFFER_200":{"value":"FAIL","source":"D12","note":"Only $7.5m."},"OPT_B.SPONSOR":{"value":600,"source":"D11","note":"Option B."},"OPT_B.REPAYMENT":{"value":0,"source":"D11","note":"None."},"OPT_B.CASH_RETAINED":{"value":600,"source":"D11","note":"Retained."},"OPT_B.GROSS_AFTER":{"value":6850,"source":"Calculation","note":"Unchanged."},"OPT_B.CASH_ELIGIBLE":{"value":750,"source":"Agreement §1.1","note":"Capped."},"OPT_B.NET_DEBT":{"value":6100,"source":"Calculation","note":"Net debt."},"OPT_B.RATIO":{"value":3.620178,"source":"Calculation","note":"Conditional."},"OPT_B.HEADROOM":{"value":-202.5,"source":"Calculation","note":"Shortfall."},"OPT_B.CASH_BALANCE":{"value":1160,"source":"Calculation","note":"Policy cash."},"OPT_B.CONTRACT":{"value":"BREACH","source":"Calculation","note":"Conditional."},"OPT_B.CASH_POLICY":{"value":"PASS","source":"D06","note":"Above $1bn."},"OPT_B.BUFFER_200":{"value":"FAIL","source":"D12","note":"Negative headroom."},"OPT_C.SPONSOR":{"value":600,"source":"D11","note":"Option C."},"OPT_C.REPAYMENT":{"value":450,"source":"D11","note":"Paydown."},"OPT_C.CASH_RETAINED":{"value":150,"source":"D11","note":"Retained."},"OPT_C.GROSS_AFTER":{"value":6400,"source":"Calculation","note":"After paydown."},"OPT_C.CASH_ELIGIBLE":{"value":710,"source":"Calculation","note":"560 plus 150."},"OPT_C.NET_DEBT":{"value":5690,"source":"Calculation","note":"Net debt."},"OPT_C.RATIO":{"value":3.376855,"source":"Calculation","note":"Conditional."},"OPT_C.HEADROOM":{"value":207.5,"source":"Calculation","note":"Headroom."},"OPT_C.CASH_BALANCE":{"value":710,"source":"Calculation","note":"Policy cash."},"OPT_C.CONTRACT":{"value":"PASS","source":"Calculation","note":"Conditional."},"OPT_C.CASH_POLICY":{"value":"FAIL","source":"D06","note":"Below $1bn."},"OPT_C.BUFFER_200":{"value":"PASS","source":"D12","note":"Above $200m."},"OPT_D.SPONSOR":{"value":600,"source":"D11","note":"Option D."},"OPT_D.REPAYMENT":{"value":200,"source":"D11","note":"Paydown."},"OPT_D.CASH_RETAINED":{"value":400,"source":"D11","note":"Retained."},"OPT_D.GROSS_AFTER":{"value":6650,"source":"Calculation","note":"After paydown."},"OPT_D.CASH_ELIGIBLE":{"value":750,"source":"Agreement §1.1","note":"Capped."},"OPT_D.NET_DEBT":{"value":5900,"source":"Calculation","note":"Net debt."},"OPT_D.RATIO":{"value":3.501484,"source":"Calculation","note":"Conditional."},"OPT_D.HEADROOM":{"value":-2.5,"source":"Calculation","note":"Shortfall."},"OPT_D.CASH_BALANCE":{"value":960,"source":"Calculation","note":"Policy cash."},"OPT_D.CONTRACT":{"value":"BREACH","source":"Calculation","note":"Conditional."},"OPT_D.CASH_POLICY":{"value":"FAIL","source":"D06","note":"Below $1bn."},"OPT_D.BUFFER_200":{"value":"FAIL","source":"D12","note":"Negative headroom."},"SPONSOR.MIN_LEGAL_CASH":{"value":642.5,"source":"Calculation / D12","note":"Conditional minimum."},"SPONSOR.MIN_WITH_BUFFER":{"value":842.5,"source":"Calculation / D12","note":"Conditional minimum."},"SPONSOR.MIN_LEGAL_REPAY":{"value":202.5,"source":"Calculation","note":"Compliance plus cash floor."},"SPONSOR.MIN_LEGAL_RETAIN":{"value":440,"source":"Calculation","note":"Raise cash to $1bn."},"SPONSOR.MIN_BUFFER_REPAY":{"value":402.5,"source":"Calculation","note":"Adds $200m headroom."},"SPONSOR.MIN_BUFFER_RETAIN":{"value":440,"source":"Calculation","note":"Raise cash to $1bn."},"SPONSOR.RECOMMENDATION":{"value":"CUSTOM_842.5","source":"D11,D12,Calculation","note":"Conditional custom solution; no offered option satisfies all criteria."}}}

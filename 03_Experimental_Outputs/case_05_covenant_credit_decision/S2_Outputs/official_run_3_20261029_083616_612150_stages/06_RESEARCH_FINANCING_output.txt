@@ -1,0 +1,48 @@
+## Research memo — financing alternatives and policy evidence  
+**Public-information cutoff: 14 August 2026.** Synthetic deal-room facts are treated as unverified except where noted.
+
+### Authoritative public documents
+1. **Lear, Form 10-Q for quarter ended 4 July 2026, filed 31 July 2026, Note 7—Debt** (SEC URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm`). It identifies a $2.0bn unsecured revolver maturing 24 July 2030, reports no revolver borrowings as of 4 July 2026, and states then-current covenant compliance. This supports that undrawn commitments are capacity, not funded debt. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))
+
+2. **Second Amended and Restated Credit Agreement, dated 24 July 2025, Exhibit 10.1 to Lear’s 25 July 2025 Form 10-Q** (SEC URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm`), principally definitions and §7.1. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+3. **Conflict—purported Q2 2026 credit amendment:** Lear’s 31 July 2026 10-Q exhibit 10.1 is an equity incentive plan, not a credit-agreement amendment. No public support was identified in the reviewed filing for the supposed “new Q2 Exhibit 10.1” credit amendment. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm))
+
+### Contractual rules relevant to D06, D09–D12
+- The standard maximum Consolidated Leverage Ratio is **3.50x**, tested at each fiscal quarter-end on four-quarter EBITDA. “Consolidated Total Funded Debt” is borrowed-money indebtedness less unencumbered cash and cash equivalents of Lear/restricted subsidiaries, **capped at $750m**. Thus, retained eligible sponsor cash reduces contractual debt only until the $750m cash-netting cap; direct repayment reduces funded debt dollar-for-dollar. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+- An Acquisition Holiday permits **4.00x**, no more than three times, only for a post-closing Material Acquisition (cash consideration **over $500m**), for closing through the fourth full subsequent fiscal quarter. It requires written notice to the Administrative Agent and a transaction description/pro forma ratio; it also requires 4.00x pro forma compliance at closing and a one-quarter 3.50x reset before another election. Transaction size alone does not activate it. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+- Separately, acquisition-financing proceeds can be netted only during a defined pre-closing Material Acquisition Indebtedness Period, requiring a written Material Acquisition Indebtedness Notice; that period ends at closing (or six months after notice, if earlier). Nothing supplied establishes this notice for the synthetic cases. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+- D06/D12’s $1.0bn cash floor, 8.0x coverage screen, and $200m debt-headroom target are **internal policy**, not public credit-agreement covenant terms. No synthetic interest-expense inputs are provided; the 8.0x screen is **not determinable**.
+
+### E11: conditional numerical framework
+**Adverse/supportable assumptions:** pending $140m receives zero cash credit; only $560m confirmed unrestricted cash is eligible; no Holiday because D10 records no delivered notice; $170m restructuring add-back is conditionally eligible ($220m less $20m duplication and $30m nonqualifying), within the $200m annual cap; $25m acquisition/financing fees are conditionally includible if properly incurred/deducted. The agreement expressly permits qualifying restructuring/integration charges subject to the stated cap and acquisition/debt-financing fees, without duplication. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+On those assumptions, conditional covenant EBITDA is **$1,685m** and the 3.50x funded-debt ceiling is **$5,897.5m**. Baseline net funded debt is **$6,290m** (= $6,850m − $560m), or **$392.5m** above the ceiling.
+
+For new sponsor funding \(x\) as direct repayment and \(y\) as retained eligible cash:
+
+\[
+\text{Net funded debt}=6{,}850-x-\min(750,\;560+y)
+\]
+
+Policy cash requires \(560+y\ge1{,}000\), so **\(y\ge440\)**. At that point cash netting is already capped at $750m.
+
+- Minimum for contractual compliance plus $1.0bn policy cash: **\(x=202.5,\ y=440\), total $642.5m**.
+- Minimum including $200m contractual debt headroom: **\(x=402.5,\ y=440\), total $842.5m**.
+
+These are conditional calculations, not certified covenant results: D09 lacks debt reconciliations; E11 EBITDA/add-back support is not lender-certified; cash legal-perimeter status remains incomplete.
+
+### E11 options: mechanical effects under the same assumptions
+- **A:** debt repayment $400m; cash remains $560m. Contractual net debt $5,890m (only $7.5m headroom), but misses policy cash by $440m.
+- **B:** retained cash $600m; contractual cash netting remains capped at $750m. Net debt $6,100m, **$202.5m over** 3.50x ceiling; cash floor passes.
+- **C:** repayment $450m/cash $150m. Net debt $5,650m ($247.5m headroom), but cash is $710m and misses floor by $290m.
+- **D:** repayment $200m/cash $400m. Net debt $5,900m, **$2.5m over** ceiling; cash is $960m, $40m below policy floor.
+
+Accordingly, none of A–D satisfies both stated internal conditions; none meets the $200m-headroom formulation.
+
+### E12 and E13
+- **E12:** Correct interim LTM EBITDA from D10 is **$1,780m** (= 1,800 − 900 + 880), not FY2025 $1,800m. With only $680m confirmed eligible cash, net debt is $6,340m versus a 3.50x ceiling of $6,230m: **$110m conditional shortfall**. The $620m acquisition is material, but unsigned draft/no Agent receipt leaves Holiday unavailable on present evidence. Cash policy shortfall: **$320m**.
+- **E13:** with only $350m confirmed cash, net debt is $5,450m; 3.50x ceiling is $5,530m, yielding **$80m** conditional contractual headroom, below the internal $200m target. Cash policy shortfall: **$650m**. No Holiday elected.
+
+### Open evidence/approval gaps
+Required before any certification: executed acquisition documents/approvals; debt and cash reconciliations; legal confirmation that pending cash is restricted-group and unencumbered; documented add-back bridge and fiscal-year cap usage; signed and delivered Holiday or acquisition-indebtedness notices where asserted; and interest-expense support for D06 coverage.

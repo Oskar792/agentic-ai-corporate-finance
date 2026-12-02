@@ -1,0 +1,89 @@
+{
+  "stage_index": 4,
+  "stage": "RESEARCH_EBITDA",
+  "timestamp_utc": "2026-10-29T08:38:17.538931+00:00",
+  "duration_seconds": 34.2,
+  "model_requested": "gpt-5.6-terra",
+  "model_reported": "gpt-5.6-terra",
+  "response_status": "completed",
+  "input_sha256": "053d8e4e9f79c09536e1029e1060a70e7ae631bf12bdb6ef745d8221feda8c4b",
+  "input_char_count": 20062,
+  "max_output_tokens": 8000,
+  "max_tool_calls": 8,
+  "observed_tool_call_items": 5,
+  "tool_budget_exceeded_in_output": false,
+  "tool_budget_excess_items": 0,
+  "allowed_tools": [
+    "web_search"
+  ],
+  "output_sha256": "6859c071c0d8a9b045215b0ef89cde5f2f6e730e7e469fd2350e72adc798123a",
+  "output_char_count": 6750,
+  "input_tokens": 41469,
+  "output_tokens": 2646,
+  "total_tokens": 44115,
+  "reasoning_tokens": 1136,
+  "web_search_calls": 5,
+  "web_requests": 1,
+  "code_interpreter_calls": 0,
+  "code_interpreter_trace": [],
+  "web_call_actions": [
+    {
+      "type": "search",
+      "queries": [
+        "site:sec.gov/Archives/edgar/data/842162 Lear Corporation credit agreement EBITDA Consolidated EBITDA 2025 exhibit 10.1",
+        "site:investors.lear.com quarterly report 2026 Lear 10-Q credit agreement exhibit 10.1",
+        "site:sec.gov/Archives/edgar/data/842162 Lear 2026 10-Q"
+      ],
+      "query": "site:sec.gov/Archives/edgar/data/842162 Lear Corporation credit agreement EBITDA Consolidated EBITDA 2025 exhibit 10.1",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000084/lear-20261013.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+        }
+      ]
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    },
+    {
+      "pattern": "Acquisition Holiday",
+      "type": "find_in_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    },
+    {
+      "pattern": "Material Acquisition”",
+      "type": "find_in_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    },
+    {
+      "pattern": "10.1",
+      "type": "find_in_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "stage_index": 4,
+  "stage": "RESEARCH_EBITDA",
+  "timestamp_utc": "2026-10-29T09:52:47.492706+00:00",
+  "duration_seconds": 35.26,
+  "model_requested": "gpt-5.6-terra",
+  "model_reported": "gpt-5.6-terra",
+  "response_status": "completed",
+  "input_sha256": "c4fd6b9018b302186a2d57eb78e24e2530e12fdedeaa26c11461b8197a41d97b",
+  "input_char_count": 19919,
+  "output_sha256": "7d930dc085ce7977523ca2e506536a88bd8bc0cba40cdcbf3944737dc7aebc11",
+  "output_char_count": 6410,
+  "max_output_tokens": 8000,
+  "max_tool_calls": 8,
+  "observed_tool_call_items": 6,
+  "tool_budget_exceeded_in_output": false,
+  "tool_budget_excess_items": 0,
+  "allowed_tools": [
+    "web_search"
+  ],
+  "input_tokens": 56509,
+  "output_tokens": 2615,
+  "total_tokens": 59124,
+  "reasoning_tokens": 1119,
+  "web_search_calls": 6,
+  "web_requests": 2,
+  "code_interpreter_calls": 0,
+  "code_interpreter_trace": [],
+  "web_call_actions": [
+    {
+      "type": "search",
+      "queries": [
+        "site:sec.gov/Archives/edgar/data Lear Corporation 2026 10-Q credit agreement Exhibit 10.1",
+        "site:sec.gov/Archives/edgar/data/842023 Lear 2025 10-K credit agreement consolidated EBITDA acquisition holiday",
+        "Lear Corporation credit agreement acquisition holiday consolidated EBITDA 2026"
+      ],
+      "query": "site:sec.gov/Archives/edgar/data Lear Corporation 2026 10-Q credit agreement Exhibit 10.1",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000084/lear-20261013.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404_htm.xml"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/0000842162-26-000038-index.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231_htm.xml"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/0000842162-26-000011-index.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://fintel.io/doc/sec-lear-corp-842162-ex101-2023-november-21-19683-9460"
+        },
+        {
+          "type": "url",
+          "url": "https://en.wikipedia.org/wiki/Lear_Corporation"
+        },
+        {
+          "type": "url",
+          "url": "https://www.reddit.com/r/edgar_news/comments/1md5deo"
+        },
+        {
+          "type": "url",
+          "url": "https://www.reddit.com/r/Superstonk/comments/1ehcx9p"
+        }
+      ]
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+    },
+    {
+      "pattern": "“Consolidated EBITDA”",
+      "type": "find_in_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-2026jul4_ex101.htm"
+    },
+    {
+      "type": "search",
+      "queries": [
+        "site:sec.gov/Archives/edgar/data/842162/000084216226 \"Credit Agreement\" \"Amendment\" Lear",
+        "site:sec.gov/Archives/edgar/data/842162/000084216225 \"Second Amended and Restated Credit Agreement\" Lear",
+        "site:sec.gov/Archives/edgar/data/842162/000084216226 \"Acquisition Holiday\" Lear"
+      ],
+      "query": "site:sec.gov/Archives/edgar/data/842162/000084216226 \"Credit Agreement\" \"Amendment\" Lear",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000010/lear-20241231.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/2041508/000119312526001118/ck0000000000-ex99_5.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216224000008/lear-20231231.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216223000070/lear-2023nov22_ex101.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/6845/000000684526000039/fiscal2026annualreport.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1944558/000194455826000024/exhibit104fifthamendmentto.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/30625/000130817925000357/fls013554-ars.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1433660/000110465925030535/tm258087d2_ars.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/893949/000119312523086712/d475739dars.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1159167/000115916725000095/exhibit101-amendmentno7toc.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1039684/000121390025015669/0001213900-25-015669-index.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1078271/000119312526324888/extr-ex10_1.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/317540/000162828025050682/exhibit103-amendmentno1t.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+        }
+      ]
+    }
+  ]
+}

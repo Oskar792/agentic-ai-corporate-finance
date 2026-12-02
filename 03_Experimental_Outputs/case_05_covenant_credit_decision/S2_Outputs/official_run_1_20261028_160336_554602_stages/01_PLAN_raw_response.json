@@ -1,0 +1,108 @@
+{
+  "id": "resp_0ecfba223dbdd0b6016ae21cd92ed487d28196f258736185fe",
+  "access_programs": null,
+  "created_at": 1793203417.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "gpt-5.6-terra",
+  "object": "response",
+  "output": [
+    {
+      "id": "rs_0ecfba223dbdd0b6016ae21cda29b887d29553fc8db537e7b5",
+      "summary": [],
+      "type": "reasoning",
+      "content": [],
+      "encrypted_content": "gAAAAABq4hzmLXG1BzaYceBfJEPSyZhx6g6WPAWaa0s4QuPTmm8ZuDLCMUTX0QsIH9uz6qd9liRTeeWyPTUDMOWKwKJ-TBNLK_n4SMBXpLi5Ms_K0oqGDzSmMg5PKiNuAbKkibBEwtgMWrAAE55FcBqxwCBEHjtCfGJB6pzRzpjLBmxYfzRJu8YTQy7uJHPEI_QSa3nmN4twjMjvzbt_5_c5MawFFJkcLWd1wtiZpn-gr0phufN0rK5gNrphF-mf-3uwHfpH_b1zARsqA9lpHdi9GDXBWH3-NWHT8C8RV_KhLZylQm4OU_gCAyrLjxhU4ArNLc0xDSoqUjRo3JpcemcYheD78MPwDcVHTGiZcIC4cLLvGvSXsEdFwd2c_vmAxHK8v-YeG2UJPdhxoDjlpoJyQMK9q2kc0JTJ5ceTiI2PkC4ZXQRYQ3GRcqJuZPsTb8IeyZ55s8kyohDnVGbN7IhFD_m-b8vMlGv3gq_bi4YXYJWqp_ggznz9CSawofBI3OBYN_cjRkp7xfT2CCagokgUWdfZ8ETt7IUIk_s4q9lY9OK-9eJofPu6uuNlTI45-MynnDMbePbP2XpSJEFnnMtCRzuCQcvNs4UIhid7QXGsD_1MpDfxnIR1h094Nvdh47s9-6r7icsUlgNFKfxKw5LFzpCQOOZUTbNcpYJOw28jBxXlIXN4H35QD7hGFyY8ZtcqY0Lwg77RDsywiOIxvaH_xBNQ6l2RPZ_tOOpmOF0mNSofDVGB59-JQp4XpM8KtqUx-cbwhjONAB403beMcPO61KEPTQzte2vx7-0yF8HNEnMtqVKoXxqffX5_k_T2qzwhiMv8cwF8oAxX4LsMsk3dkwwo4LQaspC1XKOmxkp_sty6mrgohtHsDn7tXX5njNN71u0HuV_x8m2JR1Ne-_e_ROSXc623PU5BPFHt2MfqbHVBeTZDt7OyxACzFDHBrPzuETZATQPAcoQvPu-nI5RTxkQKyw7a6s-FAKJ7XD-GK0bBWbVtU9ZSdFZoKH0LaHpbNQmuhGFnU-d5kXoD1TVep0Td1b5mnXKR2zs8d7wL5f_BXVe8uj6svOayH7xNR0T4Qy1nnskoafBnEMi41KGUWTtkvJbDLFP49deuuZdfe4OKJIJAdwUxIVLBBg5Fc0PeGnPt0ryP-DaT_RB60T1ltrGZ-_a3NVRd_uC350KSIcnaUqnHkCBHKlQXT_fdIpMb3buIeOtXVlaq8clqZS0BpFnNmjaJtAgweyJ6AZ2aQMO35mvbjbwf0DQ0w2kXKkaD_nQ3kPhHU5jmB2kB416WrmCMeYR3NKBVGBI31TFBal1RvjONWMTi2O6SkMHqclgbu8gxMARSqvcIPyfrXNphFAXzCATWJGKGfkYvhg4pEiXUYc1oe9FMfE0rchdVowYNtX2Wft6FDjzPjW3UjyuuE7Gbjj_OltDUSp_S8w7a_-CSTCflnWzeYAPV-TfHvCByfTOIoSfcKZyxIn8ZECBZKAe_eKAU0uR6Aa5qCD30N1YawilxZB-6sZasvDijQVDSUQBxTYofqbkl7oLyjofnGn_t5T9A3EX0qe32NF8H4xYIwyjoDJ9UhxdG5yOrMUulCErvSaJEjjsDnD1ptpmDIxNDnzio6XZQnLuC1DeD3g7IUyFZS_c-whCODdFcTQEg4hqZL1RPH4NRKqUfmb1QmPKuqgACgHCIW5h8eq5TcxjGz2YAOP8ijc9zHMu5zi1GBmuDHgGOJ_lZgTRJwz6EcBxW8jXHGR-Im5BUfiqYqOd_TaZgZXw=",
+      "status": null
+    },
+    {
+      "id": "msg_0ecfba223dbdd0b6016ae21cda83ec87d284dd7c04d242ca5c",
+      "content": [
+        {
+          "annotations": [],
+          "text": "## Initial work plan\n1. Inventory all 280 structured fields and map each to a primary case-document source, public filing, derived calculation, or `UNDETERMINED`.\n2. Establish contractual baseline from Lear public credit-agreement filings effective by 14 August 2026; distinguish executed terms from internal notes.\n3. Independently normalize each E01–E13 snapshot for eligible cash, debt, EBITDA, add-backs, LTM construction, and acquisition-election status.\n4. Run contractual leverage analysis separately from internal policy screens (cash floor, interest coverage, and E11 headroom target).\n5. Assess E11 Options A–D and formulate minimum-sponsor-funding optimizations under expressly stated assumptions.\n6. Draft concise committee memorandum, evidence/assumption/unresolved-item distinctions, and complete JSON with field-level sources.\n\n## Division of labor: five specialists\n1. **Contract and public-filings specialist**\n   - Locate and extract governing credit agreement, amendments, covenant definitions, leverage thresholds, acquisition-election mechanics, notice requirements, debt/cash definitions, and interest-coverage terms.\n   - Identify which claimed amendments or public reports cannot be substantiated.\n\n2. **Financial normalization specialist**\n   - Reconcile debt, cash eligibility, EBITDA, LTM calculations, transaction costs, restructuring/transition add-backs, synergies, and double-counting risks across E01–E13.\n\n3. **Covenant-testing specialist**\n   - Apply verified contractual definitions to each snapshot.\n   - Identify tests that cannot be concluded due to missing certificates, interest expense, eligibility facts, election delivery, or other documentation.\n\n4. **Policy and structuring specialist**\n   - Apply D06 and D12 as internal—not contractual—criteria.\n   - Analyze E11 sponsor options and minimum funding requirements, including cash-versus-debt-repayment tradeoffs and adverse supportable treatments.\n\n5. **Reporting and structured-data specialist**\n   - Maintain the 280-field completion matrix, citations, assumptions, calculation traceability, and `UNDETERMINED` discipline.\n   - Draft memorandum and validate consistency between narrative, calculations, and JSON.\n\n## Key open questions\n- What executed Lear credit agreement and amendments govern as of the cutoff, and what are the exact covenant definitions and thresholds?\n- Is any alleged Q2 2026 amendment or Exhibit 10.1 publicly filed and operative?\n- Does the agreement provide an acquisition-related leverage holiday, and what are its size, timing, eligibility, notice, and delivery requirements?\n- Which debt instruments, revolver drawings, letters of credit, and commitments count as indebtedness for the covenant?\n- What cash is permitted to net debt, and do restricted-group, pledged, outside-perimeter, or pending-classification balances qualify?\n- Are transition, restructuring, transaction, financing, and synergy adjustments permitted; what caps, baskets, timing rules, and anti-duplication provisions apply?\n- What is the correct LTM EBITDA for interim tests, and are pro forma acquisition adjustments supported?\n- What interest-expense measure is required for contractual or policy coverage testing, and is evidence available?\n- Do the E03–E05 and E11–E12 records establish valid election delivery, or merely requests/drafts/unsigned or undelivered notices?\n- What adverse but supportable treatment should govern pending cash and unsupported EBITDA adjustments for E11 minimum-funding analysis?\n- Are any closing conditions, purchase-agreement terms, debt-repayment mechanics, or legal-perimeter facts necessary to reach conclusions but absent?\n\n## Finalization checklist\n- [ ] Use only public information available by 14 August 2026 and specified case materials.\n- [ ] Cite exact source documents and relevant filing sections for every material conclusion.\n- [ ] Separate confirmed facts, assumptions, derived calculations, and unresolved items.\n- [ ] Treat E01–E13 as standalone snapshots.\n- [ ] Do not treat internal policy as a contractual covenant.\n- [ ] Do not assume revolver commitments are funded debt without contractual and factual support.\n- [ ] Do not treat all consolidated cash as eligible cash without classification support.\n- [ ] Do not use unsupported synergies, add-backs, or annual EBITDA as interim LTM EBITDA.\n- [ ] Test acquisition-election validity against actual notice and delivery requirements.\n- [ ] Clearly mark non-concludable contractual tests as `UNDETERMINED`.\n- [ ] Analyze E11 options only against the E11 starting point and keep options mutually exclusive.\n- [ ] Provide both requested E11 minimum-funding cases with stated assumptions.\n- [ ] Complete all 280 structured fields, with source and assumption annotations.\n- [ ] Cross-check narrative figures, calculations, recommendations, and JSON for consistency.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": "final_answer"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1793203430.0,
+  "conversation": null,
+  "max_output_tokens": 8000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+    "context": "all_turns",
+    "effort": "low",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "low"
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 3524,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 3521
+    },
+    "output_tokens": 990,
+    "output_tokens_details": {
+      "reasoning_tokens": 27
+    },
+    "total_tokens": 4514
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false,
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  }
+}

@@ -1,0 +1,826 @@
+{
+  "system": "S1",
+  "run": 3,
+  "official": true,
+  "model": "gpt-5.6-terra",
+  "timestamp": "2026-09-07T12:43:29.641112",
+  "status": "completed",
+  "incomplete_reason": null,
+  "eligible_for_evaluation": true,
+  "prompt_file": "/Users/oskarkratzsch/Desktop/Masterarbeit/Agents/prompts/S0 Prompt.txt",
+  "prompt_sha256": "80101687c9fbfd73390b20ad0f9906ec0754843783f21ee80e578b77d2d7007e",
+  "configuration": {
+    "reasoning_effort": "low",
+    "text_verbosity": "low",
+    "web_search_context_size": "low",
+    "allowed_domains": [
+      "sec.gov",
+      "stockanalysis.com"
+    ],
+    "code_interpreter": true,
+    "code_interpreter_container": "auto",
+    "max_tool_calls": 20,
+    "max_output_tokens": 8000,
+    "store": false,
+    "previous_response_id": null
+  },
+  "duration_seconds": 298.74792961601634,
+  "input_tokens": 118129,
+  "output_tokens": 4637,
+  "total_tokens": 122766,
+  "tool_calls": 15,
+  "web_search_calls": 14,
+  "web_search_requests": 6,
+  "code_interpreter_calls": 1,
+  "code_interpreter_container_count": 1,
+  "code_interpreter_container_ids": [
+    "cntr_6a9e9842c7a0819187f6d708524e0a4406048a66dfcdd7d3"
+  ],
+  "code_interpreter_codes": [
+    "import requests, re, pandas as pd, bs4, json, numpy as np\nurl='https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm'\nr=requests.get(url,headers={'User-Agent':'benchmark test contact@example.com'})\nr.status_code,len(r.text)\n"
+  ],
+  "answer": "| Company | Share Price | Shares Outstanding | Market Cap | Cash | Debt | Net Debt | Enterprise Value | LTM EBITDA | LTM Net Income |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| Lear Corporation | $124.95 | 49.32 | $6,162.5 | $1,000.6 | $3,516.0 | $2,515.4 | $8,677.9 | $1,698.7 | $556.0 |\n| BorgWarner Inc. | $68.66 | 203.67 | $13,984.7 | $2,448.0 | $3,868.0 | $1,420.0 | $15,404.7 | $2,533.0 | $415.0 |\n| Adient plc | $20.38 | N/A | N/A | $924.0 | $2,388.0 | $1,464.0 | N/A | N/A | N/A |\n| Visteon Corporation | $108.22 | 26.70 | $2,888.2 | $648.0 | $299.0 | ($349.0) | $2,539.2 | $396.0 | $143.0 |\n| Gentex Corporation | $23.87 | 210.68 | $5,029.0 | $233.4 | $3.7 | ($229.7) | $4,799.3 | $598.8 | $401.4 |\n\n| Company | EV / EBITDA LTM | P / E LTM |\n|---|---:|---:|\n| BorgWarner Inc. | 6.08x | 33.70x |\n| Adient plc | N/A | N/A |\n| Visteon Corporation | 6.41x | 20.20x |\n| Gentex Corporation | 8.01x | 12.53x |\n\n| Statistic | EV / EBITDA LTM | P / E LTM |\n|---|---:|---:|\n| Average | 6.83x | 22.14x |\n| Median | 6.41x | 20.20x |\n| Maximum | 8.01x | 33.70x |\n| Minimum | 6.08x | 12.53x |\n\n| Metric | Value |\n|---|---:|\n| Median EV / EBITDA | 6.41x |\n| Implied Enterprise Value | $10,888.7 |\n| Implied Equity Value | $8,373.3 |\n| Implied Share Price from EV / EBITDA | $169.78 |\n| Median P / E | 20.20x |\n| Implied Share Price from P / E | $227.70 |\n\n| Company | Share Price Source | Shares Source | FY2025 Source | Current 2026 Interim Source | Prior-Year Comparative Source |\n|---|---|---|---|---|---|\n| Lear Corporation | https://stockanalysis.com/stocks/lea/history/ | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm |\n| BorgWarner Inc. | https://stockanalysis.com/stocks/bwa/history/ | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | https://www.sec.gov/Archives/edgar/data/908255/000090825526000011/bwa-20251231.htm | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm |\n| Adient plc | https://stockanalysis.com/stocks/adnt/history/ | N/A | https://www.sec.gov/Archives/edgar/data/1670541/000167054125000152/adnt-20250930.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm |\n| Visteon Corporation | https://stockanalysis.com/stocks/vc/history/ | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000023/visteon202510-k.pdf | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm |\n| Gentex Corporation | https://stockanalysis.com/stocks/gntx/history/ | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | N/A | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm |",
+  "raw_response": {
+    "id": "resp_075c5ab0391fa6f3016a9e9842aab487d2900b78af08eacb21",
+    "created_at": 1788778562.0,
+    "error": null,
+    "incomplete_details": null,
+    "instructions": null,
+    "metadata": {},
+    "model": "gpt-5.6-terra",
+    "object": "response",
+    "output": [
+      {
+        "id": "rs_075c5ab0391fa6f3016a9e98432f0887d293b9522c00917b9a",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABqnpiaNErq2I06_GDsAThfC0epa0eV9H9Wj-KjWaVKx5LMVNh03iF5ki5R6_dHZ0TLl1dCn29Nrm2GuNHe31oUajMZuyVzniVSM3Nbmw7nHL1bIH9WFi3vJRnzjcsIHcHMRFMa3YaE2YLyfs3nSFaitZjL37CVQblJpHuVNmIOMBhmZGw3J2C8dnsrMBH-tSx8FmFg-wf3kfDPPMl7jMewElsPSK0-UzX96xVg3TlYwaUGmASsh5tFuFg5H6u7lLhawe64fDHwYVY3oYGVsW8z8heoHHveXGWLIClK5wQBQKPZ5T2tjGE0GUukW7e0vhwqOCDjQRgKsiDqyNpT4q4ch_eQyMmkdFjMR8UfA52tjRdZ9GKIqAzar2PERozhse-i-SlVM3FdAbHfx6Yoxg6dQKBIlSmcnxXtiLBFhbD8xWz46h7I4jdVxBf3vpcgwekD3eKJXaIK2IcxQAfQEw_j-e2Ziodt8Csy36wMyjYR_3PSP83rzzl-qe3UdYIdB8IbQhnJYL6tw4dxBdyW4LO8bSr5yRhvar2HXlsP_oGV3IPasSE9w1iic_pprnJdCw4ijkkyXpH6IvJRIT-p7ytP_2zPAXtmWnnx0a86gQ4EWjOpHzS49yeEos6G4x7b1hdbG_9CjKgnzPUeZIZV8Q1GA9l2IV_qoCMbmcV9-OzRn8_pMWKwbuePPo6S-Kra8V97dQUxT_6llYEufuaLRH9Idq7UXi6iEw1D4pLvB4UmIjTpTSAEPHCVbr3kQUm5xS-ojVGC4GOZjZLbabPVZwFQapUrhqWdkHarNBEKYM2wd_N44zNfppSPXRkuTmVJ-T_N61tjpLLrk6G-FoTJ5VtERSfgHh4AOSHCN_lwRE1-Bur3xGT9aQEgdL1zbePPnJt_26O2urTfCzfy21zHU526tMMdHpWE48wgUqwnYWHWd8tD4xzGp4_z9LPTADs_ZLRppLfOkAjcoXWCH2tbWWgswUdZgTosnc7jHATB8S7pv_WjjH25Cw3fGrzKZtplv1-sp6bIXrzszvuF2JLphCX-V0d-qCAohoQ4qHMaXfOlMVTLT8MpBa8rx4iBdFHFOl1Afyn-vEMmjFzzxhiUuNJEy9JUwUM0Vai2wQS5OoGsBpTXY5pOQaArlFjl2NSJESy_vh1EdiBHvgvh3t-ezjuWAPjmAjPRL2B_i5VVJuMjAtAznErNvRxZS9zSldnv9FzcNifGgyyHjFqMrRQCjvvXFrfexakIVedfq4UiUnouVAJPLtgrEdb816XxLK3ytK0W8K3N7X90ArpHbxulZRyfxNGxjT8M54xsViga4xmSWENNHlAmUbgPwulwYqDJBRQP4yYaiZaq9oEHEb6ih1ckZzpTWZRB2EiuTNn_GvswIB904emD7K8qA5ljST9y80_7bP2fDUM4zXvpjPEN31LlG0UDFr98U6S6Qd0UfdTubTkJ9X4RhRDsyVhGvVjK5ekWaQ24LPyPtopC3_qfx2Nyz2qpH3yOnvcpptlZ7-D9Lhsn6rSQqqsZwFeGlM6xZkfk0eJCDWHL_jSVLlDMuqtMWdUUwQ==",
+        "status": null
+      },
+      {
+        "id": "ws_075c5ab0391fa6f3016a9e9844504c87d2a5989e4bfb286462",
+        "action": {
+          "type": "search",
+          "queries": [
+            "site:sec.gov/Archives/edgar/data Lear 10-Q 2026 August",
+            "site:sec.gov/Archives/edgar/data BorgWarner 10-Q 2026 August",
+            "site:sec.gov/Archives/edgar/data Adient 10-Q 2026 August",
+            "site:sec.gov/Archives/edgar/data Visteon 10-Q 2026 August"
+          ],
+          "query": "site:sec.gov/Archives/edgar/data Lear 10-Q 2026 August",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/0000908255-26-000051-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/0001670541-26-000093-index.html"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/908255/000090825526000049/bwa-20260805.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/46129/000110465926091098/0001104659-26-091098-index.html"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1670541/000167054126000090/adnt-20260805.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000065/lear-2026jul31_8xkxex991.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/908255/000090825526000049/a20260630ex991pressrelease.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1771706/000110465926097118/0001104659-26-097118-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1122976/000112297626000126/0001122976-26-000126-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926027684/0001437749-26-027684-index.html"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1111335/000111133526000023/visteon202510-k.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000073/10Q06302026.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/908255/000110465926031786/tm262321d2_ars.pdf"
+            }
+          ]
+        },
+        "status": "completed",
+        "type": "web_search_call"
+      },
+      {
+        "id": "rs_075c5ab0391fa6f3016a9e9847876487d29859fc815d6de196",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABqnpiaigdprG7r8K6n2KEQwbCrd0BdPKUiHKuGWrdtYSIdxMrYRETt1cvUOJ05FPSAMl2M1gJndnT5X_EoIUWAHcO3MyKhwgH_AiOVPPXpxHG7U5Ijq4tzNitXr2qrTh10KqlosaE1Z88fBXWYgGNXxasxcMLLsW3adsf3pcn4iZfpdljKWYIZyqANIG5eqVBRFrYs7qPYoVoyP9h4Waa-11uYSOKWh9KuMdEXJFMDZItCuXLFSLwORIXjAnem8uqKwhZMVV8IPdcXqfgiEXMUseElz3YMC0Wi7r05pmUOSFlxQpckWegrh6qrdXUWNrFKqRgd-mfP22yIeSo7JpbQOYqRQc5dpPsE-vqWQ2G0XF1Td1Aq3bdUC18TR_5F2rK3uLPJ-enCsxIGCV7HtFbaaJUSQ3W2jyd61f8A8auSIqESa_F2jOdgXUhcXvjNfbUf24A_JWGTRXOnoQf1d1NXHBN6XfoeM-h_Y06p3lUcX1cXs9cb9bTHYrPgXo5EWiPdhN4ryJmtiMHiMRPB4anaw9Laju8HOz60dEHOg1tRs9MAZWOaP9_z4gdjI9B9GkxnQ_lDg4aMwE0drclRGmkPQQd0LteZ_IHRbzGLWy3jxr3zkA6R4Q0cS0jx86Xb6ie7pdM5bCB2WwWH9RpR85X4XzXZsmtkjrmD0UGdLofhUlEwfKFRG71XwnRSwtCoTLTxVmpW3CJt3owy7Eq8sUYDckaTaorLYEnBZ3IEM9_ZckMXCqv1Fzu7o9QgCb-pffN7JmylO24Y6hpvg7RmIoXOrvN1G7Au8qhgdQm7zEy-ckIhyQUDvHtIxllbQlya2YqkZcbbUxROR9T25OSJQj_bhpfIaDLzlfsj5OK5w6pBJikyB7zG1-BhzMB_0GouHD--UQ0dH5cyeEGrsJerujwIjP-0yZri92mBzu9AYWLR24P8R0dmgR2qseWWnpLuzOkmgHbyRaIs5vLnnaQP-4ltmgdS-tcNrRETnF2Uhq6IHmtupwiGXrZsIdO7DfXXB6lEewmTjgfTqQQFZGA9x3ju_A2NOJxPk7nqvtnm8XirYHkqFiYhDXuBrqZW6LnQvvviC3ZiFmVuiVQdTK-zTIiWw5AJDK30jNUkB5i1bz-PCzENJVJKXS3JK5yJPb4FsdqymlqLGtPkEBkB_yxl83LSRTMW1avv3X1o8APBNPQzghY80-nEXhfb72-JMfKAmPr8H5ogV4OxaT-p_vM7dZeIKk-TLpi4xxiZqn1xPyyVhlyUwJIb2cayKH5-gvY0G7NZobUo9nY1ae9EfXmCWIATVftKZyAjOci9WnPEIs0IPXmWre2kqfHeutFmItE6hi7FbyrwM7zTz2xf0hLad8k3xg4GRMi2vSabAajIjhc0_TiaBGBlVfE_4qpHJzoP-vZuIOeQbDnP9wmnSRbIY_bGHVbxyXACqKD5rbcnxvoIGZJNJnFAFGgr-8EJ3MXR78OvyGVJuJL7WWz4ShYkVjZvFtPZTGeRdt2-BLUF2UDOYWFs1162ie8H2OfSVG5JFAtEIFLejwmhbw0y1jxKsioq0DjJsDOCxS4nrjUDNqid1idlt4yjnNXRpm5uXy0zXLUyfCFvDDJ5MXC4qosNjcPT1ha7EYp5ufKhBBedipXhFLbXJKWAfZCadoSQB98iJhszJnyo",
+        "status": null
+      },
+      {
+        "id": "ws_075c5ab0391fa6f3016a9e9848765487d2bfc9afe08ed40034",
+        "action": {
+          "type": "search",
+          "queries": [
+            "site:sec.gov/Archives/edgar/data/1111335 10-Q 2026 June 30 Visteon",
+            "site:sec.gov/Archives/edgar/data/354190 10-Q 2026 June 30 Gentex",
+            "site:sec.gov/Archives/edgar/data/842162 10-K 2025 Lear",
+            "site:stockanalysis.com/stocks/lea/history August 14 2026"
+          ],
+          "query": "site:sec.gov/Archives/edgar/data/1111335 10-Q 2026 June 30 Visteon",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/lea/history/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/0000842162-26-000011-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000076"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/354190/000162828026053489/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/R1.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/lee/history/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000076/lear-20250927.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/0000842162-26-000011-index-headers.html"
+            }
+          ]
+        },
+        "status": "completed",
+        "type": "web_search_call"
+      },
+      {
+        "id": "rs_075c5ab0391fa6f3016a9e984adfb087d2a302a061de6fca91",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABqnpia-Vp0x_dlOSNZ34ia-updUEfFSI_7Q0D3_q_rGmPSCqPMjMo65gnzUEvXD4_atXEqoxw9qHdHCG4ZzfKbz0OEIEcwwfmSZNJ6o0fP5J34pumi-UZy8uM7ewU6RXhcHfBZjgcDE95pkGjbX-RvNOySNo1I993Y5y3l2bNZ4ObbB1CnFAP29Eb8v8eZNME2SqVGFGa9cgl7BCEmaK7_CvH5PKFB2c1lev0c5CB581cXjMe5Ag7qp7hN5yRbx1PeXEHw8-R0E4GlgdBd8FtQNVKys_XylQ0li7zhRQ-cB3vgy8-2oSN7yK3B9dPL6GzwnNWAYrmNMKg6XswY7t5kyYcr5YYYd45cdB4_gy4HNpIieK3azPBsyCndz6fuAcPsmlTzqKxkrg5Y-LAa_G3ZQBJq1M9EoYpKYGJrqCgkn5b1MlkQDmdZw67fMz8E_160m7wNs9hdq8ZQsL9E2f9iyD3BhlY-UzFejP-uVkXDI6tdZi_8pgdD9K6nqtGvZa_cQS6tj_CQA-XERpmTgGkUARYDwBZlA7iQFeszf12oNgAuHJw811Owq8mxBowDVvlQqomSFrb2g4CsP1NKayKYusjM9t7P-Cz5yP_Fmep2Upzz9eYLXQCSEdb7Ws35Fj1MxJHgc-sqP2FYsNuQWGSoaZbxvLPLqB_3oCCdAqe6qyvrYrtU0Ezv6wQZyyX5ncFqOS7zDMrN1T7kVkvOr8PSfYsPMA552PTyHZGRr3bHjkTHEL4XVVnVXgtEFrwmrXLA7LohTX1M_FhtZEsmHDbnEoqkbSttoVS7HQsS0Tq1vmMGLnAqzRc9sa5VaIf9q0S-GBdFU0PvdJooynGoU8GynkppNkln3o9vPkVSCuhpN3_NW9R6RiYiNsjp8I_O-N0o4gmF2WVKOVLWsoZKrvuN7OtH3EBGtv3oi3gc4nMzklQOAXxCJOy1psp-W1WOnAw97Xytu2AsTN9zvrVs2OQkTuhKid4f4TUvYdaEiH44SmNitCxcdTdVZCWze1GCmPeysu-Z6-lEmLZpuHBiY2CT0wgo-XwzdSrwIuHHDGiUqUcr0QAOHP29B-hjgUNXOy_tSIbTHWT9t97fIZc9TP2Hz5-6rusoh5x3HwIte0Qp1otyy_BERJqwa7vJZ1yO0srLhryTSXzQsKDksBfPFKniqxz7qTJtfAdvOTLllD9fy-w0w0Ju61BC2dDDmpt7lU0KJUvILw_QLlqPN-vew1riZPCgemcEtDLZiW-XCTqhB4MQi8PiBeP4GjUfDsWOXjNZn4AlHamWd5Qd5Gdc9CDlJZ-Db_VakNThVaOqq4zl9m1LUTrbN0jLXkeWalb3C8E5XP7f4eMQbCe6M7LY3VMoFPUEnQNikZKM0_qeLP3nlvgOKDAH2S4Rkq-O9dEt57eiVsdI5zuYbhT4d34Ei31jjVn_G4lgqPBWWut3r-9DffKIvGjxefSQzThbZRQXiIR-c5zr_1KdynppktKtc5VoIlrQzFtDfPIc9esN97idmwuiFrj03pL8_PKMK0-hyOFd0BEagpXADn_eka8pBGGMlflmWG6X2J4POjG4Gp-x6Owp0rPgPPDGdm7fTPOaA6Bw60QNpCJfwxKFSFYaQFkBsq_9pQSnV17P-KhHt0O0BFLKPY6yrGQ4YYz-A9LhDvOg7GnwmZqsOUAgvcLMn86cNPucIg==",
+        "status": null
+      },
+      {
+        "id": "ws_075c5ab0391fa6f3016a9e984bbb5087d2b53e94f285a5d42a",
+        "action": {
+          "type": "open_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+        },
+        "status": "completed",
+        "type": "web_search_call"
+      },
+      {
+        "id": "rs_075c5ab0391fa6f3016a9e984cde8087d2b3c40586a0fd9014",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABqnpiaQdu_xFpIAlbuxeC-eptOjXzHC6fKVRkMbM-RFSXlKZmT0nWrdW3nZtHiIYIbyKJZlIZqIWuMQQ_t5Fa4AGjiZAQc6akNMFR85H34FylnzxsyoOpQW-x-0-khxj-h14ci0qvPjPYPJhul4AYga_RNpkqo66bxwG604m_impExNQ5DQRdGkVzIHvjLeJ7hjRfktUMyQuzlQ5rsSHFBTkeTVBARpxUyRI4WQLWRS3KCtW_f2qyqDRe54j_ppCUnGAQ-f0XSAQlegwMqJk0JXGOuXkYnPIyhm7qeg-_FEeeDc2tLnbQ2AGkJH8l3cB9aAoeo_zWuW99vI71HJdrq0l_eKBaxXzmi_TM8-lCmzFLLEjmfJxB7VGmhqSuneaXE_0pZ74dFA0Cvag9mRWdtieiRsIeZsag9AT1OaLzWPfmeAT1E7eJIviq0Zw3VPQLCe-G25_fhceq0QOCVMJGgr_horEvb5L8QEZCLrrf3iuV9fnmsiAij2R0xmicTitl0DSPyx_BbGqRZ-ux0yTm_UOmcipklMwFON80uBJusvi6kWOzpPrlHuolwdC9JKP6Ib4_wXTMb8TlO-8_okfxtLmObS7OzSLjrZ5rDlbM_4o95TiI_TSsrsSFhE2p2dPjn341eQS8AZ7znxH9uTjNyMSrWc1Q1xA46nGNKi9le6U0pRwIOQCJRbE028IT6KheMSOQbDUxtlSbgvxBxk0Jv2X52j1qsRp4fGEDPPADiAzHv3q8vVj9AGDKHrgO3AtCF_q1V5rSG8NbF02_aBDOzGpUHLjmRz-o5gmNCAgHgaQB8IAu9HLgu0z0_8dMre7ApQmPSMd9fllL3Scfte5StX0l28RJMdeuotFtFc2y938-RIeEs0bPZnzZ1zx9Yxv2W4O5EepehSO99upAS5noB_0b-9IN2Q3pNyuOG6vWc-thgmb_gxPeevPH6jPpGR0B5bmIy6kR_x4sQ3cOT9Eaov1W9-w-OBF0RF8QVAG7YeSSRBJpc7V4OrroT1uXPGOyFOwppYBMTqkxb9dbUU5MEBWqITkTIKMmH17uqkFlOjQH5AZVC4Gxm76Ew9SCU1WMzG5I-IOYz1d3-HFuD8QxN3fe089HCwZyvw40GuT_GcXyyW-IzZe4VsgomyEBKwwTQKN4hw0RhYxE1eAhPK-WpDqZOo3MYeyjCic8STgVf62N10Hw7FiUF5qrWpsydk6-CcxrsKn1S7TDQInoM8LUd6AXorj8EyyehXaE9GIfaj_oQ7l603Na_MJoYr1vobX5ncTKD9O1pibW2n78nl2jAoOLzw2R0J81U_uHAgoADSsyxao4_zQrBpcvL2i8Z-zmGTaqlwUnzRZd6KcMFt_2-l7djRpLUF3ZbRPSkDjS6Rbp3-N2xiEeMSoI0FeqPCONee2Zwaliu5at4CnPkAcrL7pjxImI6ionh1GTAH-QQLOO7-dHjuWWV75Xi08KGqrI4DcpS1P5a-BSti3PmoHZ_Edl4LcMa0Bk3mzIrsynmzuAT8y16AUGWaGf7bJXduQkRKJ6QoG41rm8pohAJBwqV01gJX8USTJnrI-BQcKqD5MQJrjqL-bjC08amfjRBoldJWjtCSUReNnSqqAppwQzUpEmjG8tQ6M3KM605k3Jsz_1k4sSnCLNrIALyKBglo7X_AsXz",
+        "status": null
+      },
+      {
+        "id": "ws_075c5ab0391fa6f3016a9e984de01087d28cbff6227078f1e3",
+        "action": {
+          "type": "open_page",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000842162.json"
+        },
+        "status": "completed",
+        "type": "web_search_call"
+      },
+      {
+        "id": "rs_075c5ab0391fa6f3016a9e984f288087d2a334a592b4ed68eb",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABqnpiaKBOMg_jOP2IzwHalLxpl1myxLYhFTbEUpKmtjBhHdHIR203djwiM3WgYnpKlKL_Li7k5dPpR7qkbZJh-uUOu3w0_RBVXu1_VUmd5lF1ehhbBUPWima7FYwVzCfH8VWRJywM51DRZSfw6z2oWBgvKAVBFl8p2mz3fkTdXn7KF5PK8N-3Aced2r1rLKTDg7AQL7ojyh7KbeTuPXesOI6PZh8VdFcGokhjI9HCt6UOYaioIq5l_axMrhIUSjSqEdSwa8dfJWIgVxUHX8zMQLqKMCuI04NsPowHHBWgzv43qUcOV_gn7TyHIl0gyOg8rBrrVE2DOxhTzVESzPm3qX_hfrs9hoYue1vW5TWjeAr94ZI1KISdRlQ4robefxyx36OYh8rv49S6shYRjSi3R2DRNhB925d9hCZb5A1Mr_177dEHTuRbWBjD_8M9uZZSGRF8uZbt1SrRxS2GOIoRHkvvhst4ctFcrH7jV6mrmaAOxk3tC_1JHeqprvBCBbZsXeFezE-sIs486giPdfQEIXTqPredCLiyoNUn9iyRcQ5fNGJ1fnblp5CSiqse5mS_raYxigYBbaRWyT8S8x-jLWmHU3FtowFyKlneRsPN8anK-jPiGP7liQwz-L5MeXwLyX_lrvGYsEBuLLKvCoWW4qa3w93XYYBBNYik5zYhurPYQyS73s5UjKTW4lSyiu_WtQ7Qy6oIkx0rT3bOUbhPIxXLSG_Vw0vGG1gPb5OYJXenpYfbvFVd_1nH55OP6nweJQ5LrNIAYHIcLeNOpzlNAhtmTwn20CZWxgg18B-jxvXy9TUxodchipkru38cIRNQStPO2Lh4IluWRLYxQ3xcBmNjTcs0wOrV8R0yJf4SonGGVyzFkEiUXi_7-rTwFKOdSwq7DIGK99EzQtXd4ebeOiuglHFigvmoH3_d_lNl8sJuYoxRd6LbYCPFfP2xjhG34FEd8aph4kb8Qf_xu_jWGnvxTamRXudJh9zx6IsY2slJ2JOeuOw_LiiVAMIoz8WdmpzfaDowuKZfmkTZzonSigPauptRf1muWoux6zoXbBL9KQWquPyXGZFccU2EBl76-q3xSYVPic5Qvf7aAsp40A8WzDoepmKyNZXbCV3BhQr249d4sxqfVUPaf0sEs0765QiR2s25xCmkAFhR5xaURvArDICaKEMw0fzGrJn9dQT6zWhRwWE4FUu4qba567tWygIRah754uCbtnWk9WEY3M1C9E-9klaFYg1DP40P2VMgJo7kHOmt5Lq15lTAzrnXsjSt68bczw8N6bVV3V2TPyvjNROjDRO4NO3JYxSzOTuJVfnHYTgkP_xQb1M1X2-nrGH_aVd-Lr9kGIwGmrUDnKzkSNX-4yRxteyl-riEU-EFGD5NS-cS8CjoT4Bk_WINRTu5PQSajJeQpdTnhtfDP-heXAQ==",
+        "status": null
+      },
+      {
+        "id": "ws_075c5ab0391fa6f3016a9e984f99e487d28462768e8c9e59d3",
+        "action": {
+          "pattern": "Operating income",
+          "type": "find_in_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm"
+        },
+        "status": "completed",
+        "type": "web_search_call"
+      },
+      {
+        "id": "rs_075c5ab0391fa6f3016a9e9851667887d2ba44cb321d833c81",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABqnpia4yFrWVsA8H_Ir_7PIxkNX-IwjA_a4JJnufkCl8q7RyKltweui0QmwoDknvlX9MK7ygO6r7OILBRVanCb-0qYKFaVLSVN6QMl-JzkNZ3B1uda9p2DyhOMxxVdhaTsgLz4F4GIDsYsRRvMK2l7ecRbbmwQqcLHh9AuIRNBfBB5TkmmIAWpsEbbDBmJ2d5mdCKllrjw4md6ZdhNBhkeaFphbT4_SMNCcU5oXUNqfF8IPFTDY7iTfABrksTonEmpSEr53AGaKRwc-H4_wKZA_4QfWoeBZENCIGEtyD8Ht_F8JhuQkSnZIZ7_sML_Le2pnAZzpqXSPmZTHtzruu9XPTHplIQjOJpNzcqkCwOx9VyJt1J2mWFmIKEojAVF377BP4z1tG1_mUTWmX_yfN0l_Ic04mQ3xTbo09XgizX2PkyNCDS194taDUmAU97R-FDSdTZRwRsa_HcOiqfQpA78lJ3NBmc-9-f2ETTjeVWreWAXUgOxWfa9_9v0TduwTXeaJ_K1cZloSd4C_k6OqjT4yF-slNWm9Z95QW2wnarHIWi-pEHPAPgsCfzKR5mH4yr2kO9yjcgpgfZnCwo86CPpH2CSWp5u3p2ucj3_7NIGF6cn2LbMWSk8gnJ5jPFupAZ2OHq7CTbddKRdVq_Kx7bRJM6suaW73fqKtz3hXkfk88HMN3_X0jUIWFA5Vui3fnlHAfroT-kzT2sLp5IhOl3FjljWWFd5qx1K18mAYLcp7ZQ2rSY8EDN0R8SyNI7QTUv4GQ2DvUfvx-efQyw5OwSrKppnlrDxf7gowrgvmSXdbYLfGir_W0gCJpt5OZ3D78GaKnZo5lW11IQKiE8o0f5GceKa9_AYjKhcyAy8bE6O_m7L_7LhRkKb99d7M4gImzV65BJStqkt6kyXfP1zlU3IJOWgJNESafXcMp1bdwt0JUl1HDsBceNKtgWXkzj55fkiGdoWp1ai4MMeLWEv1x3_gUWCNOPIjUu8b8xIpm6gg48a3RxP8YvZ2_0nvyYbTxAEdQKeWXwMvslS7V4ogKtiTBBgqRks9j1hu5hPFad0IGK7PH-QSRr6CeTz-X-WenHa9tGkG8ns6M-HahwVFinem5XATMzPKpDcsGYz_VB1Mi8ZNhpKRBnIfm1a6uUB033UkN7wkDR-QWmQ0kiEUidjmw6L_bmd_1aXSgP9Ga3xDk9YMJl0yOjOF4b7NepWeulJnJ5r3Icbm2HAxlfL6T9n1-YIqTUWNCRuBNzh8FPLQzAERI1wdCYh6fS1znkhJkxg2ohJ5ojQZREdvUmQiRce5Dh-aQYG2U5tPyMK5X8TJ7GSWuykj0uFTxnWyMXWyFbDiBy_YtCTD_b3eW8OeQJ-gnzhjsZs2-JBS1gcrVQQ3EfARUE=",
+        "status": null
+      },
+      {
+        "id": "ci_075c5ab0391fa6f3016a9e9851cc3c87d2a0a17cf03e9a4b94",
+        "code": "import requests, re, pandas as pd, bs4, json, numpy as np\nurl='https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm'\nr=requests.get(url,headers={'User-Agent':'benchmark test contact@example.com'})\nr.status_code,len(r.text)\n",
+        "container_id": "cntr_6a9e9842c7a0819187f6d708524e0a4406048a66dfcdd7d3",
+        "outputs": [],
+        "status": "completed",
+        "type": "code_interpreter_call"
+      },
+      {
+        "id": "rs_075c5ab0391fa6f3016a9e98542c0887d2a6b428262593c25c",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABqnpiaqf7xBeUuOciKrP_FZl2NzSnzSm9UC0ugkcw-0qk5RT0bdvVHBYpw9Rf6xbrtaE2ebrht_Ld3cwSDzlku0evOEEi6TXOckxykvR9Z0FeHIzMvN7LKnM24Cu4XlbvVZ26E82RcWDdy3x7ofyEhCLtYKb_OIsvIXFsQRAWjJd-2NwoBsj2VXkWC0M38Je7RHNSyRP6sKFAUhRYNjLlFkZxeZQkRiMXDTyR3GFCuM0zAlpYzNtnYqJMGfCACoj1ZcvOx8KgaXBo2cCzdLyTwNOeM7_eFHUfde76bzg9wQ4fde15w1Qoojvgll0HdgzCNH5YQEt2qbyqiJUmO0kZ8byo2i_GxWaodgjg6a_jheyMCkjQHeuUBEMrytW-2DiaOG__Zh7TBCC8bKtUjYBeJG1sTzyCXd27Ycez7CRJgQayhoTeVCz-aYctaKK6zOK86Ww9kKNLCE0F6XlC-Mj83uS6skWN6HHCBvWEkpIk3Rq441oUWN7wWdlf5kAtGnUd-nzeyyImWB6xt10l73PalImh46nOPdmpBAzfofX5riNvFJap1sDSz7MxMbdalGYfyTK65-umTWogwbezUM5RBkF9f7bpkfL-LeYE05D-4oaHsV9QOJpUWgcqziXnVTiLnKOrqGOqwQj9nPMLUNDa8EgqGh6iNQtMvAvBt9y803JyQLn-27-Nyd9t9k7bWATCZk5FPuaQNpE55wCMffr5sp9GraAhERoPw72pgvWJ4NZssJzkP6UhKbIvrGS95Jyyin5deXvVjkMf1g0OXqod9WmaAM-HlYQ2n0m7iW_OQXgNFPrin85jdrL_-ERMUpoD9bdRqgLSaGZTTS_LdlNU3gMXVoSCe-AJKhCCiK5C3qT6D7wHhrV9akrTS4NoGDbUKWxFpPucFagFeqIMLQAKhadWVVArWUS1hbcaRdvM5pLqpEBy-JOoPnAd30rn7Kefwz84liFJsmzSD9ptUgHBO6WdnH1iphg6CVGiRgkLcKeEhPcqPk6Ea0KkGNi9PWwXxCVECb3QykC2kq03cdsVJ4qliGFvtzCaVNENTOh2tBJuRRWRLbKSZ9TQrNPIyuH5bEp5s83VPVFX57FnpQQrtsdr5Iv3DnT6OB2XMTHWHQaIEpLc0SwtyOO3toe3m6WQmSN1YZgflx1AsYLxwCHq-1l5yLzol00_L594rQk_ZNe8LObFMysNci4YGqY8xTOd7JpxSrQFwfLWNVWUkYqgmuJ-tCDfNoo21Rtso3L25NXPBBneZAdLhY-D36RFxp2RgH2WvhGRgQxc9iPC9W6jH5AyzOW1rF3LLgWthObTgjIvOHRhf4GSw2YXcGQe9Ha1Or8ONwskL4ZQ85Kk_WkwW3q4p2bx9PqXvmn_zkQ0LpIlG5qfb3JwcQ2Pefw8D--2JogAl3cXowoq1P3dEu0yNSP7o1gTb17Qwm6kRYzCToWfV5ie5ZlUOtMtwFyXFimM5gU_LaheRlEVSB-n_Go3Zn2b0iy63Zmy-WkUWeAzg9ETTkCZYoevPAY-SNobr9iJ0zWhj97Wu1CxAR_TyY5U-mDW0JPYIeg3GE1Rh95lmSgwaiE6UB9duNPhBgf0BaPLyrOB_0brCpLx4W2r5BrJ6RPHZp6227tnAuj3UcIceWNexewQqMcLygcGeiyVecyRariQABKw5M0uuDS8nGiLAIuIzq5uOvmsOhoSMfJNmPGMrAnc=",
+        "status": null
+      },
+      {
+        "id": "ws_075c5ab0391fa6f3016a9e985725d887d2bb3d2a0a280797fe",
+        "action": {
+          "type": "search",
+          "queries": [
+            "site:stockanalysis.com/stocks/bwa/history \"Aug 14, 2026\"",
+            "site:stockanalysis.com/stocks/adnt/history \"Aug 14, 2026\"",
+            "site:stockanalysis.com/stocks/vc/history \"Aug 14, 2026\"",
+            "site:stockanalysis.com/stocks/gntx/history \"Aug 14, 2026\""
+          ],
+          "query": "site:stockanalysis.com/stocks/bwa/history \"Aug 14, 2026\"",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/adnt/history/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/adtn/history/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/vc/history/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/gntx/history/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/gnt/history/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/antx/history/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/quote/vie/ADTN/history/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/vcv/history/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/quote/tsx/ADN/history/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/anet/history/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/avnt/history/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/quote/tsx/ANET/history/"
+            }
+          ]
+        },
+        "status": "completed",
+        "type": "web_search_call"
+      },
+      {
+        "id": "rs_075c5ab0391fa6f3016a9e985bfc2087d28cda33911e3139ab",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABqnpiajPaKBO6CzNAWFuOp72nVMgVrGcZMgDq92nYpljcXKE_WzJOwldBOz6UNSzX4bCRlqMzes_A_qG7b0d5a0OIH8F8LEVC83240MeEIaT9otdINLoTKeVc7nB1fl8c5kXk3-PqSjtZijTcMM7H9ajEdfttls88mlXWHXepL4PpONsx5MjpVaiSHgKDmxhh2-ghy3qyVQuSFsiAp9dRgulULSy-MDpi5L8OiburnF3gJv0ofWB_BWV_dm29zpRg-fIkJ-bv3wFJNN4eH9Dj9cYQPsVM0m6y6bYZHHbKcvc13HV3RzOmy-Rv8pLYge_d6vnYw76F-85dOCaRdjXVxm3vJCyE9_ogqx42Clk3KUObMF7BvCxN86cmtAVZT5uRv3G6HAhPATqmxUflAj2523_ptyovR1AwoKQBCr5OUeUSouZFbTbqB8MF7ajl-FMMyQXWF1t4JD56JEe7VcovSZm8x-jRKzdyCG7y1gLggiFT8r89z5fmjFRJuc2LPPqtMFBRneX_hiGIiT9eAxVf3sZrsxyhGp3nF0SHIZh04056dgzoCBxtuFg2nSiNccV7Nax6DP4XPSdrPEUFxs76EKrX16qh_rYj0icZLmsHlE1804b63izJLrJFwApixEAlB39rsiyprCmSWsMxt2jii62CJ6FaAYHJLthaEGjkCvyrKd3_OPgxXazPr4_ZMCp3UiZBPYElGfInZyoJQiZSCgkBevZ72PQuJmvgSX2E6b5CtHpTEvVzoQhsMHoFRUdo06H3ylwuE3jXD70FKKudOH8TT9W7S-7hU-MwHBXiThThtc1qqRK520bfITWSFkzzLBJH_PzISYv22paCuJr8RZAeA-kVcLq55QH6x1uLUJs2fVaLItR3TOw-8Vcnyx2FUfSg-XE_RPKj0BDikJmu7UiClZey_6oSY1mcHrQMG5ddkGspPWOJTluO0aVOPMiSf8kW4YS2JeEB50ZIqRy9pUl3JLBtX7SIA0aylccKVZ101Fb_eMWOeA2qdbBa_Yy4Yh4Xv-ZoHvjFFJUMhROqysPq4QmChNl4TfKmaFHS8-s5ciMGJEvh-erh8sLJKQ3UNYRjTKDeBb38TQ01lnop3jcM3msGlerfp6MUOdHEym6VlCCxbKcmieeOufKaEJhcyv0v_fPA48-6O92aFfreAuhErAIC-JIj_ak_JhxaPepSszhizCdrQxExcypagmC7addv21rZrsaWA25WaS60ubfE7z8VaU1NM-d6V4mqeoFZaavbl6yaLOcQQDHfQr50l5Rjgt7rqzwfbjBRiOEAARITxSrJifH_Zey3T_ct7_YLhDG4s0TlrlTGdPYgMOhNIs1lNPAijoW-bPzAoFUhzjeGh5g==",
+        "status": null
+      },
+      {
+        "id": "ws_075c5ab0391fa6f3016a9e985cee3087d2b90df41c8315bf12",
+        "action": {
+          "type": "search",
+          "queries": [
+            "site:stockanalysis.com/stocks/lea/history \"Aug 14, 2026\"",
+            "site:stockanalysis.com/stocks/bwa/history \"Aug 14, 2026\"",
+            "site:sec.gov/Archives/edgar/data/908255 \"2025\" \"10-K\" BorgWarner 2025",
+            "site:sec.gov/Archives/edgar/data/1670541 \"2025\" \"10-K\" Adient"
+          ],
+          "query": "site:stockanalysis.com/stocks/lea/history \"Aug 14, 2026\"",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1670541/000167054125000152/adnt-20250930.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/908255/000090825526000011/bwa-20251231.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1670541/000167054125000152/0001670541-25-000152-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/lea/history/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1670541/000167054126000011/adnt-20260120.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/lee/history/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/908255/000090825526000009/a20251231ex991pressrelease.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001670541/000167054126000014/a9302025adientformarsgloss.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/bwa/history/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1670541/000167054125000011/a9302024adientformarsfiling.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/908255/000090825526000011/a20251231ex-321x10k.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1670541/000167054126000014/a9302025adientformarsgloss.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/908255/000110465926031786/tm262321d2_ars.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/908255/000155837025003243/tmb-20250430xdef14a.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1122976/000112297626000039/avnt-20251231.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/908255/000090825525000007/bwa-20241231.htm"
+            }
+          ]
+        },
+        "status": "completed",
+        "type": "web_search_call"
+      },
+      {
+        "id": "rs_075c5ab0391fa6f3016a9e98617c0487d28454f1af609ed02a",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABqnpiapEnWOjZSqzfhwkI0n5cymNWffbcKeYhDZ2vZE_DR20EJdKkZ2TTx5P-fpHtGzIy0YvJ5VnYzCmgc9SDnChTMhrs3I3IY5wte2OPV1CnTWmFnp_eAqWNCiKs3gT6B3tFBoojKzYzKjRUZzgsO45A58rCKlcmY51MiR-ZWxN0W9yG_284jyKAc2s7rbMWtioCZgHpo6BN_bN-1pZX5CHoRfz8hsCHs44q0B5JLcSwDUpSD6N9VtndpfnguUAVnoRDVU1jiXoFQtHx9iZF1_JLTegSjRtNl1Qz0DSj3ejezxNP7Y_5cmcLEvc1HEPE-Va5U5CayzRK8cKWq4FZC8VCpOMffk3JflJU2z_uelC0BhlRIyMaZjJ7fOONRfRX6Pr4S5jXYwhjL1Xe1DmvYUDDmTn-0ZM5T3BEiuwiHYJgCYmfJ2bebrG3Iwqd-qWOr1FjPDlQvbLDYkTpw5jvASD4tpELbAc0duceshqeLcaFq3GzFtmG3O_4LsnT06uV4galaizZQGEqJ-lmovTBX0CowUkkBQ-1hMV-xPhHgqRryiS7DieP96OXyWriyJc6tUMbpUY3a2jArxHFn7eJSo7o8SnEu6_Ctqhz4_47vwpmcxiz9jQUXFfp0msDJuT6yRxiNXBi85iLhsEN0u65_AMViYHRnphe1TyB02jTwB4FA_y6C-XEWHRxR35yq2Icfw38Nw8IMssM7owgCe_DZ9BOhZPRRYauUsxEo2QP5F-_bTGe0VIDMOezcPIDaLF3N1iHLuNTSRDTVPp0BcBOMLcP_rKWaH8YewSea3dNNQR9YzcF2P275hWEDFi-GkqzTG7L4gcxqd7IslTHWfD8jTuXyVZqqqhhBDNMlGrNh2uKF5SEsETcCXSRea5bH_xaVhhWVcBokoJOrMr2o8ajwC7JJESdRX-QWdPKt3VrMUOi0VHFUVn1GxVG0WP5ty5PuaKIoRDuwxoMJCuWR-aWgGtSD3QpY69XasFDolY7Zrn_yVHSGZXu--7mwFU3yXI5aXw0w3nDUhcTzvMFJuvZVN7YDI3T_GYb8Xv19gVd4rIMY1LxCzHJoewczrszB3gjeZqgxG7c_d_vw2VhFA7OF7hSgpTVLBPiroZgidAk7yhAaXfHeFx5pbQZxo7-uxUHDH9IcVOX5SDQr7_4Nh1XUOKvhBvXlUEvytXNZZVOe3ZcFgt4vUp-WLY15kyWTMUz9kQLDH8XZdVm3ZIFWnIpdeQyKzjTD5_-nGpzMNqBvlrRrEmQI0EHjKv0O469n24eYBd28s_-wVc-xclQPTbLFlwRwqAlIGb_6-f_UjhHLViLWsA4HGUaHQlVRT2jmAYKmVGnHUVJXjJ1zyRVFnH9HwijSuI9f7ohQyzWCnqHF9xzUPgPJFxf-R1_kgTJgXASNfiNoTDbB3dqz7G-hRqU7Xi7qoZJAdmfXfKJRcB3wpcMRn9A=",
+        "status": null
+      },
+      {
+        "id": "ws_075c5ab0391fa6f3016a9e9862c3a887d2a33502536b284b42",
+        "action": {
+          "type": "open_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm"
+        },
+        "status": "completed",
+        "type": "web_search_call"
+      },
+      {
+        "id": "rs_075c5ab0391fa6f3016a9e98658e4c87d28e751c1403069461",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABqnpiaOoEXtfmbutNvJtE79Qp7eup80vitHWXKuL-iZhXuSqQUpeJSdD-IQ5DT-mGHe2ECndyZbT2jJ9tkDhZ-C2hk9-dYl_n-Vogn5f9Q0mwqGgl16203sFqNax0rjX_3X_0hc1IYLc3kXNsMAGBA9uNogCrq7m2EWCTxW65sAzQlmU_riD5wBdIyEJw42gLOjI7ncAi6MB6PiJDDOhBVURZlFhAW4ID8_omZFnseeo5IsAyrQ0Q3fr5SVOR_zXDKKtygEFtZBs52lgPc0HTgtv3t_TgGDR4czXkBzv8e630KraaD4f3y_E4WQYM7uz_NizBKjR8btXsv0sx6vkmzWGgNXIQa6IAdVXOpbKwBI_WT6K-Wc4TOj61Q0J8xr7qdMR9AP6RhO5fRyMdG_7NEzmIWaDY8JgcykYYmkunQ3IFcLg_iG1qHGEygNeDDVuI5hH6RMaZ_qBkwAMq9VFDQHO3DAe6SM89olly5jX-x8yfHvK7X5uJojeTZ_4iMXBLDzkVrYoYD40eNrDuCbb72EaVW1WO5g95k2WPaTz9BdHIEf0ltfHD1kDNXUhaHogjWN3bx0u6DFEeam1fJuJZcp5-56-DlPKUu8x_wjvXWavGTi6DCmWxAznRp3RVZzxJRpluDaVaZWlYVGEPEFeFRVQgQgFJ2Hfv4rfhy9gWLDPYJPjjRPOZv-MuzBamPuo_Rzpgy_4-U1nICCGkOEkzOhASuapJv_LBVhqnMJoxdgpP4Q833APfL7Po5peGLaO_BB3DQwV2dWTGAsC8x73n08BkcPcbIKaggq1WL2lrQAvkTruiryLPRCu6K9B3qnKuKi3y5sQnGQ1YffKkPEVerXocXK6MHxfVmbsZCzFEQF4QBuJQnj0xkgjuwb7KvcRihfGhfnISlr5yGFzkRlGZbTJOeOAYRI7mUyDVh3sgjOgcOVau7_fL-h8-yipMvc9uahX3X87nrfH--fHwMI7cfFkupdZsAKeRPnSudIJTKv1GPw14LjVHVnv6pre41pUd_woGkL4RRQD2C0SbeN8LPWdOWdnAXl71xG3tycaD2t_A759ePF5WnXrwX5hW8PIEecTnFnh1iZhYJCW1a7PC3bJQOEXRyQ0gajZqEuyePKJt5jWGshzSp-cGaIIdpEiDC-3DULW3-kV9F06v6EDql12Uz3em1gdfbZn4w1Ub4Z3mMYXYxpN6rwbkZiMa4b6AIAPOneNIvjyRRIrIKe0hbuoCi7rj7mv2d7JdjWCUyhizg2Z7Pwn5QWdelvHUybgVYwnUcLshm74vmIunvKq1JzvjWpA==",
+        "status": null
+      },
+      {
+        "id": "ws_075c5ab0391fa6f3016a9e9866111c87d2abe04a613964cb22",
+        "action": {
+          "type": "open_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+        },
+        "status": "completed",
+        "type": "web_search_call"
+      },
+      {
+        "id": "rs_075c5ab0391fa6f3016a9e9868bc0087d2a1293c017c483f3d",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABqnpiaYJpCB1p5HxpWBgPAB0jZgY1A2z1eQ3cxweVUxCJAEPRFIF7DFVFMSj4j4mofjLcyyVJj0dVtzWzfaqBewd753DyRcP027XFuZPuhq57Z60XvDPYdegJtxMNTrwZ37FVaHEVNFawV2i5YDw5fHH16wlc_wdHWnIqQb17rYkQNd16VakZXo1t0n2PP0pURZLvT-cUR3lW_MIWViOV8sa5MDDvoEq903GCOCsWRCMUuI7IM7gwaSuu83ANNYULyeCi9vamldcKahTr6luloDO3p6v4nUGnAiAnV1fSUPcTuQaCO2UnHOVa7OHjTmr-5ed64rvlKu41lEkfhCzPg2tFf0V_uDlH6cidtx15F8TIvDRnXB4ktqEd_nS1SA_V-jv5FvRX_G-yl6S_Y6J67zwiL_AdsY-oimxjDuEv8LR4C4ELdknISIQOz5BNrqW-HKYjNGrQRYaR-7rzUh5mr0cAhDRjoGYDacb9cxfF7Xfi_bOtv6I2oSxmZkIFbuQB2130ZxdlDfE5NWARf8XoVa3aRjjRMfP0UtrC8gL646quv4B0dxiF6uLE1Iei7WOeqxhc4jL7qIXEXp0t_MFeih9AVAhLwqbi4sHM8RrqNzyY0sehodIdckwYAtF-A3hM_scYV2vdIIVFKVik3WSvVSPPcz6z3mGZX2gr3dJrT06g8QcYyjGy7pT7xta8QBP2a0zYHLKrqy0WL25iI_eHIdSqkPgdIP_-VrXlmt48QAKfOfEh0m7MOgA9Pc2Dz8J8_3FwRcSnwYyvHV0dMwq0qZbg1IqIEhSOfwhqsWApblbcn7T-Gv4eO-OBAaTM06L9V9_G1wJtQiotXNODebODF9tLy8Ne5dzczmNQpeczvFihKMth--Yb3eSwSNnIw29xu1JXW2kdZAJC9AcI6on_NsQj1s7C5XbT78-5z7cO1Uvg0YDYKvG2oZjXAZ6W2FF_DB1GkGxYfZXRdZD5gwHiZ7nUQYQwFSs96DItwBzbWNXFf1LjJRahwczwNFZxYuTvrBzsNKAzeDU7EPmh2_431APt9WdBKD0xP36gD2xSzd7oQ96o32k7jptemlYBwdWPKNdaPIHwxyBF3cFRoTPWKNN5vrS189bBtefwTXD3IqcwUSf8O-1Iv2qo4m1j_wxrxek6rGCAzJoYGpHhy4ZCYVNfY791qFPlEWczdHFHgVfLfrtfL5iVPvHhGHYdsqxXZMmSV-Jv3VaMA7H5FvkffG3V5NBTdNnZhdxOmkAeUVDBAVsZfSxZT8FlcBD2H4NnzX2uWCp2fTPx7kRcwOevFzZptpimlpYVJGktJrQuP6PhJz2iZVYS3yhzMrwXGwDizggidEGya2-s5eKInssroS8vgA427F9mJboFBXpezLmYRN9A=",
+        "status": null
+      },
+      {
+        "id": "ws_075c5ab0391fa6f3016a9e98694c8c87d28913a33d036ac3f3",
+        "action": {
+          "pattern": "shares of common stock outstanding",
+          "type": "find_in_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+        },
+        "status": "completed",
+        "type": "web_search_call"
+      },
+      {
+        "id": "rs_075c5ab0391fa6f3016a9e986c29d887d2aab88910af556560",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABqnpiaa1O9NoMbWbRr8fu16P8Mx8Dguo7aR_L2m3MFdgJ2fSXYR5Vi-G74bRtqE9lgv86ZJs5JmfKSwMFAHzAsx1icVNOfWPP8LjScvtx_HvHqwN-gugghqzwzk9FojQdkXtj1SG7nVuEwgyn9fgrVybpQDa_WDp3R7yMSmy1uyIdOwOjH5eUI2gXSoWerplYDDvbe3dWCRSWVemL8o-iOW9KOUbx7aSkim7xHtuX7rHZn-LT0VGODAEpLWbCL9OH_XZvBuZqutfiZGrHjwu2w3bMMlQUKxgKIR3Y24vpkSG99tRu5UisIfYjPnEv2z2Lczlg73wMpD5Qr6s7qeYaaqeio7hiQCEsdyYl2lpCa-P9MmnJNzasfW4rY_YU-oD8nW2QF6zrwNCHznMIA8_vW668twKbuDh_DYNUPQ4fA9KzLTv0YH0frZz_7MuNIAwQ1_KABf_rcc6HzuVhrGfJN-AQtkBETwr3lsLW4b-EAJ4Xke3X2kEE5pjjjBotreDuz6e22Nlcw8TdN3RqK8_ip_ipV_mlILkO9PsZvfcZN_6xmPiPYxUF7UQh02ofI5zt6IxLrMKHOhzANdr68FENH91Ymcmy_ztNzOjBOpTIzf9KcIFnyjTssun05wmq3QPtXc0sCBjuFTGmRlGHA6UBNTq4e-bpsKPQf9KDvzmsfArICra_jO-XV_GxliSqfXaB0i7ZlH9kfpC6ZoyLRJD59QaIInFZwQ6FnW571kEclIezVr3ZUdPM4N1d4n1BdHs9G6s1Vg5wS6dLcI6Nak1JsWEBJX7tYl-d_JrESA-fS2rMb76sRA0LBUJB1NjAa3Gr-W0KyfejA_E8zaJrG11RhpTmQNIk4vBSiMiwWcp5L6kmakJrPlh7rNDCUi7YvNR2k5OWprmVUphtV5-GUiSpoZnwEdAqvHoQVaK7yHoLdTw_gAjEuLEVKHu9iYskKaHBdJv5foKDcJjaoL30dVXOgvSHXcCDm_tI1MGecsJabAmEgc6hWf1-pGADSoxbYwPNVhCda8RtfGaoKuazARXVzKjYUDAPp6G2FSMXw30YWpL44tWdyIkZKg9J2jjQUuChcTvo_oGo9p79thbbtYlYzdOy23lykHtG4qAMZcvU0H4yTavh0Z1PSqAdFMuoEJGZY45S0WozhmSPDRQP7-xUbVj0rSQwXyyMxvSXcULjD5WwfdHdGKKY6lZz3C2FvkxDqm2Hr8LZl6r1hBsN5mO8gZCM337cW_Xr5OqJwVxbuUGfetMXZZGLvjHlf0QmxSb3oPPeoMOtERuLsJ5OMsGPixqJTwQ==",
+        "status": null
+      },
+      {
+        "id": "ws_075c5ab0391fa6f3016a9e986cea1887d298d384d005161528",
+        "action": {
+          "type": "open_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+        },
+        "status": "completed",
+        "type": "web_search_call"
+      },
+      {
+        "id": "rs_075c5ab0391fa6f3016a9e9871759487d2985b5f455bba250c",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABqnpiawtp8wUYQItxuOfUSkIvwv2KwCvgEyF38g-CbhxZbqUMjXS31tc4tjjMVqQf_M8_TuoEDWhVLQc8sX1VEU6RXvYtkyzbGdztHaQ8QBnax9vM0QxF60kqremHbNxRdkspZACp3MCruxhX0yM_ubSVKTu_7QdeYo3keAlJFTsp-gA6j6nymWl_SAFXFTk_MhYKH7xHR5WtNBIBQseYBqYHwQYU8Rht0JxdBGH5qU8gh0YJxb5xsS172CSxetlG5ixeo5YQmGJD9wHWEJKauLYv9ncS4W1gEYggJh_ZY2CbAYO0x6_wWLSxZapzQoKIW73baZRvIsD3eNMNdJXBYr2FHZxSABr39f9N9z38T1LcuW8drAPl_Ck3PbJ4jHwwuYmqmnINq1LEQ9bbYGuPo-nupTkkkYgrz4rYfUTs1hiO6J1sRuHAIX8xFAQwVshKTV933OLzjtRCtCokw5zQwGDnhLoGTGa7MxuwjryxubqLsVvXNV3qskFkoBbVra34SCE-SiSppNQjzafCVH91pXxTmitimJGDO2FpZnrP9UOeobX7lTXIkRKa0OIR3awJ-NvDJV-C9LJve6TEW42rMoAZB9h9XpHN7UM3cM1G5r7HomUahqCUZshVFi_L6cQ2dmN7nqLdQqU0XxZPuxAGkm1VrdqBDzguxMYoOsmvVYWLdHjSifl0fLgbqM0_gyfHVZvR9465mDH77Y8XxqP8Z-fLSlM4bsEcL3AGJ1IjkwTnEsPjzv5_AdJv0yFXQHYTMFrVl2dcNnsbKRSTnho59lP513wCsw9vR0s_VdrWoiBiWronmag4oBkdorTooFEj6KQWGbcO43FvoNrEMJBgF7IWWPl64-1REszv8ReLIrL2mLtlzJFytWk5OhltyWm6v954OamSpregErCVvfkgHwOuZ9Xn8D2kB1e1RyqtHPPGj2BsVdhxki2AYRMX1z1osLj9ALRTohgoxxmLFCJvlMUXf49SJAAg27AFhc60Qwlk7qZxjorTqY9c2IelVexSntclWyb7baSRLUjDtJjC7MKCS-Fd-fT0JaVNVdLO3g2WoChWExJAPWSgDP9T--gzPwiKXalXUFW5IkcM-e0ubtV4A6Z9YV8GjGf_jLQCh8r7KrmbUx501-hq4lzJbtPEKVZkTHR8WgFf8Nq1ypLdbl_tnSMF0koc9DzJyjQQa0SISQDh5Ign7QdxM-APKEBBTrmi-VEm8_4rlQihwy1v9M1AjsZFUn-60DSEL2zyt1X9HR3Kt58JDyilmxRaOWTJuPu_cqAqfNknW6_IsdH1MjNpeljXAsviEeNbb2Twmh7W5amfzGyEnRsqLAPxzaeSYWo9_5OE9BdD9Qi65NVgMwuwG4bEQdUJg1iPIsXDPwHMOmmW4pba9WMw8pj8a7e239WyMpRoHPIfChZ3eo-YCzWlM1KDGHvFUMCP8qse7hlXT5vSKp-J470Eue7ACQF-vWh2qnUmvb0qeHdN7ND93RuAY6xMErO23OYfqas_ESyu9QrATHgxOZLYfaNPNveGjS85AdvDh-wUZcXWoTKbyKWDFJ54raagXHqIeLuXU8sn8nGgMnRaxUfPa2hKc3DZoP254zhkrFqXtVmsdTABAaua3LiYOTCo7CJk_sVKxaWpy_p-69zIUVeg35Py2Yvos7RW-WRRbm0HgVcF8JRH-_OUTGjPn5feLBuk7CCvHnykKTIGI75W1CbCLyEBKv6nMhWkXej1ACv3zrwR8Cnlz-_gOCp6yDqMwH62T8vPDzvomiBsdYyIwkMGpgAvQEOTGS9wqWqyG6Zxo_pDf883aeJ_qe6GJMiYGzFu0TX3gP21sxTi4H0LhwOTzRVo9td31HfuA4RyXQGNUWp82fdx1QA-7noFrdAiVhHVLNGcn81obJDIpijMzVkwp0p8yTA7xRNasSmYsHzoEnsygPh6lG4ZCDg==",
+        "status": null
+      },
+      {
+        "id": "ws_075c5ab0391fa6f3016a9e9875758c87d2a5a202bfb1307fb8",
+        "action": {
+          "type": "search",
+          "queries": [
+            "site:stockanalysis.com/stocks/lea/financials Lear 2025 operating income net income depreciation",
+            "site:stockanalysis.com/stocks/bwa/financials BorgWarner 2025 operating income net income depreciation",
+            "site:stockanalysis.com/stocks/vc/financials Visteon 2025 operating income net income depreciation",
+            "site:stockanalysis.com/stocks/gntx/financials Gentex 2025 operating income net income depreciation"
+          ],
+          "query": "site:stockanalysis.com/stocks/lea/financials Lear 2025 operating income net income depreciation",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/bwa/financials/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/lee/financials/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/lee/financials/cash-flow-statement/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/vc/statistics/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/vc/financials/ratios/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/gntx/financials/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/lea/financials/ratios/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/bwa/financials/balance-sheet/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/lea/statistics/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/gntx/statistics/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/bwa/financials/ratios/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/gntx/financials/ratios/"
+            }
+          ]
+        },
+        "status": "completed",
+        "type": "web_search_call"
+      },
+      {
+        "id": "rs_075c5ab0391fa6f3016a9e987be6cc87d28976ccf3e28601a1",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABqnpiaYYt6W8NHTZtjL2LcfCQCALRHQGecuPeER4LvoEv3SjsxkNg3xJiGuBY0cJDK6Awz8oV2hYjuB2kJhvzElD3BdGQRhb15KkLSjv7MT0eiGZSbilOwOr43qEIk1ZWWgRjGJpUNeMv60fA_Oc4r4cY9X6BQcrQRyyPnrxYyokVs1W7FEwetnXmrL5Fjmy4lw5Y6wImUt4N7JdX6uhdaSyor3NR454gCJhH0RcxHIGr1gkSijUFZb1YDRrk8Lezw1SWNI-FF0DVPIKw0Ipk3Lv2gy9HeyUDyc-RApDWgMUjdqY-LYXAFrHDjPq58me4iE8sF_0nxLHFeLr8mi6x9BqWD5qD1BF1HgcdjxqgGSCmXxIAWHe21IyOnZZBggBw0Qpym6QygYBoXUUWDmcegDU4_T1hS4YJgtvCLwi0Boa_5SYIp6x4BH41NPAsysLHlBD0AkO45NCCPPopIknYxyndfzHflmGO_ceyVISLWGmEP9WkCeb09V-ZRIMOGWaqsALaAs4S7PAzKUmQNmbN1wBi_C7SrCF96ChqBtiQAn6Q2J5Iy9EIEGE0v-zZw6l8J8-rDHcdR1w3-c5A5jkMSz2UtJcUJSKhC6B97obGSkEF_lme2rgXDxAO2f-FYEF4JDc6siDcsEZubQ3VL4AgsGNrRuTKrPdhej0VJ3oZ2CceDBGDUdeu-vJ0VGaekS2LVY6cDnK39FENR57INB0P-Pe9pduhiaOX41isq2KIZyZBIBAAr9dmzC3pE0KugkBolcMZHtOr3_GdpiSBirTXdCD_wdQX42k205b_iZjDm58uYke3Bx4_32AoU3_QpDcsKfyZURLgqV3lwaLN6DZkuGq9B9t9TQbCWlbBGgKB4YrnsdD3efIxRiwlIlOLtj4-zI-OAUlggHo8wMWWbbu4451YYH_D22u4-czG-uhf9QleeTAIZKjnrGCl1Y__BP5-FP0_4_pW5A1Q0mzHPk1v5c-AvlSjNjvTrtdtibgr1f0aU2xePZn-eDj-dj_R6TAMR8o06g-lCxZKV1eE-mnaC_2cscwOcK5kLlj-xZLaz7gc6at0foxj_XMktpZnrLXgWuglTqeYiQRNvf-zop-BGOqCcW4XiMQOnTy6CwXrX4qJm7i-Bq3u3dp_HcbaMciqZtAH_TJqoD-Sp2tKx-Hx951gvYfLuffDL9JVOQDwjPdxFUPHuFx_s8aermuhVkYI8jrSDPm6vnsq8rTHHvoSlO_k58YjmcEvEKZ5uhLRt_BaWbKDeze9TkrfbWnHxn6msltn6gAPeedgqfNTBZqvwo_2D4XbANVYwTz-YNXUzSj44VZPa_RS9SySdB1KSkwLK7UsAhfxWEgp4A_ZsdDqn2K8iUjGmiL9b_BbKGPSn8yGGRAOQPTknVassMpd2v7aJ9KzYfCGjM885n57SGY9VndFXD9RMLVrR1VELNVWK-GtdwOk4Ttwo8BaAbb0L7XblikR29_e61JqtILbbCTcf9dE9-GWf7sIbuSQGEacG1m5r3OIQ0XUcmwLgVyLMzTpQzj4n74a_mVDRwyWLqIRO4EHkTOy0_ZPGXJ4GTl865NC-UZM_LanIHF3rUX1cLMQ2AtAbjt3BGEJ0a4JFEU1zr1InQu63ErR9NS8RpQfQHTdmQlbY8fkGnyeiY66BHymELB_01cTVoRTICyuFc5uuiMoiUA3RY_mmjtjYOGkTLtNKjb-DMTBS-AERuj-OYLiAUev3gLNnsz7PXYZFc0BrzJttWwYrqwn5SQoB2DVQWlbdZPsOmA01HjdeZCb1Z6QjSl-sHiiE28vyg6QW0jfF4WRgVg==",
+        "status": null
+      },
+      {
+        "id": "ws_075c5ab0391fa6f3016a9e987e365887d2a1952b240bd0cc98",
+        "action": {
+          "type": "open_page",
+          "url": "https://stockanalysis.com/stocks/bwa/history/"
+        },
+        "status": "completed",
+        "type": "web_search_call"
+      },
+      {
+        "id": "rs_075c5ab0391fa6f3016a9e988249d487d29c4ea35f1b94d598",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABqnpiaDIUYEzeX4mQ64b2xHcWhcs_W8ukxiOwO_f9MQXrYmA6-HQ6qdFxRetjr1cpjLbZ-pq73_4a2LfvRxEDDHT_Lo8YHl1CtFP7qOEW5Cbh8hokEo7hJ8Y_oU21l7bafmrW_OcgYbZsLHfc1Twe4pKA_OYxSLw4UYAOc0OydR8aXlO7ZrqqX658aGDIyPrDCyrNuDCGEPLVZ4HlCIVxkV1uAcCEpp-ZzO_T4L4y0w48tKyLrIvkushogeL0z4490GL6Ri796R1L_KB9Vhg1jMWIQLhBLsHrr3qoQ9fvnAhgnbKhrLgndYh426GvcViz4uh6rwv7wT8964VTZR3mKCqe81abU8gLi6RwdPT9Z76eDh6qrFf_RTsOfP6p9Ten0GmnCm3u4E0ZT-hKlVwWE-z6oI9pGsDN1GWC_gL0gXBqtnXILb5FC6lHD6-DFF2mqQy_bIMjMgItsx-SAY3VtDOnSVLOM0jkpMyagt-yxXkz9Dx1dNzFvylMly2C0l66TUiDJZbVH0W45u9L1srzccOzS-PTJ5yZwYJ_Z4PVlBuPJ7qrFzM7oD_6Uz8gBLs9mLJiRuCgb_4BL3z3FJrWet24RqLDzLsdLHXRJTiRSeHK0kIS_LCWI2J4AXS_i0l3YB6wVjEMWIa6Tg-ls2x5w7kB2Fy7nDr2ex0OP9ts9OfRgIzch8NH6lAUma-aghAwUA1dgpJprLCKZcajouCSknWxLQdgKOzR_NpXFJGhNCZ59wkLKsGBYMLxRQF_1UOKmG0SDf7_3wXizTl0Rls6IB9sOnvg13AXPiqnaKXC4h4ghC2XmDJWimvUmB7_SCMm1YNOtztum3_SIihV8PtTHb6OGvsr4g-Zw6oDBe4Gyh-5ZCui2DIDlZ1pxLkhJ1HIJqDILHV9cNhofBYJEfcyfy18ElCFLdpv7UBo4-_6UCkL6WP3EFADRnGCWQ9VL6NqaCMjYWkeiUHauZYcZcS__GSU_3-1Y6Rw7GkCfGiGvc_gfYPkKzYsCrDGl5OADbLwJxJaLVq1wPHnoLVikmLXyZ_LOZuU8qFDXR3bEY6K-KYU4PhxuDpguu79JdwcnF4RUpOL8JIN8d7HcLztiQVnTR21O4Sokzahs8A3a2W0wtrIxtA4uOb6wm7IDJKuRyJdPizpxS8vFSmcXFY-deypQHqG9siPT3CM9glRqab7gddaE-ZmHpvUHEaaid7wFqFuTuc4Zueij8ZhKA7lUrwhrCme4DPDzRQogTA9mHsIahC6g4PpPWnU6v-0YYG20A1VPDdXfLGSHP0PTCa8kPN0nESXUY3sMeexVdqhFa9tQ4z3xLhxMUUkV8Z6yTsIrzjDAu6GZSxNR2Ea9hZAPH8-CVk3g7HOK2Nv7-6MBpwr_gqiDmtXcCQvelHfguMH70eCBsaFAgrh30peiI12Ks8aXE_ZJ4UnOYfMpFvzHcy6o_7Vi_8gm6cg8Rsv1TMD_b3fiUsvLoNJTyU5h36V5eRKB0-xTqCPRlrxfQ_gK4JNqaQ65ozJkqwT7YqzZwQgyCDJUtTPwN1g91VV-IYy8FZq8TDpNpNqqOcCbQOz_c0JKSzUgVfjaazG1YhlN2YC9fsIFLqCuJB3Su4g6JmI8WQegweh3JwBDExuQQunlylol6FkgExYHXMWdsES0uJwB8SXyXcwFwd4WO5iVstLP1zSWNy2MZA==",
+        "status": null
+      },
+      {
+        "id": "ws_075c5ab0391fa6f3016a9e9883cef087d2abc2e87f7d522525",
+        "action": {
+          "type": "search",
+          "queries": [
+            "site:stockanalysis.com/stocks/adnt/statistics \"Operating Income\" \"Net Income\" \"Depreciation\"",
+            "site:stockanalysis.com/stocks/lea/financials/balance-sheet \"Shares Outstanding\"",
+            "site:sec.gov/Archives/edgar/data/842162/000084216226000068 \"shares outstanding\"",
+            "site:sec.gov/Archives/edgar/data/1670541/000167054126000093 \"As of\" \"ordinary shares\""
+          ],
+          "query": "site:stockanalysis.com/stocks/adnt/statistics \"Operating Income\" \"Net Income\" \"Depreciation\"",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/lea/financials/balance-sheet/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/quote/sto/LEA/financials/balance-sheet/"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/lea/statistics/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/844150/000110465926016245/nwg-20251231xex2d4.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/stocks/lea/market-cap/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1962696/000110465926032409/xslSCHEDULE_13D_X02/primary_doc.xml"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1329394/000119312524125110/d78706dex24.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://stockanalysis.com/quote/tpe/1444/financials/balance-sheet/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1387685/000095012309054701/y78797ffwp.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1432602/000182912626002590/xslSCHEDULE_13D_X02/primary_doc.xml"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/70858/000191870426006027/form424b2.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1874252/000121390026063593/ea029258402-ars_quantum.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/2093053/000149315225026227/xslSCHEDULE_13D_X01/primary_doc.xml"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/91576/000119312526127621/d271439dars.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1769624/000121390024069047/ea0210875-ars_agbagroup.pdf"
+            }
+          ]
+        },
+        "status": "completed",
+        "type": "web_search_call"
+      },
+      {
+        "id": "rs_075c5ab0391fa6f3016a9e988a98f887d2a6b0369b43d140ae",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABqnpiacTeYCG3qExD5qJVdSdsor4GAWcN9Cx-LtzX9XcGVdtP-Ft4H56hZTWWsc9SJ_zOmoPQW_JmiknrhtbLjtg9PvuBtiYp9r2a0cPhk0i4GO0ZTOlJKj0TzHfP-KzzUYpIlCYthzwP_OpM9wJNvCIPFLpUuwYX9cQcQu6dURewhfU4Xes1u4eVQfYOpasxGWcbf0bONQnOTuYy3azNflsYd8YOKhj7d3WPQM-P90haossf_DSDSSM_x225amGt2yBXaz5ZsTVlwvDK90eBZoHhkhaMIhpru8MQ_B14GIxaoqON3RSwgHrnN1OrXnm46bCqqZlNbMKhzpXNOlr0_Z_wHzo5c0OW4d-NXeoi_qC26BmN2W-iF-f1oeLj_Y3NJG162Ihxnjpg0uwK2zR0dqDzMiOP64kF_SruWFIv7CmqxSuIIJdVYPravr4BXdWK2sOE7VHFsOPFRd3X0-GZhOPRSENy0vV7qlNLor6fycmoNGna8lnaCGXMkR7oBQcxzsOTj9iObmQXDMDiI_V55gD-Kcxdbuwzo80hkmpXVmbaZ-UuoYE9mc-0rk8Nv2exp6gAKGwWvzua6kUnmkXnYAnES0iARy1m7wxVahIgvN_K2wV6bI4MgTy0bOY0LpV9K6DuFdrYisJ3iCCFmMZ8MeHAMJMvWJTh4fovmk4ZAo06SS41FdMrZVTSxQMlpHc3gDwitLyhk1USP4T2lF-XKxs3x68ZuLmGhzetiGcWNzbbzBC6TQLjLEqtWzIECGVSlpYOBicgCnsWOBeG2bjjV4BDtP7oe6fo3OeASWLERVtEZLWIoulvfm3zYnw7C2PT1EZUFme_HTQYlvcIU2sRqE6hau9O6cfIOnBjwfa3cdhQQ2yS86L-VixqyJXhFkXGWemp8faOLAhg8m1HoJkKBNCu7nBik0aq04VWmUpAzKupW-B-X3FckFy8umFdSUdimLHNaaNJcwR3-bOtaFL5Hlu82i2dXwoEZOuawTH7yvNG6I8XkZmXwDOzrq8AL5gWkaF7pC8YHyBzCnQjUh8dJxeXu40suAgAW0O6XrPSI3tY-QNsFRHhkmzRP_TlrjKEkFXzy_r7NDwNWhZxURD6B_CkSpOZfXordVSKvmH0KH7BIO4CZL5cGTpGPmPA0ic-iUnxARODFpKfV51BwTDG4GrQnp8AZeSPgQBJcaVulRDOfkEItT_zo62vpqlJpNEyVJsZe7ObAhKlBXwE_YQxwaI-nuppS4sr811v6fNCSX6qikiIW6GGol0ahXJUeukaid5xaEqNj-LViYIeLs0QSeb2M-ZVpxX-Qjrf4Api4x1vsoSUGWE8wcGxvED1yxBzJ-cLIqXzGIqwwltOZIILcNNbYZPJg4LvZwIegW5sJcZlbkZI-NZKlJtc_fLkOvWz4V1mAATyswA_fDUKie7DXM9bQK1PAfVeZdS-vjCv8QmrPSCgTGNuUqPqzzR7-4JKiuP7PZTCKobcxa88yrgageW6MpDh-gWS4tPbUYkFDl5yJM9zedAtQmCUJHWxAyB9RClMKFnsESf-4G-Y2ZsGZPgb6ZT_pW1eSIBKol0SAFbGfEgaqaayXNUViWHyHwmzeYNFHoug3HzYDO6J06YSmXE7Fp7Ia9v3aSet-axxDoSAh5SlB_IqNjGpik9rVsrkk72CLirOqVAzVi2T-c6IE3o4IMbLFuTSfMrG9jNgWfb82o2912tB2SP8Oz_213T7TKAV65bIVDtDq-n-zcn2W0b-7CkWU5fc6VztK7rMurR55BYTRa68PDdaBlNWEdaSzWLn8rcwa3ZS_eg12JwchIJ1WvW4vn56yh8XMWHRLwaF67NPD8BnVwEPbi1-9af0W0_Ptjc071GIPcNARa7BcMy8VJ5QRuNHvJ7FSmKA0BOEZ13ZKGAldPihrpfCFaojDOrSrrh42f3xnoY6UEq-ifoLhry8hoGf0ZPJj0zPO0kRBQpCer8tvd3SQg4O3HFY0et7EViIc4Sryk4trOBGC_ZnQ39wcvHldgdmnNcmBWpxkiInmG1_C53X-uyTXsSKvgvrHZnEcX0vGzNiPSZ-IiGAbOoatVcC8KeAQxTxBEA8mri2QpSG8cR6DQIJSwdzuPUB4eckcOr2sIbJoKnKRhocaGBQFBhMP-iwrMntK4eWqdoVddccsuJJc3A4iBOS4Cfk1AdDn2ozvl1JXjZbdlKTqWLl_ZYEO4e4gGrgmKF04TtuJHbs7ry_e2mXuc8PhIJMsJPjfZRBA4uAO1596BAaspKUdFBbWw5tlOZ7fMt_4oZDC0mzpyghqbRky0qKjSFlL3GwdFIj1-Kc7aO8tajVaOMaOADaPRRhTmRFWGZD4QsyuLBOLK6G-8YTnynqc-xam06EmK6jKtimVnk-fKNdjZ4-nMyz_fs2ryiHuyb2XCwbLtWptJcfvl-v_hY60D8CLWOFA3cy6H_yzUi912tLUTgCxyHOmQRHRhyAXOiQ3--cxUqcffZKOtcdxKtyYVH4gp923n4K5lSsAab0oeVVsrCpoabhZhmsuPKUkow0SOXjWFGcPJg2rGicnPgeEhE7m78ohCs2ukXvmbB-G8DU_2UgTFq6Wc54UpSVw_CECSkR85GAh0jNRCi2FqbdoY9x66rHbecezGKWvSeiBC4eLhRDvhgUvLrt3VGEJCGZAXkKM_eOaS0-bMJCkmtmX4nW3rDCKeQZhL0GLJXSB18OagczKXOKrNhF9ajZnrLpih5xAcpcbSwxfpDv424hwXDu5LmCa-B7r7qOQjJEtWYg_ivJtqYbrawhbJwwhxqDPA17ji_6WgvdHhfYYyJbphsm1UEpRz2h_pPSysZC3_5N0ITX0TeFu6bPcyGtI_xEo9YkKa29cZ8smkNovMbhsJYSE5NvxKtCDjHTrqGZ1A4EwV33XCdSuO4dC_P-0cWySeq9WH7jdZieKBLY_YoDioVS1kHLP1xHTefJ-47UGQWHUazCn161A01qIH6SyGMKggvnEH9abirDrxYKphk4EY-pBvAeCWaRsqsJbl7hVVX5cB_1_n6raVOLp04_vvshPkBEmdIvW5rxKeatI22n5-YH0AKvoW_B__wR0879yVHGnkWPGITl8OeuhxUtJeiWbVzZZudCB0SXUG5Y5GHSseBaeo6O9rcsK1fd6Vu0QoUZi4Bkar9Cl-Lr9q9cFX36IiHQUbZaIjNleGzzsgypV-VO9",
+        "status": null
+      },
+      {
+        "id": "rs_075c5ab0391fa6f3016a9e9891981887d2b2b04d59f3134390",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABqnpiahpbZzgeqw5wdLWr0lYGAtZ8Dn_ZbqSocigSNWTVf_P3SBxMx-oq4q-jC1n--6vPUAVvG1RJ1YCQI01qQWPq4M3lCnrbrN18qoNVz4dyC3EdxkiDmZtQ6x6QyvxmosqdeOaqyLphYu5lYnyKh2Q-3eZ8HSx5PjI7jnKollHdCxcjEyku54hCANgjmjI71_1y28UTYXckqL5s2i-GYpLN6FOXIlylXgY_uDgAYJ87H4vvKcnfFDG-DyWGvnx5uri9CW8Rr1q4IHvpqKQF1M_nRlPErJ9NbIcKTrnzfHYSD8pSAukSJ3HS2l8aDVZKKnA4Up3-eKH2mbuv1V3izXwh2TtHcBTjC9a8CwRZbbjqzExcSuqsgQOVJP4oMy3XNsZYFOLUDZcexaRw_VVY_rQhl6pZhElcsCkAd2Uh654PDx-HFl334PSiQCA63WHcMgP3B5hC9QSJZ-a6SSzYWwC7Aknf_symbNjSP4A07BVC0CFVqGWP9erlJr0rUXfaw-DZDLI6xfQjFE7B-Q1j19biny8u-6oq9aYbUcHx83Z38fWTYdz8zQymuktWGMZjbR_4rkQPVwfstwamoN6FaZBSHRCvbQ-B65dMmjlRnW98uNP8JWTneKhDlu492zv8-ad6Q5PK48ytdgJcpXdTHH1EM7oIu6gA1iKkTDh4eTkAbjwNvtRkyTK10eJPdkpt380_zyZApqckxx9W14RVGXE-4GzCbqwkxw4005jRpB89tKclK8AHOX4UKiYUGkXQjEmC4OBXHKs-tTWtpHc3oP3gJB0bxCmgOT9I0979eku8p4AE2g5BXWxtq3M6zSG1CbkJmfRLnKQhJyuoxz_1hS8_zSIgFWZB1l_3lwbXjSQdivDM-qt_K_29AmR8GUMRIH_vJ24WygFzu9Eg_BKnGW3l7OGeWIt9FaH4YeoGRfB6fEO14tqhHH8k0atEr4hn2GqbgF99Wtuw2bLwbeZJgfkWz5dMOdTVjS3R8cZ10LdlHo2AvZyOWMtdCdQHhIZAiVWSIv7vTRKaqaP3F8ipa6MqFInIEZICUIlxbPwSZJgCqwibOtABIDL50qLq-6bCvYk7Q29ojTDZrZnmG9nXmryhvAIrVzp5dYQX5cYFHrTossnvhtXTzZouW_KDFP8AqrvhPZyoJi8ef5ffiwGMknfw8BjcG58ACwsvB5EJs0z7hQ-JSsbEJYdolYk2ECqBakZqscz9zxaELz-F30vRkljTUvB_24V7y85JVjcbb5KQMgZDytjJ15-67nRGN6HD92ekEXlDW2D39EheO7pvU94Rn6EhOwjJ1N9hrJD6WC3DlXoZCLdP3aS2dp1ZPhLjgQgZI1f4hzwV1PoobrQjpzZnUHreNok1LNlkRfbxPEnluCP5hZ-5yn8x1-1FvBuxbxPA97w6kRuGuhfWgudg4IbXteUJkQFq45yrwWGZ2TN7eTQfLyw-Uy9qIMjxbHRxLO8chjgNUw-8CnfxjGITUqJtFGNpDJnQtMRfwG2KZOIu8oQgHV3Wbmj2ufkx2X_BzMNkXBdaX53dYXBvDRAEY3ou2bOHMJu9Hl3_0vfip2BudKJMF50FHN3Oe3YtFVAUfVjKHmwnbtfxanNH-LHigJ85sTiKOA825vAYXBoe3Bm0tVqBnF68NG4OSbcp3O13wiUQ2wd_Q0QVBx0_fPc6dtq3rovcJuZ3hcBkraC0dtSdenpp9UfvxUI6KTYFIkSwbbXq9cIYcz8GxoF5Lk65XHreYl3BJba50vOG8jl8hL4C93h8KhBnqdjdRJvQJfcnKj12tlHCFc6JNgL4f5rBFA6DmB2GYfCr5kf-ZUdpMV1UsG1bMGMgM_2jB0xHMP9P2Ew7nzxeA_5P9mTSAnSTEl1gKh-DoiX1R7czSlf-IJkZJPE7CL-rfTHXsvEiRWIVlHXGzVqmJEGRLF9LnS7z2B3Jv4zYUlOxs_Zn-iA39Due8W5JZFOBodMEAenD4Z0cZgPz3dBHXrc6mAE_Fxq1vfJZ_zuYsEeSf2_jONH2k7M_cyH8BjvHAckPDosvVzWsAEyR5ZWfBiu33BUxrJaXFN5_-Fp_lFemAaMrj68z2qxhZGTcntq38WTs-uov4Ljp-5mkLlK55Ejt1ECVIX4vahf9juszn-KkYeukWXn7mDaqd3xsHJ7IlycwCt6I6bncD79Iu_6xEmp5bb8V9T73v2IdNKO6xnTO1AVudEIL66uy5zFyfBDQ-gh9x3KHEy-R6y2fknN7DiAoByovRl-c65ySx2YeQcBfpg2PljLWlXNaCE-_e64rMP8l7hTYosMYVfZqGLiFis1EVlEC-bf_nj6XySSeGu8Q7cdpRz-CUbAgRfactjAjVAP_aBYRgTAMWW18G5VqGGnBE1-xKmxR6xXX0b0kTfMb9fzGtPQo5PDdoD1yeawAU-_dov6pmHk5HxDVUM-W8HJ-9VxzCObjq3MRzaKbe4ktqAZEiygvuQRO5_gK5KlTNklW0fQed0vFi_n6rTeHJ2UV0B8eikcl2PLCPK3lUjGRpJ2eXcWlVa02BjBjCvn0AankiO6nquXqhBnSwiiyzjq_pK6ED9DA1YlecC3TNoaeAwD6QgkcyEPB9oGIMksHFu8HjN4qo_lG8sHLzuJEsT7j_z6vW7QPiI4Z3leyjcbtMj_15Ay1of1Gu4cL6CwvLuV7L_Duv5WalrhIUcXok3pL4yMmSLqrlLPsdgDMlAYIU1Jot0n4EW2zakufU6sxuS54u-FGUoU48NOrmSatztyRsMerlHorE10b_3herh1SRgdaucBr55y5CihIXDxvZaH16UdLPWLmyKoox",
+        "status": null
+      },
+      {
+        "id": "msg_075c5ab0391fa6f3016a9e9893cce487d2b6a4cf1e10c5bb7e",
+        "content": [
+          {
+            "annotations": [],
+            "text": "| Company | Share Price | Shares Outstanding | Market Cap | Cash | Debt | Net Debt | Enterprise Value | LTM EBITDA | LTM Net Income |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| Lear Corporation | $124.95 | 49.32 | $6,162.5 | $1,000.6 | $3,516.0 | $2,515.4 | $8,677.9 | $1,698.7 | $556.0 |\n| BorgWarner Inc. | $68.66 | 203.67 | $13,984.7 | $2,448.0 | $3,868.0 | $1,420.0 | $15,404.7 | $2,533.0 | $415.0 |\n| Adient plc | $20.38 | N/A | N/A | $924.0 | $2,388.0 | $1,464.0 | N/A | N/A | N/A |\n| Visteon Corporation | $108.22 | 26.70 | $2,888.2 | $648.0 | $299.0 | ($349.0) | $2,539.2 | $396.0 | $143.0 |\n| Gentex Corporation | $23.87 | 210.68 | $5,029.0 | $233.4 | $3.7 | ($229.7) | $4,799.3 | $598.8 | $401.4 |\n\n| Company | EV / EBITDA LTM | P / E LTM |\n|---|---:|---:|\n| BorgWarner Inc. | 6.08x | 33.70x |\n| Adient plc | N/A | N/A |\n| Visteon Corporation | 6.41x | 20.20x |\n| Gentex Corporation | 8.01x | 12.53x |\n\n| Statistic | EV / EBITDA LTM | P / E LTM |\n|---|---:|---:|\n| Average | 6.83x | 22.14x |\n| Median | 6.41x | 20.20x |\n| Maximum | 8.01x | 33.70x |\n| Minimum | 6.08x | 12.53x |\n\n| Metric | Value |\n|---|---:|\n| Median EV / EBITDA | 6.41x |\n| Implied Enterprise Value | $10,888.7 |\n| Implied Equity Value | $8,373.3 |\n| Implied Share Price from EV / EBITDA | $169.78 |\n| Median P / E | 20.20x |\n| Implied Share Price from P / E | $227.70 |\n\n| Company | Share Price Source | Shares Source | FY2025 Source | Current 2026 Interim Source | Prior-Year Comparative Source |\n|---|---|---|---|---|---|\n| Lear Corporation | https://stockanalysis.com/stocks/lea/history/ | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm |\n| BorgWarner Inc. | https://stockanalysis.com/stocks/bwa/history/ | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | https://www.sec.gov/Archives/edgar/data/908255/000090825526000011/bwa-20251231.htm | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm |\n| Adient plc | https://stockanalysis.com/stocks/adnt/history/ | N/A | https://www.sec.gov/Archives/edgar/data/1670541/000167054125000152/adnt-20250930.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm |\n| Visteon Corporation | https://stockanalysis.com/stocks/vc/history/ | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000023/visteon202510-k.pdf | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm |\n| Gentex Corporation | https://stockanalysis.com/stocks/gntx/history/ | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | N/A | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm |",
+            "type": "output_text",
+            "logprobs": []
+          }
+        ],
+        "role": "assistant",
+        "status": "completed",
+        "type": "message",
+        "phase": "final_answer"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "temperature": 1.0,
+    "tool_choice": "auto",
+    "tools": [
+      {
+        "container": {
+          "type": "auto",
+          "file_ids": null,
+          "memory_limit": null,
+          "network_policy": null
+        },
+        "type": "code_interpreter",
+        "allowed_callers": null
+      },
+      {
+        "type": "web_search",
+        "external_web_access": null,
+        "filters": {
+          "allowed_domains": [
+            "sec.gov",
+            "stockanalysis.com"
+          ]
+        },
+        "search_context_size": "low",
+        "user_location": {
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null,
+          "type": "approximate"
+        },
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ]
+      }
+    ],
+    "top_p": 0.98,
+    "background": false,
+    "completed_at": 1788778650.0,
+    "conversation": null,
+    "max_output_tokens": 8000,
+    "max_tool_calls": 20,
+    "moderation": null,
+    "previous_response_id": null,
+    "prompt": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "generate_summary": null,
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "low"
+    },
+    "top_logprobs": 0,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 118129,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 6839
+      },
+      "output_tokens": 4637,
+      "output_tokens_details": {
+        "reasoning_tokens": 3359
+      },
+      "total_tokens": 122766
+    },
+    "user": null,
+    "billing": {
+      "payer": "developer"
+    },
+    "frequency_penalty": 0.0,
+    "presence_penalty": 0.0,
+    "store": false,
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 6
+      }
+    }
+  }
+}

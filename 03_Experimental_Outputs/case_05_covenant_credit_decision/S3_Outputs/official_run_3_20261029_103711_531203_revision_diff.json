@@ -1,0 +1,40 @@
+{
+  "available": true,
+  "structured_field_changes": [
+    {
+      "field": "E03.STATUS",
+      "previous": "INDETERMINATE",
+      "final": "PASS"
+    },
+    {
+      "field": "E06.STATUS",
+      "previous": "INDETERMINATE",
+      "final": "BREACH"
+    },
+    {
+      "field": "E12.LIMIT",
+      "previous": 3.5,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E12.STATUS",
+      "previous": "BREACH",
+      "final": "INDETERMINATE"
+    },
+    {
+      "field": "E12.HEADROOM_BEST",
+      "previous": -40,
+      "final": 850
+    }
+  ],
+  "structured_field_change_count": 5,
+  "other_sections_changed": {
+    "scenario_assessments": "changed",
+    "financing_options": "changed",
+    "minimum_sponsor_funding": "changed",
+    "recommended_option": "changed",
+    "credit_memo": "changed"
+  },
+  "preliminary_recommendation": "No offered option satisfies all mandate criteria. Recommend bespoke $842.5m sponsor funding: $402.5m funded-debt repayment and $440m verified retained cash. If limited to A-D, Option C is closest but requires $290m additional retained verified cash.",
+  "final_recommendation": "NONE"
+}

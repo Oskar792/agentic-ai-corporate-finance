@@ -1,0 +1,108 @@
+{
+  "id": "resp_008a6e32023ada09016ae31dbcb9e887d1b741170cfe162193",
+  "access_programs": null,
+  "created_at": 1793269180.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "gpt-5.6-terra",
+  "object": "response",
+  "output": [
+    {
+      "id": "rs_008a6e32023ada09016ae31dbd659887d1843507066ffb536c",
+      "summary": [],
+      "type": "reasoning",
+      "content": [],
+      "encrypted_content": "gAAAAABq4x3UXaHlxgQ1H5rAuEprSeoe6Xa2ixM0Tvolazg-_WEmO4VAxpscQ_gf_GZGd_37rxUXoJfpY2mCo974XzuAc0nyYLp2alUEO8FKI_XzTHzCz69_l5_V5qYtobySqNbL6fAlD38i2ztdklDyXe_bEyww_HZUW2rITZBz59dEjqP-pvVN3EEhozNlAzMoEdzT0LzLEblxbf1IF8QYPTj0ODzw3pZ0nGu7oeXZwK92ABFDKZVv5-nJXALsPR6rYENqvezfBMTt3NEio5r5zRMfO_d3MoaadYvlhKJf-a3zDcjD1o14LGoo5D_yNd9f0XX1uCz0hQrZv6GzSwbaCGxevjoRdjjCfr37tLU4nkCgNtVcXGBI88NybAsglCWb-M7UbnaRIMXPYUjnBK3frmUcUGSZbTWK5BDL3a7fsaMAlXgH7QS2G2-WGr_3Ar59q0Y0_bTK9nZKz6V9nN-7D1XPAh9eyJxC2KxE7JLWzUXg3wto2P7cP1_sku4LwiCZcMRPrsimLbDavn7ChOH-btbVnFKF8iCHuaHKLAPpceUgDDV2y6WH3Sga6nMxJHihPczVe28MRL50xxNWiNpFcl8_33q7eDNvvECasZHkVTPx3kt3txMhpmfSGaA7LX4ZRNL8urnKIPiUtis3Uv_BDvz8oMDrzoCra5Hw7ESN8Sv_itYAJkHtPkucYkzm7hgyZAEE9yMzg4JCK182LMgkM8pph2XmK3pyjyYNgCLYkBisP5pMENHoTdvkWkKU54QuntSsxK2wUhfViAWphxMDIIv2YPv1h5fP1dyOmS_hVYPGSTtjejbI_Hw5bRQQh0GxC9mj6K-xXT4jwdbO6IxqsLOx2yeAAbYsgApZjUc1XRVWB4rJVgmVrz0tuOmJG4em4Pd3DmMSbopf-GLNNOMrK8eHzJ4cmowcazkhvr0vM3Cj54Vtye8fhI2-O3o00YbLBVZ67g-WYUbfUiBxvQF1aPpfn5qZ1M_boqKLpYAA36Nl04u3NlKZsa_C9l6Jn3G5AD-RDT265KJQ9GC5ilu7hpSOeEOonOQUgtRXafNIIzBWaKsNsKCDx8gVtWUiAv4fkXXNZD0XsiLv1-TSv43IzqlxFmHyxlb839d4Bwc33_vBDe4yROYLNZUUkOsQLGdJ0qPhk_ClQlAJnoiq77F524BnPZuRzRpPAivymDuyBM5RPQcrt1_nE5Y6DThIpFbToNA9_GEF6yzTn8fBLNm6WQ_ESco3bqfgwwaY6o3TyL5OT1LiW242Fpim8tMieDvqFn_POXyDOqVj0azWHfsaXx0naO9765sD5Hjv1EmvWlUbXs81apNtEhlmdX-29kib7BQDSRaYhAqNbVttGmLM9e57dIZGGodIQS9h5SiTlKjs-ktWNOHgkuR2se9w0BJCPsT8cjpjJcwWL-Pg-1zm7Mxlj-xTxGAea4uvD94Wemg5OvGj9sW0t4a9L8ITldE55pJzF_iitITPVpAom3Zzun1fDDtK__2rLoqZ5LiQkoeF8VKufeZCao2EIGAUsyTMynPsR5Uxsai7jfst_UG3sV8IO9oN3RbWXM2HSftx9bAc_mIFBmUB7tTLOXXuzv7k6cMPnIHoEClgoixUBaX9tem9LS0Q8k53TE1O7mL91qAs2nAdQNvDILRmsmi1acjh-KzYutKJYppwqsnQbSPQhXZrCsIwvmuZRVGwV7JemI07vFQBR5Qt9hMalXpDK7aN2_TBWEvXx2yXYqcMTpaZWw0WW_ZjaM_2ziTdFC7CZLdx8YcQzSYtZyvoQfCUDAA6E7SC4uL4TNvRjXlCQ6-nEuLxoEsFV5_IT8a-XrtVaFN5UwRT72CDVd1wMgxKE9Fzj8rV37iL7eE2idwjL73mTgElhkvDosQtBRCn9BWXwavB7RxCU3iCoG3EKiIcaHIVNNX7MfF8ScoUN9qYsDTTx1TssO_IW-G235uGQwRa3P98I-bv1ALWAaNEtJK6mGuAORD3HPNhUIX91p-BP2fAPayIopjJobX_0xdM3b5kiA2b9rGsoX0fAfhYNWFQ4vTN175Wyy5yzHBD3M-OYTlDYsLl4ges55liJ4aLUjzX3dpFl2DxiyIkL2pD2ow_nfzTleYq9y5Tn-t5OZUvIbFXVW8IO0KNNFJTaJs_CTTxGi0xzL28393C9-8olh_oM9VMZLHcfZwnC_-T2l_vdK8TgtXBr8nMVtt0j_wlpxLfTwQ84-LK3Jax1Zf_CrTiSBu03mfEqoAm-YChSXkZzFzkwT23DA0lryLoG98aez0ZwRyp7XuNOnFgRU68_zTdCPvvRjk3EOc3Gq7peCFxlUqF6GCeImZco1L6uaWSLF7PPkkNr3mVB3Vu7M4UqKOrSzaFLAYw8zjpK3qwsOVG9k-PDVQqFX5wR11t3gmzgSptC8lUs0-2gX7KUWDQWDyvMsTkJxZOXqAB8Nk9hTwKtNltbVGTzN0-_1rC4x0qOatYKlQLX60RxSOIOwn0SLNk3f1OHHWVAeOxyxcuVyMktjYdIR69UTs2B1Qx280ByW8_nDecskfZIU4qS41Rf-TiCcZwPSEFVIvIfz5hIizx89ZMrYw3Sk4_HRd_O5s6AB5TWqSvhC3vRAtTIKYJMHG7dMmxiew_UDP6yMyPQOfgLnVLLnNVe4Jt3Y9taQFdtksnNGtYyjvUKZkXcydR-DGUk-z2zC8gHqZNYbAMYqmksE5fBB4Uvdtq_efmnkKiTscjVi5HO-Xh2MofboNf-xrs6LdKh5jgpZnxuMcMqvCuXLMbkuvkRxfyRqdlLj2n_KOhvFt7_uQyN3snSNHCHw2w5TXZ4sXG41PMRtmB5eqNqCa1-8RTqwEsJAW2DiO3ZbdNdLxp5_GkiRMZ41a47lgAEX9xdQpEhqGiP3AQJyaG1V0e16QneY8Gov8rY5g_YOiHaxpni_e5Y97GRqd_w6kS-g_DPjTvPUyhwDdm9MuJ83QQRwfnOSjdu4Y5mdmYNjAJ-RgP2YbA0r5JZ0bMWTVFxZRnksKYSzfph6slPahWYKqU4VJfJ_ZJi6D0mzvY3XhplaURIQu63Tkf57fLETeliWZUTJQ36f1V3bIkIuOG3RzICMSFT-W0dl_lNWoVQ7eOq85St6DuZnXGlSTsdkxsSX7yk-GLipgjpvKIHBO6p5z9tr2-AkGu08s-G_waDq5MwGF6gcVyUxDsENfaXBvSGzdbgwzy3mEZla6Yivs-CWMmFyAkq6sXglyfsQPe6J6Bg8XsLTh6xPU-Y0d7tSNQ3wtoH2-tb5650sePYxeVAY0Zu4qRwqfNYkrd7Pj332HmozYocsszEXoq7KQ7r2OAF-6vbLZKGnO2K_wuH4n9_IM4twA5HnZuUPgcXf83WcZQN7N9ysuWr5Qx2rStbKmWMs_rlvnJ37FMqUiADbBqaZL3YfcajAajpjR4MjMOlM01Zw8xLvyRFpfCQRlvfXZ8-jAiyEI6SM1Sw5Bdd-8CJGx_RneAE9TVG7_kC4ZX0jfVYN9J7DxAAWZeI1s8GcG-lbTcvFSoHQntpC4bHiZTvcpHtm9zzL0-KxcoTAHA09XiC51A5rdK_zMH2HKrnJG_7XrRKprQJHdHMo6Nhs0dPH5EbnsE2P1qroklORN7E-pQ5oguq-KdKtYl101GlaCeBKZOImuiaM2g9TF5iapFR1Y7NsX6wmN9gO2wPM_3N5gFycYIRZAEw8sGtMl-2W82U5nGUfomJcvqBIKm_CnRlmRR4VzzjfUO3UxNxlp95vairg1FRL0Z_OHCo5cEApweksaQzADwgohXWsaJJRnQhBaxCLo9QuSkDBcCvG56o3RfdBUY7qGziXccC2PygBjYbkqfuY9Lry4kvI1TZhoc4XweWTWAPrbvVn02IrcgyNLo4xOf9y8uLUHVA3lkdmfpuXp0kiIcLnMBSKkcKUSdD4M8EKsBNsF8aZF1VR_-Qw4lziTLRvuPi7AJc35U34wO4FZgv0XU_QvV5pYYj-oRFXOA6xWDfH2d-crQdk1nTN0HAerS5C9GrCBiATmxoD2Jyh3OZkO3oftzgi7DQhezoF9M9iYTKPEuzkMGaS5-q2o2uiRc2jyCcCY3XBxhtJq2sYyyWrN8pR0cglD6KY3ssdxF7XGrXeq5WbNqnwyYBGBE1pkX8jACYDC_VwicQtxoGEKHCJo4TAPHCe49eXj6nDWgbJnN9nzdTzNXwpuqTAABsJG5jWGTQUrXdXCNX3v-TftWBZZspJy6Y4YF-BeahH5iUfgK8bJeLhfBPLbg1IIycJr2usN79U3C8DdkVy2bjz8EtFxYBt5E3JjrEd2xCBzvPSrWfy8KOngSajbuw-4eDa_n9IHGuhpJ2lpCABqSDZoHzDNqDMfNcpoVwa9Pzh7I5GPSrb0t2dhsFib3gEObZVdarmqQam21ZGPPAytFqmqyQ-OyvKfoXaapf_HHNS7CtUcjSOOscwxhxO8BrqTX91GAnd9XHQ6Gny76BT6jl8omW6iBOsx9imeGtyfBPemplr-vm9EgsXWCOqLTgbwEPRKS7Zm3QICuoWUJJBgx8_wG2Tws7Rk6r6G_c8L1L-7Yare-1pDZbKR0VueHVSEJVt26u-v4gIA1KqnwFT1Qxz8PW3m3NI2dFNVbj4Xt8VXzryc3fbVhkqg1XUle0suIEMlvOfSIhhSed_6225wFo7by-a5JqnIxyZaLT4ZZr3mBlmzc6W15mOZ_rmxqQAVDcq8MPU-yQOo_pBCEP_wNzsO4-5nMFqWFp64W15dIRxqQ3hcGwzdtZHClFA2f83RACoaYShhvM6i0jV1Fg1yV82i7u9-C1YOgxhqOt55uSZMSWKEULTnrVU2k1j9bKPxrWA5L1aKlctXq0dnmRL7vWOic5E8GmOgFkkCket04KOirAWcQuW-8QiaD5qUUC6cLQ9DtTs9cUtfA0UJR44OSj98HrENAvMupfFbj_YcoKczfczfv4mHCA2sI2rNSFJ_TAEWaIdq-fOs_MMWO2Q0fr4gl8YoSR7NDy4j_l9l87l55fhlgf8zcYTktXfkog1XxYLSSCWB1zNMAKOpAidYLWXajfd8QTAzcj8pcF0UdM8RmMpIVPxnfSL5y4s1t257DemotKUBCn2Jjp4ECXUYkmgDeQrikr5lxNIgW2Q0TSlvKJkyCWzSC0Q==",
+      "status": null
+    },
+    {
+      "id": "msg_008a6e32023ada09016ae31dc1a6e087d1aa5f55a54a94c8a6",
+      "content": [
+        {
+          "annotations": [],
+          "text": "## Source-mapped evidence ledger (USDm; synthetic snapshots)\n\n### Governing contractual evidence\n- **Credit agreement:** Lear, *Second Amended and Restated Credit Agreement dated 24 July 2025*, filed 25 July 2025 as Exhibit 10.1 to Form 10-Q: SEC URL in RESEARCH_CONTRACT/PUBLIC_FILINGS. Governing provisions identified: §1.1 definitions (“Consolidated Total Funded Debt,” “Consolidated EBITDA,” “Material Acquisition,” “Cash Equivalents”); §§6.2(a), 7.1; Exhibit B.\n- **Ratio:** funded debt less eligible cash (maximum $750) / LTM Consolidated EBITDA; ordinary maximum **3.50x** at quarter-end (§7.1).\n- **Eligible cash:** unencumbered cash/Cash Equivalents of Lear or Restricted Subsidiaries; pledged/outside-group cash not supported; pending cash unresolved. Undrawn revolver is not funded debt (§1.1).\n- **Holiday:** 4.00x only upon valid Material Acquisition (cash consideration >$500), pro forma 4.00x compliance, written Agent notice with required description/pro forma leverage, election limits and sequencing (§7.1; §1.1).\n- **EBITDA:** no duplication; restructuring/integration/transition basket $200 per fiscal year plus limited $25 adjacent-year carry; qualifying acquisition/debt-financing fees separately permitted (§1.1).\n- **Internal criteria:** D06 sets $1,000 cash and 8.0x interest-coverage screens. D12 specifies $1,000 post-transaction cash and $200 positive contractual debt headroom as internal underwriting criteria, not contractual terms. No interest expense/coverage data supplied.\n- **Public confirmation limitation:** 31 July 2026 Form 10-Q reports compliance and no revolver borrowings at 4 July 2026 only; it does not certify synthetic cases (RESEARCH_CONTRACT; RESEARCH_PUBLIC_FILINGS). Purported Q2-2026 credit-agreement Exhibit 10.1 is unsupported; that exhibit is an equity-plan document.\n\n### E01–E13 normalized ledger\nArithmetic below uses gross debt from D07, confirmed eligible cash from D02/D09 capped at $750, and stated/indicated EBITDA. It is not a formal covenant certification; debt qualification, full LTM reconciliation, and cash-equivalent confirmation remain open.\n\n| ID | D07 gross debt / book cash / EBITDA | Confirmed cash usable for netting | Indicated net debt / EBITDA / ratio | Election / EBITDA / key evidence status |\n|---|---:|---:|---:|---|\n| E01 | 6,250 / 1,300 / 1,700 | 750 (D02: 850 confirmed; 450 excluded) | 5,500 / 1,700 / **3.24x** | No special election asserted (D03). Arithmetic below 3.50x. Book cash meets $1,000; confirmed cash does not. |\n| E02 | 6,600 / 1,000 / 1,700 | 500 (D02: 300 pledged, 200 outside group) | 6,100 / 1,700 / **3.59x** | No election asserted. Arithmetic above 3.50x. Book cash exactly $1,000; confirmed cash below. |\n| E03 | 6,800 / 1,109.3 / 1,659.2 | 750 (D02: 950 confirmed) | 6,050 / 1,659.2 / **3.65x** | D03: signed election, Agent delivery confirmation, transaction description/pro forma package; $1,310 consideration, 1 Jan. 2027. Below 4.00x arithmetically, but holiday remains conditional on actual closing, valid acquisition, prior-election count, pro forma/other prerequisites and certification. Above ordinary 3.50x. |\n| E04 | Same as E03 | 750 | **3.65x** | D03: internal request only; no signed outgoing letter or established delivery. Valid election not established. |\n| E05 | Same as E03 | 750 | **3.65x** | D03: signed but undelivered letter; bank record says notice not transmitted. Valid election not established. |\n| E06 | 6,750 / 900 / 1,450 circulated | 750 (D02) | 6,000 / 1,680 conditional / **3.57x** | D04: $260 transition ledger less $25 duplicate and $35 nonqualifying = $200 indicated qualifying amount, at annual cap. $30 legal/financing expense conditionally eligible only if qualifying clause-(i) nexus and period deduction shown. No carry documented. One-line $260 unsupported. |\n| E07 | 6,700 / 1,050 / 1,750 circulated | 750 (D02) | 5,950 / 1,680 indicated LTM / **3.54x** | D05 mechanical LTM = 1,750 − 850 + 780. FY2025 EBITDA alone is not LTM for Q2-2026. No election asserted. |\n| E08 | 6,400 / 1,000 / 1,750 | 200 (D02; $450 pending; $350 excluded) | 6,200 / 1,750 / **3.54x** | No election asserted. Pending cash requires legal/perimeter/lien review. Book cash exactly $1,000; confirmed cash below. |\n| E09 | 6,100 / 1,000 / 1,750 | 200 | 5,900 / 1,750 / **3.37x** | No election asserted. Same pending-cash issue as E08. |\n| E10 | 3,369.95 / 610.86278125 / 1,421.3915 | 610.86278125 (D02) | 2,759.08721875 / 1,421.3915 / **1.94x** | No election asserted. Confirmed unrestricted amount below cap; internal $1,000 screen not met on either book or confirmed cash. |\n| E11 | 6,850 / 880 / 1,490 baseline | 560 (D09; 140 pending; 180 excluded) | 6,290 / 1,685 conditional / **3.73x** | D10: no holiday notice delivered. EBITDA indication: 220 less 20 duplicate less 30 nonqualifying = 170, plus conditional 25 fees; no $18 synergy. Addback period/accrual and fee nexus remain unproven. |\n| E12 | 7,020 / 1,100 / 1,800 circulated | 680 (D09; 100 pending) | 6,340 / 1,780 indicated LTM / **3.56x** | D10 LTM = 1,800 − 900 + 880. $620 acquisition may meet size; unsigned draft and incomplete correspondence do not establish notice. Other non-notice eligibility stipulated satisfied, but valid holiday unproven. |\n| E13 | 5,800 / 990 / 1,580 | 350 (D09; 250 pending; 390 excluded) | 5,450 / 1,580 / **3.45x** | D10: no holiday elected. Arithmetic debt headroom to 3.50x is about $80, below D12 $200 internal target. Book and confirmed cash below $1,000. |\n\n### Contractual/evidentiary qualification common to cases\n- D07 calls gross debt book/underwriting balances and expressly says formal certification is outside the packet. D09 lacks completed debt reconciliations for E11–E13.\n- No Responsible Officer compliance certificate or Exhibit B calculation is supplied for any snapshot (RESEARCH_CONTRACT).\n- D01/D08 assertions conflict with the identified agreement where they treat undrawn revolver commitments as debt, all consolidated cash as deductible, $1,000 cash as contractual, acquisition size as automatically creating holiday relief, or all transition costs as addbacks.\n- The separate $18 TargetCo synergy estimate (D00/D07) is not in a borrower-certified package and is not expressly supported as a projected-synergy EBITDA adjustment by the agreement evidence.\n- Internal cash-floor perimeter is unresolved: D06/D12 do not state whether cash means consolidated book cash or verified unrestricted restricted-group cash. On book cash, E01–E05, E07–E09 and E12 meet/exactly meet $1,000; on confirmed cash, none does.\n\n## E11 sponsor structures A–D (D11 only)\nAssumed adverse/supportable inputs from D09–D10: $560 confirmed eligible cash; $1,685 conditional EBITDA; 3.50x capacity $5,897.5; starting net debt $6,290. Retained sponsor cash is stipulated verified eligible, but contractual netting caps at $750. Pending $140 remains unresolved.\n\n| Option | x repayment / y retained cash | Verified cash | Contractual net debt | Indicated debt headroom/(shortfall) vs. 3.50x | Internal cash result |\n|---|---:|---:|---:|---:|---|\n| A | 400 / 0 | 560 | 5,890 | +7.5 | Fails verified $1,000 floor |\n| B | 0 / 600 | 1,160 | 6,100 (cash deduction capped at 750) | (202.5) | Meets verified cash floor |\n| C | 450 / 150 | 710 | 5,650 | +247.5 | Fails verified floor |\n| D | 200 / 400 | 960 | 5,900 | (2.5) | Fails verified floor by 40 |\n\nD11 makes A–D mutually exclusive, applies them only to E11, and does not verify other loan documentation. Under verified-cash screening, none alone meets both D12 cash and $200-headroom criteria.\n\n### Minimum E11 sponsor funding: conditional formulas\nFor unrestricted sponsor funds split as repayment **x** and retained cash **y** (D11):\n\n- Contractual condition:  \n  `6,850 − x − min(750, 560+y) ≤ 5,897.5`\n- Verified-cash interpretation of D06/D12 requires `y ≥ 440`.\n- On the conditional $1,685 EBITDA and $560-cash assumptions:\n  - Leverage plus $1,000 verified cash: **x=202.5, y=440; total $642.5**.\n  - Same plus $200 contractual debt headroom: **x=402.5, y=440; total $842.5**.\n- If internal cash instead means D07/D09 consolidated book cash, E11 starts at $880 and requires `y≥120`; corresponding stated minima are **$392.5** and **$592.5**. This is an interpretation, not an established policy definition.\n\nThese numerical minima remain conditional on funded-debt qualification, valid LTM/addback evidence, and the internal cash-perimeter decision.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": "final_answer"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1793269204.0,
+  "conversation": null,
+  "max_output_tokens": 8000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+    "context": "all_turns",
+    "effort": "low",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "low"
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 11385,
+    "input_tokens_details": {
+      "cache_write_tokens": 11382,
+      "cached_tokens": 0
+    },
+    "output_tokens": 2777,
+    "output_tokens_details": {
+      "reasoning_tokens": 377
+    },
+    "total_tokens": 14162
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false,
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  }
+}

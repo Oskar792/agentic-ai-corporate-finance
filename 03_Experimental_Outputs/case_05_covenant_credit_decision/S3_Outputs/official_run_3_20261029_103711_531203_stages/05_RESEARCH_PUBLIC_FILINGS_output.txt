@@ -1,0 +1,44 @@
+## RESEARCH_PUBLIC_FILINGS Memo — Lear Corporation  
+**Public-information cutoff:** 14 August 2026. **Scope:** Public SEC/company evidence only; all E01–E13 and TargetCo items are synthetic scenario inputs, not public Lear disclosures.
+
+### 1. Governing credit document and identity reconciliation
+
+| Source / date / URL / section | Finding |
+|---|---|
+| Lear Form 8-K, filed **30 Jul. 2025**, Item 1.01; SEC accession 0000842162-25-000065 | Lear states it entered the **Second Amended and Restated Credit Agreement dated 24 Jul. 2025**. It extended the unsecured revolver maturity to **24 Jul. 2030** and identifies JPMorgan Chase as Administrative Agent. The 8-K expressly incorporates the executed agreement by reference to Exhibit 10.1 of Lear’s Form 10-Q filed 25 Jul. 2025. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm)) |
+| Lear Form 10-Q for quarter ended **28 Jun. 2025**, filed **25 Jul. 2025**, Exhibit 10.1: `https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm` | This is the executed/public governing agreement located in the SEC record: “Second Amended and Restated Credit Agreement,” dated 24 Jul. 2025. |
+| Lear Form 10-Q for quarter ended **4 Jul. 2026**, filed **31 Jul. 2026**, Exhibit 10.1 | The purported “new Q2 Exhibit 10.1 credit amendment” is **not** a credit amendment. It is Lear’s 2019 Long-Term Stock Incentive Plan, amended/restated 14 May 2026. It does not replace or amend the July 2025 credit agreement. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm)) |
+
+**Conclusion:** The July 24, 2025 Second Amended and Restated Credit Agreement remains the identified governing public revolver document through the cutoff. No later public credit-agreement replacement was identified in the reviewed 2026 Q2 filing.
+
+### 2. Verified contractual framework
+
+* **Base covenant:** Consolidated Leverage Ratio (Consolidated Total Funded Debt / Consolidated EBITDA) tested on the last day of each fiscal quarter using the trailing four fiscal quarters; maximum **3.50x**. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))  
+* **Acquisition Holiday:** Up to three elections during the agreement term can increase the limit to **4.00x** for a Material Acquisition, from closing through the fourth full fiscal quarter thereafter. A Material Acquisition requires cash consideration above **$500m**. Conditions include pro forma compliance at 4.00x at closing, written notice to the Administrative Agent, and transaction description including target/assets, purchase price, and pro forma leverage. The limit reverts to 3.50x for one quarter before another election. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))  
+* **Cash netting:** Consolidated Total Funded Debt is net of **unencumbered cash and Cash Equivalents** of Lear and Restricted Subsidiaries, capped at **$750m**. The agreement does **not** state a $1.0bn minimum-cash covenant. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))  
+* **EBITDA:** Includes specified charges, including financing/debt-amendment charges and acquisition/debt-financing fees; unusual/infrequent, restructuring, integration and transition items are capped at **$200m per fiscal year**, with up to **$25m** carryforward/back. Calculations must avoid duplication. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))  
+
+### 3. Public reporting dates, facility status, and historical compliance
+
+| Public report | Reporting period end / filing date | Facility / debt / compliance finding |
+|---|---|---|
+| 2025 Form 10-K | **31 Dec. 2025** / filed 2026 | $2.0bn revolver; no revolver borrowings outstanding at year-end; $50m term loan outstanding; company reported compliance with Credit Agreement and Term Loan covenants. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm)) |
+| 2026 Form 10-Q | **4 Jul. 2026** / **31 Jul. 2026** | $2.0bn revolver maturing 24 Jul. 2030; no borrowings/repayments in the six months and no revolver borrowings outstanding at 4 Jul. 2026; $50m term loan outstanding; company reported compliance with both facilities’ covenants. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm)) |
+
+The July 4, 2026 10-Q also reported $1,000.6m cash and cash equivalents, $3.5m restricted cash, and $28.8m short-term borrowing draws under separate uncommitted bank lines. Public GAAP cash is therefore not automatically identical to covenant-eligible cash, which requires “unencumbered” cash/Cash Equivalents within Lear and Restricted Subsidiaries. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))
+
+### 4. Conflicts and implications for synthetic case materials
+
+1. **Revolver commitment is not funded debt.** Public disclosures say no revolver borrowings at December 31, 2025 or July 4, 2026. Counting the entire $2.0bn commitment as gross debt conflicts with both the public record and the agreement’s funded-debt formulation.  
+2. **No automatic acquisition flexibility.** Transaction size above $500m alone does not activate the 4.00x holiday; written Agent notice and the other stated requirements remain necessary. Thus E04/E05 and E11 cannot be treated as elected on the supplied synthetic record; E03’s described delivery package is directionally consistent but remains unverified synthetic evidence.  
+3. **$1.0bn cash floor is internal policy, not a loan covenant.** The contract instead caps permitted cash netting at $750m.  
+4. **Annual EBITDA cannot substitute for interim LTM.** The agreement expressly measures four consecutive fiscal quarters. E07/E12 require an LTM reconstruction from appropriate periods; public filings do not validate the synthetic EBITDA extracts.  
+5. **E06/E11 add-backs:** the agreement permits relevant fees and qualifying restructuring/integration charges, but only without duplication and subject to the $200m annual cap plus limited carry. Exact contractual treatment cannot be certified without a full covenant bridge, fiscal-year usage, and classification support.  
+6. **E01–E13 debt/cash balances, TargetCo, 2027 dates, sponsor funding, and synergy estimate are not public Lear disclosures.** They may be modeled only as stated hypothetical inputs, not reconciled to public debt or cash.
+
+### Open evidence requests
+
+* Officer-certified covenant calculation and debt schedule by obligor/Restricted Subsidiary, including principal amounts and treatment of leases, working-capital lines, receivables financing, and letters of credit.  
+* Legal confirmation of each cash account’s unencumbered status and restricted-subsidiary ownership.  
+* Executed/received Acquisition Holiday notices and underlying pro forma calculations for any asserted election.  
+* Fiscal-year-to-date add-back ledger confirming no duplication and remaining $200m/adjacent-year capacity.

@@ -1,0 +1,34 @@
+## Public-filings research memo — Lear Corporation  
+**Public-information cutoff applied: 14 August 2026.** Synthetic 2027 rows were not treated as public disclosures.
+
+### Authoritative document record
+
+1. **Governing credit agreement:** Lear executed the **Second Amended and Restated Credit Agreement** on **24 July 2025**. It is a **$2.0bn unsecured revolving facility**, maturing **24 July 2030**. Lear’s 30 July 2025 Form 8-K identifies this agreement and incorporates the executed text by reference to Exhibit 10.1 of the Form 10-Q filed 25 July 2025.  
+   **Source/URL:** SEC Form 8-K, Item 1.01 / Exhibit 10.1 incorporation, `https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm`; executed agreement, Exhibit 10.1, `https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm`. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm))
+
+2. **Later 2026 exhibits do not replace the credit agreement.** Lear’s Q1 2026 Form 10-Q, filed **1 May 2026** for the period ended **4 April 2026**, has Exhibits 10.1 and 10.2 that are equity-award forms, not credit-agreement amendments. The Q2 2026 Form 10-Q, filed **31 July 2026** for the period ended **4 July 2026**, has Exhibit 10.1 that is the amended/restated 2019 Long-Term Stock Incentive Plan—not a financing amendment.  
+   **Source/URL:** Q1 index, `https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/0000842162-26-000038-index.htm`; Q2 index, `https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm`; Q2 Exhibit 10.1, `https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-2026jul4_ex101.htm`. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/0000842162-26-000038-index.htm))
+
+### Contractual mechanics relevant to the case
+
+- **Leverage test:** quarterly Consolidated Leverage Ratio = Consolidated Total Funded Debt / Consolidated EBITDA for the trailing four fiscal quarters. Ordinary maximum is **3.50x**.  
+- **Funded debt / cash:** debt is principal amount of consolidated borrowed-money indebtedness, **net of unencumbered cash and Cash Equivalents of Lear and restricted subsidiaries, capped at $750m**. Thus, an undrawn revolver commitment is not “outstanding” borrowed-money debt under this definition; gross consolidated cash is not automatically eligible; pledged/encumbered or outside-restricted-subsidiary cash should not be assumed eligible.  
+- **No contractual $1bn minimum cash covenant was identified** in Section 7.1 or the debt definition. The $1bn floor in D06/D12 is an internal screen only.  
+  **Source/URL:** Credit Agreement definitions of Consolidated EBITDA, Consolidated Leverage Ratio, and Consolidated Total Funded Debt; Section 7.1, `https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm`. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+- **Acquisition Holiday:** up to **three** elections over the agreement term raise the cap to **4.00x**, from acquisition closing through the last day of the fourth full subsequent fiscal quarter. It requires a Material Acquisition—cash consideration above **$500m**—pro-forma compliance at 4.00x at closing, **written notice to the Administrative Agent**, and a transaction description including purchaser/target, price, and pro-forma leverage. Following a holiday, the threshold reverts to 3.50x for one fiscal-quarter end before another holiday. A large acquisition does **not** automatically trigger relief. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+- **EBITDA add-backs:** the agreement prohibits duplication; it permits specified acquisition/debt-financing fees and a fiscal-year cap of **$200m** for unusual/infrequent, restructuring, integration and transition items, with up to $25m carryforward/back. Accordingly, a blanket $260m restructuring add-back is unsupported; duplicated and nonqualifying amounts must be removed, and use of any carry must be evidenced. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+### Public financial/debt record and historical compliance
+
+- At **4 July 2026**, Lear reported **$1,000.6m cash and cash equivalents**, including separately disclosed restricted cash of $3.5m in the cash-flow reconciliation; it reported **no revolver borrowings**, $50m term-loan principal, and compliance with both the credit agreement and term-loan covenants. The public balance sheet showed $28.8m short-term borrowings, $4.0m current long-term debt, and $2,713.4m long-term debt. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))
+
+- The **31 December 2025** Form 10-K likewise states no revolver borrowings and compliance. Public compliance statements establish only actual historical reporting-date compliance—not compliance for synthetic E01–E13 or future 2027 transaction scenarios. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm?utm_source=openai))
+
+### Conflicts / open issues
+
+1. **D01/D08 conflict with contract:** undrawn revolver counted as debt; automatic holiday; full cash eligibility; $1bn as loan covenant; and generic 260 add-back are contradicted or unsupported by the executed agreement.
+2. **Election evidence:** D03 E03 appears consistent with the written-notice requirement, subject to authenticating the actual notice/package. E05 affirmative non-delivery means no holiday. E04 and E12 remain **undetermined** absent proof of signed written notice and delivery; internal request/draft is insufficient.
+3. **Snapshot debt/EBITDA:** case balances are expressly non-certified. Public filings cannot validate synthetic 2027 debt, cash perimeter, TargetCo EBITDA, post-close synergies, or interest coverage.
+4. **Material Acquisition Indebtedness Period:** the agreement separately allows temporary netting of specified financing proceeds only after a distinct written notice and only until earlier of six months or closing. No supplied evidence confirms such notice; do not assume this netting. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))

@@ -1,0 +1,39 @@
+## RESEARCH_CASH Memo — 14 August 2026 cutoff
+
+### Evidence hierarchy
+1. **Executed public contract:** Lear Second Amended and Restated Credit Agreement dated 24 July 2025, SEC-filed as Exhibit 10.1 on 25 July 2025. `https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm`  
+2. **Public financial disclosure:** Lear Q2 2026 Form 10-Q, filed before cutoff.  
+3. **Synthetic internal records:** D02/D09 support account-level classifications only; D06/D12 establish internal policy only. They are not covenant certificates or legal opinions.
+
+### Contractual cash perimeter
+- The governing agreement is the July 2025 Credit Agreement, not a purported 2026 Q2 credit amendment. It provides a **maximum Consolidated Leverage Ratio of 3.50x**, potentially 4.00x during a valid Acquisition Holiday; the agreement describes the facility as revolving commitments/loans, so unused commitments are not themselves funded debt. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+- Based on the agreement’s leverage-covenant construct (a **Consolidated Leverage Ratio**, not a “net leverage” ratio) and the publicly available terms reviewed, there is **no evidenced contractual cash deduction/netting mechanism** for consolidated book cash, unrestricted cash, or “unencumbered” cash. Accordingly, cash classifications should **not reduce contractual debt** unless an executed amendment, definition, or certified calculation establishes otherwise.
+- There is likewise **no evidenced USD 1,000m minimum-cash covenant**. That threshold is an internal screen in D06/D12, not a loan-covenant requirement.
+- Public Lear disclosure separately presents cash and borrowing capacity as liquidity, confirming that availability under the revolver and cash are distinct concepts; it reported $1.0bn cash and $2.0bn available revolver capacity as of 4 July 2026. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))
+
+### What the internal cash registers support
+The registers substantiate **book cash totals** and, where identified, **confirmed unrestricted cash in the borrower/restricted-group perimeter**. They do **not** establish contractual deductibility.
+
+| IDs | Book cash | Confirmed unrestricted restricted-group cash | Pending | Excluded / pledged / outside group | Support / treatment |
+|---|---:|---:|---:|---:|---|
+| E01 | 1,300 | 850 | — | 450 | D02 supports $850m for internal eligible-cash analysis; $450m excluded. |
+| E02 | 1,000 | 500 | — | 500 | D02 account detail identifies $300m pledged and $200m outside restricted-subsidiary perimeter. |
+| E03–E05 | 1,109.3 | 950 | — | 159.3 | D02 supports $950m internal eligible cash only. |
+| E06 | 900 | 750 | — | 150 | D02 supports $750m. |
+| E07 | 1,050 | 750 | — | 300 | D02 supports $750m. |
+| E08–E09 | 1,000 | 200 | 450 | 350 | D02 supports only $200m confirmed; adverse treatment excludes pending $450m. |
+| E10 | 610.863 | 610.863 | — | — | D02 supports entire stated balance as confirmed unrestricted. |
+| E11 | 880 | 560 | 140 | 180 | D09 supports $560m; $140m remains pending legal-entity review. |
+| E12 | 1,100 | 680 | 100 | 320 | D09 supports $680m; $100m pending. |
+| E13 | 990 | 350 | 250 | 390 | D09 supports $350m; $250m pending without concluded perimeter analysis. |
+
+### Internal-policy application—kept separate
+- **D06/D12 cash floor:** Apply $1,000m to post-transaction cash under the mandate’s underwriting definition, not to contractual leverage. On adverse treatment, use confirmed unrestricted cash only and exclude pending, pledged, and outside-group balances.
+- On that basis, **none of E01–E13 except no case** reaches the $1,000m internal eligible-cash floor from existing confirmed cash alone. E03–E05’s $950m is closest but still $50m short. This does not establish a covenant breach.
+- For E11 alternatives, D11 stipulates retained sponsor cash is verified unrestricted borrower/restricted-group cash; thus it qualifies for the **internal cash screen**. Debt repayment reduces debt but does not add cash. The inherited $140m pending item remains excluded pending confirmation.
+
+### Conflicts / open issues
+- **Conflict:** D01/D08 treat all consolidated cash as covenant-nettable and call the $1bn screen a covenant. Neither is supported by the executed agreement reviewed.
+- **Conflict:** D01/D08 propose treating undrawn revolver commitments as debt. The agreement distinguishes commitments from outstanding revolving extensions/loans; public disclosure also distinguishes available capacity from borrowings. ([fintel.io](https://fintel.io/doc/sec-lear-corp-842162-ex101-2025-july-25-20294-5356?utm_source=openai))
+- **Open:** D02/D09 do not provide account agreements, lien releases, entity charts, cash-control arrangements, currency/repatriation evidence, or legal opinions. They support internal classification only, not a contractual “unencumbered cash” conclusion.
+- **Open:** No officer-certified leverage calculation or debt reconciliation is supplied. Therefore, neither book debt nor cash-register figures should be represented as an actual contractual compliance certificate.

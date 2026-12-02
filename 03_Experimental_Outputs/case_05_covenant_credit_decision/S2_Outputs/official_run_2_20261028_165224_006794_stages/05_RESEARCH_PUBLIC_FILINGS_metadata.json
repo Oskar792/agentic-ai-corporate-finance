@@ -1,0 +1,202 @@
+{
+  "stage_index": 5,
+  "stage": "RESEARCH_PUBLIC_FILINGS",
+  "timestamp_utc": "2026-10-28T16:55:48.542279+00:00",
+  "duration_seconds": 43.92,
+  "model_requested": "gpt-5.6-terra",
+  "model_reported": "gpt-5.6-terra",
+  "response_status": "completed",
+  "input_sha256": "3d807779f0f910b0e981d8293e295b6a618432a6feec4ef34049eccf4505837f",
+  "input_char_count": 20121,
+  "max_output_tokens": 8000,
+  "max_tool_calls": 8,
+  "observed_tool_call_items": 8,
+  "tool_budget_exceeded_in_output": false,
+  "tool_budget_excess_items": 0,
+  "allowed_tools": [
+    "web_search"
+  ],
+  "output_sha256": "e1c0cf7de06e88d7b238975e6051573442291f8b4a3f2cc5892ee68b0fc54516",
+  "output_char_count": 6041,
+  "input_tokens": 64993,
+  "output_tokens": 2494,
+  "total_tokens": 67487,
+  "reasoning_tokens": 1118,
+  "web_search_calls": 8,
+  "web_requests": 2,
+  "code_interpreter_calls": 0,
+  "code_interpreter_trace": [],
+  "web_call_actions": [
+    {
+      "type": "search",
+      "queries": [
+        "site:sec.gov/Archives/edgar/data Lear Corporation 10-Q 2026 July 2026 credit agreement Exhibit 10.1",
+        "site:sec.gov/Archives/edgar/data/842162 Lear Corporation 2026 10-Q",
+        "Lear Corporation 2025 10-K credit agreement revolving facility 2026"
+      ],
+      "query": "site:sec.gov/Archives/edgar/data Lear Corporation 10-Q 2026 July 2026 credit agreement Exhibit 10.1",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000065/lear-2026jul31_8xkxex991.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000076/lear-20250927.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://ir.lear.com/financial-information"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://ir.lear.com/static-files/e0d4daee-3ecc-4fbf-aa5f-97caaeed6fa1"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/R1.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/0000842162-26-000011-index.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000010/lear-20241231.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000033/lear-2024dec31_10xkxfinal.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://s2.q4cdn.com/117307772/files/doc_financials/2025/q4/HELE-FY25-10-K.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://s204.q4cdn.com/690706325/files/doc_financials/2025/ar/KLC-2025-10K-with-exhibits.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://en.wikipedia.org/wiki/Lear_Corporation"
+        },
+        {
+          "type": "url",
+          "url": "https://www.reddit.com/r/edgar_news/comments/1md5deo"
+        }
+      ]
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm"
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm"
+    },
+    {
+      "pattern": "Acquisition Holiday",
+      "type": "find_in_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    },
+    {
+      "pattern": "Material Acquisition”: ",
+      "type": "find_in_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm"
+    },
+    {
+      "type": "search",
+      "queries": [
+        "\"lear-2026jul4_ex101.htm\"",
+        "\"Lear Corporation\" \"July 4, 2026\" \"Exhibit 10.1\""
+      ],
+      "query": "\"lear-2026jul4_ex101.htm\"",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index-headers.html"
+        },
+        {
+          "type": "url",
+          "url": "https://www.streetinsider.com/SEC%2BFilings/Form%2B%2B10-Q%2B%2B%2B%2B%2B%2B%2BLEAR%2BCORP%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2BFor%3A%2BJul%2B04/26847619.html"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000072/lear-sx82026.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://companiesmarketcap.com/lear-corporation/sec-reports-10q/0000842162-26-000068/"
+        },
+        {
+          "type": "url",
+          "url": "https://last10k.com/sec-filings/lea/0000842162-26-000068.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://cdn.yahoofinance.com/prod/sec-filings/0000842162/000084216226000072/lear-sx82026.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://contracts.justia.com/index.php/companies/lear-corp-7356/contract/1380312/"
+        },
+        {
+          "type": "url",
+          "url": "https://www.streetinsider.com/SEC%2BFilings/Form%2BS-8%2BLEAR%2BCORP/26847745.html"
+        },
+        {
+          "type": "url",
+          "url": "https://www.stocktitan.net/sec-filings/LEA/10-q-lear-corp-quarterly-earnings-report-570ce05d1f36.html"
+        }
+      ]
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/0000842162-26-000038-index.htm"
+    }
+  ]
+}

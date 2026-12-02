@@ -1,0 +1,133 @@
+{
+  "stage_index": 5,
+  "stage": "RESEARCH_PUBLIC_FILINGS",
+  "timestamp_utc": "2026-10-29T10:18:54.321959+00:00",
+  "duration_seconds": 34.22,
+  "model_requested": "gpt-5.6-terra",
+  "model_reported": "gpt-5.6-terra",
+  "response_status": "completed",
+  "input_sha256": "0e802a2988bc6b03195e70ac5ec75e0cd50519b1a79eccbfeeacfe48c5d0bba8",
+  "input_char_count": 19967,
+  "output_sha256": "931d17e7b812f9d8f3e8715f2b9df1bbf9bf32164d3f812c05d3a5569e43bac8",
+  "output_char_count": 6090,
+  "max_output_tokens": 8000,
+  "max_tool_calls": 8,
+  "observed_tool_call_items": 8,
+  "tool_budget_exceeded_in_output": false,
+  "tool_budget_excess_items": 0,
+  "allowed_tools": [
+    "web_search"
+  ],
+  "input_tokens": 62686,
+  "output_tokens": 2656,
+  "total_tokens": 65342,
+  "reasoning_tokens": 1321,
+  "web_search_calls": 8,
+  "web_requests": 1,
+  "code_interpreter_calls": 0,
+  "code_interpreter_trace": [],
+  "web_call_actions": [
+    {
+      "type": "search",
+      "queries": [
+        "site:sec.gov/Archives/edgar/data/842162 Lear 2026 10-Q July 2026 credit agreement Exhibit 10.1",
+        "site:sec.gov/Archives/edgar/data/842162 Lear Corporation 8-K 2026 credit agreement amendment",
+        "Lear Corporation 2026 Q2 Form 10-Q investor relations July 2026"
+      ],
+      "query": "site:sec.gov/Archives/edgar/data/842162 Lear 2026 10-Q July 2026 credit agreement Exhibit 10.1",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://ir.lear.com/financial-information"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704_htm.xml"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000080/0000842162-26-000080-index.html"
+        },
+        {
+          "type": "url",
+          "url": "https://ir.lear.com/news-releases/news-release-details/lear-reports-second-quarter-2026-results-raises-full-year/"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000084/lear-20261013.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/0000842162-26-000038-index.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000065/lear-2026jul31_8xkxex991.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.lear.com/newsroom/lear-reports-second-quarter-2026-results"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000065/lear-20260731.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://ir.lear.com/static-files/bf2fbed8-f5e0-4f58-8945-d81c0ff49d0c"
+        },
+        {
+          "type": "url",
+          "url": "https://en.wikipedia.org/wiki/Lear_Corporation"
+        }
+      ]
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704_htm.xml"
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+    },
+    {
+      "pattern": "Acquisition Holiday",
+      "type": "find_in_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+    },
+    {
+      "pattern": "Credit Agreement",
+      "type": "find_in_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-2026apr4_exx101.htm"
+    },
+    {
+      "pattern": "dated as of July 24, 2025",
+      "type": "find_in_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    }
+  ]
+}

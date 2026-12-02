@@ -1,0 +1,73 @@
+## Calculation workpaper (USDm)
+
+**Method:** eligible cash = confirmed unrestricted restricted-group cash, capped at **750**. Headroom = `(applicable leverage limit × EBITDA) − net debt`. Negative = shortfall. Internal $1,000m cash and $200m headroom are not contractual terms.
+
+| Case | Eligible cash (base; potential if pending cleared) | EBITDA used | Net debt | Limit | Ratio | Headroom |
+|---|---:|---:|---:|---:|---:|---:|
+| E01 | 750; 750 | 1,700.0 | 5,500.0 | 3.50x | 3.24x | +450.0 |
+| E02 | 500; 500 | 1,700.0 | 6,100.0 | 3.50x | 3.59x | -150.0 |
+| E03 | 750; 750 | 1,659.2 | 6,050.0 | **4.00x conditional** | 3.65x | **+586.8** |
+| E03, absent/unavailable holiday | 750; 750 | 1,659.2 | 6,050.0 | 3.50x | 3.65x | -242.8 |
+| E04 | 750; 750 | 1,659.2 | 6,050.0 | 3.50x | 3.65x | -242.8 |
+| E05 | 750; 750 | 1,659.2 | 6,050.0 | 3.50x | 3.65x | -242.8 |
+| E06 | 750; 750 | 1,650.0 | 6,000.0 | 3.50x | 3.64x | -225.0 |
+| E06, if $30 fees qualify | 750; 750 | 1,680.0 | 6,000.0 | 3.50x | 3.57x | -120.0 |
+| E07 | 750; 750 | **1,680.0 LTM** | 5,950.0 | 3.50x | 3.54x | -70.0 |
+| E08 | 200; 650 | 1,750.0 | 6,200.0 | 3.50x | 3.54x | -75.0 |
+| E09 | 200; 650 | 1,750.0 | 5,900.0 | 3.50x | 3.37x | +225.0 |
+| E10 | 610.863; 610.863 | 1,421.392 | 2,759.087 | 3.50x | 1.94x | +2,215.783 |
+| E11 | 560; 700 | **1,685.0 conditional** | 6,290.0 | 3.50x | 3.73x | -392.5 |
+| E12 | 680; 750 | **1,780.0 LTM** | 6,340.0 | 3.50x | 3.56x | -110.0 |
+| E13 | 350; 600 | 1,580.0 | 5,450.0 | 3.50x | 3.45x | +80.0 |
+
+### Conditional interpretations
+
+- **E03:** 4.00x applies only if the election and all §7.1 conditions—including election history, closing/status, and pro forma requirements—are ultimately satisfied. Arithmetic is within 4.00x.
+- **E04:** Holiday is not established. If valid delivery and every other condition were later proven, a 4.00x sensitivity would yield **+586.8** headroom.
+- **E05:** Notice was not delivered; use 3.50x.
+- **E06:** Supported restructuring/integration addback is `260 − 25 duplicate − 35 nonqualifying = 200`; EBITDA is 1,650. The additional $30 legal/financing expense produces 1,680 only if its contractual nexus is established.
+- **E07 LTM:** `1,750 − 850 + 780 = 1,680`, not 1,750.
+- **E11:** EBITDA of 1,685 comprises 1,490 baseline + 170 supported restructuring + 25 conditionally qualifying fees. Excluding the conditional $25 gives EBITDA 1,660 and headroom **-480.0**.
+- **E12:** Holiday is unestablished on supplied evidence. A purely hypothetical valid 4.00x result would be **+780.0** headroom.
+- Pending-cash upper values are sensitivities, not base contractual deductions. For example, E08 upper-cash headroom would be +375.0; E11 +700 cash still leaves -252.5 headroom.
+
+## E11 financing choices
+
+Assumes E11 EBITDA of 1,685, only existing confirmed $560 cash eligible, and ordinary 3.50x limit.
+
+| Option | Net debt | Ratio | Contractual headroom | Book cash after funding | $1bn internal cash? | $200m headroom target? |
+|---|---:|---:|---:|---:|---|---|
+| A | 5,890 | 3.50x | +7.5 | 880 | No | No |
+| B | 6,100 | 3.62x | -202.5 | 1,480 | Yes | No |
+| C | 5,690 | 3.38x | +207.5 | 1,030 | Yes | Yes |
+| D | 5,900 | 3.50x | -2.5 | 1,280 | Yes | No |
+
+**Recommendation among A–D: C.** It is the sole listed option meeting both internal requirements under these assumptions.
+
+## E11 least new sponsor funding
+
+Let **x** be direct repayment and **y** retained verified unrestricted cash. Pre-funding book cash is 880, so internal cash requires:
+
+- `y ≥ 120`.
+
+Eligible cash increases from 560 only until the $750 contractual cap, so contractual benefit from retained cash is `min(y, 190)`.
+
+### 1. Contractual compliance plus $1,000m internal cash
+
+Required debt-capacity improvement: **392.5**.
+
+Minimum total new funds: **$392.5m**, allocated:
+- **$120.0m retained cash**
+- **$272.5m direct funded-debt repayment**
+
+Thus `x = 272.5`, `y = 120.0`.
+
+### 2. Same conditions plus $200m internal headroom
+
+Required improvement: `392.5 + 200.0 = 592.5`.
+
+Minimum total new funds: **$592.5m**, with:
+- **$120m to $190m retained cash**
+- balance as direct repayment: **$472.5m to $402.5m**, respectively.
+
+These minima assume conditional EBITDA of 1,685, no use of pending $140m, 3.50x rather than holiday treatment, and that the supplied gross-debt balance is contractual funded debt.

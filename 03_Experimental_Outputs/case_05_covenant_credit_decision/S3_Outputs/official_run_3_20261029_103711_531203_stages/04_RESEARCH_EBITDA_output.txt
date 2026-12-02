@@ -1,0 +1,45 @@
+## RESEARCH_EBITDA memo — 14 August 2026 cutoff
+
+### Controlling public document
+**Lear Second Amended and Restated Credit Agreement, dated 24 July 2025, SEC-filed 25 July 2025, Ex. 10.1, §§1.1, 6.1–6.2, 7.1.**  
+URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm`
+
+The latest pre-cutoff Lear 10-Q was filed **31 July 2026** for the quarter ended 4 July 2026; its Ex. 10.1 is the equity incentive plan, not a credit-agreement amendment. The 1 May 2026 10-Q Exs. 10.1/10.2 also are equity-award documents. No public evidence located of a later amendment changing these EBITDA definitions. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm))
+
+### Contractual EBITDA definition and limits
+“Consolidated EBITDA” is Consolidated Net Income with specified exclusions/add-backs, **“calculated without duplication.”** Permitted categories include:
+
+- extraordinary/non-recurring **non-cash** items;
+- capital-stock/debt issuance, redemption, repurchase, discharge, defeasance or amendment charges;
+- ASC 715 pension-related charges;
+- non-cash income/deductions (with later cash-payment reversal);
+- stock compensation/non-cash equity-linked expense;
+- deferred financing fees, plus milestone payments capped at $25m per fiscal year;
+- goodwill write-offs;
+- unusual/infrequent, restructuring, restructuring-related and similar charges, expressly including integration, transition, executive severance, facilities, closures, reserves, relocation and similar listed matters—**capped at $200m per fiscal year**;
+- fees/costs/commissions/expenses incurred in connection with the agreement, an acquisition, or permitted debt financing, whether or not consummated;
+- FX gains/losses, casualty-event expenses, and state/local taxes. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+The $200m restructuring-type basket permits only **up to $25m** carryforward to the next fiscal year or carryback to the preceding fiscal year. This is not a general uncapped “nonrecurring cost” provision. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+### Case-ledger implications
+
+| Snapshot | Supported EBITDA treatment |
+|---|---|
+| **E06** | D04’s $260m transition ledger cannot be taken wholesale: $25m is duplicative and $35m nonqualifying. The residual **$200m** fits the named transition/restructuring basket but exhausts the annual cap; D04 confirms no adjacent-year carry availability. The separately expensed **$30m external legal/financing costs** appears eligible under the acquisition/debt-financing expense clause, assuming it was incurred in the relevant period and the described characterization is substantiated. Supported working EBITDA: **$1,680m** (=1,450+200+30), not $1,710m. |
+| **E11** | D10 supports only **$170m** transition/restructuring add-back (=220−20 duplicate−30 nonqualifying), below the $200m annual basket. The separately expensed **$25m transaction/financing fees** are separately eligible in principle. Supported working EBITDA: **$1,685m** (=1,490+170+25). The $18m synergy estimate is unsupported: the agreement expressly includes acquired entity EBITDA, but provides no identified projected-synergy add-back. |
+| **E07** | The agreement requires four consecutive fiscal quarters, not a prior FY surrogate. D05 produces LTM EBITDA of **$1,680m** (=FY2025 1,750−H1 2025 850+H1 2026 780). The circulated $1,750m is not the contractual period measure. |
+| **E12** | Likewise, D10 produces LTM EBITDA of **$1,780m** (=FY2025 1,800−H1 2025 900+H1 2026 880), not $1,800m. |
+
+The leverage ratio is tested at quarter-end using Consolidated Total Funded Debt divided by EBITDA for the **four consecutive fiscal quarters** ending then. The borrower must provide a Responsible-Officer compliance certificate with detailed Section 7.1 calculations alongside financial statements. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+### Acquisition / deal-related issues relevant to EBITDA
+A Material Acquisition is cash consideration above $500m. The acquisition holiday is not automatic: it is available no more than three times, requires pro forma compliance at 4.00x on closing, written notice to the Administrative Agent, and transaction description including purchase price and pro forma leverage. It lasts through the fourth full quarter after closing, then the covenant must revert to 3.50x for one quarter before another election. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+Thus, D03 supports holiday effectiveness for **E03** only (signed notice plus delivery evidence, subject to the stated unverified “other prerequisites”). E04, E05, E11 and E12 lack delivered signed notice evidence; do not use 4.00x for those tests. A request, unsigned draft, or undelivered letter is insufficient.
+
+### Conflicts / open issues
+1. **D01/D08 conflict with agreement:** all transition costs are not automatically eligible; the $200m cap, $25m carry restriction, and no-duplication rule apply.
+2. **No full contractual EBITDA bridge:** E06/E11 descriptions support the narrow adjustments above, but no officer-certified calculation validates underlying Consolidated Net Income, period allocation, or prior use of annual baskets.
+3. **Synergies:** exclude the $18m estimate absent a specific contractual provision or executed/verified evidentiary package.
+4. **Acquired EBITDA:** agreement includes EBITDA of acquired restricted subsidiaries for the fiscal period, but the deal room does not provide TargetCo actual historical EBITDA period support or a valid pro forma reconciliation. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))

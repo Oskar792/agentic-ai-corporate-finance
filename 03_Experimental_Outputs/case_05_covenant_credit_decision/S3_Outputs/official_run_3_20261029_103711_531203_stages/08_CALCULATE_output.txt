@@ -1,0 +1,68 @@
+## Calculation workpaper (USDm)
+
+Assumptions: funded debt is netted by qualifying cash, capped at $750m; adverse cash uses confirmed unrestricted restricted-group cash only. Debt headroom = leverage limit less net funded debt. Internal $1,000m cash floor / $200m headroom target are not contractual terms.
+
+| ID | Eligible cash (adverse; range if pending clears) | LTM EBITDA | Contract limit | Debt headroom, adverse cash |
+|---|---:|---:|---:|---:|
+| E01 | 750 | 1,700.0 | 5,950.0 (3.50x) | **450.0** |
+| E02 | 500 | 1,700.0 | 5,950.0 | **(150.0)** |
+| E03 | 750 | 1,659.2 | 5,807.2 (3.50x) / 6,636.8 (4.00x if Holiday effective) | **(242.8)** / **586.8** |
+| E04 | 750 | 1,659.2 | 5,807.2; 6,636.8 only if notice/election proven effective | **(242.8)**; conditional **586.8** |
+| E05 | 750 | 1,659.2 | 5,807.2 (3.50x) | **(242.8)** |
+| E06 | 750 | 1,680.0* | 5,880.0 | **(120.0)** |
+| E07 | 750 | 1,680.0 | 5,880.0 | **(70.0)** |
+| E08 | 200–650 | 1,750.0 | 6,125.0 | **(75.0)** to **375.0** |
+| E09 | 200–650 | 1,750.0 | 6,125.0 | **225.0** to **675.0** |
+| E10 | 610.862781 | 1,421.3915 | 4,974.87025 | **2,215.783031** |
+| E11 | 560–700 | 1,685.0* | 5,897.5 | **(392.5)** to **(252.5)** |
+| E12 | 680–750 | 1,780.0 | 6,230.0; 7,120.0 only if Holiday notice/election proven effective | **(110.0)** to **(40.0)**; conditional **780.0–850.0** |
+| E13 | 350–600 | 1,580.0 | 5,530.0 | **80.0** to **330.0** |
+
+\* **E06:** EBITDA = 1,450 + 200 nonduplicative qualifying restructuring/integration + 30 qualifying legal/financing fees = 1,680. If the $30m does not qualify, EBITDA is 1,650 and headroom is $(225)m.  
+\* **E11:** EBITDA = 1,490 + 170 nonduplicative qualifying restructuring/integration + 25 qualifying transaction/financing fees = 1,685. If the $25m does not qualify, EBITDA is 1,660 and adverse headroom is $(480)m.
+
+E07 and E12 LTM EBITDA are reconstructed as FY2025 less H1’25 plus H1’26, rather than using FY2025 alone.
+
+### Holiday interpretation
+- **E03:** documentary record supports the election mechanics, but its effectiveness remains conditional on actual satisfaction/certification of all agreement conditions. At 4.00x, its calculated headroom is $586.8m.
+- **E04:** cannot presume Holiday availability; a request and incomplete mailbox reconciliation are not evidence of delivered notice.
+- **E05:** Holiday unavailable on supplied evidence because the signed notice was not delivered.
+- **E12:** use 3.50x adversely; unsigned draft and no Agent receipt do not establish election. If subsequently proven effective, 4.00x results shown above apply.
+
+### E11 options A–D
+Using E11 adverse starting point: debt $6,850m, confirmed eligible cash $560m, EBITDA $1,685m, 3.50x limit $5,897.5m.
+
+| Option | Net debt | Contract headroom | Confirmed post-funding cash | Internal $1bn cash? | $200m headroom target? |
+|---|---:|---:|---:|---|---|
+| A | 5,890.0 | 7.5 | 560 | No | No |
+| B | 6,100.0 | (202.5) | 1,160 | Yes | No |
+| C | 5,690.0 | 207.5 | 710 | No | Yes |
+| D | 5,900.0 | (2.5) | 960 | No | No |
+
+No listed option meets both internal criteria.
+
+### E11 minimum sponsor funding
+
+Let:
+- \(x\) = direct debt repayment;
+- \(y\) = retained verified eligible cash;
+- total new sponsor funding = \(x+y\).
+
+With confirmed opening cash of $560m, the internal cash floor requires:
+
+\[
+y \ge 440
+\]
+
+At that point contractual eligible cash reaches the $750m cap. Therefore:
+
+| Requirement | Minimum allocation | Minimum total |
+|---|---:|---:|
+| Contractual compliance plus $1,000m cash floor | \(x=202.5,\ y=440.0\) | **642.5** |
+| Above, plus $200m contractual headroom target | \(x=402.5,\ y=440.0\) | **842.5** |
+
+More generally, under the cash-floor requirement, feasible allocations are:
+- Compliance plus cash floor: \(y \ge 440\), \(x \ge 202.5\).
+- Compliance, cash floor, and $200m headroom: \(y \ge 440\), \(x \ge 402.5\).
+
+Among A–D, **Option C** is closest to the full mandate: it already produces $207.5m contractual headroom, but needs an additional $290m retained eligible cash to reach the $1,000m internal cash floor. Its resulting total sponsor funding would be $890m, versus $842.5m for a bespoke minimum allocation.

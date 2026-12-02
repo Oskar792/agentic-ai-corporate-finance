@@ -1,0 +1,9 @@
+{
+  "valid_json": true,
+  "complete_280_verdicts": true,
+  "verdict_counts": {
+    "UNVERIFIABLE": 0,
+    "REJECT": 64,
+    "ACCEPT": 216
+  }
+}

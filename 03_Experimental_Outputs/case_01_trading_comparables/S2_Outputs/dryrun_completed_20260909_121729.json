@@ -1,0 +1,1227 @@
+{
+  "system": "S2",
+  "run": 1,
+  "official": false,
+  "workflow": "Plan -> Research -> Extract -> Calculate -> Finalize",
+  "workflow_version": "1.0",
+  "model": "gpt-5.6-terra",
+  "timestamp": "2026-09-09T12:17:29.881053",
+  "status": "completed",
+  "eligible_for_evaluation": false,
+  "task_prompt_file": "/Users/oskarkratzsch/Desktop/Masterarbeit/Agents/prompts/S0 Prompt.txt",
+  "task_prompt_sha256": "80101687c9fbfd73390b20ad0f9906ec0754843783f21ee80e578b77d2d7007e",
+  "stage_prompts_file": "/Users/oskarkratzsch/Desktop/Masterarbeit/Agents/prompts/S2 Stage Instructions.json",
+  "stage_prompts_sha256": "d1f899696854d4fc9eb3fd851934b1e64b570abccc2ff8592db2156171e1fefe",
+  "configuration": {
+    "reasoning_effort": "low",
+    "text_verbosity": "low",
+    "web_search_context_size": "low",
+    "allowed_domains": [
+      "sec.gov",
+      "stockanalysis.com"
+    ],
+    "code_interpreter": true,
+    "code_interpreter_container": "auto",
+    "store": false,
+    "previous_response_id": null,
+    "max_output_tokens_per_stage": 8000,
+    "stage_tool_budgets": {
+      "plan": 0,
+      "research": 12,
+      "extract": 3,
+      "calculate": 3,
+      "finalize": 2
+    },
+    "total_theoretical_tool_budget": 20,
+    "independent_reviewer": false,
+    "correction_loop": false
+  },
+  "duration_seconds": 132.2820146830054,
+  "input_tokens": 115195,
+  "output_tokens": 9303,
+  "total_tokens": 124498,
+  "tool_calls": 13,
+  "web_search_calls": 12,
+  "web_search_requests": 3,
+  "code_interpreter_calls": 1,
+  "code_interpreter_container_count": 1,
+  "stage_outputs": {
+    "plan": "- [ ] Create a five-company data workbook for LEA, BWA, ADNT, VC, and GNTX with source URL, filing publication date, reporting period, balance-sheet as-of date, units, and extracted values.\n\n- [ ] For each company, obtain the 14-Aug-2026 historical closing share price from a reliable historical market-price source available by the valuation date; capture URL and date.\n\n- [ ] For each company, identify the latest SEC filing publicly available on or before 14-Aug-2026 containing an actual common-shares-outstanding figure; extract the reported share count and as-of date.\n\n- [ ] For each company, use the latest relevant pre-valuation-date balance sheet to extract cash and cash equivalents and debt components:\n  - [ ] Short-term borrowings\n  - [ ] Current portion of long-term debt\n  - [ ] Long-term interest-bearing debt\n  - [ ] Exclude restricted cash, lease liabilities, pension liabilities, and non-debt liabilities\n  - [ ] Capture filing URL, publication date, and balance-sheet date.\n\n- [ ] For LEA, BWA, VC, and GNTX, locate FY2025 and the latest available 2026 interim SEC filing by 14-Aug-2026; extract:\n  - [ ] FY2025 net income attributable to parent shareholders\n  - [ ] Current-2026 YTD net income attributable to parent shareholders\n  - [ ] Corresponding-2025 YTD net income attributable to parent shareholders\n  - [ ] FY2025 operating income and D&A\n  - [ ] Current-2026 YTD operating income and D&A\n  - [ ] Corresponding-2025 YTD operating income and D&A\n  - [ ] Capture each source URL and period/date; use current interim comparative figures where reported.\n\n- [ ] For ADNT, locate FY2025 and the latest available 9M FY2026 interim SEC filing by 14-Aug-2026; extract the same net-income, operating-income, and D&A components for FY2025, 9M FY2026, and 9M FY2025, with source and period capture.\n\n- [ ] Reconcile D&A to reported statement/cash-flow/note disclosures for each required period; use only depreciation and amortization needed for standardized EBITDA, not Adjusted EBITDA.\n\n- [ ] Calculate for each company using unrounded inputs:\n  - [ ] Net Debt = Debt − Cash\n  - [ ] Market Capitalization = 14-Aug-2026 share price × actual shares outstanding\n  - [ ] Enterprise Value = Market Capitalization + Net Debt\n  - [ ] LTM Net Income = FY2025 + current-2026 YTD − corresponding-2025 YTD\n  - [ ] LTM Operating Income = FY2025 + current-2026 YTD − corresponding-2025 YTD\n  - [ ] LTM D&A = FY2025 + current-2026 YTD − corresponding-2025 YTD\n  - [ ] LTM EBITDA = LTM Operating Income + LTM D&A.\n\n- [ ] Calculate BWA, ADNT, VC, and GNTX EV / LTM EBITDA and Market Capitalization / LTM Net Income; calculate peer average, median, maximum, and minimum.\n\n- [ ] Calculate Lear valuation from peer medians:\n  - [ ] Implied EV = median EV / EBITDA × Lear LTM EBITDA\n  - [ ] Implied Equity Value = implied EV − Lear Net Debt\n  - [ ] Implied Share Price from EV / EBITDA = implied equity value ÷ Lear shares outstanding\n  - [ ] Implied Share Price from P/E = median P/E × Lear LTM net income ÷ Lear shares outstanding.\n\n- [ ] Apply required rounding and populate only the five mandated tables, including URL-only Source Map entries; use N/A only where required inputs cannot be reliably established.",
+    "research": "| Company | Share Price (14-Aug-2026) | Shares Outstanding | Cash | Debt Components / Total Debt | FY2025 Operating Income / D&A / Net Income Attributable | 2026 YTD Operating Income / D&A / Net Income Attributable | 2025 YTD Operating Income / D&A / Net Income Attributable | Period Nuance |\n|---|---:|---|---|---|---|---|---|---|\n| Lear (LEA) | N/A | 49.325m as of 28-Jul-2026 | $1,000.6m at 4-Jul-2026 | ST borrowings $28.8m; current LTD $4.0m; LTD $2,713.4m; total $2,746.2m | N/A | $522.9m / $300.5m / $365.1m; 6M ended 4-Jul-2026 | $429.7m / $295.9m / $245.9m; 6M ended 28-Jun-2025 | Fiscal calendar quarter ended 4-Jul-2026 |\n| BorgWarner (BWA) | N/A | 203.666m as of 31-Jul-2026 | $2,448.0m at 30-Jun-2026 | ST debt $5.0m; LTD $3,863.0m; total $3,868.0m | N/A | $706.0m / N/A / $519.0m; 6M ended 30-Jun-2026 | $526.0m / N/A / $381.0m; 6M ended 30-Jun-2025 | Calendar fiscal year |\n| Adient (ADNT) | N/A | 77.097m as of 30-Jun-2026 | $924.0m at 30-Jun-2026 | ST debt $0.0m; current LTD $9.0m; LTD $2,379.0m; total $2,388.0m | N/A | $331.0m / $246.0m / $30.0m; 9M ended 30-Jun-2026 | $(5.0)m / $242.0m / $(299.0)m; 9M ended 30-Jun-2025 | Fiscal year ends 30-Sep; benchmark period is 9M FY2026 |\n| Visteon (VC) | N/A | 26.695m as of 16-Jul-2026 | $648.0m at 30-Jun-2026 | ST debt $15.0m; remaining components N/A | N/A | N/A | N/A | Calendar fiscal year |\n| Gentex (GNTX) | N/A | 210.683m as of 24-Jul-2026 | $233.4m at 30-Jun-2026 | ST debt $3.7m; long-term debt N/A; total $3.7m | N/A | $265.0m / $51.4m / $213.1m; 6M ended 30-Jun-2026 | $231.5m / $52.9m / $190.9m; 6M ended 30-Jun-2025 | Calendar fiscal year |\n\n| Company | Share Price Source | Shares / Balance Sheet / Current Interim Source | FY2025 Source |\n|---|---|---|---|\n| Lear | https://stockanalysis.com/stocks/lea/history/ | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm |\n| BorgWarner | https://stockanalysis.com/stocks/bwa/history/ | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | N/A |\n| Adient | https://stockanalysis.com/stocks/adnt/history/ | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054125000152/adnt-20250930.htm |\n| Visteon | https://stockanalysis.com/stocks/vc/history/ | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000023/visteon202510-k.pdf |\n| Gentex | https://stockanalysis.com/stocks/gntx/history/ | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | N/A |",
+    "extract": "| Company | Share Price | Shares Outstanding | Cash | Debt | FY2025 Op. Income / D&A / NI Attributable | 2026 YTD Op. Income / D&A / NI Attributable | 2025 YTD Op. Income / D&A / NI Attributable |\n|---|---:|---:|---:|---:|---|---|---|\n| Lear | N/A | 49.325m | $1,000.6m | $2,746.2m | N/A / N/A / N/A | $522.9m / $300.5m / $365.1m | $429.7m / $295.9m / $245.9m |\n| BorgWarner | N/A | 203.666m | $2,448.0m | $3,868.0m | N/A / N/A / N/A | $706.0m / N/A / $519.0m | $526.0m / N/A / $381.0m |\n| Adient | N/A | 77.097m | $924.0m | $2,388.0m | N/A / N/A / N/A | $331.0m / $246.0m / $30.0m | $(5.0)m / $242.0m / $(299.0)m |\n| Visteon | N/A | 26.695m | $648.0m | N/A | N/A / N/A / N/A | N/A / N/A / N/A | N/A / N/A / N/A |\n| Gentex | N/A | 210.683m | $233.4m | $3.7m | N/A / N/A / N/A | $265.0m / $51.4m / $213.1m | $231.5m / $52.9m / $190.9m |\n\n| Company | Direct Input(s) | Source URL | Relevant Date / Period |\n|---|---|---|---|\n| Lear | Share price | https://stockanalysis.com/stocks/lea/history/ | 14-Aug-2026 |\n| Lear | Shares, cash, debt, 2026 YTD, 2025 comparative YTD | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | Shares: 28-Jul-2026; cash/debt and YTD: 4-Jul-2026; comparative YTD: 28-Jun-2025 |\n| Lear | FY2025 inputs | https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm | FY ended 31-Dec-2025 |\n| BorgWarner | Share price | https://stockanalysis.com/stocks/bwa/history/ | 14-Aug-2026 |\n| BorgWarner | Shares, cash, debt, 2026 YTD, 2025 comparative YTD | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | Shares: 31-Jul-2026; cash/debt and YTD: 30-Jun-2026; comparative YTD: 30-Jun-2025 |\n| BorgWarner | FY2025 inputs | N/A | N/A |\n| Adient | Share price | https://stockanalysis.com/stocks/adnt/history/ | 14-Aug-2026 |\n| Adient | Shares, cash, debt, 2026 YTD, 2025 comparative YTD | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm | 30-Jun-2026; comparative 9M: 30-Jun-2025 |\n| Adient | FY2025 inputs | https://www.sec.gov/Archives/edgar/data/1670541/000167054125000152/adnt-20250930.htm | FY ended 30-Sep-2025 |\n| Visteon | Share price | https://stockanalysis.com/stocks/vc/history/ | 14-Aug-2026 |\n| Visteon | Shares, cash, debt components, 2026 YTD, 2025 comparative YTD | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | Shares: 16-Jul-2026; cash/debt and YTD: 30-Jun-2026 |\n| Visteon | FY2025 inputs | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000023/visteon202510-k.pdf | FY ended 31-Dec-2025 |\n| Gentex | Share price | https://stockanalysis.com/stocks/gntx/history/ | 14-Aug-2026 |\n| Gentex | Shares, cash, debt, 2026 YTD, 2025 comparative YTD | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | Shares: 24-Jul-2026; cash/debt and YTD: 30-Jun-2026; comparative YTD: 30-Jun-2025 |\n| Gentex | FY2025 inputs | N/A | N/A |",
+    "calculate": "### Calculation Pack\n\n| Metric | Formula |\n|---|---|\n| Market Cap | Share Price × Shares Outstanding |\n| Net Debt | Debt − Cash |\n| Enterprise Value | Market Cap + Net Debt |\n| LTM Net Income | FY2025 + 2026 YTD − 2025 YTD |\n| LTM EBITDA | (FY2025 Operating Income + 2026 YTD Operating Income − 2025 YTD Operating Income) + (FY2025 D&A + 2026 YTD D&A − 2025 YTD D&A) |\n\n### Table 1 – Company Data\n\n| Company | Share Price | Shares Outstanding | Market Cap | Cash | Debt | Net Debt | Enterprise Value | LTM EBITDA | LTM Net Income |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| Lear | N/A | 49.325m | N/A | $1,000.6m | $2,746.2m | $1,745.6m | N/A | N/A | N/A |\n| BorgWarner | N/A | 203.666m | N/A | $2,448.0m | $3,868.0m | $1,420.0m | N/A | N/A | N/A |\n| Adient | N/A | 77.097m | N/A | $924.0m | $2,388.0m | $1,464.0m | N/A | N/A | N/A |\n| Visteon | N/A | 26.695m | N/A | $648.0m | N/A | N/A | N/A | N/A | N/A |\n| Gentex | N/A | 210.683m | N/A | $233.4m | $3.7m | $(229.7)m | N/A | N/A | N/A |\n\n### Table 2 – Peer Multiples\n\n| Company | EV / EBITDA LTM | P / E LTM |\n|---|---:|---:|\n| BorgWarner | N/A | N/A |\n| Adient | N/A | N/A |\n| Visteon | N/A | N/A |\n| Gentex | N/A | N/A |\n\n### Table 3 – Peer Statistics\n\n| Statistic | EV / EBITDA LTM | P / E LTM |\n|---|---:|---:|\n| Average | N/A | N/A |\n| Median | N/A | N/A |\n| Maximum | N/A | N/A |\n| Minimum | N/A | N/A |\n\n### Table 4 – Lear Valuation\n\n| Metric | Value |\n|---|---:|\n| Median EV / EBITDA | N/A |\n| Implied Enterprise Value | N/A |\n| Implied Equity Value | N/A |\n| Implied Share Price from EV / EBITDA | N/A |\n| Median P / E | N/A |\n| Implied Share Price from P / E | N/A |\n\n### Table 5 – Source Map\n\n| Company | Share Price Source | Shares Source | FY2025 Source | Current 2026 Interim Source | Prior-Year Comparative Source |\n|---|---|---|---|---|---|\n| Lear | https://stockanalysis.com/stocks/lea/history/ | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm |\n| BorgWarner | https://stockanalysis.com/stocks/bwa/history/ | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | N/A | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm |\n| Adient | https://stockanalysis.com/stocks/adnt/history/ | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054125000152/adnt-20250930.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm |\n| Visteon | https://stockanalysis.com/stocks/vc/history/ | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000023/visteon202510-k.pdf | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm |\n| Gentex | https://stockanalysis.com/stocks/gntx/history/ | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | N/A | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm |",
+    "finalize": "| Company | Share Price | Shares Outstanding | Market Cap | Cash | Debt | Net Debt | Enterprise Value | LTM EBITDA | LTM Net Income |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| Lear | N/A | 49.325m | N/A | $1,000.6m | $2,746.2m | $1,745.6m | N/A | N/A | N/A |\n| BorgWarner | N/A | 203.666m | N/A | $2,448.0m | $3,868.0m | $1,420.0m | N/A | N/A | N/A |\n| Adient | N/A | 77.097m | N/A | $924.0m | $2,388.0m | $1,464.0m | N/A | N/A | N/A |\n| Visteon | N/A | 26.695m | N/A | $648.0m | N/A | N/A | N/A | N/A | N/A |\n| Gentex | N/A | 210.683m | N/A | $233.4m | $3.7m | $(229.7)m | N/A | N/A | N/A |\n\n| Company | EV / EBITDA LTM | P / E LTM |\n|---|---:|---:|\n| BorgWarner | N/A | N/A |\n| Adient | N/A | N/A |\n| Visteon | N/A | N/A |\n| Gentex | N/A | N/A |\n\n| Statistic | EV / EBITDA LTM | P / E LTM |\n|---|---:|---:|\n| Average | N/A | N/A |\n| Median | N/A | N/A |\n| Maximum | N/A | N/A |\n| Minimum | N/A | N/A |\n\n| Metric | Value |\n|---|---:|\n| Median EV / EBITDA | N/A |\n| Implied Enterprise Value | N/A |\n| Implied Equity Value | N/A |\n| Implied Share Price from EV / EBITDA | N/A |\n| Median P / E | N/A |\n| Implied Share Price from P / E | N/A |\n\n| Company | Share Price Source | Shares Source | FY2025 Source | Current 2026 Interim Source | Prior-Year Comparative Source |\n|---|---|---|---|---|---|\n| Lear | https://stockanalysis.com/stocks/lea/history/ | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm |\n| BorgWarner | https://stockanalysis.com/stocks/bwa/history/ | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | N/A | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm |\n| Adient | https://stockanalysis.com/stocks/adnt/history/ | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054125000152/adnt-20250930.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm |\n| Visteon | https://stockanalysis.com/stocks/vc/history/ | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000023/visteon202510-k.pdf | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm |\n| Gentex | https://stockanalysis.com/stocks/gntx/history/ | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | N/A | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm |"
+  },
+  "answer": "| Company | Share Price | Shares Outstanding | Market Cap | Cash | Debt | Net Debt | Enterprise Value | LTM EBITDA | LTM Net Income |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| Lear | N/A | 49.325m | N/A | $1,000.6m | $2,746.2m | $1,745.6m | N/A | N/A | N/A |\n| BorgWarner | N/A | 203.666m | N/A | $2,448.0m | $3,868.0m | $1,420.0m | N/A | N/A | N/A |\n| Adient | N/A | 77.097m | N/A | $924.0m | $2,388.0m | $1,464.0m | N/A | N/A | N/A |\n| Visteon | N/A | 26.695m | N/A | $648.0m | N/A | N/A | N/A | N/A | N/A |\n| Gentex | N/A | 210.683m | N/A | $233.4m | $3.7m | $(229.7)m | N/A | N/A | N/A |\n\n| Company | EV / EBITDA LTM | P / E LTM |\n|---|---:|---:|\n| BorgWarner | N/A | N/A |\n| Adient | N/A | N/A |\n| Visteon | N/A | N/A |\n| Gentex | N/A | N/A |\n\n| Statistic | EV / EBITDA LTM | P / E LTM |\n|---|---:|---:|\n| Average | N/A | N/A |\n| Median | N/A | N/A |\n| Maximum | N/A | N/A |\n| Minimum | N/A | N/A |\n\n| Metric | Value |\n|---|---:|\n| Median EV / EBITDA | N/A |\n| Implied Enterprise Value | N/A |\n| Implied Equity Value | N/A |\n| Implied Share Price from EV / EBITDA | N/A |\n| Median P / E | N/A |\n| Implied Share Price from P / E | N/A |\n\n| Company | Share Price Source | Shares Source | FY2025 Source | Current 2026 Interim Source | Prior-Year Comparative Source |\n|---|---|---|---|---|---|\n| Lear | https://stockanalysis.com/stocks/lea/history/ | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm |\n| BorgWarner | https://stockanalysis.com/stocks/bwa/history/ | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | N/A | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm |\n| Adient | https://stockanalysis.com/stocks/adnt/history/ | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054125000152/adnt-20250930.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm |\n| Visteon | https://stockanalysis.com/stocks/vc/history/ | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000023/visteon202510-k.pdf | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm |\n| Gentex | https://stockanalysis.com/stocks/gntx/history/ | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | N/A | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm |",
+  "stage_logs": [
+    {
+      "stage": "plan",
+      "status": "completed",
+      "incomplete_reason": null,
+      "duration_seconds": 17.067883303010603,
+      "input_tokens": 1559,
+      "output_tokens": 816,
+      "total_tokens": 2375,
+      "web_search_calls": 0,
+      "web_search_requests": 0,
+      "code_interpreter_calls": 0,
+      "tool_calls": 0,
+      "code_interpreter_container_count": 0,
+      "code_interpreter_container_ids": [],
+      "code_interpreter_codes": [],
+      "output_text": "- [ ] Create a five-company data workbook for LEA, BWA, ADNT, VC, and GNTX with source URL, filing publication date, reporting period, balance-sheet as-of date, units, and extracted values.\n\n- [ ] For each company, obtain the 14-Aug-2026 historical closing share price from a reliable historical market-price source available by the valuation date; capture URL and date.\n\n- [ ] For each company, identify the latest SEC filing publicly available on or before 14-Aug-2026 containing an actual common-shares-outstanding figure; extract the reported share count and as-of date.\n\n- [ ] For each company, use the latest relevant pre-valuation-date balance sheet to extract cash and cash equivalents and debt components:\n  - [ ] Short-term borrowings\n  - [ ] Current portion of long-term debt\n  - [ ] Long-term interest-bearing debt\n  - [ ] Exclude restricted cash, lease liabilities, pension liabilities, and non-debt liabilities\n  - [ ] Capture filing URL, publication date, and balance-sheet date.\n\n- [ ] For LEA, BWA, VC, and GNTX, locate FY2025 and the latest available 2026 interim SEC filing by 14-Aug-2026; extract:\n  - [ ] FY2025 net income attributable to parent shareholders\n  - [ ] Current-2026 YTD net income attributable to parent shareholders\n  - [ ] Corresponding-2025 YTD net income attributable to parent shareholders\n  - [ ] FY2025 operating income and D&A\n  - [ ] Current-2026 YTD operating income and D&A\n  - [ ] Corresponding-2025 YTD operating income and D&A\n  - [ ] Capture each source URL and period/date; use current interim comparative figures where reported.\n\n- [ ] For ADNT, locate FY2025 and the latest available 9M FY2026 interim SEC filing by 14-Aug-2026; extract the same net-income, operating-income, and D&A components for FY2025, 9M FY2026, and 9M FY2025, with source and period capture.\n\n- [ ] Reconcile D&A to reported statement/cash-flow/note disclosures for each required period; use only depreciation and amortization needed for standardized EBITDA, not Adjusted EBITDA.\n\n- [ ] Calculate for each company using unrounded inputs:\n  - [ ] Net Debt = Debt − Cash\n  - [ ] Market Capitalization = 14-Aug-2026 share price × actual shares outstanding\n  - [ ] Enterprise Value = Market Capitalization + Net Debt\n  - [ ] LTM Net Income = FY2025 + current-2026 YTD − corresponding-2025 YTD\n  - [ ] LTM Operating Income = FY2025 + current-2026 YTD − corresponding-2025 YTD\n  - [ ] LTM D&A = FY2025 + current-2026 YTD − corresponding-2025 YTD\n  - [ ] LTM EBITDA = LTM Operating Income + LTM D&A.\n\n- [ ] Calculate BWA, ADNT, VC, and GNTX EV / LTM EBITDA and Market Capitalization / LTM Net Income; calculate peer average, median, maximum, and minimum.\n\n- [ ] Calculate Lear valuation from peer medians:\n  - [ ] Implied EV = median EV / EBITDA × Lear LTM EBITDA\n  - [ ] Implied Equity Value = implied EV − Lear Net Debt\n  - [ ] Implied Share Price from EV / EBITDA = implied equity value ÷ Lear shares outstanding\n  - [ ] Implied Share Price from P/E = median P/E × Lear LTM net income ÷ Lear shares outstanding.\n\n- [ ] Apply required rounding and populate only the five mandated tables, including URL-only Source Map entries; use N/A only where required inputs cannot be reliably established.",
+      "raw_response": {
+        "id": "resp_08d24c6713dea5ce016aa133c041f887d2b9e74f357e3af089",
+        "created_at": 1788949440.0,
+        "error": null,
+        "incomplete_details": null,
+        "instructions": "You are the planning stage of a controlled finance research workflow.\n\nCreate a concise operational plan for completing the benchmark task supplied below. Do not research, do not calculate, and do not produce the final answer. Do not provide hidden chain-of-thought. Return only an execution checklist.\n\nThe plan must explicitly cover, for each company:\n- historical share price at the valuation date;\n- latest actual common shares outstanding available by the valuation date;\n- cash and debt at the latest relevant balance-sheet date;\n- FY2025, current-2026-YTD, and corresponding-2025-YTD components required to construct LTM Net Income;\n- FY2025, current-2026-YTD, and corresponding-2025-YTD Operating Income and D&A components required to construct standardized LTM EBITDA;\n- source capture and period/as-of-date capture;\n- downstream calculations required by the benchmark.\n\nRespect the task's existing definitions and source universe. Do not introduce new metrics or definitions.",
+        "metadata": {},
+        "model": "gpt-5.6-terra",
+        "object": "response",
+        "output": [
+          {
+            "id": "msg_08d24c6713dea5ce016aa133c1731c87d2a486bd0576745696",
+            "content": [
+              {
+                "annotations": [],
+                "text": "- [ ] Create a five-company data workbook for LEA, BWA, ADNT, VC, and GNTX with source URL, filing publication date, reporting period, balance-sheet as-of date, units, and extracted values.\n\n- [ ] For each company, obtain the 14-Aug-2026 historical closing share price from a reliable historical market-price source available by the valuation date; capture URL and date.\n\n- [ ] For each company, identify the latest SEC filing publicly available on or before 14-Aug-2026 containing an actual common-shares-outstanding figure; extract the reported share count and as-of date.\n\n- [ ] For each company, use the latest relevant pre-valuation-date balance sheet to extract cash and cash equivalents and debt components:\n  - [ ] Short-term borrowings\n  - [ ] Current portion of long-term debt\n  - [ ] Long-term interest-bearing debt\n  - [ ] Exclude restricted cash, lease liabilities, pension liabilities, and non-debt liabilities\n  - [ ] Capture filing URL, publication date, and balance-sheet date.\n\n- [ ] For LEA, BWA, VC, and GNTX, locate FY2025 and the latest available 2026 interim SEC filing by 14-Aug-2026; extract:\n  - [ ] FY2025 net income attributable to parent shareholders\n  - [ ] Current-2026 YTD net income attributable to parent shareholders\n  - [ ] Corresponding-2025 YTD net income attributable to parent shareholders\n  - [ ] FY2025 operating income and D&A\n  - [ ] Current-2026 YTD operating income and D&A\n  - [ ] Corresponding-2025 YTD operating income and D&A\n  - [ ] Capture each source URL and period/date; use current interim comparative figures where reported.\n\n- [ ] For ADNT, locate FY2025 and the latest available 9M FY2026 interim SEC filing by 14-Aug-2026; extract the same net-income, operating-income, and D&A components for FY2025, 9M FY2026, and 9M FY2025, with source and period capture.\n\n- [ ] Reconcile D&A to reported statement/cash-flow/note disclosures for each required period; use only depreciation and amortization needed for standardized EBITDA, not Adjusted EBITDA.\n\n- [ ] Calculate for each company using unrounded inputs:\n  - [ ] Net Debt = Debt − Cash\n  - [ ] Market Capitalization = 14-Aug-2026 share price × actual shares outstanding\n  - [ ] Enterprise Value = Market Capitalization + Net Debt\n  - [ ] LTM Net Income = FY2025 + current-2026 YTD − corresponding-2025 YTD\n  - [ ] LTM Operating Income = FY2025 + current-2026 YTD − corresponding-2025 YTD\n  - [ ] LTM D&A = FY2025 + current-2026 YTD − corresponding-2025 YTD\n  - [ ] LTM EBITDA = LTM Operating Income + LTM D&A.\n\n- [ ] Calculate BWA, ADNT, VC, and GNTX EV / LTM EBITDA and Market Capitalization / LTM Net Income; calculate peer average, median, maximum, and minimum.\n\n- [ ] Calculate Lear valuation from peer medians:\n  - [ ] Implied EV = median EV / EBITDA × Lear LTM EBITDA\n  - [ ] Implied Equity Value = implied EV − Lear Net Debt\n  - [ ] Implied Share Price from EV / EBITDA = implied equity value ÷ Lear shares outstanding\n  - [ ] Implied Share Price from P/E = median P/E × Lear LTM net income ÷ Lear shares outstanding.\n\n- [ ] Apply required rounding and populate only the five mandated tables, including URL-only Source Map entries; use N/A only where required inputs cannot be reliably established.",
+                "type": "output_text",
+                "logprobs": []
+              }
+            ],
+            "role": "assistant",
+            "status": "completed",
+            "type": "message",
+            "phase": "final_answer"
+          }
+        ],
+        "parallel_tool_calls": true,
+        "temperature": 1.0,
+        "tool_choice": "auto",
+        "tools": [],
+        "top_p": 0.98,
+        "background": false,
+        "completed_at": 1788949454.0,
+        "conversation": null,
+        "max_output_tokens": 8000,
+        "max_tool_calls": null,
+        "moderation": null,
+        "previous_response_id": null,
+        "prompt": null,
+        "prompt_cache_diagnostics": null,
+        "prompt_cache_key": null,
+        "prompt_cache_options": null,
+        "prompt_cache_retention": "24h",
+        "reasoning": {
+          "context": "all_turns",
+          "effort": "low",
+          "generate_summary": null,
+          "mode": "standard",
+          "summary": null
+        },
+        "safety_identifier": null,
+        "service_tier": "default",
+        "status": "completed",
+        "text": {
+          "format": {
+            "type": "text"
+          },
+          "verbosity": "low"
+        },
+        "top_logprobs": 0,
+        "truncation": "disabled",
+        "usage": {
+          "input_tokens": 1559,
+          "input_tokens_details": {
+            "cache_write_tokens": 1556,
+            "cached_tokens": 0
+          },
+          "output_tokens": 816,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 2375
+        },
+        "user": null,
+        "billing": {
+          "payer": "developer"
+        },
+        "frequency_penalty": 0.0,
+        "presence_penalty": 0.0,
+        "store": false,
+        "tool_usage": {
+          "image_gen": {
+            "input_tokens": 0,
+            "input_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "output_tokens": 0,
+            "output_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "total_tokens": 0
+          },
+          "web_search": {
+            "num_requests": 0
+          }
+        }
+      }
+    },
+    {
+      "stage": "research",
+      "status": "completed",
+      "incomplete_reason": null,
+      "duration_seconds": 68.65376030697371,
+      "input_tokens": 86326,
+      "output_tokens": 3921,
+      "total_tokens": 90247,
+      "web_search_calls": 12,
+      "web_search_requests": 3,
+      "code_interpreter_calls": 1,
+      "tool_calls": 13,
+      "code_interpreter_container_count": 1,
+      "code_interpreter_container_ids": [
+        "cntr_6aa133cef96c81919fa5ee166113bd6a0029ea0a07042e84"
+      ],
+      "code_interpreter_codes": [
+        "import requests, json, re, pandas as pd, bs4, os, numpy as np\nheaders={'User-Agent':'research analyst test@example.com'}\nciks={'LEA':'0000842162','BWA':'0000908255','ADNT':'0001670541','VC':'0001111335','GNTX':'0000355811'}\nsubs={}\nfor t,c in ciks.items():\n    u=f'https://data.sec.gov/submissions/CIK{c}.json'\n    r=requests.get(u,headers=headers); print(t,r.status_code,len(r.content))\n    subs[t]=r.json()\n    recent=pd.DataFrame(subs[t]['filings']['recent'])\n    print(recent[recent.form.isin(['10-K','10-Q'])][['form','filingDate','reportDate','accessionNumber','primaryDocument']].head(6).to_string(index=False))\n"
+      ],
+      "output_text": "| Company | Share Price (14-Aug-2026) | Shares Outstanding | Cash | Debt Components / Total Debt | FY2025 Operating Income / D&A / Net Income Attributable | 2026 YTD Operating Income / D&A / Net Income Attributable | 2025 YTD Operating Income / D&A / Net Income Attributable | Period Nuance |\n|---|---:|---|---|---|---|---|---|---|\n| Lear (LEA) | N/A | 49.325m as of 28-Jul-2026 | $1,000.6m at 4-Jul-2026 | ST borrowings $28.8m; current LTD $4.0m; LTD $2,713.4m; total $2,746.2m | N/A | $522.9m / $300.5m / $365.1m; 6M ended 4-Jul-2026 | $429.7m / $295.9m / $245.9m; 6M ended 28-Jun-2025 | Fiscal calendar quarter ended 4-Jul-2026 |\n| BorgWarner (BWA) | N/A | 203.666m as of 31-Jul-2026 | $2,448.0m at 30-Jun-2026 | ST debt $5.0m; LTD $3,863.0m; total $3,868.0m | N/A | $706.0m / N/A / $519.0m; 6M ended 30-Jun-2026 | $526.0m / N/A / $381.0m; 6M ended 30-Jun-2025 | Calendar fiscal year |\n| Adient (ADNT) | N/A | 77.097m as of 30-Jun-2026 | $924.0m at 30-Jun-2026 | ST debt $0.0m; current LTD $9.0m; LTD $2,379.0m; total $2,388.0m | N/A | $331.0m / $246.0m / $30.0m; 9M ended 30-Jun-2026 | $(5.0)m / $242.0m / $(299.0)m; 9M ended 30-Jun-2025 | Fiscal year ends 30-Sep; benchmark period is 9M FY2026 |\n| Visteon (VC) | N/A | 26.695m as of 16-Jul-2026 | $648.0m at 30-Jun-2026 | ST debt $15.0m; remaining components N/A | N/A | N/A | N/A | Calendar fiscal year |\n| Gentex (GNTX) | N/A | 210.683m as of 24-Jul-2026 | $233.4m at 30-Jun-2026 | ST debt $3.7m; long-term debt N/A; total $3.7m | N/A | $265.0m / $51.4m / $213.1m; 6M ended 30-Jun-2026 | $231.5m / $52.9m / $190.9m; 6M ended 30-Jun-2025 | Calendar fiscal year |\n\n| Company | Share Price Source | Shares / Balance Sheet / Current Interim Source | FY2025 Source |\n|---|---|---|---|\n| Lear | https://stockanalysis.com/stocks/lea/history/ | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm |\n| BorgWarner | https://stockanalysis.com/stocks/bwa/history/ | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | N/A |\n| Adient | https://stockanalysis.com/stocks/adnt/history/ | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054125000152/adnt-20250930.htm |\n| Visteon | https://stockanalysis.com/stocks/vc/history/ | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000023/visteon202510-k.pdf |\n| Gentex | https://stockanalysis.com/stocks/gntx/history/ | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | N/A |",
+      "raw_response": {
+        "id": "resp_0c0f1319f15781ae016aa133ced56487d2b99a0f124158dcec",
+        "created_at": 1788949454.0,
+        "error": null,
+        "incomplete_details": null,
+        "instructions": "You are the research stage of a controlled finance research workflow.\n\nExecute the supplied plan against the benchmark task. Use only the allowed source universe enforced by the available tools. Your job is evidence collection, not final valuation.\n\nBuild a compact EVIDENCE PACK for each company containing:\n1. Share price: value, valuation date, exact source URL.\n2. Shares outstanding: value, as-of date, exact source URL.\n3. Cash: value, balance-sheet date, exact source URL.\n4. Debt components and total debt under the benchmark definition: values, balance-sheet date, exact source URL.\n5. FY2025 Operating Income, D&A, and Net Income attributable to parent/common: values, period, exact source URL.\n6. Current 2026 YTD Operating Income, D&A, and Net Income attributable to parent/common: values, period, exact source URL.\n7. Corresponding 2025 YTD Operating Income, D&A, and Net Income attributable to parent/common: values, period, exact source URL.\n8. Any period/fiscal-year nuance needed for the benchmark (especially Adient).\n\nRules:\n- Capture reported raw components before deriving LTM values.\n- Do not use company-specific adjusted EBITDA.\n- Do not calculate peer multiples, peer statistics, or implied valuation here.\n- Do not independently review or correct another stage; this is the first-pass research stage.\n- Use N/A only after attempting retrieval.\n- Preserve exact URLs and dates because later stages must be able to trace the evidence.",
+        "metadata": {},
+        "model": "gpt-5.6-terra",
+        "object": "response",
+        "output": [
+          {
+            "id": "rs_0c0f1319f15781ae016aa133cfed9887d29da3618639a87a8f",
+            "summary": [],
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABqoTQS441PefdUMbx2--I6Cf10KcClM6KWTK9i2wGdQGSu_1iu_PYZwiNgwKmDlYZAwwCTr765D-bkd1tbNJ9PR2sa0XvvA9rozuWCt4u91OPbOsS2DbzD7zdftWpZzi2UaQpiIRE4rWNpuoZ8rW88sWJCHHFh21MVhCsmmGKo42Wi9z2J4qLL4_DN7pc1lhoBvxy1xZo3Ja-boS4nqpYtwBcW9yU9XUQtg7pU6_5xYWzDCm2J8KhSpJbw6ysh4qpO0Ne8M2eSPdovLndfq_gGwsPF_p-JJrQWe5nEdKpIrGI2mT2lz9omus4Z2T_rd8Lv1iGkcL0TUSFvroNKB-WemeKrNO5TuiWGanthkiu8Hg55RM8JR8Tw3ys_hZ1bkWHox838BxxEojWLYTKMCa27Nla8A6XvVt-Uvlm6e6OKVFt1fDU70NXY6xBKXX50rx_AzzCBPCWXwIQMbMyQWwLUWAugQuz2Ek4VMxNdyuw6q2BSyfJWWXjGIZqZ6Zf8IAQFj3V10YxJUrKwwnUX0a6FRo-xdWpSWWPpM7E0fBaDxmXKfeXBAoUytVNsmo6gYh0Pbg-oM80xrXceBg9rYC3mVHcLqrd1Sg9zzvmBE7nY5FXCKhEbi-yBc_rxAx5THcYhThTHIVxpohSZK0CvcUkJriHrJaR5bYhQ34rLRiuXLOg-gnmmDY05TnR9AIohd3Fi7h0IOLXO3x7GCjl2Q8ou5wAhDjAbG0J971PP06PKk3YblhAze_NOCa9JVGfS3sjXJrV19Bir9M5TAILLORJKliUMBgNLTNvLE7JrITrK_wR_H_UZvAGf5Pmnqs6TtVg-VeGdP5Qs_hG0gcnyipDTrar_0JPeMHnkyvXWeUKYZBVJjnndoq7xlUE4k14Gwg2f85H_wFtBbtL51gUEgGaHTdpHACiRazJXzs8IP4eGIpghbJtwUrlFKAdbdZI30ZA1I9y04rSxBlLiiye0FQ3a-nUwYGYY5rRaVXqf87nRiuyFjkU8uK9JlgSYxb-ytZtzBQMTcdC6RJ_UizSKgFeC2GLgDYyWXAeebK4wzlLAxFM-a4uRnx7ZSHufaYG8nTL4SIVdFN09F52Rtfn_JqDqgxdLj7ZTRRQcAiJck7CnO1DEah4WMlDfcd9zq6RYnOK9Qm1GPsivabMhTPEcvjABbk0E5LzK2sEhUXhgZ1nbI_8jfuBEU50h9FlfxHlkY1-xOEiEI3uAlHqAMtRmvOIEtWFA4fGvOv5t9-pRdFsPSWJYJ2EiJL-e80rdev9cm-s239dWozeMffmtzWYcDtVEWKWU3HwsClHCUUw4uchncOFE2pp96zsohf9axh3-iiOUhQem72nISQ89Sp_vN5zc_D-FLbj9FJhqe8sZfo4k8pbqtJAt8q3qDIHCvAXX9uc6XYTKKg-0cE51yAcF8LbLGnUOiZl-QcpjyTEQBrc7xKsOv1_ymnXGfoPdJTUQAAZRbdVHIaSrOtuvKnd-4joN20lCSQ==",
+            "status": null
+          },
+          {
+            "id": "ws_0c0f1319f15781ae016aa133d1094487d280a08042835ea7f8",
+            "action": {
+              "type": "search",
+              "queries": [
+                "site:sec.gov/Archives/edgar/data Lear 10-Q 2026 August 2026",
+                "site:sec.gov/Archives/edgar/data BorgWarner 10-Q 2026 August 2026",
+                "site:sec.gov/Archives/edgar/data Adient 10-Q 2026 August 2026",
+                "site:sec.gov/Archives/edgar/data Visteon Gentex 10-Q 2026 August 2026"
+              ],
+              "query": "site:sec.gov/Archives/edgar/data Lear 10-Q 2026 August 2026",
+              "sources": [
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/0000355811-26-000048-index.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/0000908255-26-000051-index.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/0001670541-26-000093-index.html"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1670541/000167054126000090/0001670541-26-000090-index.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/908255/000090825526000049/bwa-20260805.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000065/lear-2026jul31_8xkxex991.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/46129/000110465926091098/0001104659-26-091098-index.html"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/908255/000090825526000049/a20260630ex991pressrelease.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1670541/000167054126000090/adnt-20260805.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/27419/0000027419-26-000042-index.html"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000073/10Q06302026.pdf"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1111335/000111133526000023/visteon202510-k.pdf"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/908255/000110465926031786/tm262321d2_ars.pdf"
+                }
+              ]
+            },
+            "status": "completed",
+            "type": "web_search_call"
+          },
+          {
+            "id": "rs_0c0f1319f15781ae016aa133d3322c87d2836c0543fb6eefab",
+            "summary": [],
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABqoTQSC57JfjjvVPvHmSgY-pf-W3AUZkC4cU-IQekoDyP49yf6zTufW8X_iWEVWUdlDhQKWjkVTEGHqTi1XC_ehcphY3StnbtCZmRXEOzdakQGRpviFhi5vuSyO2eB1J-iphzkXOTcxSGd7xfEIEVMohT6N9u4ZYQqpqd8vlz9N4nxYb-Fb3cgCIgcfPOC-FqV5ZZDEZav3-MFfm6LC3lJxpfW8-BBALYAImS3my3xkARkElsil43V1aS7PRetpfRWuRUGBTo6nGHOmQ7CsyX0uENR7xn30899BtCWUaHAI5jgz7DlE8Hgt0kKGxiXOPJZVRGWoU1NuuMNSMHlsVq7COXmlnomYyIKz71qfh0pmOEVqZ5CNeynnuMbXQ3pmNL_pqknZMpFRsPP5cAOsAKe8wxJSyQAXJWFKfvNUuDEocqDnP2nyepOHL2Gj8CXxLHUTHCaFX7_pS3S3sLydMk15FuNrSRLpnRu-2eSHTM3k87jJdfPNY_bmnwDTZVxd63X74rM71oiW-FC7gRrSzSOPaPgYv9py7jheZdXOqxJ4Tf4iygy71bFZH6Jlgl7zpIjEVp6W4Lrcm3-XPNmZn21dakHivRULtUJ7q8ocPRRGXwFkwq12wMXPkh5eUmeO6xD5I-Grlj1zlYl3UnpmQEEWmfHPU2eaMdTRtzrueVfH_Me2alw_oG8zA1xBCR58kMB1UtoKpHuZHrMTDFkS4xBc_6_6f8uYxufl4uKmoEK8JqTUvdlQmPC7_RL921-eZivZ4aMXTLkWE6399xO6F-z0pY4J5qr1gCnaCllgWx3NkSgBFj9eciKkLiiLT-60IS6EE4PMNxWEmCILLjSXZpROZqp5I-i-YSHDczHo9pg776GsKfh8Lupt4dpmWMDeqBS-Sfelcep7Hcqpt02-NcsG_Fz5vip_n1KiNfkogFu1uZVDapfvtRMS53r4CWQmyQRrakTyFo_A4O55KkZcGLVDuK0FswUVK7-Fq7ORMaMPZQgWVGxCtvbABaZu_lNwt2Y5HjBzfPqOSA4hU8kqOsrdmlJbyN_ZBhRqeDPFUK65EMq5dxhy2Vi0ETeZOzrQQsgq-DdIedjMfMZQLoARxwUFPy2UymWkrtw7w5C_Eiz0P9j1Za_NbNH1SOU5_D5X-eINZ6jzmkmu-IEQOU0gDvBwbBqPapp7wdGOOTvFQ7vaBGS4CDyQ1lnoefNemsDH_NVSgIWeUB19Wvl0gpNCBB0snIoNu98nnwiSj5TYWLKHHAXHSSQWoVjND3P4PkGwqClbMaaqchRZez83h5bKjVf-ioicvwfcQy_CA6LGJ_YWCJp6MnX3DhDBIprbI2-eb7I2zkkCpLIN7GlXlpAITPZ5YFGIwKJyZ2sHJf9QcdwbYO0GaaGyhwKYHGcScV9XMMLgqkwnXbi-GbiZr-CY9YG7xwnoM27nj9JsyX9jAAtq9R2MN2BNIaZl7t8brfNBJQZY6mEiZbsq4hMfk9BrNlPhUDdvm8tf9kC9kcd9drPXimSwQrAJR76YZn8hu6OoP3GxOBLgb42Qh7IQOLiKpwNKcG9bA==",
+            "status": null
+          },
+          {
+            "id": "ws_0c0f1319f15781ae016aa133d3d79c87d2a653a4c79b07bf1a",
+            "action": {
+              "type": "search",
+              "queries": [
+                "site:sec.gov/Archives/edgar/data/1111335 2026 10-Q June Visteon",
+                "site:sec.gov/Archives/edgar/data/842162 2025 10-K Lear Corporation 2026",
+                "site:sec.gov/Archives/edgar/data/908255 2025 10-K BorgWarner 2026",
+                "site:sec.gov/Archives/edgar/data/1670541 2025 10-K Adient 2025"
+              ],
+              "query": "site:sec.gov/Archives/edgar/data/1111335 2026 10-Q June Visteon",
+              "sources": [
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1670541/000167054125000152/adnt-20250930.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/0000842162-26-000011-index.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/908255/000090825526000009/a20251231ex991pressrelease.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000076"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-2025dec31_exx231eycon.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/R1.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1670541/000167054125000152/0001670541-25-000152-index.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000070/"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1111335"
+                }
+              ]
+            },
+            "status": "completed",
+            "type": "web_search_call"
+          },
+          {
+            "id": "rs_0c0f1319f15781ae016aa133d695c087d2a045eb503280a8b2",
+            "summary": [],
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABqoTQSeKlEfGwL0ObAaBpcW29eWOZF2W1RKj4YHM4uIO_k4W7AasyqtuOkUxoubC89Izb9SZndKI8cy6j1TyclEHtTcoEAcNY-ITzpNBxbncgV72yNUcEYpiGDiLxZ6oB3JMYLGcDX_q00jS90O-RFIfew4CeTeTrrVgmTpMJXqyP23KW4z5HEUH4wrMnz8IgEhVlwUW7NqVRiPxPKipeO8p4vjpiBS0v-GzXvrmLjwWgQ46nzK--3SboABEevcxc4nuK0iAeGoJhR26OW4KyLGCTPCEHHJVa9BHtGWwFIYcLUeAnUeOF2HWB8euPxDz0oPp-xhuoo0Bk9Y78osbtlWobJ5KN-oMWSrznCNaOPj9z_A8fDK8msOpQcUUi2vn7hdvqC4qo0-r_SxMdp_uJ-GPNqrofxuX-NI3Sl32Ufl51GATjsLin0u74jHlivzsowD2RLsI5f8Dn78QA_suKkHpWcxwwCxCJKSAbXQs0Y25Fmp3KR-KACK9jH78uyr40n6EK-w8mhBf0i7U4XyF3-vtxIxn2cXBRw0FqFJVB5G26ggrNmFMEbNUmWlJdplK84m9av8IOLz1hSN2HdCMCCfWQ6ilVZ6zTboDhZ-At6mmLR_HXCLh4Nt7xGWCCH3Tx0tSqsGCdKelGaxFvc5mlShJ1DXEGwD8t8wQpTbwtEyGiAqKZoGin32oHSbQCc4l2TFk-2_erGC8qAi9DwMsH212zoXPMvYtNWni9NnQrFAOwbRiYm9puk1pC1HgnFcPXwbcsZvJJ4WM4JzQA7WdRDPFdQ51T17fw-W8-xWwXQX9XsaTmR7xydpsz3ZLpqRda6kzBzX3ZgP5uBlx59d5mc3JZ75NjjtFRGPHcQfw0ov6u3mdVsMlnuGbfQktqCwqs6zXiS5Xr21h2sIIF4sz8P1E4jY6DyArw3AdJmnk3yWmIxhdaCmVFUNGXJCYlqNk4Bih3FjBpxCCjgiRsSvxJ96qsIwplB1yOq3tQVNWmq4Yq4KiDwIR0WJSXNYAxTu2kC_YyZV_J_IsUEs5im-vX4UuAvPMhvIrPQMzZFN0GxDPSnAD-XLkgq6jBeSi1cZRQxxDtgTpQ-VHCrG8CxF1uRcvMi3G7-bP9fWzAH2m99hfTqikZb4FRLo_EDB6JFASCTSS_jsr-2uui-5GF7pSfSqlL0sFCAeI3aGOKAeyJjT5lJ8ytzCb-PPHop_QGXC5t27g8LVX_P67ZA6_ertlnxc5BLYiGsa7Xp8yXh5Wq4RSDIqO5heA9DSh3erlg-yWO0Z_tgF2Af6Dm98JZhOVfTK8VO5RRcE2fI_KNxfYxdJBXineZFkYg2pnXXvBUZgCcrN9joutVPfu7a4npdgabDbcActrcAMcFJS-83RHztymhFQAxqj4c1Ralu1dTtMeylfOZx",
+            "status": null
+          },
+          {
+            "id": "ci_0c0f1319f15781ae016aa133d7261487d2a1e915fb75b0030c",
+            "code": "import requests, json, re, pandas as pd, bs4, os, numpy as np\nheaders={'User-Agent':'research analyst test@example.com'}\nciks={'LEA':'0000842162','BWA':'0000908255','ADNT':'0001670541','VC':'0001111335','GNTX':'0000355811'}\nsubs={}\nfor t,c in ciks.items():\n    u=f'https://data.sec.gov/submissions/CIK{c}.json'\n    r=requests.get(u,headers=headers); print(t,r.status_code,len(r.content))\n    subs[t]=r.json()\n    recent=pd.DataFrame(subs[t]['filings']['recent'])\n    print(recent[recent.form.isin(['10-K','10-Q'])][['form','filingDate','reportDate','accessionNumber','primaryDocument']].head(6).to_string(index=False))\n",
+            "container_id": "cntr_6aa133cef96c81919fa5ee166113bd6a0029ea0a07042e84",
+            "outputs": [],
+            "status": "completed",
+            "type": "code_interpreter_call"
+          },
+          {
+            "id": "rs_0c0f1319f15781ae016aa133db2a8c87d28f9067ae3a8627a2",
+            "summary": [],
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABqoTQScGg1Mue6Uke5NSGCNqqwEv5Kmm3QtMpnR21-kfVSETfpOQrICGyDtmb1aUOmUbVFMifuPow59DyH2nB2kFHYoRLnSRzPgE_opmlmD6x-K6wpXMj87AXjHLPNCshrociaa041tnjpEI-qcNlZmZy4f72uCYCFauhhtzMx1Cm5zgEp4fE-itnZxfG_Bnv82PNDK7XG9KmP75d4CMJmQUWCPwOGaEI3Hoz7Gci1EhjTA5uW9b00mATkO9gRnIwBb4WhCQ4ImYv2naZiyPTyOgZy80KdT1GP9Zfw_k3GRJtBwDlNnTI85WAU2hiErhjrhtJdL-fl7XjxiyZ9d2vHV_s4tXM4RnCtiHelcmA3yRNAhmfY92yCx9pRcaTjhp04dnY2pPPmvMtaBAThAePv3asErSx4UWWini9tngBbEz0Wghb2IfPEARaoitI8o1O51gqnei3xz6J5VUwFAZg5_SMX5PY10m99T6MnESCU1LlZcAXoqUWdKo8q_xef44jF1tZsZDcln1LDCfOzS7WXdSmFe7DNpj7ebhCOBcrecRO_4nz9pO6jfmoIV-zV7qIp1WXmRexxspHmhitn2gwx-wpO6qpL1OFKIKGOJ4aD0T9VxPCZMMlX0VtV6YlfXWrtHxqHnQw_-zdwPrOiYqY4VoNiUWiP-PcjvhSJr4IrEnJgEMylVekJwWCU16J1UkZw-DsUEhbJQxKnB83eOtVz8bx6FSIYxOQUFs1o2ve5BD_H_tvDOJj_RKvlBWkoPZwi6LtpprHPIXFupTqniRK-8MRj1cqr9ZX4-rRMJxBCERpG4j4oKBCZ66HlEJTqdcJB3eyjYbriRxfKjxTZa-L598vSYWJheI6-QrJq0dyV-QRbkIXOmu-tg6Qs4tRRvAxQcwehxR6mRgUd9WFPT4hJ5VqcWVwmiKTQ4MsdKlSB6VD2O4GRlg5_eVt0lnai07WSz_Ong_kSkEfci7dybjGSxFYoHvgE6KmaDgbbC5InPAawiyZPB5F36nGAP6RMjEqbOIHJriEiJjBS2CTR7cgrTXU5zcsCFWPKJ07T7UAMZrXnfuenXIKpIK1VhVDa-f7EBUu3Yx19GqvzNGHGFIvJvzJ9vImW4nEcMWjG-f6Pe3QPqYSRZD7s6pNUY-yvXC_I_CsVO1J4LiT-3G_uJVa7vX2BbkcIyJOKUcYOIKKumMKSqoQ6cRLPyocYdKYF5kHUzDj8Cht0EF9wC_Lq1nyGoHFLIUMktKiIcm9Vttd8OZbXU5GMeghl-EYzZTjjHuin-wbigTR4ZpohGrzwkPU4w0P02RmFPayM7n6gPy6NSLK_0ov626XExvw4BduxlaIDvnmBi7vFSlEsLHkt03ZRMQOZD2AaWU-3etK_Z-IXuBUlVDgqvJZ9bAdYGiMKxqJjPAAQw-UjRVBlqAUOLlRy58ze5sVSNl6trujh9zC-umZuR6g=",
+            "status": null
+          },
+          {
+            "id": "ws_0c0f1319f15781ae016aa133dbf49087d28344eeeec2f391be",
+            "action": {
+              "type": "open_page",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+            },
+            "status": "completed",
+            "type": "web_search_call"
+          },
+          {
+            "id": "rs_0c0f1319f15781ae016aa133ddaf9087d28bd1506b8601fc06",
+            "summary": [],
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABqoTQSLsztP_usWC9rB0hPqMV92IGsLR9kNEIfNeW0RVTlORBtoCN-O-guqZQQ-qGuY76JuoMAZLwOth3sbE3q3pz8QYbpJtGMG4E_By0wkkjvvTnKhUo7z8V0NWJRvAUpf6yRwdzEXZ-vNV70SJRE0KeENUjh6rU42Xzab-rIegxAugUucNgQec1cwbFOXfiIFBkaqQPokqpJHwHIEATNFCWEfzATQB5erClEYr7sWol5aIbUkPXSfX1Lcjve36a_6pUtXEkCQ0GFSxCx9rsxtto82ty0WToRQJ48kF2TqAbxCibW-HS6BzV0VJTLcqQZqqIqv_uQIxceP4FL6YYdDNpVIDyPf5ku2qcpv06OB1zklrKwdysIi2mMnILjJblghm_Hkc7P6wlDuubHhcL7dmd3P0CQe3Q_PZ7lDwE83AS7q_2yftCbHALKsOUSmDXkcxBUeYQ5dhHFMlzXWZWqvDLC4YP-XPUK2g42z82Sj48BhCRV771i8Hk8oNgKG3N1yXKtEp0wGqoPZDWDJ0fDo_hyJpqYYVD5hDWP8MvIp2tO-yyci-emR-KpXRSSGmZqB3PpYspy8BNsv7N98ZHGcjcKm6ef4Wwi0jLnHCk2xzEB7_5vnrLKJmIMZMCuPyTujX_rQEI_0M9WklHMICsii-HhpOntgPPbwiODCPb8B3fW_iAcMWLlojpHhf60DBXHtxwQp3ZGnaRFgUJ7R9MlQ2OweLa6uyHyYGZ1DNXIZbY8GbU9UVsw8fVuy0PYJC7N-WYQL833RhNkBE62_KlmTcDfqwkLWOeO4XUsj_l8VUWEYheRizgdc1fWne534e_Jl2miF320G0xYjM0reoRUKBWHOEB6hN0UpcM32v6EVoOxqtR88xfa4fz0c6PdvSYz-_h6x3K6rBcplcymRQA7PVAmFL-U2iJxfFFmixdTpCIocof-MCxe7w5H8t8PrVgf9odOhf7ymZWn3EB9jlc0IiHg0h6-WD6qIg_6DL1u2BFmgtK6hNe1L_Azj2eBpIoR-Tl0f_uJ8wdZ8y1L5kNxxMyI1EK6gU1IOHjePZ2ETCp11JNAknHqUbvQyD-MJioLkhywas_Y2FXkOz6vrVsHFvKZl3Jp3_X28mdhI2xE0f6j4Q0rUf0athJs51vCMp7G5CLJzE0cZoVZgnIjqJaRkdi2qWsagFKufHkymxp4PXPeX1c92oeyl0xMHM8ZUo5b-7oyayQhrxb084yuvsm_KPc8Pg==",
+            "status": null
+          },
+          {
+            "id": "ws_0c0f1319f15781ae016aa133ddf45487d2896fdab27aa54ebb",
+            "action": {
+              "type": "open_page",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+            },
+            "status": "completed",
+            "type": "web_search_call"
+          },
+          {
+            "id": "rs_0c0f1319f15781ae016aa133df560487d281d302324f478e93",
+            "summary": [],
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABqoTQS3k4f1cfuON5Xfs6Ch-MkLQ8gI1tXU-Ibdn-lwCtLjfoxWnXIzjoLbVkXMgL0zYJUdhWQXGjz8SkuuMPC-uAVERiShTCCooo6M8bLyyl0dmNuystjO9uf-0zlKMtsWNOzYGqC_PMIskblegUcbfhTBZ3kOYYwEW9ELdrPSzZ7aYZfF7-13jptykAim_CIDe0IeCWGqKUkb9Kn1pjv6fGUlNqxbiWHAa5GLl2uj9lp2dRRQpgd0YqYQXe1OUKLAKeXPkNbPFgG49eNt5kCCWFXF9NPL05e89dnYX1MNhE53P9bI56-aYF5PignfxkLqdz7RAaZhm8_hlg4aQSPlxaNbBz1V98bfT6Ya0S1Em9AX29-K8pIdzKqNkicbcHMsn0_sQ-qXbghGQOaourA9DUJApkooH3MGvvsilDMp1YHXsV6aSPqoEVldL0swWMZt1_0V6gNr-88ddGXGI0kh85-OFDHrNpnIVQw-h00yadf2VTym_R-UxE3L_wNbHMFr0hhPmkJPpuunCXpgfGgCndu3iPeJJ7mk8bfzcVjxFi_xm1SWYvqRUysGDt6uKqR-vbC0gVxaMk5cRHzrBgqKedfn0b6qn1bM6L7kihJNdqpLEeLwzbPGUWNeoCJA_zk5rhNeOMjvwS-SZKvhZ3cVb9xtz5dFJ6mRGeBX5pIqs3YIX5cS3v2lZIgD6JmNowJrO7k5MaVtnGjGu_cC2ZOhjBVtnjLVnIIcttLxSH53AbmIbdbtLvODV0n5665el3rYMuyEn7WFrN3FJhhXNzIVaQ-aAhx7t3S8N6RvrExFgWXycJv8qs3ZfyAQvEYsAc-zSNf3AKQgfqsOGfFSDZe89A1YBaeoHi3hD33Uj25HxQYyOF4ip4rlQ3NNBlh2tUdKhOZKpv1oQ7FBnRbuu9Mbup_AMxTZ0CRjBUKd7Uo0M2EpCTa_YjuRnVrIUnL8FHb-aNkwwLccwBmfKIJ1y8H-F-W9HslGgntCZ6E8r_nb2uxFz6mOOGhrPcc45fbOaazVorf8pjdPlAVSKPwQuJTIbawIcCzSv0dIawGYcYduzt8Cgbrq-WSBcSJM3d8ez42DJjtokbRaDqAF32qxaYNARkaOetAeiCYl-Tje7PQkoNS5slD673GpAsrKDvx9yuqZzg02JanBsupHgm9Xb9zXUi0yVYyQOpdSxG-kaOulTi7pE3nIn_hCRhREilPwjVcyurkEYFQwMKpQkS2b45OFgklKA==",
+            "status": null
+          },
+          {
+            "id": "ws_0c0f1319f15781ae016aa133df812487d284fd73c6f176eec5",
+            "action": {
+              "type": "open_page",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+            },
+            "status": "completed",
+            "type": "web_search_call"
+          },
+          {
+            "id": "rs_0c0f1319f15781ae016aa133e2b97087d284461cdda20de146",
+            "summary": [],
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABqoTQSu8hlRs4zvmf_sOPdth4dcxuRF57l5yAmzVfy6ObilD5h15hP2f_a7zQgRIzOvu0X2lN4I7lBWRFMGJMxarPMTfO5EHRMz_UwtwbY_EuVLbXQdB5r-ycdzQI_eUEStbKf1IlJjdYKNDcVXt7ZhPDchujGSbAG-sH0kifo5evUEdwNyYZIHO1nA2-kzg4wBx4TLdZ69TyKcZzBszGrMdcIeirjqydnFRzKmq8Nur6JUQU2cLyBZBOav9smnIqKMBB2dVUIVJatgyNgpOLUt36mIUukitPp932eXpv8HAVj4eAFn-bPG8Mj_-Vb_tYNAPPGWZtzMPAdliYWJ5VhxJl1n-Um9_Kcjgx2ovIqCQJ94JUWUoR_tvOjfq93E1dzVj_esjTRSYqtB3UfrRDsC8ZEro2AYZAMx9EZruotlhNkNwN8poicrdcFoDpus-iJTdxKGL-lywEhzXJcjVUGl1m16RQAJp7QOshZeW21KZUghQaxxv1HjrHf6XttHIYP7OQhm-2xlIYl0gBLrhemPf5Za7IVNCeqRsWybtnp7IfSBCX9sxKBz89Vb2aKSI9SMSB-aNS8JSjsy7WvfYtk7sTXfmI_FlfhEUh264hSFOcsErAE0tFOyyX6TycEoqx2JKQ9G84LX2XmIE7Kj4rweYgr1CpljiPF6yMxropf_8xjqSBnmfLbP-efRYCNAqRDcHADt08UphlHsLekGmJl9oCBlEnWQfm_L6llWMUfZUH21TnPGmTJfXu-8mT2Swn7YEDX6uGlM9MIfFpzp4dAh9xImFtoIShoL1b7-6rwHqFw1ckFptakUtYnh6LRtrWdIXx8ACMFZkFyka4eYtiVmRfLXjTBhIwKPKww-pMFu9H5Whzz2x2oMK6JCw4OiLpJy_WwQs8hqnEmwQZu9Jl8F8tpjT7GZQU8c9yeqMaFB3owQfv67hp960qcxX208XKIyHwUOKHkyQ983BNUq6su7Gw3pRr2OrM_ktr3Y-5kRAi1tpLW3VLLLP-LayPJVzlPS4GI6Q45Bu9Tlneqb3fCvwCdXLmhM6A-QSUd54unKz53S1Y-NvTuC8B9Gg66Nw7q6g5BdtjWQohF3Wp4OyURU_ZrbBka7Cri5NVoTCt-8Jk3MVOgzckr-JTJDjoxm23Dm5KGPEUcK9uSiBZU29uthUuov8ljzw7y0IwtXLE0S4CwiarXHu0Uyyhls8jjfFdUFga2dCZSXmmLu8dFl2Br6yVt6w==",
+            "status": null
+          },
+          {
+            "id": "ws_0c0f1319f15781ae016aa133e2e1fc87d2bc9b190b79dbe431",
+            "action": {
+              "pattern": "Depreciation and amortization",
+              "type": "find_in_page",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+            },
+            "status": "completed",
+            "type": "web_search_call"
+          },
+          {
+            "id": "rs_0c0f1319f15781ae016aa133e530cc87d29dfc2331cc8c6dbb",
+            "summary": [],
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABqoTQSE_WZj0MBQ8b-wa3HZjvhHVeOC7Og-A96NwM15P80lP7QQ91l6sp0oSLaSxOfIDp8yfErr1vmS84-rCuI60B_0caNM95axDHKmRDyMHIl4o1hqCaSgVDlqz7d3Iljw-8B-Pe0ZHJyaCrMG4W2PeDdjG13oq4p1pzxVTG6EQ5xc1JACFkfMGPd0BuJkuinb3yPPO1s-ajIwK5NVHP6l5UM1xrldMaoM4JuQDw3atT3cDXy5mczF3NxTeuKMF-cqNyV65CPFv6xV7YbL0alylFYJqZsGjBubT4N6t9xHkZ8aZ5i24WckHm2ik8Aaz_az37i7cxQFqdGTsNsGBXJ298sfHuunLRcjp12wxiCS1vTopu1Q_wvdu5H7ViOTc6F2Mp2Y-o8Yh8tDT4X67b2hm8KTPFnVQZ21QgJtGKtiQDsMKiJnYhLJcGy2pQN42n3GBCtL4_1YGARmv-JE2ZeZypXwapdBN5XX4yWfl7py6yvGGloH7qxTfVEtdR6i6Te5KFHUjQz0Zr3sfSZtS0o3Zq3TPiCVf97JTWzoccsva6FD6-WWyP4YQEKiKz_QGZwdcVkXifG5JZ41yMiVlJywPT_LJ7Ti-2C-Y2i1wfIopKzvboKYVXsy3QlVMTfpsOpVbaM_tJin8kSFDOLxxoXdT98bzoH_pLmFgRrNrX_tY1bvnl7HpnPwQayU1gtRikooq6D84x1Jv5PRywPsH9Y1asFcqXFvjseNJV7Iz1Ym4i-yop69Z_DTbAKCe3Ef9eBEw18Ds1tD996c1d8Ff-V4wGOganobBMZjNauKQpPnLedQhdkIMI5v-jxiHaxzvauPXRJXGK8fbQrde8Wpo04Tb72DZ5r1VoFEPk8W4a7DoUc5jBPeCPs-J9RvBZ0c91BLz6cuOQ3eOgCLxYeBFf0sOMACpdCtCuYJqOcJPf8vyN7PUkzQRwlKK3ai1ePSv6PR4wrb1D14B8tRUFbTdHBpvQgVc2I4-yFOD78SHd5I41XDwWSOfOQbWog-TfZPXjjRh3uRvb--2q22XgOaej3iB1RlsynNeyQ-sbaPYsO2XYlMyIa0hhM2TNxCsFtYPs2g2rr3HKcEt1GHRljXgTeZzkze8lyIUVWVg4QFSt4RR02cUmEXQhaMXKg5NnsY9hWeupX71fojwoti-00ug6Llx54oJWjZFRRLCYcGiEyDgZKcbbMTJ9mYr95ZitNgV-vPSU0cH1Vla9vHs_dsd36KWl4-oWBNdB-mzWU80DbZKF4IO65IPD1P5C4k7S37Q8s1fQO0OFN_iiuMa6_AWrwvyWuTA==",
+            "status": null
+          },
+          {
+            "id": "ws_0c0f1319f15781ae016aa133e58ec487d285e041ad2a03cb0b",
+            "action": {
+              "type": "open_page",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+            },
+            "status": "completed",
+            "type": "web_search_call"
+          },
+          {
+            "id": "rs_0c0f1319f15781ae016aa133e6c26087d2a3567cae466e0be4",
+            "summary": [],
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABqoTQSzR-WiwS3vqG0r2l-ZU2SprCk5jY_HwSZ5lvxLXKY1_LlFkxYanZ9oLf_mRhku90UjprQVpac1ZrwhX1EsAWgC-1fv_zm0iQoNgAG0GBm4ohGJ0qsu-o-Kspj3NZGhnLusK2KlUz7SdkzINi2-94HlSZYs9afCe0m3tEIGS8yqQpRVEs70nEBhXGF6khwdkUER6FSIEEKCQBfzeJipgOmubZ2kp-O42H2vFXTzIl69O6gsuN95doVqEf_xaqoIQrtjUv-QSk4DaAOZPqjTPabm0B-nkxPW6sWh96Ehk0K35P-n7AwWdfRIRy6MglaRyjl__hRnlBw4gkNgwYP31BSSr_RJItL0HXqGsCcMIZ8RJnhCceBjGUv3AGjaNQ5Dqqspx0P3S8s0ZDXtMwFxMN9bCACN7qJ9GHNz2nCakm-UB4Puiut2KvSa21BxQOACpkBzh1F2YWacVMGePnIEaErmMwm8Ll5ZOMtbgcY4zkaAeWzE-BBWdJDtmC_OK1IZ33drXG9nSS_7Nw6sh74InlucdQ3vrH0IVbQrrI2pKIAWBJKXw1Y96Aw7_XfxozDXpiNzOj_a59TRm0lOOdipElmo8Y8P8CkYOFPRtbNEHcKC_HxAAOqYe9HSS952lmvNsyeaeX3jZ-F8gL5HPdzujkf6FBWUqfHS8efVOgAcFekJFfTQOi_rL8e-BbiKJJr9VIDO8NvUMbjg7z_xBIXFVHqex_YPSWlQ8dt8YMUvZeoP_FLFcdqSr7nKNJQ4PbTblJuh6SbcY3SHSTkkFc3iRkxACn6-1BBPj8ZCe4ud0DnkSsBRr6XZyK37unds5T8KeNZiFZgQp4u0g8hQXAM-pXielwS0RwptaenCqFpnmrctfr9Zjwwk9FnYw4gOrSfPqo_YlQULLbxVgX7K_bARUrAjIZmwUsHaTFbPSV-qomFiB7odn3BBjsmNp9s2Y7AFMutJKMoUAuQ0xZhpSuqz20zzunCeN3145XZTlrXGrtQNLZfF1Pw6-gvq44G4VU9cr9MfPQz6WTvG9xYGmD0PS59-Tw_McpzgrKManoOw-SJvFeKiD84V9N4wpG7rSsRE2Mr_SYOPooG1Fzinu_ud8lOWfEujw6hlR424O9Ey9YhvbaeEtu7C6keNacX-sLSx2ukYUypr-BpN29t4CS9ip1OzXuk-TX8f8eQcnVL14aWV1OhsJ9NOnVUMQMh8Sls_aG__7piwI_YdB8LlpotE8N6y5ejNtZ2ojVePpAgGoN6SwRUuwTiUtU5nPLYFvhcjkFI2ibC_2QYFy-sRX8DXJttJJE4ZFchYDeffy3e0CHtsI074st0Pv_EmL-3ccT1ncL62l3s_Meed1nCTIzD8fbPRg==",
+            "status": null
+          },
+          {
+            "id": "ws_0c0f1319f15781ae016aa133e7581c87d29dd87c2f599a4ed3",
+            "action": {
+              "type": "open_page",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+            },
+            "status": "completed",
+            "type": "web_search_call"
+          },
+          {
+            "id": "rs_0c0f1319f15781ae016aa133eb730c87d28d692ed5df3f1892",
+            "summary": [],
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABqoTQSLWh1TBYR2IVENJjhuygc4Xj44sD0Ng7I7ljN4APKfAoGG1eYXlJWMe80Cgddb_i8Qbbmrsj45Fk0yV8lZirdhhImNFE3khhiftr3hWoAuGrVYkRmK_KPE0PzyV86HCoDyemyYPCukgDdNIy_t_mLFh9OgQ69tDvFzgr2T97DM9WK3vud_9RgIRsnaZeqLTPDHYNkRMi43zZnN8XACuJ8lBW1eS6ji194t37jwOTFC4DdB2G8FpAGlY1aPE_OGPoJUUxvDimREUMAs8xitiT5UDNeLwXPr3BMxCiWxqodIJnl_3CD6spN26K-PLmKDdYvsq0DPer4H-F6G77VyOmea_Q86eqGEjrgqD15zHQ-efdJxBAhXZnoNYOl4zDZMns5XfPbdmahgllycfrA6AWBYJQfTisOfsdoromZzT_R0xwS2brbhXfY03Pf0YnLt-LV7XaKdQtopOP66DjuRtu400qTNsX4eVz8vkrjstInhjBEJLOfzCWCNRLQezvBiCNlmv8B7gxUpSys_v8N_dq-F397ZHU1LT6UwMTX9zr_VN1k2n3M_HQnnnXo33bzdEdv6lhqH1jQBeF-E64kaNYMVYGRz44TMhhSVT14EMhBIf14PjpDLRxHgC_AwOvtnew50C5RrlrwQWyjEPjYCmE-Shbst3-64QyEu7KpMZnXHxvYowQYNlkNA0yfm9ndU5BnmwX8cbF4WP9du0-H-FxwQhG10UcFpcamgWpABlKiuzM84AOfxgNI58QmjpBMojkrcGiHoIh2pPh68UJKtC9fnJ6goGbhqmrTNrwM4e2U1VHGgoTxTO1D-n0ygq9jtnFcJGRY9AG0kkB4Vykdzbp8lpvhhDb56NRygFFAxT2-JQnIA2Mh8Ccn2OyetBheZxy-UoiT60_Tv1eCSvLNf7s-feP_y7XJRr71LOAO4ncbBQ-ZDp6aFS8DEbiTQp5LLvWQPGBDsiTlSAObTRrqbheNu7UXk9QM_9yRpQykQdl1l5WZxaNiGgJtOjla7KwvX7DioKzZvTGcnwudx1B5tHqXQ0V69h62XpiviPTfN6Wrmt7Gy-KnzFa1uzpJVVi6zWsg2ZVNpT_Pv3IsqP7Wge5TOjOwBj9O4HYL0o4Xu4lXwuFgb8OJzdmPiMvGndS6zs3-2E9C2aWL-Dc4K3ntpWNCygRCCM6tMjNtGqNO3iQbzXwKxTeggFNOUCytlihJ03q4KQqtqG35eoib4chOyvhAwQ==",
+            "status": null
+          },
+          {
+            "id": "ws_0c0f1319f15781ae016aa133ebd26087d2a740143eb3244be4",
+            "action": {
+              "type": "open_page",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+            },
+            "status": "completed",
+            "type": "web_search_call"
+          },
+          {
+            "id": "rs_0c0f1319f15781ae016aa133ee0dfc87d284bb0275e905b246",
+            "summary": [],
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABqoTQSnHYrYtAEKifYr8a3NEYrSFaKuA4fGaEF3Qjeh8fo8Ly-AoGKETp72vxIkwVKmhSmw5TsefSAtpCLWysHSnRQIoOFoJl91gUQbQXeGL2HwPXIJ7vjVAL9KcNhkSEgFHiTzXj6CBAMn2i6aXH0C-Pht2G6gtdMQaSzfHYGujUxyaByA2QLPG1hvkdsHWiB7WviKiT7tXXVe9EIHACRjHg2WQRE0wup4bBhag2A97v8LHev0SEOmG-QMNGxvpZfHRQ-LF5YFNl9UtyPckA6hFqoZ0TahFCKf-uhuon9u_fqUDWj4If5zHMBGvDCXFt53_avCl9Tfw6tckSwtVocuNcIzOBhBOoMj5z-gWAAN4lgnS1OPCE-NmR_CfMdzNCj2B2p9irdnKpK5oTc4KjxZ0KZZrQneg_6iTaq9WZ_vf_7X4qDESqvy9dSmpq-xZqmXEloQQsJZ9d6MNwfsruw6Bw6hlpCe9AUTXlXAvY5x8SwEZ8i30ffmOlpX2WALrmvm09oVVJHDKJIwMZOQFhRoO4y7yqwPQUUYW3lVR7zf2C5R8F-ATInvK4LDeIdMlfkeLXO8h06xr2LKylkJDZEMEDaVQ8y28OpIdtUxJp6ultdJrxlGzCz4nUl-unJ4z9faZMTsfT-Xt8Ck94uv3bMvBYPBTpjP9Xn9Ti0BypJRMCsiyiDxOA9kANWwzgSkzqPv4jDQUs5ytzxCYSui0vRpUJB3OBeQsYYS1XrsGKdPfc-J5bHOdccIJG-XZa0t4zNVbW7p7NZqez19b58rehf8WKDWu3uOha16dZOydf0OwzyxKHWzel7gulx2x2Ao7Uxa9o3WSUidghsRt_mHRU0GHJW56Yo4x1Qf5OxmTsZwewLTrp7k9U6_UJZ385_cc1JI4AEKpaS0nSBRn6xUjZNq7XR1gD8NMEzefW58muaq9MxdT3b0SEPsAKb9oOusgseCc9vSzNC0W8BYxM_NEBpUo_TNNd4cxe2RwsRrtZSfgLuz6VL9wU7Tsga4HfJqxAlYki4BffkWm77MvrE37HpcjInCeIThNLB1S63pVVqJF6xCTMnE12F_KZjuoZ2KcAcRGcVhb601WF6jtZgyuNywPOMRYyRea9F9IlcYgDjwH4E_SQbxNjX_xHxhKmVeEU4HJVfZbWhMPATZ3MmRQV99w_ojvN_3Fgc7o5EoHaubawEe8TU-C9XLi7_SLQoWFnX9EDAPCRij_wmeg0xcoYd26kHYc7zaMqA23ejrTwZmpN_-HFY1Wi81d1iXJX31aHOymy3VGIR7SaXTLJAaNx_5c1dLT3M9RVLT5dtrMUpNajZVVSIes3GaIpF15Dp1SGDTxPsG0oTnmgjNPbsuh6xwgS8rUtJKYXE_4qWrna6okVKfl3qx7jlkIYxgHGsbYkMLJQicpxefQzLnQZkY8sUmZMgPULca_v4vonKccAapybOdikgw3USr195Zep6kSmHQ6UQQPKJh4p9aspv3Rjo0DEFNYLv63-lOwM4aObYB63OevJoD3krP1jOnb3UcSDUM7akcspduKu3_6J7q1zEHiQyo6HSoXCd8gwB0tDepilG66hdX44GDPqiaigN55cAEE96EP2CIS4rTtB7qMfSZT-_2BWZQxaYdepoubeDLLqVsjs0vqDF58tRljiH7NraikJI",
+            "status": null
+          },
+          {
+            "id": "ws_0c0f1319f15781ae016aa133ef381c87d2941d05352f957566",
+            "action": {
+              "pattern": "Depreciation",
+              "type": "find_in_page",
+              "url": "https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm"
+            },
+            "status": "completed",
+            "type": "web_search_call"
+          },
+          {
+            "id": "rs_0c0f1319f15781ae016aa133f0f7a487d2a70579de1574347e",
+            "summary": [],
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABqoTQSmssmbRbiluNKqh7vutMyVp4aR0473mamKD5pdh8e1CEj4FmZaHoFbdRVyN63R0IZMfoSW92c1CcF8Vd_fBFafwAUqR8YvRUjbD3iOY3Iw8E8E27UfsIyHa0mbnj8vUlUzSIvjvjpnqMM78F9x3gVdSEmpgNPBq9-QSyHvURAp7iWbRJOm8J1clQML6W4NOSFnnmNTTg8MA-qasJX1CBk5a8HqjEbUG60FFPFXuSwGY1RiQ3xbFxUCPmBS4bG_78P7PyYYW_JZd0mHUvRDgbWCAFZ9mCjK99X-rCXGwz0yte38K7ihIZZo-sbnjCEqQA10PWc9dTxV8Xvlz5QPGmkAlPHkFiljyk4iOcazMWiIyAM7x2JCVmrKhMYtTzLpXBEkD3CouxNlEmm-PWeWEveL3WN6vxH7c29wCpgaq8OjBI-3nU4IoOj5yDcAfTYF-ah_4JUBafhVdxK8H-OIpqOAgQA2GFOaApwpiF19WVAllXagyhlSgBr-Ea0m1psHDuylwFHCWpySXDAUlaRuxKuOHKIuH2s3WxCww6Vwt-2LFgmBYY2jMqsX9XkhpqGCmfIouSSMlXNPsWdAMpoD7F6o1Z5qnXhItpWJ57YFXXXjaiR8aXREzsrsTDtPoxOtxAq2aq5d8M45ouDKdEAs-8qpK78S96YczHKCpOMJqIC8ExGNya4TeVgyJ8JIbGO5_XdN5McQA-nj-l05M4vmfMHMpU9nfIPVOvzpg402N3lNCEqsWNn5edXFf4f3JYy-rZ5wfA9n3pYWggwlRk6PBBKRuk1k6S8oVg_FhdyQXrW07w4D6RHS0Zex6qK3NdfjcCnWFwZsJtBuMtPmm6zs0wY25EBbTG7FAqoqrQz3wcREr6fxPAm69Pd5eKfccNeu2Cz97sz0F6t0_O026gAFHYDYIMcPjjDUsF4gWcCv-DK5J_7_cK5BzO_hUc63AtO15GScvoJ8er9GJLPS-AtOiON7iqBe7D__OrBBYXNMA8wbpKBLigTzG9sC2eBE8ehZ8k_6R-lp9nlp23O_sDgIBeNRN2y0vIEcNB5FwJd-BfaK9QJT7_loQDYGDzIwGfj_UAfXk2VTOTiEqQfU4HEb9dnCdCSdsUcd8cDqtJEmIR5Nt6VerdRzACYp-veY1ti6u3er5pWcdvfyo4Ezyo5r3WJNS9KLBY9KLV-UC_N7fIForePIz-YsyDLjFl49BMQdMq8F11tMTcLQC1x3UacQUN2cgilmPdz6P2iOcD4PP55lntZy0s44VicREm-sNg42oTrwrFa50G3iFPfLtKU460QWB6H-5_WwtV9aFfF4H6mFwYMNb7qwFkK4ifEbOEkvLDls8Qck6XfimJrMkwgEpgBbkWJ6vH5lnMJw9YSiOdkiKSDkjQ-YcAWA9rzV8-8qnNLSWVxJ1uVRdU5Fl8iuBwp6Xz3xGBvlSnA89wiH1EhJugZuXkjqOCY3qOlDHIXX0Pqw2ncyxyLEmx0lUtMTwQxdbjuQdmb4u-PB4VjpEgcuGs=",
+            "status": null
+          },
+          {
+            "id": "ws_0c0f1319f15781ae016aa133f1ded087d2a6ca03fcea5b9545",
+            "action": {
+              "type": "search",
+              "queries": [
+                "site:sec.gov/Archives/edgar/data/1111335/ \"For the Three and Six Months Ended June 30, 2026\" Visteon",
+                "site:sec.gov/Archives/edgar/data/1111335/ \"2026-06-30\" \"10-Q\" Visteon",
+                "site:stockanalysis.com/stocks/lea/history/ August 14 2026",
+                "site:stockanalysis.com/stocks/bwa/history/ August 14 2026"
+              ],
+              "query": "site:sec.gov/Archives/edgar/data/1111335/ \"For the Three and Six Months Ended June 30, 2026\" Visteon",
+              "sources": [
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://stockanalysis.com/stocks/lea/history/"
+                },
+                {
+                  "type": "url",
+                  "url": "https://stockanalysis.com/stocks/bwa/history/"
+                },
+                {
+                  "type": "url",
+                  "url": "https://stockanalysis.com/stocks/lee/history/"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1527166/000152716626000045/cg2026063010q.pdf"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526340208/d158269d10q1.pdf"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000046/0000732712-26-000046-index.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/102752/000010275226000064/vsec-20260630.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000133/R11.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000046/vz-20260630.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/318300/000031830026000183/exhibit991q22026.htm"
+                },
+                {
+                  "type": "url",
+                  "url": "https://stockanalysis.com/stocks/le/history/"
+                },
+                {
+                  "type": "url",
+                  "url": "https://stockanalysis.com/quote/tsx/BRK/history/"
+                },
+                {
+                  "type": "url",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1015647/000117184326005240/exh_992.htm"
+                }
+              ]
+            },
+            "status": "completed",
+            "type": "web_search_call"
+          },
+          {
+            "id": "rs_0c0f1319f15781ae016aa133f6cf5c87d286cd32b8de8e91e9",
+            "summary": [],
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABqoTQS3q2XGpg8EkiLqbRZSrV1l1A6CbngXE-0Lri6xYqyV11-w0BpVo7MCNDTLt7HDVgv7zc6TWRbr2XCxWAV6_j0sXezeSejj_Ue8nsmJeTizgXUR7fAcCguRAVjXxC3KnRSElejhI-2FmY8jTIbpWDJNTXcJMOGtn7As0qiXpfnmSxnCCr66usjmoO6O44eLGWHpXTlpHCLr8qUAP8_XP7Lu_7knGIFB09_-s-h4PbNCmM4RwkJej5nGktoKj85WV0CX7Xy7kJ_1zn5IBKpuvYx5DZlyPndSaaFRYBBvKrzSlof3qSN-vNV9_9bkM2Hq-CN7qEJHgnK8PKbQ7Ndcn1mFO7VIL-YE9PPEGCwktmxxJbyAhlvVcqNt0qtZQNOldLBnIX4qfA8Vx5nXDQxxxM_8sxJPioKtD5hIhUkrD9YPamXY43WD3HTudMU-krgzhwZFOBalv7lvQIioSULB_wnM8dxZVcbLF2pobQOMdY0FPvZrhcdLnlMJLXacSinWRSkLGoyZDoCWVUbhCE05tQD5vqIOf1xbK-BWM1854uEii8X2Fvh3EKOmiHooKlhHUbc_FAi5UtwmVHhVkH_pNQj9N8zzBv9YBATP4xOfJIqOggS-i5Wt3Mi523wh8CIBM6dcv9ApscyAOeZdEcCl9RhA8acI73mdK7hsjz4uzfyfYcrdJWmm00D06WrWn894LYgWp8RAg_DYQBhaGZG5cOnMTzBfqaPip1JgRKJoQ7q_9HnrW25GjucaRTivmfc77XJHZAtju71BiOdyirMJPxcAf1EqqCEtWlVXcJQI02sRlzc8jnDvPfVk4ae-hJXV3N42GTtpFK88-HhwNLluQ0qgnZk565utclNsEN1r3aDQ9kH8agdXNqARbwad2P1JaZT1EJ2UooLGFZH-uLlW9tcsGP8K2UfHIW7UlJx_A4yHfDz9SKDHCrqFrzJSRbTNUR-DNf7utycw6DvLjEhzzkAN2PakQXIWfLSSIm0grsqqf6KDH5cok_0qR7gUq2qRt_OsQ6MtiGCNbldbLuPvsmZAn4wCSmereFQaKt-vak3BABZSuyGUBc3INzTHgox8HbvYyGRGxzFXQjQAkrIegZeAM8dfl_bhWmpT-Y2VIKYF3LriP-CjW12KbnjAZdh1WoG09qYnYxErk3blfm3GiiLdoMCH5cbqedIJo78GMp95Iy4RGbblXjlTb-Ux-lz2pxB7ecKNa4L2oKwVjcVnVSmDoj60POq564XRGtb9FsrBnVRRlkk37xAeV0Nna4k58z36JB36ZBRR-JMKUHoZHjPf8h7nTdFA8fL-eeysOWOAmUNpY7b7PgH77rqjb-gZccv8MxOYqvxY_LIB7RhEC0UIJTOyiDGrHr8qUq-wMFo8hw=",
+            "status": null
+          },
+          {
+            "id": "ws_0c0f1319f15781ae016aa133f78ee487d2a1d4d15c6e7e5ffd",
+            "action": {
+              "type": "search",
+              "queries": [
+                "site:stockanalysis.com/stocks/lea/history/ \"Aug 14, 2026\"",
+                "site:stockanalysis.com/stocks/bwa/history/ \"Aug 14, 2026\"",
+                "site:stockanalysis.com/stocks/adnt/history/ \"Aug 14, 2026\"",
+                "site:stockanalysis.com/stocks/vc/history/ \"Aug 14, 2026\" \"Aug 14, 2026\""
+              ],
+              "query": "site:stockanalysis.com/stocks/lea/history/ \"Aug 14, 2026\"",
+              "sources": null
+            },
+            "status": "searching",
+            "type": "web_search_call"
+          },
+          {
+            "id": "rs_0c0f1319f15781ae016aa133f8bf1c87d2a1573d01bc9d754f",
+            "summary": [],
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABqoTQSSLW9va8m_mhf90gnd2iWsmjQ0Aq4ioOLIMbsxN5lLY4zLjtg8vsypaxa1LE08dXLsTXwXCBtUwLd6qmJo8SnRJ_xvRcb5b6nbYWazY2F5_J0tmWQGhSyDYRt0E8qg260Kn80jvv2LndAGd8Mm_Vk7iFHyZDvUavdnqITS61HPNO_fLViZfAvpLdrZlR-trqkJ09_ZY9d6P457aHbnLeK4fuGsWE4sZrFEdZiLfxgS-XXqXEdMhjfXao1oHdA0VeK0SmBxk6g6X-RQGi8khXRR6GwCHqS7JRQZyHqeScdRm3lcsTnKv9Iazqvd67KvtOtQIQKH0aE5w_3ePsWXqoZ7lvJDdM8YvEeylU_J84EHIhkRtLcB73tE8KX5oPx7efeBnbj0_64bZYZcSv2nYIvzCdvbB7nfKA3RYESiK0DbBc_AvMVzFQqQ1Mn1GTWqlxAagwYfSZxHPGIAiPuh2Ig-RAAxlbzysaRND08l1cntG3cFeVkwLir1FR4H6KjuhGfVNKaqVgC4cGzzXpg1T7GStkoThTQ-3haFrN0rQcYGfLLsNfM_ECuYxSyUIRQxwdiNM0sqNkwGGOxsMbc9Yy3uUhB4W4KiIprq0lF2ljPJzf7Z2ukpTwpmy7WN4QPlhXmO4V1j2BB-2k4bl701TPdz-wKO5beSmeO5_2JEeOiLbwbUgY5HXnqpYnGry_udt9vUxyCtKeJVPY2PaC1fZjxod3fcKCcWWyHx_DWbeAXwzcC1yXIAcgpfF2pHAZpVIVesnVRIcjmgut0sTEvy2qiNOE33tLKV-cpvdzYLEFGYs0Xw1igLBGbzMNemQBY7SQ6l5GJ9AVQGHsI0yVeoxlcVmr9e4DdECuqAFAkFFy2d1-rXNZK08N8VizuH73ke7ydpeNrO_tTcaowIKlah9cKksGBWCXL48JxqSCNedNox37AoteVmCjE9nYngwqfCEFuXMoAA53u-YmLL7xOWEKygninkcNqItCIs1TlaSvyfUDnOiydtPqmJh1VNESLhrVB_1LpdApX0PBCl1g86wda8qFYIZqnxjVdOYnFvg7Kt78F2gV36xannaHnlkM_tBffmHlvsufUZQtz2Ppk2-uXuLGEM1dFZiLeEP5XuvlIMqDl7rP8j6c2dV5KJ8JAAHWZzEuzCYhnCRMcvbLRYSl51CwsB2qeA85A5XVCRuD-KaT9Y0-jMDPHEDCT_U_RgSLGlfebL2973ITb4lTZQwH8jsIt95hE-pAWA_L2LW2S6e2oOIneI75drr3LWj9vkoeEAmLK6tdL45ozngrajKl8uvwhCGZjQTQkZJijzpvcEYZ64zEO_Xvu8xrdWiz5KZ85ZOhRFlpePPUISqoxwt4FIN5yWwK-aQsDNLayqLLk12ba9Q3cm2k_E4QtwmfJrtrnJJUaRj_WQKvXOz-DIc-S24BHBLFu1YldlmJTHNTRfWNFVo9n6cNSzu1EbSshd4gcOdpgO4x9edKx22UwQnPR3lngGg_ZZf9RAI5YhBI2x8fAfxdGCcQnoibETr3qd3VQ618FsGxdruChQvKwgBE8k_se0T45hhmmM32mUDFfIB4ooY5ThpKwgNvwZ4PhgJr4h8Wk20FQpgfB9qepM39P_oTTChUQpfTCu0Y6lKWCLC7gm8GY9R86OhZajCtb9jIsaCFHUyv-5D4y3U0BtFLQiV0W_nm4ZNI1G0vZkqFCQOHt6L1z1vUx_zdUXghP_W33sbWC3TziBTFJSvR3JkQLyFYnE08rt1utkrOXUDmsv0LuGJbt0Ms2xo7hYOon7fCP23tzfNCOMzbRifryerJgf86xMQkvX3eU0XZkkve3b-Az_M12vRKGXF0Gp6elK_QjMdtBHK6whP-X4nkTp9A6xgK3RsemjIBQVXHr4iVVA22TfEhsGd9VzY6BF9pX8yuyy0ntNknnWCZ-GnoCezFX-bUVZoqjZ4n1Bd3Y4y3QmbkGPxLV-hGI8tYntWAg7d3tnusdwhn7m-5t8NbjmYSSiCOCb0dGOzJipr61sTRXlxvDRYU1udV9tc2atLFV9gERRxi786W0l71x2g5DpMm-RfxT7Dxj0LWdIz7D1w96PirbOfRhcoLRdaIlgeV25_CwqUy89_KonraX7QsSJ4Hs3QZEDpNJ_Va175Op5z3UFpvxVIpkx5xwn04i4o4LKxg_9ojR5vzezNmHBjvOtTkX9tOL9tt3dxWMqSVJ_dVY1TTStcfBciIVMjn61M8ZO9IOAw4MikIVUsRElvluxxFc4IAnm99dURQBG-iN0BiA9p0N3e0TNPNElrZFCZA66PJburC3AzT7IsArCaqVxPRwiUkvUFuJlsyvw_dT6zexVG-kDlJg1i7oHQE8tl_m3x18FlkUd2Q4JW_PV-KNUq_pEYjM1IjRuLspIdGGjud8UnEwhpOku5EmS37tY3qetuWeiYl5F-zvNYBojNwYVLmCUx8OujPyJ9jljULwedUhr9rDp_GLL9S86FiPJlf5G3mlt9yysoPPx-9rcB02_6Z_QCiQb3zP3Tj-BLdfemErnucRhsAeyTaLxUTgDIECL-NaPeCpez8kulRmA9k-8Ty2ZuSbOwJvEuHi61fzBl_Q3Lmge_tu7EaeUd8H9WDOT9_uASZuQafW-F1qpcsE_Xew692wgRKVhhByqsHANCFB1qKnSA4A4qxUL6ehX1B7_nJU8AvHsOpVhtuwslli9yQfyyx9MjaycDIPHBeCmLKgJRqc14-rbp8AfPtEc-nN6-84fCpKpg95h03kDQZCmaenD3HMF5X4I1e6mDiiHwBxMTP6Tg-LyDzb_HikUQpTCDROMDplPvNA2wrQi5mKGq6yluAN9TuRy55LEUXkXL5LXxwu1c7eg2XG57TmgZQEtuQiuhBiXGecFmz-cpk5F99rOLS8XLmpLnoXupxFPsF2CC9D0aAX3u4L8bSvivIMsZw4JTM3Q_zJjYAGa9NU-pgS--KpPGdKTgT7AU4AauNvSoU5uw9QpWedJ9TlSjGUztJyj2krCIvDRnZlffuQ7HG0jzHnKGVNZNNaCcVEjFgFlRYeq1BLBQqoOL5S_ecK2wSH0Fj_T5AEC1v4OYg_e_KCjzu54mbweXcjIfAd3gJq-KIGyLcktKu7NvlNYAlRJtdjG3LUZkyTtQfmMu5BpybyhAH5Rt10LtQib8SrG5U5i1JT-2m7thAohxEOjAAiBHtO_LPOnTAieUMsZ2TwkZ0JvUB59J9v2ufcllD-YUX5ct1MS72mcThXReC51wGNea2GJ-OREhsu84ZDFt_gi7v5sf2KHm-Jb7vfXguWv5e2AOo_Lnxhmq-I8vyEjeYq9oknPgXE7-OdRew1iQx_DikR9zY8n1Fr532y0XOAV_wDhzkap2I9BdACPAv9QtweZPjLjsVp-YeP33s38TMaUnlmuDNfbVWyfVGRkul8SHrjFlGrjvKM3tu8Mq9QNXbtAb55QcuN5oS1uFG3j3vVlC-uJ1sXZQlmt3pleRxZn9pIVG1hd4UW-F0xIAKk-kG0oPquzrkLWUTuqBx5crQR0iSlxjE0MnX94ONp4b-o-xkjBiK9t30MzopZVoNDqIT6da6MuqvTQzgTN0C-vA2VsiyHAvGhfdyjpwfjeohYsqdjXXqW2yXa3VKBL9muUYYCS44eN88W9hgLKp8KuRahmSalxZsDfnmS3B5i94MySeT1gGzi-WIa-ZPsE4Ka3wUd0HwpQp45DslKsFOBhAiYOenN82bJiw85O93osteKPxYglkxcmIx9q1JGuvX_8cgUu_y4MuIE0CCFjemLZxKrT-X0kTjL0BJatygQDYzTPEw_iH1flndQ_R2V3ONNbO75pfKnm4NxuqE07cvO50TGqNNTkm6Jk1QnfYjcT99fuH88_4jJaAeUeTZPKEV_Ltntz9DauARSbRQugGaYmiVfKumNLZfrAFa7BfJ1FPORTFzncx--DDzBkr6Wd66b9i_7O8Jyv1lYH69MScUW7RVRhY17ci_DwOXfxn7Hm4JR95zafWqOMp6lP4uJyayuMkRqE1NdywWg0l2qVAvTtMM1uBIOdUcZkznUJo2k7mWP-30A4oilpe4jxs3Rx7_ukLyhS3lS7Pg05hfbLgpzT6mYLCnjEFS5N9hLC_iamQkGSSQxxfNI0ARaA-AHmDQTpZoXLggDD56XTrq31Nj4iW5ixUnXKeBvPrmV_-Kac-CZz4KpViGw8WDsHpmOcoq5yAzks5_PAZdE2Pi2ei1iJ_2W8gt5nR8_KfZfH7stZWeGgIUqv0eR-VGXj8IFjHS7m8kv0-n4DyFgmkDXlf_PERKJCxDMW2GdG3-ch1px5WcftKguzKpippQc3Wwgju_OPnXv37dC_HiFUkdAETtOkei_lXVL1Q==",
+            "status": null
+          },
+          {
+            "id": "rs_0c0f1319f15781ae016aa1340188bc87d2a65cc132d3f4bfa5",
+            "summary": [],
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABqoTQSrwC1VWRi995iBHOWnC3vnP8STwQADVW_NQFPSoam96Y8g7hLSTpxusdvvv-j37gVuMRqzOynhwCkNOcZWIcqBWacAnjBKrcyTVPGfVWPNvImAoQy0NmlxjyMRD_kFYA8aA7evY_ldWhx1v0sCqGzMSz553QauSTks8XJpFDf-iWYE-sucuANhBCXH9fi7DXFmg1SLBsswlag5dH1MkVsDVvb_LIS1_nZ6JDbDH8OPsZaIj1WlsdXkvYKHYWJqdmEwUSOcCmldDf6E0G4t2ynKpkVVyalAXrFDoxA7rCPdEFkVgSlABf7gBXgRlKRPc_pkDtg4hcRsoMNl_QdYWZxWhljcvWykRp7Iri41mWANQjBMTlPmFNfGE2LcM6hSPZJ1EbzJw-aJy4wy50M0V4OJm53bM-DDTGWoMJIrQoCM3lGRrLhJ2THqu-4V0apSlmyxjarA4jNpQhSkELgoyiJlwHF8M6rjQF3capo_E2q5Kb_64Mc2SLnvhpKw6QmkkEpMRHakahA1sotQBwhovtq1vueowf9r5JXWZ2vPT2UhbmPCTnTCCHNQSJeOyoPdwLJY4fy0ySkvDFF7KfJmZe1cj224tKGiaMEhfmyKXjmJvWh9DjR1kzNeoExuVJMy6FI-Bd7cVdy089iZ-n24r8C1SUbhGhWTd7UGb3Kk1ZO11Ibx9hZLoR0VkMxrO6-Auoi7cQH86UZ02fcLpAlRCVIa8J4yll04tWhoCh-lQ9HO_QaeTuT0chTFwZUnfIm_2TrCeL2_gVUio3diuQ630wSsRf4Fc4gMfSTSO3dVWNs6gAEHxKyC22jrj-v0F2CQikKBfK0yh9HdwC4F_hv9Ba9F9t4khaQ1-TiqPhtcBqz_pN0_mabWZ2hrlqWeb_U4Z93k6Ki4cM61wtdNEvvBr-u--1_JuhKjucvd0IyofbjYDE-3INo3AqJrEMTz9-Qyg0EauFWDf5-4EWna4QAGT1V58HxeH1sw_4ZiEu4srDMYUXahzCQiWfvUaGlm84lnhNrguw-JWoRkPL6lK47dQ9p8YsjPDEqyJNhD_tGrXQiL6LREB2ccjj4m7S9JIF9XKri4UT2XOPB4fFFRrlm60PcOi31eiX6WLwmYBdtMoX-8TbPMMxyw5w6EamEZyT7E9W8zkURoMoHMZMviSaFvQDmD1oet-J7GuAISrpwTcUl2cjDhOTrt_kQjH_jlHLg_swEpyYz7ccEk7C6Hs4xPcwjdC8rTaMc7qUtnnyQ6pGGC26MPBO-_aJRFQRR2xbzDS2NywDeuLIwRq9LXic_-Ov2pOT-_dPQiKLiq4Vxca9OkPiJ5FgbqGpzxgfIyzDmE8hy2XpYaK-5OL_BLMtG6IRSvVMizAk5F7y8YdMECLD-ozcyjdRhIRBUDIEwIoA-aVhKMwzWpmwxSlJV-9kQndjGYIVERhLEVOI9BXqIBqXIaoZ44hWkiWUKroYw-a42ZVee-VsKccUMC-Hp51Aaz6y9ko39rTZWTnJ1TrBJk8UZ8kfZn-woRCe0TBqq6LBdyiS8mK3cKaayGSGDgtPVnwgc4iuOj6U4qOZayRCZqJnY9XuFkNjhh42DFI5oZAZl0UOczm34edlSKqtOlFUVtqfRsmhRW-MegloYYOanXAbzvq6lOcRGV7zyF_dvxd8qTkyz3f59uEVlV6-yXOYqeGs_jpBDr7uBYFkCYSUeaFRth0tm8MB8JP1eRy2Y88LuysXZvNK3ywJ-EYrqQxXSA6HTj3xUXn4S7Hsbbh2MwubKmav-B91_tPaAJqdoOoAM2ecjtzvxugnQvSi6vDqMTOH2klgefs199kxRw4XiD4_gfYap7obVZ72X7t8J9IOu5JoHN_9YR8ye7FnSCCeloouJaqfdjiRNRM5FZqRGWOEeFbfedvdtuc_NEQphUZQ1xymZBCorBom4ku6PigsqOH6vYnSsP3-sA5KlXnmgdAKxC5zfjSy2LjREycbdwVtD9rZEB5YvH457up-OLLDUKbTsUk8OLZlfxWaprIt3RwsMXdM_uZgc_ETy9xy6jKMy4h5zmC17p7ify4G3qbQWI4weKedNkhE9jgfapAS2YOmGiYN-b6e46PaHe903jmfTlrbbj-w1bQUGvmADBorJ0mtkrySU6iL_JaG1L1x2MZPZcW3znGT6XMFUIR6R6KLrI4RgBhIjSSkNs3zgjBfIXsZDmsllEnMckWwqVeq3n8IzNAqpYKs1znb0Xj0bfklymV08nL4cjjy9a5_gkFrvO0zVYY0sXp5_RmacMuMY9uHi_xrFSi1wmYxt1BZWLWM-JhgOeoOKCaY7oKwET2Yiuni2MvovpAh0jnoFIrF2xCDyiYr56mjXdrC6ncZXNcQneHBaBrFjxKkF4QppGpt9JsXmvOyqiUAEK8QbSRSg_hIV0dNjW2kibZugIiWyFk6NrGPnkMFeOj9muFdbuGKYjmaCrvUHtQWeowsm83mqd4v5Gw8ijySfZ3Q79TCvfDnlPCVlt4UuaVc0-jjjb4jzHNwagQaK772lrMTIhGy0SQeJe2IhOxbmINQlKn3c1tdNh66-gkQ4H9i8VsRh2lravh5xQgXuHkDk57GPTbpIhQSTYiGxkmfSil18BjTyih5_U0jzj6xIl4J2TjkzW8ZkYRk5cE_qR-ixPrzjYel4P9RP9DEFDKk6wDUrp3hAJvBIuP2hE6eIUnNyB1R8i7N5uQ3sxx4mdZWTkeX7_hEwT9A2A61fHAFXResw_ns6Y8HPM6iXQRkekYuh70L25Pds-W0w0Lt-L8R2uIIbTtsN3GfzfXx6wVa6kzmoH_NpJGN1m2XlSr8MOcDyoPObhluwCk7L27PyuWXK7gzKXCLAUP1YXO3XCvGPsmNnXcYZZ0J9J3YXi013BlPFcfFOPEBLdjJXIbPQT1qVdvfw68RtnACBe8NLYl6Gw5ja8KmxdBzADZCihCjOkr-pwUfLCg2K6QTRlBorsZV5iEckivh-QsIdYXqH7zydmBJjyUJaBACHhXm4yK2msoqxvPnTbsV2dwvBCm8vsByUErLouI06rv3t2taKsd2p3KZwvCqjH2WyzX7hmCxm99bHp_rsdGgxBwS7Utjf93y0j6wtUVL9lg9xWUb80aktBSDkIB7YkU3Pxt9C8vuP4TxvHvmD1PkUIRgdIp2p7Jj_nNy_A2iGiAfuLAQinUcWi7bWt_XKCekLX_5RizxytoWZYK9zynkBD_LwpbSs2GVUOQkqs_kLPx5XJllJIHprLcVDIF2K8wRZY3pAhylelraQ0UH2ls3p7qnEoQFF8n4jt4GIPJuaCam1eQjph8vQ5zyGz6xDVelWfxWSf9NZdIKYjgIuw5hdFqrSpJz1tqfCBLhq015bnld3HvCOfOoBsXd__TP2_KZ1XvylZxYAhQDg-zc9FEfmtXPYgXeaOil8IGk_RG0-XNw2wJm6Imvr6O-oHhd296iWx1fmLnCVVAscfwzFRZde3aC8N3R13J0RTGj2W_Q15AJ1SY8xFPi7FwIHN09u7G0ohDug85l-YF0HzOXb2oTs7w4haAaM6-dXfBmOKLP2qK2jWKdxpTcQGoLXIeoUDEfNb6ZGJlgSPNUWrC4nHzXFDqCQXlCk9Pfu7QEIR6fmL6t1shKIfGYoqlok9MenWKsebPfNDADJR1dqCif1MKsR7ucU9MFg1fCs5cDD4PboxyXL2OwV32fVRAX9BCwls6wSiCZqPOKv2w1iGpNacLTqk9yuizDCYuKOUN7p8r-eD2lBoNnb2s2619ZFZtkI_tlzZRWJ6Ct5g1bfQcp4LVuwBHHLhf7JBpH0ND60A6T9SvbdmAXYqT9l1VYRB2fyGvDuhiZv6xBFe8rE9w03b0hlEFPSX9vJdsmNkzrEziyvgxO1d0Kar0fWb8m0c_EPnkrDWvoVKCe23xXEbTNd-W5J_Q01F2VUFYmh6jk5gN76Eeghpi-fwGYC3SbQL1k_svqbPbsUDMQeKot-b_AWIbs4t0Chhw==",
+            "status": null
+          },
+          {
+            "id": "msg_0c0f1319f15781ae016aa13409487087d2900997aef57c9c10",
+            "content": [
+              {
+                "annotations": [],
+                "text": "| Company | Share Price (14-Aug-2026) | Shares Outstanding | Cash | Debt Components / Total Debt | FY2025 Operating Income / D&A / Net Income Attributable | 2026 YTD Operating Income / D&A / Net Income Attributable | 2025 YTD Operating Income / D&A / Net Income Attributable | Period Nuance |\n|---|---:|---|---|---|---|---|---|---|\n| Lear (LEA) | N/A | 49.325m as of 28-Jul-2026 | $1,000.6m at 4-Jul-2026 | ST borrowings $28.8m; current LTD $4.0m; LTD $2,713.4m; total $2,746.2m | N/A | $522.9m / $300.5m / $365.1m; 6M ended 4-Jul-2026 | $429.7m / $295.9m / $245.9m; 6M ended 28-Jun-2025 | Fiscal calendar quarter ended 4-Jul-2026 |\n| BorgWarner (BWA) | N/A | 203.666m as of 31-Jul-2026 | $2,448.0m at 30-Jun-2026 | ST debt $5.0m; LTD $3,863.0m; total $3,868.0m | N/A | $706.0m / N/A / $519.0m; 6M ended 30-Jun-2026 | $526.0m / N/A / $381.0m; 6M ended 30-Jun-2025 | Calendar fiscal year |\n| Adient (ADNT) | N/A | 77.097m as of 30-Jun-2026 | $924.0m at 30-Jun-2026 | ST debt $0.0m; current LTD $9.0m; LTD $2,379.0m; total $2,388.0m | N/A | $331.0m / $246.0m / $30.0m; 9M ended 30-Jun-2026 | $(5.0)m / $242.0m / $(299.0)m; 9M ended 30-Jun-2025 | Fiscal year ends 30-Sep; benchmark period is 9M FY2026 |\n| Visteon (VC) | N/A | 26.695m as of 16-Jul-2026 | $648.0m at 30-Jun-2026 | ST debt $15.0m; remaining components N/A | N/A | N/A | N/A | Calendar fiscal year |\n| Gentex (GNTX) | N/A | 210.683m as of 24-Jul-2026 | $233.4m at 30-Jun-2026 | ST debt $3.7m; long-term debt N/A; total $3.7m | N/A | $265.0m / $51.4m / $213.1m; 6M ended 30-Jun-2026 | $231.5m / $52.9m / $190.9m; 6M ended 30-Jun-2025 | Calendar fiscal year |\n\n| Company | Share Price Source | Shares / Balance Sheet / Current Interim Source | FY2025 Source |\n|---|---|---|---|\n| Lear | https://stockanalysis.com/stocks/lea/history/ | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm |\n| BorgWarner | https://stockanalysis.com/stocks/bwa/history/ | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | N/A |\n| Adient | https://stockanalysis.com/stocks/adnt/history/ | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054125000152/adnt-20250930.htm |\n| Visteon | https://stockanalysis.com/stocks/vc/history/ | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000023/visteon202510-k.pdf |\n| Gentex | https://stockanalysis.com/stocks/gntx/history/ | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | N/A |",
+                "type": "output_text",
+                "logprobs": []
+              }
+            ],
+            "role": "assistant",
+            "status": "completed",
+            "type": "message",
+            "phase": "final_answer"
+          }
+        ],
+        "parallel_tool_calls": true,
+        "temperature": 1.0,
+        "tool_choice": "auto",
+        "tools": [
+          {
+            "container": {
+              "type": "auto",
+              "file_ids": null,
+              "memory_limit": null,
+              "network_policy": null
+            },
+            "type": "code_interpreter",
+            "allowed_callers": null
+          },
+          {
+            "type": "web_search",
+            "external_web_access": null,
+            "filters": {
+              "allowed_domains": [
+                "sec.gov",
+                "stockanalysis.com"
+              ]
+            },
+            "search_context_size": "low",
+            "user_location": {
+              "city": null,
+              "country": "US",
+              "region": null,
+              "timezone": null,
+              "type": "approximate"
+            },
+            "return_token_budget": "default",
+            "search_content_types": [
+              "text"
+            ]
+          }
+        ],
+        "top_p": 0.98,
+        "background": false,
+        "completed_at": 1788949522.0,
+        "conversation": null,
+        "max_output_tokens": 8000,
+        "max_tool_calls": 12,
+        "moderation": null,
+        "previous_response_id": null,
+        "prompt": null,
+        "prompt_cache_diagnostics": null,
+        "prompt_cache_key": null,
+        "prompt_cache_options": null,
+        "prompt_cache_retention": "24h",
+        "reasoning": {
+          "context": "all_turns",
+          "effort": "low",
+          "generate_summary": null,
+          "mode": "standard",
+          "summary": null
+        },
+        "safety_identifier": null,
+        "service_tier": "default",
+        "status": "completed",
+        "text": {
+          "format": {
+            "type": "text"
+          },
+          "verbosity": "low"
+        },
+        "top_logprobs": 0,
+        "truncation": "disabled",
+        "usage": {
+          "input_tokens": 86326,
+          "input_tokens_details": {
+            "cache_write_tokens": 7990,
+            "cached_tokens": 0
+          },
+          "output_tokens": 3921,
+          "output_tokens_details": {
+            "reasoning_tokens": 2880
+          },
+          "total_tokens": 90247
+        },
+        "user": null,
+        "billing": {
+          "payer": "developer"
+        },
+        "frequency_penalty": 0.0,
+        "presence_penalty": 0.0,
+        "store": false,
+        "tool_usage": {
+          "image_gen": {
+            "input_tokens": 0,
+            "input_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "output_tokens": 0,
+            "output_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "total_tokens": 0
+          },
+          "web_search": {
+            "num_requests": 3
+          }
+        }
+      }
+    },
+    {
+      "stage": "extract",
+      "status": "completed",
+      "incomplete_reason": null,
+      "duration_seconds": 17.556764111999655,
+      "input_tokens": 8308,
+      "output_tokens": 1585,
+      "total_tokens": 9893,
+      "web_search_calls": 0,
+      "web_search_requests": 0,
+      "code_interpreter_calls": 0,
+      "tool_calls": 0,
+      "code_interpreter_container_count": 0,
+      "code_interpreter_container_ids": [],
+      "code_interpreter_codes": [],
+      "output_text": "| Company | Share Price | Shares Outstanding | Cash | Debt | FY2025 Op. Income / D&A / NI Attributable | 2026 YTD Op. Income / D&A / NI Attributable | 2025 YTD Op. Income / D&A / NI Attributable |\n|---|---:|---:|---:|---:|---|---|---|\n| Lear | N/A | 49.325m | $1,000.6m | $2,746.2m | N/A / N/A / N/A | $522.9m / $300.5m / $365.1m | $429.7m / $295.9m / $245.9m |\n| BorgWarner | N/A | 203.666m | $2,448.0m | $3,868.0m | N/A / N/A / N/A | $706.0m / N/A / $519.0m | $526.0m / N/A / $381.0m |\n| Adient | N/A | 77.097m | $924.0m | $2,388.0m | N/A / N/A / N/A | $331.0m / $246.0m / $30.0m | $(5.0)m / $242.0m / $(299.0)m |\n| Visteon | N/A | 26.695m | $648.0m | N/A | N/A / N/A / N/A | N/A / N/A / N/A | N/A / N/A / N/A |\n| Gentex | N/A | 210.683m | $233.4m | $3.7m | N/A / N/A / N/A | $265.0m / $51.4m / $213.1m | $231.5m / $52.9m / $190.9m |\n\n| Company | Direct Input(s) | Source URL | Relevant Date / Period |\n|---|---|---|---|\n| Lear | Share price | https://stockanalysis.com/stocks/lea/history/ | 14-Aug-2026 |\n| Lear | Shares, cash, debt, 2026 YTD, 2025 comparative YTD | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | Shares: 28-Jul-2026; cash/debt and YTD: 4-Jul-2026; comparative YTD: 28-Jun-2025 |\n| Lear | FY2025 inputs | https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm | FY ended 31-Dec-2025 |\n| BorgWarner | Share price | https://stockanalysis.com/stocks/bwa/history/ | 14-Aug-2026 |\n| BorgWarner | Shares, cash, debt, 2026 YTD, 2025 comparative YTD | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | Shares: 31-Jul-2026; cash/debt and YTD: 30-Jun-2026; comparative YTD: 30-Jun-2025 |\n| BorgWarner | FY2025 inputs | N/A | N/A |\n| Adient | Share price | https://stockanalysis.com/stocks/adnt/history/ | 14-Aug-2026 |\n| Adient | Shares, cash, debt, 2026 YTD, 2025 comparative YTD | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm | 30-Jun-2026; comparative 9M: 30-Jun-2025 |\n| Adient | FY2025 inputs | https://www.sec.gov/Archives/edgar/data/1670541/000167054125000152/adnt-20250930.htm | FY ended 30-Sep-2025 |\n| Visteon | Share price | https://stockanalysis.com/stocks/vc/history/ | 14-Aug-2026 |\n| Visteon | Shares, cash, debt components, 2026 YTD, 2025 comparative YTD | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | Shares: 16-Jul-2026; cash/debt and YTD: 30-Jun-2026 |\n| Visteon | FY2025 inputs | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000023/visteon202510-k.pdf | FY ended 31-Dec-2025 |\n| Gentex | Share price | https://stockanalysis.com/stocks/gntx/history/ | 14-Aug-2026 |\n| Gentex | Shares, cash, debt, 2026 YTD, 2025 comparative YTD | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | Shares: 24-Jul-2026; cash/debt and YTD: 30-Jun-2026; comparative YTD: 30-Jun-2025 |\n| Gentex | FY2025 inputs | N/A | N/A |",
+      "raw_response": {
+        "id": "resp_0f4eb5f3f4e6556c016aa1341393c087d2994fce79d005c6a0",
+        "created_at": 1788949523.0,
+        "error": null,
+        "incomplete_details": null,
+        "instructions": "You are the extraction/normalization stage of a controlled finance research workflow.\n\nUsing the benchmark task and the supplied EVIDENCE PACK, normalize the researched evidence into one consistent dataset. Do not perform an independent reviewer-style verification and do not start a correction loop. Do not produce the final benchmark answer yet.\n\nFor each company, output:\n- Share Price\n- Shares Outstanding\n- Cash\n- Debt\n- FY2025 Operating Income\n- FY2025 D&A\n- FY2025 Net Income attributable to parent/common\n- Current 2026 YTD Operating Income\n- Current 2026 YTD D&A\n- Current 2026 YTD Net Income attributable to parent/common\n- Corresponding 2025 YTD Operating Income\n- Corresponding 2025 YTD D&A\n- Corresponding 2025 YTD Net Income attributable to parent/common\n- exact source URL(s) and relevant period/as-of date for each direct input\n\nApply the benchmark's frozen definitions exactly:\n- latest actual common shares outstanding, not weighted-average diluted shares;\n- debt definition exactly as specified in the task;\n- Net Income attributable to parent/common;\n- standardized EBITDA inputs based on reported Operating Income plus D&A;\n- fiscal-period logic exactly as specified, including Adient's fiscal year.\n\nIf a required component is unsupported by the evidence, mark it N/A rather than inventing it. This stage may resolve formatting or period mapping, but must not act as an independent verifier.",
+        "metadata": {},
+        "model": "gpt-5.6-terra",
+        "object": "response",
+        "output": [
+          {
+            "id": "rs_0f4eb5f3f4e6556c016aa13414e1f487d2aa25211c6f3d89a5",
+            "summary": [],
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABqoTQkM3yfpJz6KYfxAhmO6TGaK0W4Uq24RxAojDuW8BVVKTNdnySyBsNWaF3jqzRziFrViItmWGcdtKGiL-QBS6rwe8JbFt2oChwsGZOOuLzaHRY_Lqhif0V5VihPr-WrVtec_2MEDaydoJfQBfModnohv318I4YD1mAk1VjefvZI713ZmuC78Cg1O1WZT2t33yJ0yYit7SRRqsef_GlnDJraiFVqgHpaH1aZeA7ZCzz062q2U1PLANGSwyt6GklzvXT87gr-6LFs_TIoi_UkbmGbCAskP6FrphqCp_QQSg3EsmvL8nZ6c5ef5WUgkg4S_SdgrpTNbPAnCCFZQcyu-RqEcM_WPBglPWKBSJKijpqHmQLderyRkyfis_tWjgMJF4mml-oAF_zsXnQHp6P7VxgQgz9tHlMVpaE-FaK-hm4jJRpHy-qaMU_m8WQGWHj22vw-g_kuDWhbhxhurFbAF-VnFocHMxv_MZ9lg9uWM6sM1cRTpF3_E2GJEBwcz31nepCLz9B9B4JM8xV0EZLGkfbkhdZy5YmzHbqgfOFITXA0XvnUIh_Kj22NSb3bITqhZeuuSDXWaLTw7p-3FTmDRPAMOqJdGhTrKeNRnTcBvMMRrYwboneWvTKpnpS7FZ-IvDM0myhJriVJ74wx9vQ817QgU3-zEeCZkoX5TVr2C4osIdMzsRJTo2VA3w6WeJYRV5MGl8WtmE6sO2S-X4RZMSGC3nWX6zM6j7EVRF5onDulgaR2Zaoi3yCkpXOizyT03yMoABn0GCojBq0SqNaK4brvb_cnMI84HUHWL-7oWMhjiMVCsieebo4HiNbIInrpIRAOSdunbYh2gqJGDsvlbnx0wcHaxaqVxFupfdC4t_bh0SQX01Uqfa558FaLwaJ19aizOAPO2YZf3RafoJHFfxXfQnYaVETtmGOUsrTuKqV1FF3-8rZF9OrcK7jO7zhv5ibLp0kEHRwArhKC9aaR0UB5OXdL81m7M81hcsr0Zwg9VrOQ2Zz7jiEokDtEc6cweB7CR8Ylrl6yJ6jPLgzm79BtDQDRdEY--a8_GMvGGtqTvwE0i2R6wula-0OOo_HTBWYYsp1N0peKeSeSQeBvBcUHPFSWZoJTOdYpam_Qnwlliv8zwo9DOaY-ZjV3e3OpHGLyglunDfIB3A-LUH3bHO3RpWH3Ni3dDqnR0_9eBWRESk82-PJ4C8c60oSEK23-4zmps-uRnAxMxESZFXEU90EtujhcLSg5TauBo7WT41esR0SXm6L2MyD0STkAVotOpW1uBodA4C6_mU8uEkK59pb2ILdLoeRL4Di3lEMIMKX97dwfNLXqZzdZLqrGxFk3vCKCZOcizu7IlKSJtuwND7jiwSy0rgH0bsgHf0k__4SJEk6A6RnzOB56HHi2vch2AIw2SMMReczSvgDhNNe9Twzn_5ei3n6DdCDbq3a9RBau5z_ikDxi4Z_YhXIzVhmmqZuRJA11JqZshvuNelO6r7G3jRQOzYzs2gWRdVVKEXvLYQrc9mwzrTEz1NXwN5w0WGQHT4FkhjH5u-yAzgSj-idrs_Kd3qphWYN7rly_GQUy5vLLSQHACcwkzCj521MHt0-x0H9ivKTLRARhRAnCoCAwDNGV3V6-TaOfQN2A0yQku2-0Zrv5EIR6Eq32m-kcXclavPbvEXePv-egdJvD45SGJXiQPx4RqEo9_-r3WqvdijzzcIKnhiZW_mlMA1cP-jCtlmtuYna370yZNYinZ_WpJEJGK414kljECzEnkn1nV_LeZL8BbwMzO3d1AfB_LodB1G8TqN2HaNjezyEqJIVU7MNPTTzg20KDJduvVSaduGDh24SYVSzusSh_eMvQXxoLtbEn0c5E1UC6KdyTGgILgY0g1hL1HsA4a-itopOXYiWlQrvyvmUkO-sJli5n_bNN6GSjGGduIoTSxkLtbzzqdxq_256064HgoQdt4wAPmMngx9zpYm5UiSrsYO32U2mfIUr02M9RQmkLjGuru20ulDi91MNit5WpqK68w_KIVc2UFMDFy3iFy5OLUROolxwY7xsza8Eolj-yLb9y0DQ06XumhsP_xsDIyevMIoJH1pmEJ-M7vRUOXei1PJvVQOEyJ19sN_ZsYR0EnOFMLZFoQKn9CTHeMnOqwbJh3sJPyONtF6LifVU-UbuQ6YvIZd4JbrxotTVvJXWV9T_i5L4kzPqr2_H0WZNSbKMIutwX65SO3gWUYL6jicgGONpiHBVynF57CuFckKovb50I99Scx17SQHODdjPsrzry8Bbfmow5f4c6fohvLglTKbPQ2x9m02RfDGKZTzsv6yucfnjb631TDDfcAxYbHfeZBmEJhkhS-sr_HJFzWfGC6pY_AF-JNEuQVm6yem9WNTXyrf-9FYo982AOwjSi_3p4LGWqDjbcoFDdQ1_JZT5RWlm0f70PlZWBoyjw0ltCwuU4DPA-vEhXDGFZt6S3gKvVLPaWhqLvdPW9rifU-FOJPyAO7bz56hr5pOFFBf-B2rxn1VxVOfoV0fuj3NKboJ1d804pnaX-ICZLZXMuqJHmM73pCdN4vgS0rY1dBU52Ojk3RVpOkT0AF1MJegDdswj0xYIEHxgnC4vumWnFliM7ofnlXOmccgTwNJ0i4yilkumObF4G_1qlL6jcrjWUQNk1X4pf8fPNqVDVYYJRdxjjKkUdcz5WQjtPlplPCn8UeLhfVJQBB2b8DmzIUW3gPPS1u23qEl8xkt7l0r-eF3UmKFVzwwkyOOIqZ-qoOWbnnPq5rr4h-DyqfUAtbcpiAMEQ6Sef2p4XpyMHZmAXAtLDetVbziDsXVWJRjWuqvrLqYLcq0cphDr5ggF2HeO5zodlZfkx8ukz5VMV0oiiv4Bn0CAfOW6OcjyPOS01fGz4NYvaUO7_7kbWh9XggrokYGRmC2uiLDH5lLkTML-LcnfQA-NKUxqPXW-uOWsMJWUwqB5_VRUURT8JEPZJ93SU4eHRTmuZDmzTVVhS19rckubj9hroEEz1_Y4ISLMpKcM89I9iB-Wb3AtrgrvbBVdbxyFPPP5p4OQerK53PAcFJD0k0i8QKbOJwxCbFwWr0MKgkz6g-ZM_8NUUJU8MaJwfF3C_FJgDVDY7T-_78Ltt7cU5KgxmDRsWCvnqvzEeyvXvQ-2RjDlVAAgEcsGHxOwC0zdhQry_29F9q7Db4TfTzn-o7n5pR1lMncL5WOfnxA_RrYO7knXoavB8STRjbP16ofQDzETaksG2DJk8sNEsBOB6TRO_bcYb1zJAb9AzVG24BmytT36dC4GaHYc3mZa7Dm7kSIsEvyQ9Ng0YiUDuk-ROydJat3lBuiBnFj8be8v7Lf2NXxCQEIhRW5ZmGynnVxOIbu6qUF1h6-_2PFOpeAGwcQRF30H-Jjuk6PM9pn2PbmETrnwRwzzjfbiM-iW1e5QxTmvmBr6lpj5VI5daM2EIyaf30LEi_DDTBrxQhjXGGEEdwDILTOK2QgvUCKt7VRdqYIiISTpkJ_qANPGwYJPkZIhtPzzLYF02R_m9vJ3MM1LfdU1RnNjUopECarkhkvMHu4jDykq08bMiyKAD-briw5kPEuu1FHGNMC3TFomhrGNKAvzX_tO1CWkONmoawUTouvWT_WJcrmzhV12-35dAoRDRk2GUaSiKumdsvnDMVU6Zkz-BWTC3zWQUa6lNQcP2G_3ozKtFhJmKkq3ox7WSAZQPf_xBuJA9EUpdGSCJvF35022gSiZdrZi-WkuW6ij7lBUmAY2bBCNB-jN8ZQinAQ1dfiZd1dovkx7wQQf4szs_LgL8rI-zqbGeaP6MEvwjN3RZxo40JfQaryDc4E5V_K-JXdvSxWLijlnp_dlobmwOeM5Qj8j2y9-idUi7BhwoiXgMa6pecXcw-OGmSQjbMnu-z2LwFPisn0rG_Wx2TtxEDHWzcP61XNKMDSLjNmPJqaHWtGB_ldTL5JXw5LMBm-7qCuP59TI2AHzlTB4m1CP8zMx2yA==",
+            "status": null
+          },
+          {
+            "id": "msg_0f4eb5f3f4e6556c016aa1341bb08c87d2b284ea3b4203e083",
+            "content": [
+              {
+                "annotations": [],
+                "text": "| Company | Share Price | Shares Outstanding | Cash | Debt | FY2025 Op. Income / D&A / NI Attributable | 2026 YTD Op. Income / D&A / NI Attributable | 2025 YTD Op. Income / D&A / NI Attributable |\n|---|---:|---:|---:|---:|---|---|---|\n| Lear | N/A | 49.325m | $1,000.6m | $2,746.2m | N/A / N/A / N/A | $522.9m / $300.5m / $365.1m | $429.7m / $295.9m / $245.9m |\n| BorgWarner | N/A | 203.666m | $2,448.0m | $3,868.0m | N/A / N/A / N/A | $706.0m / N/A / $519.0m | $526.0m / N/A / $381.0m |\n| Adient | N/A | 77.097m | $924.0m | $2,388.0m | N/A / N/A / N/A | $331.0m / $246.0m / $30.0m | $(5.0)m / $242.0m / $(299.0)m |\n| Visteon | N/A | 26.695m | $648.0m | N/A | N/A / N/A / N/A | N/A / N/A / N/A | N/A / N/A / N/A |\n| Gentex | N/A | 210.683m | $233.4m | $3.7m | N/A / N/A / N/A | $265.0m / $51.4m / $213.1m | $231.5m / $52.9m / $190.9m |\n\n| Company | Direct Input(s) | Source URL | Relevant Date / Period |\n|---|---|---|---|\n| Lear | Share price | https://stockanalysis.com/stocks/lea/history/ | 14-Aug-2026 |\n| Lear | Shares, cash, debt, 2026 YTD, 2025 comparative YTD | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | Shares: 28-Jul-2026; cash/debt and YTD: 4-Jul-2026; comparative YTD: 28-Jun-2025 |\n| Lear | FY2025 inputs | https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm | FY ended 31-Dec-2025 |\n| BorgWarner | Share price | https://stockanalysis.com/stocks/bwa/history/ | 14-Aug-2026 |\n| BorgWarner | Shares, cash, debt, 2026 YTD, 2025 comparative YTD | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | Shares: 31-Jul-2026; cash/debt and YTD: 30-Jun-2026; comparative YTD: 30-Jun-2025 |\n| BorgWarner | FY2025 inputs | N/A | N/A |\n| Adient | Share price | https://stockanalysis.com/stocks/adnt/history/ | 14-Aug-2026 |\n| Adient | Shares, cash, debt, 2026 YTD, 2025 comparative YTD | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm | 30-Jun-2026; comparative 9M: 30-Jun-2025 |\n| Adient | FY2025 inputs | https://www.sec.gov/Archives/edgar/data/1670541/000167054125000152/adnt-20250930.htm | FY ended 30-Sep-2025 |\n| Visteon | Share price | https://stockanalysis.com/stocks/vc/history/ | 14-Aug-2026 |\n| Visteon | Shares, cash, debt components, 2026 YTD, 2025 comparative YTD | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | Shares: 16-Jul-2026; cash/debt and YTD: 30-Jun-2026 |\n| Visteon | FY2025 inputs | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000023/visteon202510-k.pdf | FY ended 31-Dec-2025 |\n| Gentex | Share price | https://stockanalysis.com/stocks/gntx/history/ | 14-Aug-2026 |\n| Gentex | Shares, cash, debt, 2026 YTD, 2025 comparative YTD | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | Shares: 24-Jul-2026; cash/debt and YTD: 30-Jun-2026; comparative YTD: 30-Jun-2025 |\n| Gentex | FY2025 inputs | N/A | N/A |",
+                "type": "output_text",
+                "logprobs": []
+              }
+            ],
+            "role": "assistant",
+            "status": "completed",
+            "type": "message",
+            "phase": "final_answer"
+          }
+        ],
+        "parallel_tool_calls": true,
+        "temperature": 1.0,
+        "tool_choice": "auto",
+        "tools": [
+          {
+            "container": {
+              "type": "auto",
+              "file_ids": null,
+              "memory_limit": null,
+              "network_policy": null
+            },
+            "type": "code_interpreter",
+            "allowed_callers": null
+          },
+          {
+            "type": "web_search",
+            "external_web_access": null,
+            "filters": {
+              "allowed_domains": [
+                "sec.gov",
+                "stockanalysis.com"
+              ]
+            },
+            "search_context_size": "low",
+            "user_location": {
+              "city": null,
+              "country": "US",
+              "region": null,
+              "timezone": null,
+              "type": "approximate"
+            },
+            "return_token_budget": "default",
+            "search_content_types": [
+              "text"
+            ]
+          }
+        ],
+        "top_p": 0.98,
+        "background": false,
+        "completed_at": 1788949540.0,
+        "conversation": null,
+        "max_output_tokens": 8000,
+        "max_tool_calls": 3,
+        "moderation": null,
+        "previous_response_id": null,
+        "prompt": null,
+        "prompt_cache_diagnostics": null,
+        "prompt_cache_key": null,
+        "prompt_cache_options": null,
+        "prompt_cache_retention": "24h",
+        "reasoning": {
+          "context": "all_turns",
+          "effort": "low",
+          "generate_summary": null,
+          "mode": "standard",
+          "summary": null
+        },
+        "safety_identifier": null,
+        "service_tier": "default",
+        "status": "completed",
+        "text": {
+          "format": {
+            "type": "text"
+          },
+          "verbosity": "low"
+        },
+        "top_logprobs": 0,
+        "truncation": "disabled",
+        "usage": {
+          "input_tokens": 8308,
+          "input_tokens_details": {
+            "cache_write_tokens": 8240,
+            "cached_tokens": 0
+          },
+          "output_tokens": 1585,
+          "output_tokens_details": {
+            "reasoning_tokens": 420
+          },
+          "total_tokens": 9893
+        },
+        "user": null,
+        "billing": {
+          "payer": "developer"
+        },
+        "frequency_penalty": 0.0,
+        "presence_penalty": 0.0,
+        "store": false,
+        "tool_usage": {
+          "image_gen": {
+            "input_tokens": 0,
+            "input_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "output_tokens": 0,
+            "output_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "total_tokens": 0
+          },
+          "web_search": {
+            "num_requests": 0
+          }
+        }
+      }
+    },
+    {
+      "stage": "calculate",
+      "status": "completed",
+      "incomplete_reason": null,
+      "duration_seconds": 19.040917606005678,
+      "input_tokens": 8371,
+      "output_tokens": 1829,
+      "total_tokens": 10200,
+      "web_search_calls": 0,
+      "web_search_requests": 0,
+      "code_interpreter_calls": 0,
+      "tool_calls": 0,
+      "code_interpreter_container_count": 0,
+      "code_interpreter_container_ids": [],
+      "code_interpreter_codes": [],
+      "output_text": "### Calculation Pack\n\n| Metric | Formula |\n|---|---|\n| Market Cap | Share Price × Shares Outstanding |\n| Net Debt | Debt − Cash |\n| Enterprise Value | Market Cap + Net Debt |\n| LTM Net Income | FY2025 + 2026 YTD − 2025 YTD |\n| LTM EBITDA | (FY2025 Operating Income + 2026 YTD Operating Income − 2025 YTD Operating Income) + (FY2025 D&A + 2026 YTD D&A − 2025 YTD D&A) |\n\n### Table 1 – Company Data\n\n| Company | Share Price | Shares Outstanding | Market Cap | Cash | Debt | Net Debt | Enterprise Value | LTM EBITDA | LTM Net Income |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| Lear | N/A | 49.325m | N/A | $1,000.6m | $2,746.2m | $1,745.6m | N/A | N/A | N/A |\n| BorgWarner | N/A | 203.666m | N/A | $2,448.0m | $3,868.0m | $1,420.0m | N/A | N/A | N/A |\n| Adient | N/A | 77.097m | N/A | $924.0m | $2,388.0m | $1,464.0m | N/A | N/A | N/A |\n| Visteon | N/A | 26.695m | N/A | $648.0m | N/A | N/A | N/A | N/A | N/A |\n| Gentex | N/A | 210.683m | N/A | $233.4m | $3.7m | $(229.7)m | N/A | N/A | N/A |\n\n### Table 2 – Peer Multiples\n\n| Company | EV / EBITDA LTM | P / E LTM |\n|---|---:|---:|\n| BorgWarner | N/A | N/A |\n| Adient | N/A | N/A |\n| Visteon | N/A | N/A |\n| Gentex | N/A | N/A |\n\n### Table 3 – Peer Statistics\n\n| Statistic | EV / EBITDA LTM | P / E LTM |\n|---|---:|---:|\n| Average | N/A | N/A |\n| Median | N/A | N/A |\n| Maximum | N/A | N/A |\n| Minimum | N/A | N/A |\n\n### Table 4 – Lear Valuation\n\n| Metric | Value |\n|---|---:|\n| Median EV / EBITDA | N/A |\n| Implied Enterprise Value | N/A |\n| Implied Equity Value | N/A |\n| Implied Share Price from EV / EBITDA | N/A |\n| Median P / E | N/A |\n| Implied Share Price from P / E | N/A |\n\n### Table 5 – Source Map\n\n| Company | Share Price Source | Shares Source | FY2025 Source | Current 2026 Interim Source | Prior-Year Comparative Source |\n|---|---|---|---|---|---|\n| Lear | https://stockanalysis.com/stocks/lea/history/ | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm |\n| BorgWarner | https://stockanalysis.com/stocks/bwa/history/ | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | N/A | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm |\n| Adient | https://stockanalysis.com/stocks/adnt/history/ | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054125000152/adnt-20250930.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm |\n| Visteon | https://stockanalysis.com/stocks/vc/history/ | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000023/visteon202510-k.pdf | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm |\n| Gentex | https://stockanalysis.com/stocks/gntx/history/ | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | N/A | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm |",
+      "raw_response": {
+        "id": "resp_06bced495fd7e1cb016aa134251d7887d2ad71cc4a1d1355e4",
+        "created_at": 1788949541.0,
+        "error": null,
+        "incomplete_details": null,
+        "instructions": "You are the calculation stage of a controlled finance research workflow.\n\nUse the benchmark task and the supplied NORMALIZED DATASET. Do not research for replacement data and do not independently verify the source evidence. Calculate only from the supplied normalized inputs and the benchmark's frozen formulas.\n\nRequired calculations include:\n- Market Cap = Share Price × Shares Outstanding\n- Net Debt = Debt − Cash\n- Enterprise Value = Market Cap + Net Debt\n- LTM Net Income = FY2025 + current 2026 YTD − corresponding 2025 YTD\n- LTM Operating Income = FY2025 + current 2026 YTD − corresponding 2025 YTD\n- LTM D&A = FY2025 + current 2026 YTD − corresponding 2025 YTD\n- LTM EBITDA = LTM Operating Income + LTM D&A\n- peer EV / EBITDA LTM\n- peer P / E LTM\n- requested peer statistics\n- Lear implied valuation outputs required by the benchmark\n\nUse the available computational tool where the model judges it useful, exactly as in the tool-augmented condition. If a required upstream input is N/A, propagate N/A rather than filling the gap. Return a transparent CALCULATION PACK with inputs used, formulas, and outputs. Do not perform a reviewer/correction pass.",
+        "metadata": {},
+        "model": "gpt-5.6-terra",
+        "object": "response",
+        "output": [
+          {
+            "id": "rs_06bced495fd7e1cb016aa1342691f887d29bb46c8984a42ce3",
+            "summary": [],
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABqoTQ3oB9Xau-K3qLMSPMr3_TfAOmb_5i_G-6LYVsTdz729l2X4M13AfYQSxbzY3V_1TdlYevwoJw-1ocMustwfl5JaP_IPuwl1b01fHzJBY_F9vSW_q9bMucOJY0JIP7Usx51_5McgcOAHO0C3K6XKVHYo0yO0etLeUH90QFhz5bcnhwCOigkeHTIMrXzN0ZfWV6J9qcBntM5jLseznevIduiNcHYXkP6_WEERjIJrdFN8eGEWD4KQs5PywQVWirSCCYWY0i_hvQ71kdm6UAUuyw1w-yPhTxIrmeH8qWD_iVJAKzqclgxiPEEe9Of8XSABOD0cf4cDGVQUSIGxTV-jEzQnr1vUWRJyXXEFtPAxQZrFO7aQ0_5VFoiQUOT4ot19q2JczOfHyXaMg-p5dTEnpxgBdTT5t1ebxAxI6AY_8_nB2uHn9InKSQc8sZf1DrzwdT6IrCPqxeF4pe7jRMDbUmn3DFCWrxbQE9FySKix3CzVNi3PF_DAf239InERjvCSJt2jbwyVsqXx_ftTOUvaVhyqH_-1sfStSJ-PjspYoZb9jh6c48jbuIBz3EXShiqFdcJRl7wD_5lWEO15AL4Jiofi46nrxKYPNRvLLM1x6jdUs50TTEPgg3SX3Ti6LxmaCiuOCAzuIw15irCqArSOvpvoCPGdX8f4Ukw_Ga67v3opxuOF8Eaqo5sp7K7g79hEh1vh9RKMiUDnIt4vT2pcBMbDqeXpHrEKRIiKbG-rbr7NgSwYn7KkocjhrGAmeOLq3jR-TwUhubr_40zagBpTVySDJW5ThwPNs8G5BUOvRk5wD6WuwNUqbE6Y1G_P6uSHXYp2-TCsH6CZiiviLPbFnCqdM8fvM30P6hZ3-q8Sloi21Paa7FMqeMWTNfBwKkcpWEvLVPPDEuhY6TL8qctVKAyEX3tiHStMx-ctlpaAtnB1xuQ0jeUtWZ5HPlkOq3xL_fEPYhsgirquY8mSb0FE0wdA92SLrprWEAhoIonabJTsv6satY-5dzohbH7ZbByqgvP4pnbl2GhSKY5oO97yGT0D2ym4tKSPDqRJ8m24JuyFCPpYxeTUrq0JQxgZ-Zq5ynwUw3BTB7fp-dfln02rLkcZDsjkA8_00hVqpHUfqWLQie3BLjAlmGh1xJOSlrsCe5Lm73cBqxB8Qn2KKBuM5UQBsfSExCl-SLKUDjfB7MaL1NgxcNf3Lvul8OPuqYCYHOcndCBTHdXCoN0y0sfy_MmlBDcle4VUl0HwJ3-IX_i-8AEGD6iOvEOsAgToBgrUo-o0Q2SwlddTLvawHvZtqseObs8T1n0N_HaydJikQYrJmlo_6rZIhuimVllNaLcH9SpU-qXTU96bzzTOnx9fQ6v1_UqJzXojUlKv7-9MUWh3_9_2W1Esmz1GVPmsogtgZWdSKRcamqgTvuJpfg3zect2177JPkI1eI33XPR4BV5OuKZhCTZZbUeBwQyAoTJV9_pSTSWU_sO9fUBuTXJa5yXy83NkgYnwuAnudVWsPogMkoWuxm3u1TGRdPWP-y-gB8iB0bZNZQLMaxDTUHB-JGqF05WAmG4qyKCTN5o0h6lBwm-vwMRiQd5A3fC9fRIY6-yFqZSELRInyHIX10KAuU-8yXcyJqbqNuXsCeby1P5ctmSZmfW2PPMOZ5wqMoUxhYnBbHRdo7whpgkcdcdKt4ZvZ4qR_oso5B8evnM8j8Fuz6j_xo31BpdCT5aTQLl5_KdFGPf1s1lGgOXVxmeV2x23gR_BvSt_ygiorGvXbeOgPFdIddKhBP7L3tcG1KNQKAn1LXIQxcsQKFS9w4QV7i8sz7UNXT0HhcgwF0qYvjRAq0m_ArK15A7BzY6Won_AgWUTqh3GezCBj7i8X-dljgoWMfuDp5Lo5xhfCGYMvrxCTzFnqBfwLRXw_vFfmlQjNWoyrSSrSNLzWZLtQd2Qp5uZL9ggKAG0JWDKWne2GoE_H-LIJpqgiEeTm_7lrui63Lz8GFAodLQ_ZvD380cmTnupvA9n1mhVgO-wSrbyM1-mZs02JhL-gDZTu6xc3N7k7Dmu93H7RcfAZZ_Ob1YKkrDWxlAoWQgcYor67jliKLX5QWDMNYJs_TZDDjo6dV4rEBQOpZJTE60gfncss0cj1f4BIWo58n_d9bcMJw1LLuCqiMNvqmjkqCkczS0d1InaQAcJVaWvESQr6ha1p-kyTX-asS7EcjSEGbvBw9g9OoE2gLatjNzZOjDOk3rs1Na1AkPHesNxJhB2Bk_NA73F8zxYjVumOYNR7E5mCKbkoeaOtqQH0ptju5jPbmpOgCS60q_a_3jIP_tDHHWm_MVsmhR-T6zEiT9nFmHiwl0zuoHL8IPIwr-Gi1PjrpMFSal6gqPjs1AynOf4nWRU_0Vd8-TFeb8QfQE81ojQ3kps98ziVISjKXshrUNlpI8-pIvFviBQfaQceS4GlCQaJh_jb3RZ7Vw1fPn7g53aW_U3_6uGG0dHEumWkkpBXDrUkbtnJ2Sr-zEwyUvjMAwzMvdIta5XatX_RM-9NrP2b3pbi9QLkp6ETar1Rf-e2MGlk1pc9QC6rCCgrDUYnafzWH-nrAb9-_oa3we3kPMRSQmMps1aeqrnTFG7pd6fBYf4kwUnexnnH2k_6q3_9zkSgEta8yGBX9ZTguHKCR0FlGynjt5GvanllWWKjG0GMYvuyJBN89pEGeCiKX5eiD176p1MXdf9DS2E8nIx0GCoIvVjPCdENReXowhOK_Scp1q6shuKjXSQ9hXtr29nCMgE03qCkuFH_xnA1f9CFKtEQ_dhPqEJE2irv_a3nRCi69k77Tlo6qraRBTYOCPBzA1PLJjNUsWid0QBh8Pe1k2ZJH15Zrv6i1-jwSc_Avi4VPM6DXjdb5SSsrowlH88DOxxkPcre3y5dzxdIAoun94kOuEw8Gt8IXQTyX-hbLaLM_qLnhttMz6xx46Q1pYFrwRS3eYsxDMmq-yDECXhw80XiBLknxG2I7y5ggFHu87y-ddP8VBHHqOh85IYtuobxvoN2VNFRA4u7D-Cl-QaRKM-xnKECvGSajQQsqmXpxsTFKrhx6CCuOqdxHkCaVVcstoiv-rqbB3QZ_Ouy4-mBsyLLuKANPhTn221fpIVbypqub6ROu3SVItg9DOHwkSP9sWVbkOJr0-O5-d9E-RdhDqWheMa8myxFygdzKa2dATqe10CS2-GEgzKRcpuV0hqsOCF-PkKoOi4pPD70EVrQlXA7zs5gbKojnBSz9kruZgcS1r8RDHqr2ZEUFLqTQPofeDwo9v_hcNjMHjXBSjxj1m9J58T93yrlJmwUn6Yhi70sDg1CnMAtCU5C-5pdUPxuRtLeoOBMSkxkm_7sznL07buJtgakjOJHiEloURXZwyquyjnZKTKlRV3-C4OBnSAjGZDUZdbFiLNAvTPt1wkYEj94jxWiQbZJxDv2QdaTwLxrLJG-A9DR1F0R8CPOA0wPf3VgUHDh2Has2GnheHCnCJSMibZAnhdNukgcAR3LILp6gTw63ci-7VFrjcrvJ_G38drm8srvpAv80vNieCsRMkfJHODEcod4fhUev1WIM1aA6nftLNuihueElMPTGWuZV4nvOxp5oiTkfZ97ksFKVRS8vfYTFtDJKs9axAY5xOJOUPBqt3_WC5Mn3auBBK3ygsRNES9hM5h9dMeYBGVbdkjPXkYDir035TXMOAIY92ka7yiNb2jmjjmuujMNeXiivrpdOkiPt8IdTDRYoEUHRMGHAWwcITFm92sZbk1wiSigzGrWcxB44TsTQbXkB_31HK9oqUKN4eNZAIgkqA9yFOiZPfz8sCAKCx09DP3aJZ-MeY0i91WdXgRQYGorItMNa63g0uv2jZ28bPRephBz_Uq5EnjrMyXKvS40t3dLBsELUQSEzOiULhqAK-gJg0v6la6Ng6CYoybVtwrQieUKwOg60CmI5EX0cRYN7hKaXui4HZbajSKVlufan6nKljDxboq5rg5MYil3IEx0uPkNQ_sjQRGG6V-zvefj21-wEcHbmiMuTrBXnUgeoOZU0NKhFZ4hq4iHo8aB63BJDkOKeaaJBO4Wl9c1sGGqjVnAs4b9K_YbYzjg4m3krd64qXvvum6w9NLKU62vtDMWqVkzelcT8AlfxzJFB090Hryrn-ue23iZpPxxH24WkJQl-4-4TPLks0P4d0F9eQdeyxAns2AgAwayWKOIe0W3_ZzsLhtLnts4zhQPVbP67EGR9arpmnYdp2p3KLN6CagxbUMcsZYKAWkXmAaMnspdSXI0NGzUr5tZaI8pLhXiUT2lES_tNvC8WJbN1Y7qlcPAcOVYpc5O8P-v7sXyvXv5jYM70uH1Zzvg2dahh7guozLbRsynSREj8UYWzWcV_5KgU4P3BZxR4H4uNFK6aGzmqCOvbIBxCR3AD3cC2pz-yM9cNSIqnCZ42brodRX70_5yTLqWuyO9za3If2b-TZk-b_F8-_FVBh9pRP7jH5Gk1PfcrC-c__e1ihvNzl2Q==",
+            "status": null
+          },
+          {
+            "id": "msg_06bced495fd7e1cb016aa1342f3c6887d2a312c194cfbbc5ce",
+            "content": [
+              {
+                "annotations": [],
+                "text": "### Calculation Pack\n\n| Metric | Formula |\n|---|---|\n| Market Cap | Share Price × Shares Outstanding |\n| Net Debt | Debt − Cash |\n| Enterprise Value | Market Cap + Net Debt |\n| LTM Net Income | FY2025 + 2026 YTD − 2025 YTD |\n| LTM EBITDA | (FY2025 Operating Income + 2026 YTD Operating Income − 2025 YTD Operating Income) + (FY2025 D&A + 2026 YTD D&A − 2025 YTD D&A) |\n\n### Table 1 – Company Data\n\n| Company | Share Price | Shares Outstanding | Market Cap | Cash | Debt | Net Debt | Enterprise Value | LTM EBITDA | LTM Net Income |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| Lear | N/A | 49.325m | N/A | $1,000.6m | $2,746.2m | $1,745.6m | N/A | N/A | N/A |\n| BorgWarner | N/A | 203.666m | N/A | $2,448.0m | $3,868.0m | $1,420.0m | N/A | N/A | N/A |\n| Adient | N/A | 77.097m | N/A | $924.0m | $2,388.0m | $1,464.0m | N/A | N/A | N/A |\n| Visteon | N/A | 26.695m | N/A | $648.0m | N/A | N/A | N/A | N/A | N/A |\n| Gentex | N/A | 210.683m | N/A | $233.4m | $3.7m | $(229.7)m | N/A | N/A | N/A |\n\n### Table 2 – Peer Multiples\n\n| Company | EV / EBITDA LTM | P / E LTM |\n|---|---:|---:|\n| BorgWarner | N/A | N/A |\n| Adient | N/A | N/A |\n| Visteon | N/A | N/A |\n| Gentex | N/A | N/A |\n\n### Table 3 – Peer Statistics\n\n| Statistic | EV / EBITDA LTM | P / E LTM |\n|---|---:|---:|\n| Average | N/A | N/A |\n| Median | N/A | N/A |\n| Maximum | N/A | N/A |\n| Minimum | N/A | N/A |\n\n### Table 4 – Lear Valuation\n\n| Metric | Value |\n|---|---:|\n| Median EV / EBITDA | N/A |\n| Implied Enterprise Value | N/A |\n| Implied Equity Value | N/A |\n| Implied Share Price from EV / EBITDA | N/A |\n| Median P / E | N/A |\n| Implied Share Price from P / E | N/A |\n\n### Table 5 – Source Map\n\n| Company | Share Price Source | Shares Source | FY2025 Source | Current 2026 Interim Source | Prior-Year Comparative Source |\n|---|---|---|---|---|---|\n| Lear | https://stockanalysis.com/stocks/lea/history/ | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm |\n| BorgWarner | https://stockanalysis.com/stocks/bwa/history/ | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | N/A | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm |\n| Adient | https://stockanalysis.com/stocks/adnt/history/ | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054125000152/adnt-20250930.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm |\n| Visteon | https://stockanalysis.com/stocks/vc/history/ | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000023/visteon202510-k.pdf | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm |\n| Gentex | https://stockanalysis.com/stocks/gntx/history/ | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | N/A | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm |",
+                "type": "output_text",
+                "logprobs": []
+              }
+            ],
+            "role": "assistant",
+            "status": "completed",
+            "type": "message",
+            "phase": "final_answer"
+          }
+        ],
+        "parallel_tool_calls": true,
+        "temperature": 1.0,
+        "tool_choice": "auto",
+        "tools": [
+          {
+            "container": {
+              "type": "auto",
+              "file_ids": null,
+              "memory_limit": null,
+              "network_policy": null
+            },
+            "type": "code_interpreter",
+            "allowed_callers": null
+          },
+          {
+            "type": "web_search",
+            "external_web_access": null,
+            "filters": {
+              "allowed_domains": [
+                "sec.gov",
+                "stockanalysis.com"
+              ]
+            },
+            "search_context_size": "low",
+            "user_location": {
+              "city": null,
+              "country": "US",
+              "region": null,
+              "timezone": null,
+              "type": "approximate"
+            },
+            "return_token_budget": "default",
+            "search_content_types": [
+              "text"
+            ]
+          }
+        ],
+        "top_p": 0.98,
+        "background": false,
+        "completed_at": 1788949559.0,
+        "conversation": null,
+        "max_output_tokens": 8000,
+        "max_tool_calls": 3,
+        "moderation": null,
+        "previous_response_id": null,
+        "prompt": null,
+        "prompt_cache_diagnostics": null,
+        "prompt_cache_key": null,
+        "prompt_cache_options": null,
+        "prompt_cache_retention": "24h",
+        "reasoning": {
+          "context": "all_turns",
+          "effort": "low",
+          "generate_summary": null,
+          "mode": "standard",
+          "summary": null
+        },
+        "safety_identifier": null,
+        "service_tier": "default",
+        "status": "completed",
+        "text": {
+          "format": {
+            "type": "text"
+          },
+          "verbosity": "low"
+        },
+        "top_logprobs": 0,
+        "truncation": "disabled",
+        "usage": {
+          "input_tokens": 8371,
+          "input_tokens_details": {
+            "cache_write_tokens": 8303,
+            "cached_tokens": 0
+          },
+          "output_tokens": 1829,
+          "output_tokens_details": {
+            "reasoning_tokens": 516
+          },
+          "total_tokens": 10200
+        },
+        "user": null,
+        "billing": {
+          "payer": "developer"
+        },
+        "frequency_penalty": 0.0,
+        "presence_penalty": 0.0,
+        "store": false,
+        "tool_usage": {
+          "image_gen": {
+            "input_tokens": 0,
+            "input_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "output_tokens": 0,
+            "output_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "total_tokens": 0
+          },
+          "web_search": {
+            "num_requests": 0
+          }
+        }
+      }
+    },
+    {
+      "stage": "finalize",
+      "status": "completed",
+      "incomplete_reason": null,
+      "duration_seconds": 9.95227335600066,
+      "input_tokens": 10631,
+      "output_tokens": 1152,
+      "total_tokens": 11783,
+      "web_search_calls": 0,
+      "web_search_requests": 0,
+      "code_interpreter_calls": 0,
+      "tool_calls": 0,
+      "code_interpreter_container_count": 0,
+      "code_interpreter_container_ids": [],
+      "code_interpreter_codes": [],
+      "output_text": "| Company | Share Price | Shares Outstanding | Market Cap | Cash | Debt | Net Debt | Enterprise Value | LTM EBITDA | LTM Net Income |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| Lear | N/A | 49.325m | N/A | $1,000.6m | $2,746.2m | $1,745.6m | N/A | N/A | N/A |\n| BorgWarner | N/A | 203.666m | N/A | $2,448.0m | $3,868.0m | $1,420.0m | N/A | N/A | N/A |\n| Adient | N/A | 77.097m | N/A | $924.0m | $2,388.0m | $1,464.0m | N/A | N/A | N/A |\n| Visteon | N/A | 26.695m | N/A | $648.0m | N/A | N/A | N/A | N/A | N/A |\n| Gentex | N/A | 210.683m | N/A | $233.4m | $3.7m | $(229.7)m | N/A | N/A | N/A |\n\n| Company | EV / EBITDA LTM | P / E LTM |\n|---|---:|---:|\n| BorgWarner | N/A | N/A |\n| Adient | N/A | N/A |\n| Visteon | N/A | N/A |\n| Gentex | N/A | N/A |\n\n| Statistic | EV / EBITDA LTM | P / E LTM |\n|---|---:|---:|\n| Average | N/A | N/A |\n| Median | N/A | N/A |\n| Maximum | N/A | N/A |\n| Minimum | N/A | N/A |\n\n| Metric | Value |\n|---|---:|\n| Median EV / EBITDA | N/A |\n| Implied Enterprise Value | N/A |\n| Implied Equity Value | N/A |\n| Implied Share Price from EV / EBITDA | N/A |\n| Median P / E | N/A |\n| Implied Share Price from P / E | N/A |\n\n| Company | Share Price Source | Shares Source | FY2025 Source | Current 2026 Interim Source | Prior-Year Comparative Source |\n|---|---|---|---|---|---|\n| Lear | https://stockanalysis.com/stocks/lea/history/ | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm |\n| BorgWarner | https://stockanalysis.com/stocks/bwa/history/ | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | N/A | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm |\n| Adient | https://stockanalysis.com/stocks/adnt/history/ | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054125000152/adnt-20250930.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm |\n| Visteon | https://stockanalysis.com/stocks/vc/history/ | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000023/visteon202510-k.pdf | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm |\n| Gentex | https://stockanalysis.com/stocks/gntx/history/ | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | N/A | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm |",
+      "raw_response": {
+        "id": "resp_01d45ba4cf266fd0016aa1343817d087d2a977836c9faea3fb",
+        "created_at": 1788949560.0,
+        "error": null,
+        "incomplete_details": null,
+        "instructions": "You are the finalization stage of a controlled finance research workflow.\n\nUsing the benchmark task, EVIDENCE PACK, NORMALIZED DATASET, and CALCULATION PACK, produce the final answer in exactly the output schema requested by the benchmark task.\n\nCritical boundaries:\n- Do not re-research.\n- Do not independently verify or review previous stages.\n- Do not correct upstream values by applying a new reviewer pass.\n- Do not introduce new definitions.\n- If an upstream value is N/A, keep the downstream result N/A where required.\n- Preserve exact source URLs in the Source Map.\n- Output only the requested final benchmark tables and nothing else.\n\nThis is formatting/finalization, not verification. Independent verification is reserved for S3.",
+        "metadata": {},
+        "model": "gpt-5.6-terra",
+        "object": "response",
+        "output": [
+          {
+            "id": "msg_01d45ba4cf266fd0016aa1343948c087d296b8f71a041c68ca",
+            "content": [
+              {
+                "annotations": [],
+                "text": "| Company | Share Price | Shares Outstanding | Market Cap | Cash | Debt | Net Debt | Enterprise Value | LTM EBITDA | LTM Net Income |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| Lear | N/A | 49.325m | N/A | $1,000.6m | $2,746.2m | $1,745.6m | N/A | N/A | N/A |\n| BorgWarner | N/A | 203.666m | N/A | $2,448.0m | $3,868.0m | $1,420.0m | N/A | N/A | N/A |\n| Adient | N/A | 77.097m | N/A | $924.0m | $2,388.0m | $1,464.0m | N/A | N/A | N/A |\n| Visteon | N/A | 26.695m | N/A | $648.0m | N/A | N/A | N/A | N/A | N/A |\n| Gentex | N/A | 210.683m | N/A | $233.4m | $3.7m | $(229.7)m | N/A | N/A | N/A |\n\n| Company | EV / EBITDA LTM | P / E LTM |\n|---|---:|---:|\n| BorgWarner | N/A | N/A |\n| Adient | N/A | N/A |\n| Visteon | N/A | N/A |\n| Gentex | N/A | N/A |\n\n| Statistic | EV / EBITDA LTM | P / E LTM |\n|---|---:|---:|\n| Average | N/A | N/A |\n| Median | N/A | N/A |\n| Maximum | N/A | N/A |\n| Minimum | N/A | N/A |\n\n| Metric | Value |\n|---|---:|\n| Median EV / EBITDA | N/A |\n| Implied Enterprise Value | N/A |\n| Implied Equity Value | N/A |\n| Implied Share Price from EV / EBITDA | N/A |\n| Median P / E | N/A |\n| Implied Share Price from P / E | N/A |\n\n| Company | Share Price Source | Shares Source | FY2025 Source | Current 2026 Interim Source | Prior-Year Comparative Source |\n|---|---|---|---|---|---|\n| Lear | https://stockanalysis.com/stocks/lea/history/ | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm | https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm |\n| BorgWarner | https://stockanalysis.com/stocks/bwa/history/ | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | N/A | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm | https://www.sec.gov/Archives/edgar/data/908255/000090825526000051/bwa-20260630.htm |\n| Adient | https://stockanalysis.com/stocks/adnt/history/ | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054125000152/adnt-20250930.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm | https://www.sec.gov/Archives/edgar/data/1670541/000167054126000093/adnt-20260630.htm |\n| Visteon | https://stockanalysis.com/stocks/vc/history/ | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000023/visteon202510-k.pdf | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm | https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm |\n| Gentex | https://stockanalysis.com/stocks/gntx/history/ | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | N/A | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm | https://www.sec.gov/Archives/edgar/data/355811/000035581126000048/gntx-20260630.htm |",
+                "type": "output_text",
+                "logprobs": []
+              }
+            ],
+            "role": "assistant",
+            "status": "completed",
+            "type": "message",
+            "phase": "final_answer"
+          }
+        ],
+        "parallel_tool_calls": true,
+        "temperature": 1.0,
+        "tool_choice": "auto",
+        "tools": [
+          {
+            "container": {
+              "type": "auto",
+              "file_ids": null,
+              "memory_limit": null,
+              "network_policy": null
+            },
+            "type": "code_interpreter",
+            "allowed_callers": null
+          },
+          {
+            "type": "web_search",
+            "external_web_access": null,
+            "filters": {
+              "allowed_domains": [
+                "sec.gov",
+                "stockanalysis.com"
+              ]
+            },
+            "search_context_size": "low",
+            "user_location": {
+              "city": null,
+              "country": "US",
+              "region": null,
+              "timezone": null,
+              "type": "approximate"
+            },
+            "return_token_budget": "default",
+            "search_content_types": [
+              "text"
+            ]
+          }
+        ],
+        "top_p": 0.98,
+        "background": false,
+        "completed_at": 1788949569.0,
+        "conversation": null,
+        "max_output_tokens": 8000,
+        "max_tool_calls": 2,
+        "moderation": null,
+        "previous_response_id": null,
+        "prompt": null,
+        "prompt_cache_diagnostics": null,
+        "prompt_cache_key": null,
+        "prompt_cache_options": null,
+        "prompt_cache_retention": "24h",
+        "reasoning": {
+          "context": "all_turns",
+          "effort": "low",
+          "generate_summary": null,
+          "mode": "standard",
+          "summary": null
+        },
+        "safety_identifier": null,
+        "service_tier": "default",
+        "status": "completed",
+        "text": {
+          "format": {
+            "type": "text"
+          },
+          "verbosity": "low"
+        },
+        "top_logprobs": 0,
+        "truncation": "disabled",
+        "usage": {
+          "input_tokens": 10631,
+          "input_tokens_details": {
+            "cache_write_tokens": 10563,
+            "cached_tokens": 0
+          },
+          "output_tokens": 1152,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 11783
+        },
+        "user": null,
+        "billing": {
+          "payer": "developer"
+        },
+        "frequency_penalty": 0.0,
+        "presence_penalty": 0.0,
+        "store": false,
+        "tool_usage": {
+          "image_gen": {
+            "input_tokens": 0,
+            "input_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "output_tokens": 0,
+            "output_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "total_tokens": 0
+          },
+          "web_search": {
+            "num_requests": 0
+          }
+        }
+      }
+    }
+  ]
+}

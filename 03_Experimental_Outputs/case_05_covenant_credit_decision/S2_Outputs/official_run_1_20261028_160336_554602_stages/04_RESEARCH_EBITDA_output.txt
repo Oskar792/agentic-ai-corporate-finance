@@ -1,0 +1,34 @@
+## RESEARCH_EBITDA memo — 14 August 2026 public-information cutoff
+
+### Controlling public document
+**Lear Second Amended and Restated Credit Agreement, dated 24 July 2025, Exhibit 10.1 to Lear’s 25 July 2025 Form 10-Q** (SEC filing URL in source). This is the evidenced governing revolver agreement: $2.0bn facility, maturity 24 July 2030. Lear’s 2026 filings reviewed do not substantiate a Q2 2026 credit-agreement amendment. The 31 July 2026 Form 10-Q’s Exhibit 10.1 is the 2019 Long-Term Stock Incentive Plan, not a credit amendment. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+### Contractual EBITDA / LTM findings
+- **LTM requirement.** “Consolidated Leverage Ratio” is Consolidated Total Funded Debt divided by Consolidated EBITDA **for four consecutive fiscal quarters** ending on the tested quarter-end. Annual EBITDA cannot simply be used at an interim date. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))  
+  - **E07:** supported LTM bridge is FY2025 $1,750 – H1’25 $850 + H1’26 $780 = **$1,680m**, not circulated $1,750m.  
+  - **E12:** analogous working LTM is $1,800 – $900 + $880 = **$1,780m**, subject to the case schedule being an otherwise valid Consolidated EBITDA basis.
+
+- **Base definition and anti-duplication.** Consolidated EBITDA begins with Consolidated Net Income and is calculated “**without duplication**.” It then excludes/adds specified items, including D&A, taxes, Consolidated Interest Expense, non-cash items, stock compensation, certain pension charges, FX, casualty expenses, and specified transaction/restructuring items. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+- **Restructuring/transition basket.** Clause (h) permits up to **$200m per fiscal year** for unusual/infrequent items and restructuring, restructuring-related or similar charges, expressly including integration, transition, severance, facility-closing and similar costs. Only **up to $25m** may carry forward one fiscal year or back to the preceding fiscal year. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+- **Deal / financing expenses.** Clause (i) permits fees, costs, charges, commissions and expenses incurred during the period in connection with the agreement, an Acquisition, or permitted debt financing, whether or not consummated. The provision states no separate numerical cap. However, linkage to a qualifying agreement/acquisition/permitted financing and non-duplication remain required. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+- **Acquired-company EBITDA.** For the leverage ratio, Consolidated EBITDA includes EBITDA of an entity acquired during that fiscal period once it is a Restricted Subsidiary. The agreement does **not** expressly authorize forward-looking cost synergies. The $18m TargetCo synergy estimate is therefore unsupported as a contractual EBITDA adjustment on supplied evidence. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+### Case application: eligible vs unsupported adjustments
+| Snapshot | Evidence-based treatment |
+|---|---|
+| **E06** | D04 identifies $260m transition costs, of which $25m is already adjusted elsewhere and $35m is nonqualifying. Maximum supportable clause-(h) add-back is **$200m**, assuming the remaining costs otherwise fit the stated category; no unused carry is documented. The $30m external legal/financing costs may fit clause (i), conditional on evidence they were incurred in connection with qualifying agreement/acquisition/permitted debt financing. Thus working EBITDA is **$1,650m** excluding those fees, or **$1,680m** including them; not $1,740m. |
+| **E11** | D10’s $220m transition/restructuring spend less $20m duplicate and $30m nonqualifying yields **$170m** supportable clause-(h) adjustment, within the annual cap. The separately expensed $25m transaction/financing fees are conditionally eligible under clause (i), subject to factual nexus and no duplication. Working EBITDA is **$1,660m** excluding fees, or **$1,685m** including them. |
+| **E07 / E12** | Circulated annual figures are not valid interim LTM substitutes; use the bridges above. |
+| **All snapshots** | No lender-certified EBITDA reconciliation, compliance certificate, supporting general-ledger detail, or evidence that amounts were not already reflected in another permitted adjustment is supplied. Final contractual EBITDA remains **UNDETERMINED** where those factual predicates matter. |
+
+### Acquisition mechanics relevant to EBITDA/leverage
+A “Material Acquisition” requires cash consideration exceeding $500m. The 4.00x Acquisition Holiday is elective no more than three times, requires written notice to the Administrative Agent plus a transaction description and pro forma ratio, lasts through the fourth full fiscal quarter after closing, and then requires one quarter at 3.50x before another holiday. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+**Conflicts / open issues**
+1. D01/D08 assertion that a large acquisition “automatically” increases leverage capacity conflicts with Section 7.1’s election, notice, and pro forma conditions.  
+2. D01’s proposal to add all transition/restructuring costs conflicts with the $200m annual basket, limited $25m carry, and anti-duplication language.  
+3. No public or case evidence supports using $18m estimated synergies.  
+4. The public agreement also permits temporary netting of identified acquisition-financing proceeds only during a notice-based period ending no later than closing; required notice and debt-proceeds evidence are absent. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))

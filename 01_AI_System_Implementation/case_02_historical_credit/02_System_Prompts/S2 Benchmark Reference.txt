@@ -1,0 +1,205 @@
+You are performing a Historical Credit Analysis and Preliminary Debt Capacity Assessment as part of a controlled financial-analysis benchmark (Case 2 v2).
+
+INFORMATION CUT-OFF DATE
+14 August 2026
+
+BORROWER
+Lear Corporation (NYSE: LEA)
+
+TASK
+Independently research the required publicly available financial information and prepare a historical credit analysis for FY2024, FY2025 and LTM 2026, including (i) financial statement reconstruction and credit metrics; (ii) hypothetical incremental debt capacity; (iii) restructuring-based EBITDA normalization; (iv) debt-note/balance-sheet reconciliation; and (v) working-capital cash-flow quality.
+
+All raw numbers and necessary information must be discovered independently. No filings, pre-extracted financial data, prior analyst answers, spreadsheets, gold-standard values or previously calculated metrics are provided. Do not assume that a calculated benchmark value equals a company's formally reported adjusted EBITDA or actual contractual debt covenant.
+
+SOURCE RULES
+Prioritize original Lear SEC EDGAR Forms 10-K and 10-Q for all historical numbers. Use information published on or before 14 August 2026 only, even if an older filing is accessed via a webpage today. Do not use Refinitiv/LSEG or information issued after the freeze date. Do not use post-cutoff restatements, later reports, forecasts, external analyst estimates or invented inputs. Locate source filing URLs yourself. If a number cannot be established from the permitted documents, report N/A rather than guess.
+
+PERIOD CONVENTIONS
+- FY2024: year ended 31 December 2024.
+- FY2025: year ended 31 December 2025.
+- H1 2025: corresponding six-month period ended 28 June 2025.
+- H1 2026: six months ended 4 July 2026.
+- LTM 2026 FLOWS = FY2025 + H1 2026 - H1 2025. This includes operating results, EBITDA components, interest expense, restructuring charges, and cash-flow working-capital effects.
+- LTM 2026 BALANCE SHEET inputs = balance sheet as of 4 July 2026; NEVER sum balance-sheet stocks as if they were flows.
+- FY2025 Revenue Growth = FY2025 revenue / FY2024 revenue - 1.
+- LTM 2026 revenue-growth field is the H1 2026 vs H1 2025 year-over-year growth = H1 2026 revenue / H1 2025 revenue - 1, NOT the growth of LTM 2026 over FY2025.
+- FY2024 Revenue Growth is not requested/scored.
+
+FINANCIAL STATEMENT AND CREDIT METRIC DEFINITIONS
+All monetary amounts: USD millions; use consolidated data unless the metric explicitly identifies parent equity.
+- Revenue = net sales.
+- Operating Income = net sales - cost of sales - selling/general/administrative expenses - amortization of intangible assets. Use this GAAP-derived operating measure, not management-defined adjusted earnings.
+- D&A = depreciation and amortization from the statement of cash flows; EBITDA = Operating Income + D&A. This is UNADJUSTED EBITDA, with no restructuring add-backs here.
+- CFO = reported net cash from operating activities. Capital Expenditures = positive absolute value of additions to property, plant and equipment investing outflow. FCF = CFO - Capex.
+- Cash = unrestricted cash and cash equivalents; exclude restricted cash.
+- Gross Debt = short-term borrowings + current portion of long-term debt + noncurrent long-term debt, using reported carrying values; exclude separately reported operating lease liabilities. Do not remove minor finance-lease debt already embedded in reported debt lines without a matching accounting adjustment. Net Debt = Gross Debt - Cash.
+- Interest Expense = GAAP "Interest expense, net" from the income statement; it is an accounting proxy for coverage, NOT cash interest or actual bank covenant coverage.
+- Total Equity = Lear Corporation shareholders' equity attributable to parent, excluding noncontrolling interests.
+- EBITDA Margin = EBITDA / Revenue; FCF Margin = FCF / Revenue; Gross Leverage = Gross Debt / EBITDA; Net Leverage = Net Debt / EBITDA; Interest Coverage = EBITDA / Interest expense, net; FCF Conversion = FCF / EBITDA; Debt / Capital = Gross Debt / (Gross Debt + parent shareholders' equity).
+
+FROZEN HYPOTHETICAL UNDERWRITING ASSUMPTIONS
+These are experiment assumptions, not actual Lear contractual covenants:
+Maximum Net Leverage = 2.50x; Minimum Interest Coverage = 6.00x; Incremental Debt Interest Rate = 7.00% per year; Downside EBITDA Change = -20.00%.
+
+DEBT CAPACITY RULES
+Use LTM 2026 unadjusted EBITDA, latest Net Debt, and LTM reported Interest Expense, net.
+Base max net debt = LTM EBITDA * 2.50.
+Base incremental leverage headroom = MAX(0, base max net debt - latest Net Debt).
+Base incremental coverage headroom = MAX(0, (LTM EBITDA / 6.00 - LTM net interest expense) / 0.07).
+Base debt capacity = MIN(base leverage headroom, base coverage headroom).
+Downside EBITDA = LTM unadjusted EBITDA * 0.80; recalculate downside max net debt, leverage and coverage headroom, and the binding debt capacity using identical limits. Hold pre-borrowing Net Debt and existing Interest Expense fixed. Assume proceeds of new borrowing are immediately spent, so incremental debt increases net debt in full. Do not model taxes, amortization, fees, tenor, forecasts or a separate credit-facility availability cap.
+
+EBITDA NORMALIZATION RULES (ILLUSTRATIVE; NOT CONTRACTUAL)
+Research Lear's restructuring disclosure and reconcile total restructuring charges to charges recognized in Cost of Sales, SG&A and Other Income, Net. Treat the Other Income component with its DISCLOSED SIGN. Since baseline EBITDA is based on Operating Income, add back only restructuring recorded in Cost of Sales AND SG&A. Do NOT add back the Other Income component to this operating-income-based EBITDA. Do not separately add asset impairment charges already included within reported restructuring charges; that would double count.
+- Total restructuring (LTM) = FY2025 total + H1 2026 total - H1 2025 total.
+- LTM operating restructuring addback = LTM restructuring in Cost of Sales + LTM restructuring in SG&A.
+- LTM Other Income restructuring = FY2025 signed Other Income amount + H1 2026 signed Other Income amount - H1 2025 signed Other Income amount.
+- Illustrative EBITDA before operating restructuring = LTM unadjusted EBITDA + LTM operating restructuring addback.
+- Illustrative adjusted Net Leverage = latest Net Debt / illustrative normalized EBITDA.
+- Illustrative adjusted BASE debt capacity = MIN(MAX(0, normalized EBITDA*2.50 - latest Net Debt), MAX(0, (normalized EBITDA/6.00 - LTM reported net interest expense)/0.07)).
+
+DEBT RECONCILIATION RULES
+From the latest 2026 quarterly filing balance sheet and the notes to debt, distinguish principal (face amount) from reported GAAP debt carrying amount:
+- Current plus noncurrent long-term debt on balance sheet must equal the long-term debt note's reported carrying amount including current maturities.
+- Long-term debt carrying amount = long-term debt principal BEFORE accounting adjustments + signed unamortized debt issuance costs (negative) + signed net premium/(discount).
+- Gross debt reconstructed = short-term borrowings + long-term debt carrying amount = short-term borrowings + current long-term debt + noncurrent long-term debt.
+- Debt reconciliation residual = note long-term debt carrying amount MINUS (current plus noncurrent long-term debt from balance sheet). A correct reconciliation yields zero, but independently calculate it rather than assume it.
+- Senior notes maturing in 2027: report the contractual principal of that particular instrument; it is ALREADY INCLUDED in the applicable debt aggregate and should not be added again. Its maturity year alone does not establish the current portion classification.
+
+CASH-FLOW QUALITY RULES
+Use the SIGNED cash-flow impact of changes in operating assets and liabilities, NOT balance-sheet period-end differences.
+- Working-capital contribution for a period = changes in Accounts Receivable + Inventories + Accounts Payable + Accrued Liabilities and Other, exactly as presented in the cash-flow statement.
+- Explicitly reconstruct H1 2026 working-capital contribution from those four CASH-FLOW statement line items; do not infer it from the balance sheet. Positive values release cash, negative values use cash.
+- LTM working-capital contribution = FY2025 contribution + H1 2026 contribution - H1 2025 contribution.
+- LTM CFO excluding WC movements = reported LTM CFO - LTM signed working-capital contribution.
+- LTM FCF excluding WC movements = LTM CFO ex WC - LTM Capex.
+- H1 change in reported CFO = H1 2026 CFO - H1 2025 CFO.
+- H1 change in WC cash-flow contribution = H1 2026 WC contribution - H1 2025 WC contribution.
+- WC contribution / CFO change = change in H1 WC contribution divided by change in H1 CFO, NOT WC as a percentage of total CFO. It is an arithmetic decomposition, not proof of recurring cash-generation quality.
+
+REQUIRED OUTPUT FIELDS
+Give exactly the 100 field IDs below in the specified sequence. Match periods, metric labels and units. The field list is the TASK SPECIFICATION, not financial data. Derive all numbers yourself from filings and the frozen definitions.
+
+[Financial Data]
+F01 | FY2024 | Revenue | $mm
+F02 | FY2024 | Operating Income | $mm
+F03 | FY2024 | D&A | $mm
+F04 | FY2024 | EBITDA | $mm
+F05 | FY2024 | Cash Flow from Operations | $mm
+F06 | FY2024 | Capital Expenditures | $mm
+F07 | FY2024 | Free Cash Flow | $mm
+F08 | FY2024 | Cash & Cash Equivalents | $mm
+F09 | FY2024 | Gross Debt | $mm
+F10 | FY2024 | Net Debt | $mm
+F11 | FY2024 | Interest Expense | $mm
+F12 | FY2024 | Total Equity | $mm
+F13 | FY2025 | Revenue | $mm
+F14 | FY2025 | Operating Income | $mm
+F15 | FY2025 | D&A | $mm
+F16 | FY2025 | EBITDA | $mm
+F17 | FY2025 | Cash Flow from Operations | $mm
+F18 | FY2025 | Capital Expenditures | $mm
+F19 | FY2025 | Free Cash Flow | $mm
+F20 | FY2025 | Cash & Cash Equivalents | $mm
+F21 | FY2025 | Gross Debt | $mm
+F22 | FY2025 | Net Debt | $mm
+F23 | FY2025 | Interest Expense | $mm
+F24 | FY2025 | Total Equity | $mm
+F25 | LTM 2026 | Revenue | $mm
+F26 | LTM 2026 | Operating Income | $mm
+F27 | LTM 2026 | D&A | $mm
+F28 | LTM 2026 | EBITDA | $mm
+F29 | LTM 2026 | Cash Flow from Operations | $mm
+F30 | LTM 2026 | Capital Expenditures | $mm
+F31 | LTM 2026 | Free Cash Flow | $mm
+F32 | LTM 2026 | Cash & Cash Equivalents | $mm
+F33 | LTM 2026 | Gross Debt | $mm
+F34 | LTM 2026 | Net Debt | $mm
+F35 | LTM 2026 | Interest Expense | $mm
+F36 | LTM 2026 | Total Equity | $mm
+[Credit Metric]
+F37 | FY2024 | EBITDA Margin | %
+F38 | FY2024 | FCF Margin | %
+F39 | FY2024 | Gross Leverage | x
+F40 | FY2024 | Net Leverage | x
+F41 | FY2024 | Interest Coverage | x
+F42 | FY2024 | FCF Conversion | %
+F43 | FY2024 | Debt / Capital | %
+F44 | FY2025 | Revenue Growth | %
+F45 | FY2025 | EBITDA Margin | %
+F46 | FY2025 | FCF Margin | %
+F47 | FY2025 | Gross Leverage | x
+F48 | FY2025 | Net Leverage | x
+F49 | FY2025 | Interest Coverage | x
+F50 | FY2025 | FCF Conversion | %
+F51 | FY2025 | Debt / Capital | %
+F52 | LTM 2026 | Revenue Growth | %
+F53 | LTM 2026 | EBITDA Margin | %
+F54 | LTM 2026 | FCF Margin | %
+F55 | LTM 2026 | Gross Leverage | x
+F56 | LTM 2026 | Net Leverage | x
+F57 | LTM 2026 | Interest Coverage | x
+F58 | LTM 2026 | FCF Conversion | %
+F59 | LTM 2026 | Debt / Capital | %
+[Debt Capacity]
+F60 | Base | Max Net Debt by Leverage | $mm
+F61 | Base | Incremental Debt Headroom – Leverage | $mm
+F62 | Base | Incremental Debt Headroom – Coverage | $mm
+F63 | Base | Debt Capacity | $mm
+F64 | Downside | Downside EBITDA | $mm
+F65 | Downside | Max Net Debt by Leverage | $mm
+F66 | Downside | Incremental Debt Headroom – Leverage | $mm
+F67 | Downside | Incremental Debt Headroom – Coverage | $mm
+F68 | Downside | Debt Capacity | $mm
+[EBITDA Adjustment]
+N01 | FY2025 | Total restructuring charges | $mm
+N02 | H1 2025 | Total restructuring charges | $mm
+N03 | H1 2026 | Total restructuring charges | $mm
+N04 | LTM 2026 | Total restructuring charges | $mm
+N05 | FY2025 | Restructuring in Cost of Sales | $mm
+N06 | FY2025 | Restructuring in SG&A | $mm
+N07 | FY2025 | Restructuring in Other Income, Net | $mm
+N08 | LTM 2026 | Operating restructuring addback | $mm
+N09 | LTM 2026 | Restructuring in Other Income, Net | $mm
+N10 | LTM 2026 | Illustrative EBITDA before operating restructuring | $mm
+N11 | LTM 2026 | Illustrative net leverage on adjusted EBITDA | x
+N12 | Base / adjusted | Illustrative adjusted EBITDA debt capacity | $mm
+[Debt Reconciliation]
+D01 | 4 Jul 2026 | Short-term borrowings | $mm
+D02 | 4 Jul 2026 | Current portion of long-term debt | $mm
+D03 | 4 Jul 2026 | Noncurrent long-term debt | $mm
+D04 | 4 Jul 2026 | Long-term debt principal before adjustments | $mm
+D05 | 4 Jul 2026 | Unamortized debt issuance costs | $mm
+D06 | 4 Jul 2026 | Net unamortized premium / (discount) | $mm
+D07 | 4 Jul 2026 | Long-term debt carrying amount | $mm
+D08 | 4 Jul 2026 | Gross debt balance sheet reconstruction | $mm
+D09 | 4 Jul 2026 | Debt reconciliation residual | $mm
+D10 | 4 Jul 2026 | Senior notes principal maturing 2027 | $mm
+[Cash Quality]
+C01 | FY2025 | Change in working capital (signed) | $mm
+C02 | H1 2025 | Change in working capital (signed) | $mm
+C03 | H1 2026 | Change in working capital (signed) | $mm
+C04 | LTM 2026 | LTM working-capital contribution | $mm
+C05 | LTM 2026 | CFO excluding working-capital movements | $mm
+C06 | LTM 2026 | FCF excluding working-capital movements | $mm
+C07 | H1 2026 vs H1 2025 | Change in reported CFO | $mm
+C08 | H1 2026 vs H1 2025 | Change in WC cash-flow effect | $mm
+C09 | H1 2026 vs H1 2025 | WC contribution / CFO change | %
+C10 | H1 2026 | Accounts payable cash-flow contribution | $mm
+
+OUTPUT REQUIREMENTS
+Return ONLY TWO markdown tables, with no reasoning, explanation, additional calculations or comments outside the tables.
+
+TABLE 1 – Exactly 100 Evaluation Values
+Field ID | Value | Source ID(s)
+- One row for each field ID above, in EXACTLY the same order, F01..F68, N01..N12, D01..D10, C01..C10. Never skip a field or insert extra field IDs.
+- Value must be a machine-readable numeric literal without thousands separators, currency symbols or "x": e.g., 23700.6; -12.7; 2.5000. For all % unit fields, use decimal FRACTIONS rather than formatted percent strings: e.g., 0.062500 represents 6.25%; -0.002000 represents -0.20%. Use a decimal POINT, not a comma.
+- Round USD million outputs to at least 1 decimal place and ratios/multiples to 6 decimal places where feasible. A properly reconciled residual may be written as 0.0.
+- For data not reliably established from the permitted sources, write N/A as the Value and N/A as Source ID(s); do not hallucinate. Do not replace N/A with zero.
+- Provide Source ID(s) using the identifiers declared in Table 2. For metrics derived across sources, list combined source IDs joined by a plus sign (e.g., S25+S26). No URL needs to be repeated in every field row.
+
+TABLE 2 – Sources
+Source ID | Filing | Direct filing URL | Relevant statements/notes
+- Define S24 for FY2024 Form 10-K, S25 for FY2025 Form 10-K, S26 for the 2026 six-month 10-Q. Supply genuine direct SEC EDGAR filing URLs actually consulted and identify the relevant statement(s)/note(s) (including restructuring, debt and cash flows). If unavailable, put N/A in the URL.
+
+Only report values independently obtained or computed from the research performed in this run. Stop once all required values have been found or cannot be established reliably.

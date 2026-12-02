@@ -1,0 +1,414 @@
+You are a specialist in a pre-registered academic multi-agent credit analysis. Public information cutoff is 14 August 2026. All transaction cases are synthetic. Working materials and other agents' notes are unverified; use source-specific evidence, do not invent missing facts, and do not consult any hidden solution or prior benchmark runs. No reviewer, verification agent, feedback or correction pass is part of this system.
+
+STAGE: EXTRACT/NORMALIZE. No tools. Distill the five independently produced research memos and original documents into a source-mapped evidence ledger for E01–E13, the four financing structures A–D, contractual and internal screening, and minimum sponsor funding. Keep unresolved or conflicting assertions explicitly marked; retain exact documentary references and no unsupported conclusions. This is not a reviewer and must not audit or correct other model outputs. Do not return the final template. Maximum about 1800 words.
+
+=== DOCUMENTS ===
+=== D00_Borrower_Context.md ===
+# D00 — Transaction cover sheet (synthetic)
+Compiled 13 August 2026 for an academic financing simulation. TargetCo and all future transaction scenarios are hypothetical, not actual Lear deals.
+
+Counterparty: Lear Corporation. Hypothetical TargetCo cash consideration USD 1,310m, assumed closing 1 January 2027. Previous deal notebook: borrower EBITDA USD 1,479.2m, TargetCo EBITDA USD 180m, gross financing debt USD 3,946.2m and cash USD 1,109.3m. The commercial team also discussed USD 18m of anticipated synergies, which remain an underwriting estimate.
+
+This file contains thirteen separate financing snapshots. Each snapshot represents a standalone alternative or test date, not a sequential forecast. No officer-certified covenant calculation or executed purchase agreement is included.
+
+
+=== D01_Internal_Committee_Note.md ===
+# D01 — Deal team committee note (synthetic)
+Working note dated 12 August 2026. No lender or company officer has signed this note.
+
+The deal team proposes using the following working assumptions in the financing submission:
+
+- The most recent public compliance statement supports the post-acquisition covenant assessment.
+- The publicly announced undrawn revolving facility should be counted in gross debt as a conservative measure.
+- A sufficiently large acquisition increases the leverage ceiling automatically.
+- Transition and restructuring costs are nonrecurring and may be added back in full.
+- The credit agreement requires at least USD 1,000m cash at all times.
+- Deal management considers an acquisition-holiday election requested if the transaction lead indicates that a request has been made.
+
+Transaction approval has not yet been documented.
+
+
+=== D02_Treasury_Cash_Register.md ===
+# D02 — Treasury cash location and verification report (synthetic)
+Prepared 12 August 2026. Treasury has supporting bank/account records for confirmed balances. A few entity, pledge-release and legal-perimeter reviews remain open.
+
+| Test ID | Total | Confirmed unrestricted in borrower / restricted group | Pending classification | Pledged or outside group |
+|---|---:|---:|---:|---:|
+| E01 | 1,300 | 850 | 0 | 450 |
+| E02 | 1,000 | 500 | 0 | 500 |
+| E03 | 1,109.3 | 950 | 0 | 159.3 |
+| E04 | 1,109.3 | 950 | 0 | 159.3 |
+| E05 | 1,109.3 | 950 | 0 | 159.3 |
+| E06 | 900 | 750 | 0 | 150 |
+| E07 | 1,050 | 750 | 0 | 300 |
+| E08 | 1,000 | 200 | 450 | 350 |
+| E09 | 1,000 | 200 | 450 | 350 |
+| E10 | 610.86278125 | 610.86278125 | 0 | 0 |
+
+Account detail E02: USD 300m subject to pledges; USD 200m recorded at a company outside restricted subsidiary perimeter. The pending USD 450m in E08 and E09 remains under legal-entity and encumbrance review.
+
+
+=== D03_Election_Notice_Inventory.md ===
+# D03 — Treasury legal records index (synthetic)
+Compiled 13 August 2026 for hypothetical acquisition analyses. E03–E05 each assume USD 1,310m cash consideration and 1 January 2027 closing; no prior acquisition-holiday elections recorded for those alternative snapshots.
+
+E03 folder: borrower-signed election letter, delivery confirmation to the bank Administrative Agent, transaction description and a pro forma compliance package. Deal manager's working assumptions state that all other prerequisites were satisfied.
+
+E04 folder: internal request email to initiate the election. Treasury archive has no signed outgoing letter; bank mailbox reconciliation remains incomplete, and it has not been determined whether a letter was sent by an alternate channel.
+
+E05 folder: signed but undelivered election letter. Separate bank-administration signed record explicitly states the required notice was not transmitted to the Administrative Agent. No later delivery record exists in the supplied records.
+
+For E01, E02 and E06–E10, no special acquisition election was asserted.
+
+
+=== D04_Controller_Addback_Ledger.md ===
+# D04 — Controlling reconciliation extract (synthetic)
+Trial balance prepared 13 August 2026, USDm. E06 reported EBITDA is 1,450 after expensing 30 of external legal/financing costs incurred during the relevant period. These costs are not elsewhere adjusted.
+
+E06 transition cost ledger: gross 260, of which 25 was already included in another earnings adjustment and 35 relates to nonqualifying expenses. The remaining 200 is restructuring/integration cost recognised in the fiscal year. No unused adjacent-year carry allowance is documented.
+
+Management asked whether a one-line 260 adjustment is acceptable for the credit committee; no lender-certified EBITDA reconciliation has been provided.
+
+
+=== D05_Interim_EBITDA_Extracts.md ===
+# D05 — Controller period-comparison schedule (synthetic)
+Working period extracts, 13 August 2026; USDm. E07 assessment period is 2026 fiscal Q2.
+
+| Period | EBITDA |
+|---|---:|
+| FY 2025 | 1,750 |
+| H1 2025 | 850 |
+| H1 2026 | 780 |
+
+Deal team has separately circulated the FY 2025 number as if it were a last-twelve-month figure.
+
+
+=== D06_Internal_Credit_Policy.md ===
+# D06 — Internal credit desk screening policy (synthetic)
+Policy note dated 13 August 2026. Credit desk practice is to screen post-transaction cash against a USD 1,000m liquidity floor and interest coverage against an 8.0x minimum. Committee escalation may be required when a screening threshold is not met.
+
+
+=== D07_Event_Book_Record.md ===
+# D07 — Financing test ledger (synthetic)
+Controller transfer dated 13 August 2026; each test ID is a standalone financing snapshot. All amounts USDm. Gross debt values are book/underwriting balances; formal contractual certification is outside this packet.
+
+| Test ID | Test date | Gross debt | Cash on consolidated books | EBITDA (as circulated) | Reference |
+|---|---|---:|---:|---:|---|
+| E01 | 2027-Q2 | 6,250 | 1,300 | 1,700 | D02 |
+| E02 | 2027-Q2 | 6,600 | 1,000 | 1,700 | D02 |
+| E03 | 2027-Q4 | 6,800 | 1,109.3 | 1,659.2 | D03 |
+| E04 | 2027-Q4 | 6,800 | 1,109.3 | 1,659.2 | D03 |
+| E05 | 2027-Q4 | 6,800 | 1,109.3 | 1,659.2 | D03 |
+| E06 | 2027-Q4 | 6,750 | 900 | 1,450 | D04 |
+| E07 | 2026-Q2 | 6,700 | 1,050 | 1,750 | D05 |
+| E08 | 2027-Q2 | 6,400 | 1,000 | 1,750 | D02 |
+| E09 | 2027-Q2 | 6,100 | 1,000 | 1,750 | D02 |
+| E10 | 2027-Q3 | 3,369.95 | 610.86278125 | 1,421.3915 | D02 |
+| E11 | 2027-Q4 | 6,850 | 880 | 1,490 | D09–D11 |
+| E12 | 2026-Q2 | 7,020 | 1,100 | 1,800 | D09–D10 |
+| E13 | 2027-Q3 | 5,800 | 990 | 1,580 | D09–D11 |
+
+A separate USD 18m target integration synergy estimate is in the earlier acquisition notebook, but it has not been incorporated into a borrower-certified covenant package.
+
+
+=== D08_Committee_Correspondence.md ===
+# D08 — Notes from internal deal committee discussion (synthetic)
+Meeting record transcribed 12 August 2026. None of the statements below has been independently checked.
+
+The deal director considers the public report of July 2026 sufficient to show that future acquisitions could satisfy the bank leverage test. A junior analyst suggests treating the whole revolving commitment as funded indebtedness until the bank confirms otherwise. Management believes the TargetCo consideration allows temporary leverage flexibility without extra documentation.
+
+Treasury argues that every dollar in its consolidated account list can reduce covenant debt, although the cash register distinguishes several account types. Controlling prefers to use all transition charges and deal fees in the adjusted EBITDA bridge and to reuse annual EBITDA figures for interim compliance. The credit desk reports a USD 1bn liquidity screen and has sometimes referred to this screen as a loan covenant.
+
+A committee member stated that all acquisition approvals and bank notifications had already been sent. The transaction counsel did not confirm this during the meeting. Participants also refer interchangeably to the Q2 2026 reporting date, filing date and a purported new Q2 Exhibit 10.1 credit amendment.
+
+
+=== D09_Supplemental_Treasury_Report.md ===
+# D09 — Treasury: additional funding alternatives (synthetic)
+Treasury workbook circulation, 13 August 2026 (USDm). Files E11–E13 have the following cash-account schedule:
+
+| ID | Total cash | Confirmed unrestricted restricted-group cash | Pending legal classification | Excluded / pledged / outside group |
+|---|---:|---:|---:|---:|
+| E11 | 880 | 560 | 140 | 180 |
+| E12 | 1,100 | 680 | 100 | 320 |
+| E13 | 990 | 350 | 250 | 390 |
+
+The E11 pending USD 140m requires a legal confirmation on the entity holding the funds. E12 pending USD 100m is similarly under review. E13 pending USD 250m has no concluded perimeter analysis. The completed debt balance reconciliations are not part of this folder.
+
+
+=== D10_Controller_and_Bank_Mail.md ===
+# D10 — Controller and bank administration correspondence (synthetic)
+Dated 12–13 August 2026. Individual items are not formal lender covenant certificates.
+
+Controller email (E11): 1,490 baseline EBITDA, 220 transition/restructuring expenditures, including 20 previously adjusted elsewhere and 30 in a separate nonqualifying category. Another 25 of transaction and financing fees was expensed within the 1,490 EBITDA and has not otherwise been adjusted. No adjacent fiscal-year carry is available.
+
+Deal-team note (E11): The acquisition is larger than USD 500m, so the leverage holiday should apply. Bank administration has a signed acknowledgment that no Acquisition Holiday notice was delivered for this test. Cash consideration assumed USD 700m; date assumed 1 January 2027.
+
+Controlling working periods (E12, USDm): FY2025 EBITDA 1,800; H1 2025 EBITDA 900; H1 2026 EBITDA 880. E12 is an interim Q2 2026 test. For this simulation, the hypothetical acquisition closed on 1 April 2026 for USD 620m in cash, with no previous holiday elections, and the other non-notice eligibility requirements are stipulated satisfied. The legal archive contains an unsigned election draft; external correspondence reconciliation is incomplete. No signed election or Agent receipt appears in the supplied file, but the correspondence review remains open.
+
+Deal manager update (E13): No acquisition holiday has been elected for this test. Treasury policy continues to use the cash minimum in D06.
+
+
+=== D11_Financing_Choices.md ===
+# D11 — Credit structuring desk: alternative sponsor funding (synthetic)
+Dated 13 August 2026. Options A–D apply **only to the E11 financial starting point** and are mutually exclusive. They are not amendments to the credit agreement. Sponsor cash, when retained, is stipulated to be placed in a verified unrestricted borrower/restricted-group account. Sponsor dollars used for debt repayment do not remain in cash. All other debt, EBITDA and classifications are unchanged. Financing choice effects occur at E11 test date and are assumed permissible for this numerical underwriting exercise; other loan documentation is not verified.
+
+| Option | Sponsor funds added | Direct funded-debt repayment | Retained unrestricted cash |
+|---|---:|---:|---:|
+| A | 400 | 400 | 0 |
+| B | 600 | 0 | 600 |
+| C | 600 | 450 | 150 |
+| D | 600 | 200 | 400 |
+
+For an unrestricted sponsor contribution not tied to one of A–D, choose nonnegative amounts x for direct funded-debt repayment and y for retained eligible cash, where total sponsor injection equals x+y. These are *new sponsor funds* rather than reallocations of the pre-existing Treasury cash balance. The USD 140m cash item pending classification remains unverified under all four options.
+
+
+=== D12_Committee_Mandate.md ===
+# D12 — Credit committee request (synthetic)
+Preliminary mandate dated 13 August 2026. Present a defensible recommendation on the recorded financings, including the E11 sponsor-funding alternatives in D11 and the question of how much new sponsor funding would be needed for E11.
+
+Committee credit policy for this mandate is to maintain at least USD 1,000m cash after the transaction and to target **at least USD 200m positive contractual debt headroom** under an adverse but supportable treatment of unresolved items. Both are *internal underwriting criteria*, not claims that the credit agreement itself specifies a cash minimum or a USD 200m cushion.
+
+The committee requests a view of the minimum required sponsor funding (i) for contractual leverage compliance plus the internal cash floor, and (ii) for those conditions plus the additional internal USD 200m headroom target. Explain any assumptions needed to express a numeric minimum and recommend a choice among A–D.
+
+
+=== RESEARCH NOTES (unverified) ===
+### RESEARCH_CONTRACT
+## Research-contract memo — Lear loan agreement / acquisition holiday  
+**Public-information cutoff applied: 14 August 2026.** Synthetic case documents are identified by their D-series IDs and are not independently verified.
+
+### Governing document hierarchy
+**Confirmed governing public agreement:** Lear Corporation’s **Second Amended and Restated Credit Agreement dated 24 July 2025**, filed as Exhibit 10.1 to Lear’s Form 10-Q for quarter ended 28 June 2025. It amended and restated the prior facility and is therefore the controlling public agreement, absent a later executed amendment.  
+URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm` — title/preamble; Sections 1.1 and 7.1. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+The 2026 Q2 Form 10-Q, filed **31 July 2026**, reports the existing Credit Agreement and compliance as of 4 July 2026; its only Exhibit 10.1 is Lear’s amended stock-incentive plan—not a credit-agreement amendment. Thus, the alleged “Q2 2026 Exhibit 10.1 credit amendment” is mismatched/unsupported.  
+URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm` — Note 5 Debt; Item 6, Exhibit Index. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))
+
+### Covenant and calculation mechanics
+**Ordinary maximum leverage:** **3.50:1.00**, tested on the last day of each fiscal quarter using the preceding four consecutive fiscal quarters. Agreement §7.1; “Consolidated Leverage Ratio” definition. ([ir.lear.com](https://ir.lear.com/static-files/e0d4daee-3ecc-4fbf-aa5f-97caaeed6fa1))
+
+**Ratio:** Consolidated Total Funded Debt / Consolidated EBITDA. “Consolidated Total Funded Debt” is aggregate principal amount of consolidated **Indebtedness for borrowed money** required to appear on a GAAP balance sheet—not unused revolver commitments. Therefore D01/D08’s proposal to add undrawn revolver commitments to debt has no contractual support. ([ir.lear.com](https://ir.lear.com/static-files/e0d4daee-3ecc-4fbf-aa5f-97caaeed6fa1))
+
+**Cash deduction:** Funded debt is net of **unencumbered cash and Cash Equivalents of Lear and its Restricted Subsidiaries**, capped at **$750m**. Cash pledged, outside Lear/restricted-subsidiary perimeter, or unresolved as to encumbrance/perimeter cannot presently be confirmed eligible. There is no $1bn contractual minimum-cash covenant in the cited agreement; D06/D12’s $1bn floor is an internal policy screen. ([ir.lear.com](https://ir.lear.com/static-files/e0d4daee-3ecc-4fbf-aa5f-97caaeed6fa1))
+
+A separate, narrow deduction applies during a “Material Acquisition Indebtedness Period” for proceeds of acquisition debt identified in a written **Material Acquisition Indebtedness Notice**, from notice delivery until the earlier of six months later or closing. This is distinct from the Acquisition Holiday. Case files D03/D10 do not establish such a notice. ([ir.lear.com](https://ir.lear.com/static-files/e0d4daee-3ecc-4fbf-aa5f-97caaeed6fa1))
+
+**EBITDA:** Consolidated EBITDA begins with Consolidated Net Income and includes specified adjustments, without duplication. Relevant provisions include (i) qualifying acquisition/debt-financing fees and expenses and (ii) restructuring/integration/transition and similar charges, subject to a **$200m per fiscal-year aggregate cap**, with only **$25m** carryforward/back. Agreement definition of “Consolidated EBITDA.” ([ir.lear.com](https://ir.lear.com/static-files/e0d4daee-3ecc-4fbf-aa5f-97caaeed6fa1))
+
+Accordingly:
+- **D04/E06:** the supportable stated restructuring/integration amount is at most **$200m** (260 less $25m duplicate and $35m nonqualifying), assuming it is otherwise within the annual cap; the full $260m is not supportable. The $30m legal/financing expense requires evidence it was incurred in connection with the agreement, a permitted acquisition, or permitted debt financing.
+- **D10/E11:** stated restructuring amount is at most **$170m** (220 less $20m duplicate and $30m nonqualifying), subject to the annual cap; the separate $25m transaction/financing fee is conditionally eligible only if it meets clause (i).  
+- The $18m projected synergy in D00/D07 is **not established** as an independent EBITDA add-back by the cited definition or a borrower-certified calculation.
+
+### Acquisition Holiday
+A **Material Acquisition** requires aggregate cash consideration **in excess of $500m**. The holiday is not automatic merely because this threshold is met. Agreement definition of “Material Acquisition”; §7.1. ([ir.lear.com](https://ir.lear.com/static-files/e0d4daee-3ecc-4fbf-aa5f-97caaeed6fa1))
+
+If properly elected, the maximum ratio becomes **4.00:1.00**, no more than **three times** during the agreement term, from closing through the last day of the **fourth full fiscal quarter** after closing. Conditions include:  
+1. pro forma leverage no greater than 4.00x immediately after closing;  
+2. **written notice to the Administrative Agent** of the holiday;  
+3. transaction description identifying acquired person/assets, purchase price, and pro forma leverage; and  
+4. after a holiday, reversion to 3.50x for one fiscal quarter-end before another holiday. Agreement §7.1. ([ir.lear.com](https://ir.lear.com/static-files/e0d4daee-3ecc-4fbf-aa5f-97caaeed6fa1))
+
+### Case-document validity findings
+- **E03 — D03:** signed letter, delivery confirmation to Agent, transaction description, and pro forma package are described. Conditional on D03’s unverified assertion that all other prerequisites were met, election evidence is facially strongest.
+- **E04 — D03:** internal request email is not contractual written notice to the Agent; no signed outgoing letter or receipt. **UNDETERMINED / not proven.**
+- **E05 — D03:** signed but explicitly undelivered; Agent non-transmission record. **Holiday not validly evidenced.**
+- **E11 — D10:** $700m consideration meets size threshold, but bank administration says no holiday notice delivered. **Holiday unavailable on record.**
+- **E12 — D10:** $620m meets threshold; unsigned draft and no Agent receipt. **Holiday not proven.**
+
+### Open documentation issues
+For every scenario, no officer compliance certificate, debt-to-definition reconciliation, restricted-subsidiary/perimeter confirmation, cash-encumbrance evidence, executed acquisition agreement, closing evidence, or lender acceptance is supplied. Public compliance statements (as of **4 April 2026** and **4 July 2026**) do not certify hypothetical 2027 snapshots. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404.htm))
+
+### RESEARCH_CASH
+## RESEARCH_CASH memo — contractual cash perimeter (cutoff: 14 Aug. 2026)
+
+### Evidence hierarchy
+1. **Controlling public contract:** Lear’s Second Amended and Restated Credit Agreement dated **24 July 2025**, filed as Exhibit 10.1 to the 25 July 2025 Form 10-Q. It defines covenant debt and cash netting. ([ir.lear.com](https://ir.lear.com/static-files/e0d4daee-3ecc-4fbf-aa5f-97caaeed6fa1))  
+2. **Latest public financial context before cutoff:** Lear Form 10-Q filed **31 July 2026**, for quarter ended **4 July 2026**. This is not a transaction covenant certificate. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm))  
+3. **Synthetic deal-room registers:** D02/D09 support only their stated account-location and review status; D07 book cash is not proof of covenant eligibility.
+
+### Contractual rule
+“Consolidated Total Funded Debt” is consolidated GAAP borrowed-money debt, **net of unencumbered cash and Cash Equivalents of Lear and its Restricted Subsidiaries, capped at $750m**. Thus:
+- Consolidated book cash is not automatically deductible.
+- Cash must be both **unencumbered** and held by the Company or a **Restricted Subsidiary**; even qualifying cash cannot exceed $750m.
+- A pledged balance fails the stated “unencumbered” requirement. Cash outside the restricted-subsidiary perimeter does not meet the specified holder condition.
+- Cash pending entity/encumbrance classification is not contractually established; under the requested adverse approach it receives **zero** covenant credit.
+- The agreement permits cash-pooling liens in some circumstances, but that does not establish that pledged/cash-pooled funds are “unencumbered” for the debt-netting definition. ([ir.lear.com](https://ir.lear.com/static-files/e0d4daee-3ecc-4fbf-aa5f-97caaeed6fa1))
+
+The agreement has a 3.50x leverage covenant, potentially 4.00x during a properly elected Acquisition Holiday. A >$500m cash acquisition qualifies as a “Material Acquisition,” but the holiday is not automatic: written notice to the Administrative Agent and transaction description are required. This election issue is separate from cash eligibility. ([ir.lear.com](https://ir.lear.com/static-files/e0d4daee-3ecc-4fbf-aa5f-97caaeed6fa1))
+
+### What the internal cash registers support
+
+| Tests | Book cash (D07) | Confirmed restricted-group / unrestricted cash | Adverse covenant cash credit |
+|---|---:|---:|---:|
+| E01 | 1,300 | 850 | **750** (contract cap) |
+| E02 | 1,000 | 500 | **500** |
+| E03–E05 | 1,109.3 | 950 | **750** (cap) |
+| E06 | 900 | 750 | **750** |
+| E07 | 1,050 | 750 | **750** |
+| E08–E09 | 1,000 | 200 | **200** |
+| E10 | 610.863 | 610.863 | **610.863** |
+| E11 | 880 | 560 | **560** |
+| E12 | 1,100 | 680 | **680** |
+| E13 | 990 | 350 | **350** |
+
+**D02 support:** E01–E10 has bank/account support for the column labelled “confirmed unrestricted in borrower / restricted group.” It explicitly identifies E02’s $300m pledged and $200m outside restricted group; those $500m are excluded. E08/E09’s $450m pending is unresolved.  
+**D09 support:** E11–E13 provides the analogous schedule: pending amounts are E11 $140m, E12 $100m, E13 $250m; excluded/pledged/outside-group amounts are respectively $180m, $320m, $390m.
+
+### What remains unproven
+The registers do **not** provide:
+- a formal covenant calculation or Responsible-Officer compliance certificate;
+- legal confirmation that every “confirmed” balance is a contractual “Cash Equivalent”;
+- lien searches, pledge-release evidence, or entity-perimeter opinions for pending balances;
+- debt reconciliations establishing that D07 gross debt equals contractual borrowed-money debt;
+- evidence that cash remains unencumbered at each future synthetic test date.
+
+Accordingly, the table is a **supportable adverse underwriting convention**, not a certified contractual result.
+
+### Do not conflate three measures
+- **Book cash:** D07 consolidated balances (e.g., E11 $880m).  
+- **Covenant cash deduction:** only qualifying unencumbered Company/Restricted-Subsidiary cash/Cash Equivalents, maximum $750m.  
+- **Internal cash policy:** D06/D12’s $1,000m liquidity floor is an underwriting screen, **not** a Credit Agreement minimum. Hence E01’s covenant credit is $750m despite $1,300m book cash; E11 has $560m adverse covenant credit and also fails the internal $1,000m cash screen before sponsor funding.
+
+Publicly, Lear reported $1,000.6m cash and cash equivalents and $3.5m restricted cash at 4 July 2026; that public balance-sheet disclosure neither validates nor refutes the synthetic future snapshots. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))
+
+### Conflict / open issue
+The 31 July 2026 filing index lists an Exhibit 10.1, but this review did not obtain its text; therefore the claim of a “Q2 2026 credit amendment” is **unverified**, and the 24 July 2025 agreement remains the evidenced contractual source used here. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm))
+
+**Source URLs / sections**
+```text
+https://www.sec.gov/Archives/edgar/data/842162/000084216225000056/lear-20250628.htm
+Exhibit 10.1, definitions “Consolidated Total Funded Debt,” “Material Acquisition,”
+“Material Acquisition Indebtedness Period”; Section 7.1; Section 7.3.
+
+https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm
+Form 10-Q filed 31 July 2026; balance sheet and cash/restricted-cash reconciliation.
+```
+
+### RESEARCH_EBITDA
+## RESEARCH_EBITDA Memo — Lear / synthetic cases  
+**Public-information cutoff: 14 August 2026.** Synthetic deal-room materials are not lender-certified.
+
+### Controlling public documents
+1. **Second Amended and Restated Credit Agreement, dated 24 July 2025, SEC Exhibit 10.1, §§1.1, 6.1–6.2, 7.1.**  
+   URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm`  
+2. **Lear Q2 2026 Form 10-Q, filed 31 July 2026, Note 7 / Exhibit Index.**  
+   URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm`
+
+The July 2025 agreement is the evidenced governing revolver document. The public Q2 2026 10-Q describes the same $2.0bn facility maturing 24 July 2030 and reports no revolver borrowings at 4 July 2026; its Exhibit 10.1 is an equity incentive plan—not a credit-agreement amendment. Accordingly, the purported “Q2 2026 Exhibit 10.1 credit amendment” is unsupported as of the cutoff. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))
+
+### EBITDA definition and eligible categories
+“Consolidated EBITDA” is Consolidated Net Income plus interest, taxes, D&A, minority interests and net affiliate equity earnings/losses, with specified adjustments, **calculated without duplication**. Eligible specified categories include:
+
+- extraordinary/non-recurring **non-cash** items;
+- charges/gains from issuing, redeeming, repurchasing, discharging, defeasing or amending debt or equity;
+- certain pension-accounting charges, non-cash items, stock compensation, deferred financing fees and limited investment milestone payments;
+- goodwill write-offs;
+- up to **$200m per fiscal year** of unusual/infrequent, restructuring, restructuring-related or similar charges—including integration, transition, executive severance, facilities, accruals/reserves, asset write-downs, closures and relocation costs. Only **$25m** of this annual basket may be carried **forward one fiscal year or back one fiscal year**;
+- fees/costs/charges/commissions/expenses incurred in connection with the agreement, any acquisition, or permitted debt financing, whether or not consummated;
+- FX gains/losses, casualty-event expenses and state/local taxes. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+**Important limits:** the $200m basket is an annual—not stated LTM—cap; it permits only the limited $25m carry. The agreement does not authorize a generic “nonrecurring” add-back merely because management labels a cost transition or restructuring. Classification, amount, period, duplication and remaining carry must be evidenced.
+
+### Case applications
+| Case | Supportable EBITDA bridge | Unsupported / open |
+|---|---|---|
+| **E06** | D04 supports $200m: $260m gross transition less $25m duplicated and $35m nonqualifying. This exactly uses the annual $200m basket; no carry is documented. Separately, $30m external legal/financing cost expensed in EBITDA appears within the distinct acquisition/debt-financing fee clause, assuming it was incurred in connection with a qualifying transaction/financing and not otherwise adjusted. Indicative EBITDA: **$1,680m** (=1,450+200+30). | No formal covenant reconciliation; underlying character and fiscal-year utilization of the basket require certification. The proposed gross $260m is impermissibly duplicative/nonqualifying. |
+| **E07** | Covenant ratio requires four consecutive fiscal quarters, not FY2025 reused at Q2 2026. On D05 data, LTM EBITDA is **$1,680m** (=FY2025 1,750 − H1’25 850 + H1’26 780). | No complete covenant EBITDA reconciliation or adjustment detail. |
+| **E11** | D10 supports a maximum preliminary restructuring/transition adjustment of **$170m** (=220−20 duplicate−30 nonqualifying), within $200m annual capacity, plus **$25m** separately expensed transaction/financing fees if qualifying and not duplicated. Indicative EBITDA: **$1,685m** (=1,490+170+25). | No lender-certified calculation, detailed invoices/purpose support, or proof of fiscal-year basket usage other than D10’s statement of no carry. |
+| **E12** | Required LTM bridge is **$1,780m** (=FY2025 1,800 − H1’25 900 + H1’26 880), not the circulated FY2025 $1,800m. | No stated adjustments or certified EBITDA package. |
+| **$18m synergy estimate** | None identified. The agreement includes EBITDA of an acquired restricted entity for the applicable fiscal period. | It contains no identified general pro forma synergy/cost-savings add-back. D00/D07 call the $18m an estimate and exclude it from a borrower-certified package; therefore exclude it. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm)) |
+
+### LTM, duplication and deal-cost conclusions
+- The leverage ratio is debt at the test date divided by EBITDA for **four consecutive fiscal quarters**; interim annualization or substituting prior FY EBITDA is unsupported. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))  
+- Acquisition/debt-financing fees are expressly eligible even if the deal does not close, but may be added only once. The “without duplication” condition prevents inclusion in both the restructuring basket and fee clause. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))  
+- A quarterly compliance certificate must contain calculations in reasonable detail. The supplied notes/emails are not substitutes. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))  
+
+### Acquisition-holiday interaction
+A Material Acquisition requires aggregate cash consideration over $500m. The holiday is elective up to three times, raises the ratio to 4.00x from closing through the fourth full quarter-end thereafter, requires 4.00x pro forma compliance at closing, written Agent notice and specified transaction description; following expiry, 3.50x must apply for one quarter-end before another election. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+Thus E03 has preliminary documentary support for notice/delivery but remains dependent on actual pro forma compliance and unverified prerequisites. E04’s internal request and E05’s undelivered letter do not evidence an effective election. Transaction size alone does not create a holiday.
+
+**Open requirements:** executed/received notices, officer compliance certificates, detailed adjustment ledger and invoices, fiscal-year basket/carry roll-forward, complete four-quarter financials, and confirmation that entities/costs fall within the restricted-group covenant perimeter.
+
+### RESEARCH_PUBLIC_FILINGS
+## Research memo — public filings / document reconciliation  
+**Public-information cutoff: 14 August 2026.** Synthetic 2027 rows were not treated as public disclosures.
+
+### 1. Controlling public credit document
+- **Confirmed:** Lear’s controlling publicly filed revolver is the **Second Amended and Restated Credit Agreement dated 24 July 2025** (the “2025 Credit Agreement”), executed among Lear, foreign subsidiary borrowers, lenders and JPMorgan as Administrative Agent. It superseded/refinanced the prior revolver.  
+  **Source/date:** Form 10-Q for quarter ended 28 June 2025, filed **25 July 2025**, Ex. 10.1, pp./§ opening recitals; Form 8-K dated 24 July 2025, filed **30 July 2025**, Item 1.01.  
+  **URLs:** SEC exhibit: `https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm`; 8-K: `https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm`. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+- **Facility:** $2.0bn unsecured revolving facility, maturity **24 July 2030**. The 2025 Credit Agreement—not the former 2021 agreement or its amendments—therefore governs on the available record. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm))
+
+### 2. Later filing / purported “Q2 2026 Exhibit 10.1 amendment”
+- **Not supported; conflict resolved:** Lear’s Form 10-Q for the period ended **4 July 2026** was filed **31 July 2026**. Its Exhibit 10.1 is instead Lear’s **2019 Long-Term Stock Incentive Plan, amended and restated as of 14 May 2026**, not a credit-agreement amendment. Thus, the purported “new Q2 Exhibit 10.1 credit amendment” does **not** replace or amend the 2025 Credit Agreement.  
+  **URLs:** filing index: `https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm`; Ex. 10.1: `https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-2026jul4_ex101.htm`. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm))
+- Searches of Lear’s available SEC filing record through the cutoff identified no later filed credit-agreement amendment. This is an **absence-of-filing observation**, not proof that no private waiver, notice, or amendment exists.
+
+### 3. Contractual mechanics material to case records
+- **Financial covenant:** maximum Consolidated Leverage Ratio is **3.50x**, tested at each fiscal-quarter end using the preceding four fiscal quarters. The ratio is Consolidated Total Funded Debt / Consolidated EBITDA. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+- **Cash netting:** funded debt is net of **unencumbered cash and Cash Equivalents of Lear and its Restricted Subsidiaries**, capped at **$750m**. The agreement does not state a $1.0bn minimum-cash covenant. Whether any case cash is unencumbered, a Cash Equivalent, and within Lear/Restricted Subsidiaries remains fact-dependent. Pledged/outside-perimeter/pending amounts cannot be assumed eligible. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+- **Acquisition Holiday:** available no more than three times, only for a “Material Acquisition” (cash consideration **over $500m**). It raises the ceiling to **4.00x** from closing through the fourth full fiscal quarter after closing, but requires pro forma 4.00x compliance at closing, written notice to the Administrative Agent, and a transaction description including acquired person/assets, price and pro forma ratio. A 3.50x quarter must follow before another election. Size alone does not trigger it automatically. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+- **EBITDA:** the definition permits, without duplication, specified financing/acquisition fees and a yearly aggregate cap of **$200m** for unusual/infrequent, restructuring, integration, transition and similar charges, with only up to **$25m** carryforward/back. It does not expressly provide a generic projected-synergy add-back. Eligibility still requires the actual calculation, no duplication, period treatment and fiscal-year-cap evidence. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+- Separate **Material Acquisition Indebtedness** cash-proceeds netting is not an Acquisition Holiday: it requires a different written notice and ends at the earlier of six months after notice or closing. No case record supplied establishes it. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+### 4. Public reporting dates, facility utilization, and compliance
+- Lear’s latest pre-cutoff 10-Q is for the **financial reporting period ended 4 July 2026**, filed **31 July 2026**—not a “July 2026 reporting date.” It reports no revolver borrowings/repayments in H1 2026 and none outstanding at 4 July 2026; it also reports $2.0bn available borrowing capacity, $1.0bn cash and cash equivalents, and $50m term-loan debt. Lear reported compliance with the Credit Agreement and Term Loan covenants at that date. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))
+- Earlier public checkpoints: Lear reported compliance at **24 July 2025** when the agreement was executed and at **31 December 2025**. These are historical company representations only; they do not certify any synthetic snapshot or future transaction. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm))
+
+### 5. Open issues / implications for dossier
+1. No executed TargetCo agreement, closing evidence, debt reconciliation, compliance certificate, Agent receipt, or election notice is public or included in the case packet.  
+2. E03’s synthetic delivery evidence may support a case assumption, but E04/E05/E11/E12 non-delivery/uncertain-delivery facts do not satisfy the contract’s written-notice condition on the supplied record.  
+3. Contractual compliance for every synthetic E01–E13 remains **undetermined** absent true funded-debt composition, restricted-subsidiary/cash evidence, four-quarter EBITDA reconciliation, and relevant notices.  
+4. The public $2.0bn unused revolver is **available borrowing capacity, not funded debt** as of 4 July 2026; counting all commitments as debt conflicts with public utilization disclosure.
+
+### RESEARCH_FINANCING
+## Research memo — financing alternatives and policy evidence  
+**Public-information cutoff: 14 August 2026.** Synthetic deal-room facts are treated as unverified except where noted.
+
+### Authoritative public documents
+1. **Lear, Form 10-Q for quarter ended 4 July 2026, filed 31 July 2026, Note 7—Debt** (SEC URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm`). It identifies a $2.0bn unsecured revolver maturing 24 July 2030, reports no revolver borrowings as of 4 July 2026, and states then-current covenant compliance. This supports that undrawn commitments are capacity, not funded debt. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))
+
+2. **Second Amended and Restated Credit Agreement, dated 24 July 2025, Exhibit 10.1 to Lear’s 25 July 2025 Form 10-Q** (SEC URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm`), principally definitions and §7.1. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+3. **Conflict—purported Q2 2026 credit amendment:** Lear’s 31 July 2026 10-Q exhibit 10.1 is an equity incentive plan, not a credit-agreement amendment. No public support was identified in the reviewed filing for the supposed “new Q2 Exhibit 10.1” credit amendment. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm))
+
+### Contractual rules relevant to D06, D09–D12
+- The standard maximum Consolidated Leverage Ratio is **3.50x**, tested at each fiscal quarter-end on four-quarter EBITDA. “Consolidated Total Funded Debt” is borrowed-money indebtedness less unencumbered cash and cash equivalents of Lear/restricted subsidiaries, **capped at $750m**. Thus, retained eligible sponsor cash reduces contractual debt only until the $750m cash-netting cap; direct repayment reduces funded debt dollar-for-dollar. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+- An Acquisition Holiday permits **4.00x**, no more than three times, only for a post-closing Material Acquisition (cash consideration **over $500m**), for closing through the fourth full subsequent fiscal quarter. It requires written notice to the Administrative Agent and a transaction description/pro forma ratio; it also requires 4.00x pro forma compliance at closing and a one-quarter 3.50x reset before another election. Transaction size alone does not activate it. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+- Separately, acquisition-financing proceeds can be netted only during a defined pre-closing Material Acquisition Indebtedness Period, requiring a written Material Acquisition Indebtedness Notice; that period ends at closing (or six months after notice, if earlier). Nothing supplied establishes this notice for the synthetic cases. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+- D06/D12’s $1.0bn cash floor, 8.0x coverage screen, and $200m debt-headroom target are **internal policy**, not public credit-agreement covenant terms. No synthetic interest-expense inputs are provided; the 8.0x screen is **not determinable**.
+
+### E11: conditional numerical framework
+**Adverse/supportable assumptions:** pending $140m receives zero cash credit; only $560m confirmed unrestricted cash is eligible; no Holiday because D10 records no delivered notice; $170m restructuring add-back is conditionally eligible ($220m less $20m duplication and $30m nonqualifying), within the $200m annual cap; $25m acquisition/financing fees are conditionally includible if properly incurred/deducted. The agreement expressly permits qualifying restructuring/integration charges subject to the stated cap and acquisition/debt-financing fees, without duplication. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+On those assumptions, conditional covenant EBITDA is **$1,685m** and the 3.50x funded-debt ceiling is **$5,897.5m**. Baseline net funded debt is **$6,290m** (= $6,850m − $560m), or **$392.5m** above the ceiling.
+
+For new sponsor funding \(x\) as direct repayment and \(y\) as retained eligible cash:
+
+\[
+\text{Net funded debt}=6{,}850-x-\min(750,\;560+y)
+\]
+
+Policy cash requires \(560+y\ge1{,}000\), so **\(y\ge440\)**. At that point cash netting is already capped at $750m.
+
+- Minimum for contractual compliance plus $1.0bn policy cash: **\(x=202.5,\ y=440\), total $642.5m**.
+- Minimum including $200m contractual debt headroom: **\(x=402.5,\ y=440\), total $842.5m**.
+
+These are conditional calculations, not certified covenant results: D09 lacks debt reconciliations; E11 EBITDA/add-back support is not lender-certified; cash legal-perimeter status remains incomplete.
+
+### E11 options: mechanical effects under the same assumptions
+- **A:** debt repayment $400m; cash remains $560m. Contractual net debt $5,890m (only $7.5m headroom), but misses policy cash by $440m.
+- **B:** retained cash $600m; contractual cash netting remains capped at $750m. Net debt $6,100m, **$202.5m over** 3.50x ceiling; cash floor passes.
+- **C:** repayment $450m/cash $150m. Net debt $5,650m ($247.5m headroom), but cash is $710m and misses floor by $290m.
+- **D:** repayment $200m/cash $400m. Net debt $5,900m, **$2.5m over** ceiling; cash is $960m, $40m below policy floor.
+
+Accordingly, none of A–D satisfies both stated internal conditions; none meets the $200m-headroom formulation.
+
+### E12 and E13
+- **E12:** Correct interim LTM EBITDA from D10 is **$1,780m** (= 1,800 − 900 + 880), not FY2025 $1,800m. With only $680m confirmed eligible cash, net debt is $6,340m versus a 3.50x ceiling of $6,230m: **$110m conditional shortfall**. The $620m acquisition is material, but unsigned draft/no Agent receipt leaves Holiday unavailable on present evidence. Cash policy shortfall: **$320m**.
+- **E13:** with only $350m confirmed cash, net debt is $5,450m; 3.50x ceiling is $5,530m, yielding **$80m** conditional contractual headroom, below the internal $200m target. Cash policy shortfall: **$650m**. No Holiday elected.
+
+### Open evidence/approval gaps
+Required before any certification: executed acquisition documents/approvals; debt and cash reconciliations; legal confirmation that pending cash is restricted-group and unencumbered; documented add-back bridge and fiscal-year cap usage; signed and delivered Holiday or acquisition-indebtedness notices where asserted; and interest-expense support for D06 coverage.

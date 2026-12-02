@@ -1,0 +1,173 @@
+{
+  "id": "resp_0e0a304137119e72016ae3236cc0ac87d18c67b0d6ddc3eaa9",
+  "access_programs": null,
+  "created_at": 1793270636.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "gpt-5.6-terra",
+  "object": "response",
+  "output": [
+    {
+      "id": "rs_0e0a304137119e72016ae3236d612087d18805e671e09f07f6",
+      "summary": [],
+      "type": "reasoning",
+      "content": [],
+      "encrypted_content": "gAAAAABq4yN-MD2TAW12QBfapwVjSgeLiH3SKQh-TOh_LNLZeVkZ_MI2tGtEAELp9SGzpSriFWVgo_gIHPSk3tBPVHexdNPTVic19EBdQuqK3T1C4Gjs_vkQ_loVwQEYsx23Is_8g6LvTbmmElneHeNOI8tmgpfqlv2TlAOCzqXTvZ5aKdiWCseMBrw-clVu1AjTIWSDggiH4EwI99emZnVfyuyTFyw-yRI9lnViDz-lITsALQzyR5mOQnNh5-VG7_Y9WaWCaRmMb3LHrk0FRKTI_caEARFkiajvGfziO92xkL_uTnU6t0Ij4y64CrT1X1ugmH-IlCsId6kYZB44Jpb1ufcHyLlxpQx5Ny9KpNSF3xuoDnM8LCCHAeT8x5qAJBcteO-65sPfwztJkmug8K-j8Yy2NQC5x-g31XSGyN8j3TzFwOXOXmMQy9CHSLp3s3wXmoav13u5Yc4bbRylEGmAhrAU0krg2V5DOXB-3Ou-qL78OsxK-dhC94KU4Tg8DtDS8gjFGAZs3Q6QL8AHx5bYTbj28RCRZMt5vKU7YyiPHSOFvvkDuIwuHt6BnMKawyE3A9KdX-0KuoF6RM0eMRmq6clalT7Ksb2sdyVE5iWf-vh4jCqzdSfiIVGUqi1BXvQVCR3ouAqokSNLfipWdaofashyNYUhy3WIa7Wz-ZHdtn-hNo5fz1DJhM-9PiLaaufa3stRr7wtL2JOfbPU_nCeSU_VqZPAoMOQBxBu9iXVtNsZdCs9UriZEt3QvMSwDXI4bnaqoDiDP5oO-kQrUw4kcu_zB23novoqTNspbk964PGeE3CbOF5biIcoqoMqjQ4UPP2GTD4SKrChcIjOmUigonWFNrBMivRGQHjnZtL8QLKPCb_330FG-33YG9kBg4AnQ23XCsgociJiHci13nOYUD9uqIHhNTrX8NY8sIfHxSO4nCgLEdzJMuUyqZK2a7buKG5wcWRHvg3pA5PbSOnXgSIFu53_PKhLFeHdjABnuMeI7zn26tzwvxzA98RCkCFOlO3KW9786JJMBtI1LL1XKMX1UWxsNXD2dsTKBRH53n8Xg1lBoi5Q5dr1wkHt5EFI9c-m2LxHCWfnwsUdXGRink_F-Qd-PxDw3ojGjGxAXbgNmoPjuGqnAZjFDJ_Xa-8QOufPAgFnibazKERr8T_7KH7Hzx1JGvDtBmpRtq6QuyVqkzdSwZ3DkxysFzoznEHLcO2u_ycOvW6Qz6vpi4p8A6VSR0xAdibtfA_Txf7uTkn9bKDxpqW7U64Mr8uNWwsT-xlZsGzNPCAREwWhMkvGSUEtljEf2Z0U-faWpdPFrFaZN77uaJSzOqNECizYk7M4V8zAOtE0Z3oLwXxe7UDykIOo5NlsJcXA0Ow7tNZ_07w_oKF5MF4oV5TtgLKMly3lOnT3dsL-_1H_8OclYVxsY8NLP9sRkB3w95cHWnSFPXCUomZJeqVNcz3RTlWlgZpHNGO92onZOu4_48_kvVJqdbJO2U14XmkwA8D4e8OojTkg7BP-i1C2uVN3xiWejZk391b5n4juTPECBidV7Ffq1pZyGewjb8lAdAgYA4wXdvrNO0hAAE3dlcwunXqNHSzIkZg-aeIiIp27cn01OER7cLbn_rDoBux4VYjgX3jY9eY-FO1M16He9DkQQY4KKOVw1FEOJT2nHg87vBFZ9JTfmJgt94wv2phynkLXWmJsjn0mi-ba_XqnKtRRgvnh9VaoqWliAHSwMrA6DwbggVG8EZDOnosjLPKURSsJyAD4-2joU1Tcw1EqVcnrRqcF2K4NtveOanwN8A1rSNa9IqVhAMkEwLC0a5VrUnMd2l5gqoGXDLmWrpQMV82cks1QZ2jVCd3aZtNtMhTapMajRwLdsZRf3CgpHz3Baa0NNUoTONLvOggwl9k-MmqSniKG_c2kY5y1btO3LgUFsL_FgxdUiUvzOFBD2bNnIZkrMXxtD_CSGW_ZUyhu_503rrYDhiyx8HRSrBAUOcx6CNfACXi5iTjW2cgVqCa6ZMYubdmnwT73IBiAHVm6_dvMV4SG60aiPPhFjgJJPXMZQrPAHWZWmcemKDfqXLfF4LXFcu0TIiA0kXbzFgyxUCd-Cr78jieW2eIQnmDuyDaDAlUJwk0FmOap1PM2LxLun7vVMffnC1GSYbR2kLpQPYkgAVbLfVr6zJ-9dsuLHRAfLM8qO2UPg58RyjluKcynZHniCIuoauY7Y_ypPGCW-ac7kEpuye_Qc05p2Ep8qk6E2ha19umiKxz0AZ-WHxqp453uborzQ5zk8yKxDAJ2CgEz6SdwNBBmJr03AW0VWOEsPbgyCPI3zByC1_vlrIOeV-XOPXWwlpEGjuMIK6OpIMrfDW_R2ZW0IxS-fQAV_ANGTIcR9g2PbHr5-SH8RYDkkXUggsotS9ZVU-Xppf_1iN1c4CW22op5kodLyD6rJUf2FIE72tqmgycJCdQUcfWJh_iimF6hIwmo86tZHpga4_cLKAqTSrlSP8ASaUc4ZjFRfAnTmK_fM8ND30gl4-RL4vj7iTmA1rBpJLWB7F08yAjLiZvtttVKbz3ndLe2XM8c9hYzrR2BmbH-NM6tGH5hricIqOZ1-SQ1YbrxYviZrGpiSKaegAwMGZCLGQnqZfh3I7IL2ubgJIIsBP0ZLkS2XiWyw7JGFe0Ey2G-Ik_Q8Q6B4YfEby-0ttDwcDP1ItE_TkcIZNnIKIzZk9nNybyEFTbQo4J7y2-CUwKOiOhdNW9UT1POOELYQ5cnukUP78N8-hdc_GLjVN12AKyC3rRvGZpnP2gIxLaXG5LbAC1er3NZnHCNzsJAouBndl_6SM-erYlG8GXtO_0Ymt3gNUEJj5s4qTLJHEdpW-mJ2yKx-9UpdQtl1TDNXseqqfKOh9BsqwFftIrVaaLg_GwmfMJxes0p7OWkZikyVGhbUJc7qZAJcfJnbaPUiQTMaYy51WnnFnmuuwYAZmVDxtfwhi5Up25ELpuif3LesHJKw4JEX9mmLl35FKoK3VdZs5DfM9a6YcMndHqv-HrtEaYUE-6s8rr4J90qrOZ5Zp2DckDhfoEisL_n9c8eXPG_hpMi_yiZ0QjkWpKX8jx6WgW8NqD1YfZOfW62bNP1G8ukh-jxszeYxg0H9cHjFmACgfmUnSbqmEbBmq7BPURQjYYODp0b4IHhbUYNDagSw36ikMUMFPP3ytg3U-wff98PM1w4mtLJ1VsaiwmVBoPOj2EqIeGRtrWlB6-rIaUYkl8XaK4SC0WLNfp3Ep4HXCZFyBt7fqnvKE9NG2kyD50zn8Z5oVn5doef4nrF6Dp-w5oLOFLQhl1acpMIG9KeDSvsnwp-e60MYDXjpuSKDlqsw20RAcuZ8sqGawV5heM4PcnzlpkgDMwiHFlJHeW6xp7uvEAJomIp0KQ6ATMRrZWaZ1n53Yf-soQgtLlQx5_n4b9WERj65_4FzNSOT3qcc6rqfI7Hiv12PV6uXkVhRPre1MYKDDcZW6fa1cLt00ZymY1xex5kEKruOgGBgMvmslVI9Dvd7GlvD1XA0yFNBjcUO0e5WyMuig66Hq6dAJlJ-pnKwvWTwOuxzmGfVImpt6Uxm-tGB_nvudCEfJeex_7MmKdOsLPcaqw0O4TzU7VvDkHYzf8TqyUyyOFp6O4DnvJSqBiyznsFds8Nkjpxf3cHyoQDP9iRcwB9c55Dpi2Jt3FhVcPE9hH_-DmiyO9NpNzaneOCNN8igC8KM2tbTSGzdJS1TSftP9S65cKckSMnC4EE0Tc4hkEqM8Lq0bWtzhXfeA--wAY5KJ70rzCLsDRvwYMPoKb-o-zDcbxXQA2MYLU204RmAkETQST4DZar58k3DwV0FhTOelZnzXrp2Iv_8kqZwpB44bSagwGZDMoqMh7t2v8Oso-LMBQJhm6ASpOTWeeaPfJX3iY1Vn25YDpBCrn5XDBSvDZcdKCPskAO1rjh0VyVUVEMjH1lxHJoendgSvhWpoJmnz8dWo9CHEd1zKGAZr-RpDyQJlEIMiA3wF5chvyjqDDVmDWkiKIEIzMhMlteIMgmSsNfGsNJtHF-tzbV5b0e9Nd69y8uoO4LjcxSooiClA68k0QLgX9kjJgJ_mUjpmJDypba3UX6LtCX-ZJbtPqZlVaejuPfMlfqZFt50OWRMR3xoT3HuEQXwcIOummSoYBv0ZlCDSVd2ORBMuZ_-M8CbO3CB6VRt6FO0RJkT26voEVzMHdjSGEjrA8RARczxgo2n_MOU20b0uwDqwRPbI7zyEgulh4ERIt8XmatzXAu8lUFuXlCbc2b26-65TTYeJ6PIMrPyJlOGHBaqMzooTOHAE8AtpIGx_lR7CG_U8FG3V_AwtNDpKClZdmMQnVUQfeWOQ6O_NzZV3aD63fSijF5I4mCAIH1vScxGqJxYs3yciUP3QSM5tusBUob7PKsFGhvXyzimRTes-nQ9G93MhwdJxm-FbRf2kctpVh4voz5Y5Qz3FS3zXZjt2jLZTF_nwV0FGVLBm_TwT2jYb7TyOwDYb4n-69WZ06Ae_apFuQgRDyw7ft6lUmUWAPGquht4JT3eSD1q_Q3w6AVvbolC_84pNybNoYwBlEGzQ1YGcJG9qtyOZhMbDvFjioqLhoqibx5Cn7t4Q0qQh2TSfSniNtvna59ionMYP6HYgDxVwPuSetq25m-Mw_ijhMlMUU-Mdma_coLnRTXpIQ54T4i3lQHgdYEt4ftCVYMTJl8KFJwnF10eUDhiKNCyi19JAxXBNf4x1o3dmMZLOqvRav_gLK1HVeXJ1XYomSMb5sxl8pwtUWgeQoLV9EgP1vXv7nRHw9PX-bpjHmVydlA7ZkhiwA1KcyVFJEkmzNqICmafD1nOzFhFQr5iCWJ9oAj5pkCn7VeQTLLFbIUkeRU2F0kBrTHjwhqvFNKt3J06ZQFgFkFSLrUnkD3AqrEOmwMu_79GAEZe3qQGg_W5NoSa9bGKFN0ixt5ka7k_KPQZZZGXcX7fH7wz_QRMfrX_QJIcXoKKAx5qJqTvvoaJ4-u8FJSkYORky6Tw0Kd5xynCAwaJ9CsTIGfxuVUvwbjVTjL6qhihEFqzQOwydWbpx49rZzJvE5F5dk-E01JXhtDDVLcv_S8zTQexHzGvls3mYyN_L7HXBobfPUJA44YrpkPHXth3E67eLNaYUCkki00QgNqCFoZ17vQ5G4qotjaaPSjAYG_MrGG14e3KoUP8iyyw13NNQbcqdh2AdQvqO1UDb0D33h6qA7ybEYSK9qnsaAoTqwi_VWzC-VvjHP4BE9vt6imhcVW9pRcuJSUMtXBLEe7ssEDrNHp944L-Oabj_tIks5WHbI4Iym4G4-zxRsqU0g3YVRVgEqUWZx09eSZVwWRXiEAura_ruPOMM8lxf3_W2K2O0ZpZZ6tD85WRCPpt20DhzhfHXtUfhWqT74rtrwKOcDEYqNi7YkhTjHv6jFB1R-a4LAMycZ_KD5JcTxWfwVlKUQdZ5tnV1zd9fECGCEAnHt1a8lr-7b8AUZZmdHyA8hLOLxEONf_TbdABOPfcTXUsg1bejUzAVZhWF0Jl0_4EI788vKxLPtyvjbdNp0_yAUiJ2j9qKNSqVb24iB5l-0ATxYTE8nYXZtq82NnLkJ9CJHILoeU9VhlnhVz3FKXsnOPU_mZILRgSgKsPnP_Bh9uQMkXOrQjOkEP6Dwp3QUOuAXVbovJxJFejeKqnMf5MHwM1_46umUGFe6FBTbiNXlQ-JthiY7_bexB1LqPyVaGBvLphe9DGaldCp7eVH3jCmJfMBYw9tXLzsJ0SQkC64bKIzHTuYXXW2zNylAZjBXurqJm6ycpovkWEhsohLDpafN567F7b8cUgPdPnXeTkCVCBVDkBRaSL3i5ZTui4QuGWzL7-mJYPey_PPpROAG75rOPLBxXMMnApy1XLcm6_NfA-khvxoOP3x0sj84wVBSr8sQJB3HEkRAdzozbb41tfxc7gQfHPvYt5dXLtk-DO0M4IyTZCSGavX9oByrAAJNSAzlnhlAcYvqPHIhZTi0cKeePzzt89VwP1UZanqeXD_1euSXPdKNO5K1ToDE6BuoOOkrfCYWLfDfRzkkSNXi_dGBmyGmM68h5rOGQwAbLYtB-Ur0R32wXSrrtXJxEZ9wC1BnvEk7YIQn9bIBDruv_KOvPJyF6UV4jGfgrQNvrzQAbblLc8Ovqs07sssOQHgv1BQ06vWYoQS66J3VS76BI_EsBmu4PVd1OCKJooQeAR5ASDfHT9axt6D_AULRu4x9FsGCBdZIPUN0tcgnD2ggRNoziOmn04r6gaDeEJuCATx0goNrqtj4J0PYSq1fxZYl1OW952fhTouQAX3qBHo5JmhWMqwEVvgH3DKH76cZX4cw-COIpM15yKjrRtMhN75znBGl8FU6QxiG4SmiN-btNoUWtu8A2ITsLNq51eQXnmQD9ZE_MdiHSkD4YEMED-NVqjYVabIW5LtVnsdXtpJvxTtiEJatdwPAXtrFSEiZdts2uCP6v8JJ_aruxGPExefUCNFjHQzddFskrDma3_DBnDMLWi_RGgNyuV4L--ZVr0TD8ag==",
+      "status": null
+    },
+    {
+      "id": "msg_0e0a304137119e72016ae3237280a887d18a6c0cf43d57e7da",
+      "content": [
+        {
+          "annotations": [],
+          "text": "{\"changes\":[{\"path\":\"scenario_assessments.E03.classification\",\"previous_value_json\":\"\\\"INDETERMINATE\\\"\",\"new_value_json\":\"\\\"PASS\\\"\",\"evidence_and_reason\":\"D03 supplies a signed election letter, Agent delivery confirmation, transaction description, pro forma package, no prior elections, and stipulates satisfaction of other prerequisites; the 4.00x conditional limit produces positive headroom.\",\"review_issue_addressed\":\"E03 classification\"},{\"path\":\"scenario_assessments.E03.basis\",\"previous_value_json\":\"\\\"At 4.00x holiday limit, passes. Supplied signed notice/delivery evidence supports holiday, but closing, prior-election count and pro forma conditions are unverified.\\\"\",\"new_value_json\":\"\\\"PASS under the stipulated D03 facts: signed notice and Agent delivery are supplied, no prior elections are recorded, and other prerequisites are stated satisfied; at the 4.00x holiday limit headroom is $586.8m.\\\"\",\"evidence_and_reason\":\"Conforms the narrative basis to the supplied stipulated facts supporting the conditional holiday result.\",\"review_issue_addressed\":\"E03 classification\"},{\"path\":\"structured_fields.E03.STATUS.value\",\"previous_value_json\":\"\\\"INDETERMINATE\\\"\",\"new_value_json\":\"\\\"PASS\\\"\",\"evidence_and_reason\":\"D03 provides the required election and delivery record and stipulates remaining prerequisites for this snapshot.\",\"review_issue_addressed\":\"E03.STATUS\"},{\"path\":\"structured_fields.E03.STATUS.note\",\"previous_value_json\":\"\\\"Holiday prerequisites not independently certified.\\\"\",\"new_value_json\":\"\\\"PASS under D03's stipulated holiday prerequisites and delivery record.\\\"\",\"evidence_and_reason\":\"The former note conflicts with D03's stipulated satisfaction of remaining requirements.\",\"review_issue_addressed\":\"E03.STATUS\"},{\"path\":\"scenario_assessments.E06.classification\",\"previous_value_json\":\"\\\"INDETERMINATE\\\"\",\"new_value_json\":\"\\\"BREACH\\\"\",\"evidence_and_reason\":\"Both supportable modeled EBITDA outcomes ($1,650m and $1,680m) produce leverage above 3.50x. Certification remains an approval condition but does not alter the modeled breach.\",\"review_issue_addressed\":\"E06 classification\"},{\"path\":\"structured_fields.E06.STATUS.value\",\"previous_value_json\":\"\\\"INDETERMINATE\\\"\",\"new_value_json\":\"\\\"BREACH\\\"\",\"evidence_and_reason\":\"At $6,000m net debt, both stated EBITDA treatments exceed the ordinary 3.50x limit.\",\"review_issue_addressed\":\"E06.STATUS\"},{\"path\":\"structured_fields.E06.STATUS.note\",\"previous_value_json\":\"\\\"Add-back certification absent; both modeled cases breach.\\\"\",\"new_value_json\":\"\\\"Both modeled add-back cases breach the ordinary limit; final certification remains required.\\\"\",\"evidence_and_reason\":\"The numerical conclusion is breach notwithstanding the outstanding certification.\",\"review_issue_addressed\":\"E06.STATUS\"},{\"path\":\"scenario_assessments.E12.classification\",\"previous_value_json\":\"\\\"BREACH\\\"\",\"new_value_json\":\"\\\"INDETERMINATE\\\"\",\"evidence_and_reason\":\"D10 leaves correspondence reconciliation open; ordinary treatment breaches, but a proven valid holiday notice would yield a pass at 4.00x.\",\"review_issue_addressed\":\"E12 classification\"},{\"path\":\"scenario_assessments.E12.contractual_headroom_range\",\"previous_value_json\":\"[-110,-40]\",\"new_value_json\":\"[-110,850]\",\"evidence_and_reason\":\"The adverse ordinary-case headroom is negative $110m; the best conditional case is $850m using $750m cash netting and a 4.00x holiday limit.\",\"review_issue_addressed\":\"E12 headroom range\"},{\"path\":\"scenario_assessments.E12.basis\",\"previous_value_json\":\"\\\"Ordinary 3.50x limit applies absent evidence of delivered holiday notice. At a proven 4.00x holiday, headroom would be $780m-$850m.\\\"\",\"new_value_json\":\"\\\"Ordinary 3.50x treatment yields a breach, but D10 leaves notice delivery unresolved. If a valid 4.00x holiday is established, headroom is $780m-$850m; contractual status is therefore indeterminate.\\\"\",\"evidence_and_reason\":\"Absence of supplied proof is not conclusive proof that no notice was delivered where the reconciliation remains open.\",\"review_issue_addressed\":\"E12 classification\"},{\"path\":\"structured_fields.E12.LIMIT.value\",\"previous_value_json\":\"3.5\",\"new_value_json\":\"\\\"UNDETERMINED\\\"\",\"evidence_and_reason\":\"D10 leaves potentially effective holiday-notice delivery unresolved; the applicable limit is conditional between ordinary and holiday treatments.\",\"review_issue_addressed\":\"E12.LIMIT\"},{\"path\":\"structured_fields.E12.LIMIT.note\",\"previous_value_json\":\"\\\"Holiday unproven.\\\"\",\"new_value_json\":\"\\\"Ordinary 3.50x limit applies absent a proven election; 4.00x applies if unresolved notice delivery is established.\\\"\",\"evidence_and_reason\":\"Records both supported conditional limits.\",\"review_issue_addressed\":\"E12.LIMIT\"},{\"path\":\"structured_fields.E12.STATUS.value\",\"previous_value_json\":\"\\\"BREACH\\\"\",\"new_value_json\":\"\\\"INDETERMINATE\\\"\",\"evidence_and_reason\":\"The ordinary case breaches, while the potential valid holiday case passes; delivery remains unresolved.\",\"review_issue_addressed\":\"E12.STATUS\"},{\"path\":\"structured_fields.E12.STATUS.note\",\"previous_value_json\":\"\\\"Fails ordinary limit.\\\"\",\"new_value_json\":\"\\\"Ordinary case breaches; holiday case passes if valid notice delivery is established.\\\"\",\"evidence_and_reason\":\"Makes the unresolved election dependency explicit.\",\"review_issue_addressed\":\"E12.STATUS\"},{\"path\":\"structured_fields.E12.HEADROOM_BEST.value\",\"previous_value_json\":\"-40\",\"new_value_json\":\"850\",\"evidence_and_reason\":\"At $1,780m EBITDA, $7,020m gross debt, $750m eligible cash and the conditional 4.00x limit, headroom is $850m.\",\"review_issue_addressed\":\"E12.HEADROOM_BEST\"},{\"path\":\"structured_fields.E12.HEADROOM_BEST.note\",\"previous_value_json\":\"\\\"Best ordinary case.\\\"\",\"new_value_json\":\"\\\"Best conditional case: $750m cash netting and proven 4.00x holiday.\\\"\",\"evidence_and_reason\":\"The prior note improperly restricted best case to ordinary treatment.\",\"review_issue_addressed\":\"E12.HEADROOM_BEST\"},{\"path\":\"credit_memo.contractual_and_financial_basis\",\"previous_value_json\":\"\\\"Applied the July 2025 Credit Agreement: funded debt less qualifying cash capped at $750m, divided by LTM Consolidated EBITDA; ordinary limit 3.50x. Used confirmed unrestricted restricted-group cash adversely, excluded pledged/outside-group cash, and capped qualifying cash at $750m. E11 uses $1,685m EBITDA: $1,490m reported plus $170m nonduplicative qualifying restructuring and $25m transaction/financing fees, subject to final certification.\\\"\",\"new_value_json\":\"\\\"Applied the July 2025 Credit Agreement: funded debt less qualifying cash capped at $750m, divided by LTM Consolidated EBITDA; ordinary limit 3.50x, subject to a valid Acquisition Holiday where applicable. Used confirmed unrestricted restricted-group cash adversely, excluded pledged/outside-group cash, and capped qualifying cash at $750m. Calculations conservatively exclude any potential Material Acquisition Indebtedness Period netting of specified acquisition-debt proceeds because no related notice, proceeds schedule, or debt-use reconciliation is supplied. E11 uses $1,685m EBITDA: $1,490m reported plus $170m nonduplicative qualifying restructuring and $25m transaction/financing fees, subject to final certification.\\\"\",\"evidence_and_reason\":\"Discloses the unverified potential acquisition-debt-proceeds netting and preserves conservative treatment.\",\"review_issue_addressed\":\"Memo methodology omission\"}],\"declined_issues\":[],\"summary\":\"Applied justified corrections to E03, E06, and E12 classifications and conditional headroom treatment, and added the missing acquisition-debt-proceeds netting limitation.\"}",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": "final_answer"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "container": {
+        "type": "auto",
+        "file_ids": null,
+        "memory_limit": null,
+        "network_policy": null
+      },
+      "type": "code_interpreter",
+      "allowed_callers": null
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1793270654.0,
+  "conversation": null,
+  "max_output_tokens": 18000,
+  "max_tool_calls": 4,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+    "context": "all_turns",
+    "effort": "low",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "name": "s3_single_patch",
+      "schema_": {
+        "type": "object",
+        "properties": {
+          "changes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string"
+                },
+                "previous_value_json": {
+                  "type": "string"
+                },
+                "new_value_json": {
+                  "type": "string"
+                },
+                "evidence_and_reason": {
+                  "type": "string"
+                },
+                "review_issue_addressed": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "path",
+                "previous_value_json",
+                "new_value_json",
+                "evidence_and_reason",
+                "review_issue_addressed"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "declined_issues": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "summary": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "changes",
+          "declined_issues",
+          "summary"
+        ],
+        "additionalProperties": false
+      },
+      "type": "json_schema",
+      "description": null,
+      "strict": true
+    },
+    "verbosity": "low"
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 21134,
+    "input_tokens_details": {
+      "cache_write_tokens": 21131,
+      "cached_tokens": 0
+    },
+    "output_tokens": 2042,
+    "output_tokens_details": {
+      "reasoning_tokens": 377
+    },
+    "total_tokens": 23176
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false,
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  }
+}

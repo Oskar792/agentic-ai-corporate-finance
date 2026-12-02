@@ -1,0 +1,116 @@
+{
+  "id": "resp_0928af5c4dca4819016ae21db4397c87d29dd5aa301f6c56d5",
+  "access_programs": null,
+  "created_at": 1793203636.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "gpt-5.6-terra",
+  "object": "response",
+  "output": [
+    {
+      "id": "rs_0928af5c4dca4819016ae21db508f087d2b355a4cea4de06af",
+      "summary": [],
+      "type": "reasoning",
+      "content": [],
+      "encrypted_content": "gAAAAABq4h3NwJSvwQiU0AtiAMIige_bGko43cq2CSmtg4MT5sdYIX14NRrT35SjF8WoDAT2lUAdQXmR0YdlkRWFrxxOP8O-rD2QleYL_YvRHf4FLor0OQnsiWZGCxlVRhO_9zQ-QjzWNXyGtUNXsfH66CArcnsnOteGKw57DdeLx5aiuyJTK4UmLpYPy8jkZUBzi5FSJP7httqSShmA834Xu2Za_BppX-VXTSsapubtV1d9XENIKMDJPlSEpZe6gPTU04pHpbg7uDN5Ys7s0ZW4IEot9Pti-h2a3BTKzd5g5qf7SH2A9_jh5FDzxv89nNMjr_uIDFXLVU7-24azFKOTNw9cvh49GxE7SNYEPgsenb8XAyL5uGdjIyBO-qwToUh6Ytg8q_etAKRxcd9zc1YHeX2baGw3LD0TcTQYBEu5GQT1Eshhash-Z32y0iSJrCiXoGi5u5BI9Hv1Dd3DT6GipQiuwt7p4DSp73JYj1waIxBzJZhA_iVOWzsG07gYnBgK6tlNnxz0D9y7aPqCkaUjZBB6hIy02_7KQszORws6bwhuMZT3n4r8rqnltEnu4uBZdJgadEAUtD-PgHIKF4H_u0-pz-yBr8ofTpAydZHMKL6GaG_V8paK78MGHoEGUgH6iB4G0gpI_SxHILjeJYrswOse0HumnYKa2jGFcsydMyqbeQ9lWJyCxeLx1BJJmv2OGMQi7ceTV3SC2Y2cBeD65uL2qluFD0Tbc-19dwupuIZBVeKSbIy192pepueadWhUipx0b67L2bOdPcUEXcpOrYtMllaKVFD1WLqy1c5MUpBykVOQBQjhS5pKKgH40B66iw56o3e3JXhx-OB0kr-eb-EE5mjH5yuV6NUSTGb5P1d0FS7WQXbekJ5Hk_61i4eBlpxW-dCp4hvvLkr0rQKFiNMQKgFgIskgqgKsbqcjayCpPM2NOA5RKg3Kj9tnS0b4xWNy0wYrZh020bdM0RX8s2rP9DrSPhTc7vTLChgyIwrosKan49quWl-oWIAKzjohunJU4j69rxogdr9hVHV8rU_-MWMGJal7PVU_auOQ5IQqVk_4cQXBSTSHB-0CLpH4UgiaLTTXNF8Bk_1rCgZG2nba36RK3YQvINq5YBuCVHu9ER6KBRF9RrQsTYad7AUDcRuj4eNEp5YeQIh2gETHZtB5amRLStsLFaq8ak92vB4R6F2ypwIBqFAQ8MhamNwzXN5QTIO9ZKW2sE7-zNeL4kt0GhaPWn6FEb7mqf938jCfjLPESt-QRY1xYEdGwzTfI08S7x0xx2XcvDUF3cpgP9HDt8AEMdo5t2Ve281CHIBhwa_kIOCVqt2_GL6jxRC6u15K_IF0tSogHVPKnNvQCHkZadMGbjk9zbvCGmodVcvn0_5rtRc7zqkvGaSJY_e1dT9SGvF2B4oAcM47NVs-9Jpm9wWrqcg-ODMeqMzhg8cAs4G2-NL0bEpdgZiq4_D5a2BBaBR9_zNw4Q1u6Lliy2shzVXPK6dSfwHXF4guoVzFXjPiHw1a2dajYfz0RDRmZv_18jLcjRNM7V-IV3ZN4p-uhKYzPnLRGr_2aeu6IJ193H1Kv91jjvytGVJAqwI-18fLfL9x1aVVpetjIh5StKrT6xDcmo1qCG-4mGXT-Gcv2xUdN3oGaxpmBh6od7FjNTMMO97d5eoIjeuGhnXPrjKvaMsoHpAj-GbDM53ZT6tUJJE919jtUf4rcUPTbq9YwdyDWcWpWu_rw_PhfyN2lFpA8rAfOe9sMp3cXfcYzYptsigV4JVuut9gs7_ATiWCAR_cqfQRcvoqz6G_V--XtXCZP4ge-19ZZQOrKlHfhheB2_vVexINGwvN4HWKbF6X5uC-a93X-f-QUtFd5Fl3wYmQMaknk5d_1aoGgEobbBNXQmfR9P0pMyqIJfFxACbOcCjITbtTNoqhkkLT69t0kifXOsipY_NUkusJT4bkQBD_pIiJpHcDtwwCoML3Vj2Tdx9NeoKMqzg-Lx71cJaxAj6drqTSfHs4MxsRbuCvqxNuwYW4PG-s4gHIy2k2InOhPStWfQX6z7dRgSBy2FNzufpo92lIRTHRBtUOCSZcbFT3ZCRyf80znNTUM3KpM4P7V7BMIOsUszVMxYQH7N1MJ0DgI4Oaz7UDmSAEKlcGX0otMLxm-1DL8BJGY5RZYIXN5WQfWUbYzAz7R2nnyaWkxS90_nQKIyolaEGHRqA2cg8TOM9EYPFe967T1tjEuyF6uLf_-B_m8hi2uZ_XGyVp4VG3TuJSX9arlTCm0rF-MKUI4lt0eU9SxgcMl9WowmJ1R3c49TdAzOfR90m2e0ZYOxf_etm-HQlxf_l-jBGTeqfPeyV9lleo_2X4rUmqrDq1TWlij0Xp8YRuQfrqmn5kFkxxtGRUoRYYIUr1FOz5Wqmv11SS1MxOPQ6tm6l014Aj1QnG4rvdZLwmprIDm-8gIDXC7KrpJ3U5p-uwwA57_JK7XjApZMMldhhPYwsYZ0-rwjptbPbFfeTaC6FKe4TvlcqwUzdSKRjF1xZvR9k1zTr8dl6I680L5bTSh8UWTLIFbUPQ_86sq4QA45l_m8m5-EZe_QxLVj-gaHGvP2G-4xT2f3dhc9pvld6pLvZgwVu-ArlvUI_VOZUUgiwdCA4BTzmkrIzYlkwF_LMJJleR74QvYHLCErjscXHDcQ5dg7HG-dAQTsquASgFW9BElXmBnqt99D4cuKFu-oYHqaJOx-Lm3YVdsvosMXHpxDXf0p-ShPq5tEfGYyN6mq0x5vZaxJ6poHMGuehNYpiszrXlmVMtvZ9MTPNqv8ceH-axKRrpeCy0ie1-OnY2AonqpHR0BKGisC17rKzMNt7YqrS7cm9NPuhoeVLwy1X3j2rmEmn5C3grcdB-jcN7X99ficw9ZizTMwOPNsB2aYahOliJF-MWkhhFMlyiY_3ZcGNXimHPIp_VK2fTqSkNXo-OjeopnPLHwkv8dzDwu_RBxP9JOKIUKzP31ov75pcP_U9e1B03uaMkXVCn-37fl6FjNmFR4LQ-ZtaBNjKZgGGzMbT3Gj8VKed7JJ5gx5soXGqs74ehiN3_rZ6n5InZmzvaokq4GULMFJHL_v6aEPC9w2qAvPoSDgqooLNgX0haNpd76LZ5qxx2Ufo7RIQEdgajr2mQWcIl-3MfxLik6jJZW9o9acMqzf3VDoTfriH5gsnvbxxF8WyhhFa6gt0VaAKR6WAA4X3FitlhCXNfEfGLk0H2O2-oH9DKS4PMnE_Mq6KIOWKRyQxrG3QMoAuacGzMFpvWj3mRuLSP0pZMJ1YrziabXOlgIYj6i6yhAQIuC55go5O22foT1qkmYdCjanw5D3PbSCrU-wq-OpDFp1zVVS4j3ZxSI95HOlmDOKt0fDop3UTSgKZ6JMwnBN0SwXVblOov4T0d6oyHTXtAQR-9_uH9GIA49OcoFMbb68uFtGJRQbthpSPTmJNk63E41FgxTWo3KFJVDlGGtG0jvpzrzAjIhaXhlUYppQdrZyTWgFg7kB2VlZags2b67bLGrAFZ0zoCdU9s65aZcOOr0gNCUpshGZq3L876LY6q5pFo6_kev1ogdJUpUgxHZK45eY8o5GXQcQ-UB06GngfFZ20jHsF3a2T0W7YJ0-Cll2KeCF69pVcVuUt2vbNPNWrXbyIjwNmGegRPSGDlze8h2NXgwOUPIfXZkQkoL9jQy6sKWXu9sXKrYIAYrRdzJT4_gcSjQWFulkP0MFIT3IxUcTVjkBMDGWFfgK2Qj1e1rVoYPN6rOSbz1A3rwoKmXj64_N5w75X_rzSRJbHtj-tLI1ws1T9Cw5pztvHWAx87iL-VrwHuWmPrnBNhM4qSOilh_UaeUYEv-Bx2aJ8wi_oSLzrfYdVYL2ho51XFLeNnFPUh3J37_pPnNxGRlfM7RDpbO4yUrnCKSaB8bU5P-Oqr1blguMFeGi_Qo4eW4H-g6T5G93v3aUO78xUdA4eLVQ3vl6rujnnaMhTR7MvQ1KafMCEO0BW91xgFacwx2KS13f24DmvYOVixuFhVD2NXF9cNUBQQB7c5UO6yunr_mAcgCk1Q8gsSnhU94hlGBkIIFYcBybSmcWkrU-g3Ml6vLqdoAPWAbf0CX_UTUaMujHkbwQWPoQA8cMRvociv44wFHBKMtIBC8VBaUb0LzzW23UtnXEZgqTI7xenx60N1LLfF7n-ALOS0is5x_lNaBrm_Ldua43iOAjRgQOsIC9XOJRrMZFaFd8dNmiNQZHUMqzrFH45tmg3Mkd96kAsxzVHZlpQgYMaMtXzf5PLpusp9RoJPzDSQTSy9Xn0qqao4E3MY6n_Gn6If59onbfau48u3bp_qTylHWa1-o62Em7Vk_5Bk-kJ0RZyFan9MWwcOV4GY9wYh5Qbtyn9FEAdxH5JJYV52k8oVjXVJLgbRP9dB6_US40xm_atUKhg6eeumND5xhR6m03ZbzD7EeQkCmVBIT1XZraWFqyIjPZRoCY21i3X11VCloG1Nws5DiK3WGj49GOyPx6iddt6DL-hxo3LGYu02RB4jVO8lkkF5wzi8o9w2sTguw9OYgxrPx83TkiJ_ahGHLLbYZcS2XQWjkUviLPFpVcQnonoG_k8sb84HqRuJ1YwQbnNO0X-Dgbzqs1VILL2SheVQjznKqwbi4W-kEhZp4xucR0dQXrfVkEBnzBsEZ2zebjuwbUhbovz_4dgkOx7jRx-HgfOZcvRmufsSZIdGiv_FI9kINaAolvvQnSU8iLv6JaLR684oM9CGh3A6yhEa2Ub9DgHMkVb1-9oqTyAIxWM6fW8_7-eoyo0tv_TEPif7WO800wCael_yPU2o8DQIwFE1v6BjRgtt10u96qfLKS9BOyyi2Y1NC-BRyKYrk5HtotlKKg95DMos521v-g-iNtYaqIroh_gJ7hb1xUTC_Vt9HrqXBmggb7co42V0_hQA4g5SWdKvjxvUo4Ky6hQPeYekCp0xZoFKRBKieXQderthIMcJ6hcOLVL-BYC6Jr4cKUBmBP69tVMP-82gXHRGSB9uMf7g21Et9wpDNG7U5nQfy-eoLsiLieQUjqnC43UN54srI1J4dai1mQzDLTwPsknMdWLWGvi34CJ49FpBGpVKJduWC29fkK9uDERpoK8C-lTyPoeD8xoEYRwGPR8mW7i86ifchitWK8wMoNe2kpcryYUj4Tnoo5jaKC-KD00fkvSqBXZun_Q_xs4Z6fo7ZTILwbZkE3KDEU7iqAEgcR-jtFVcM1nJUUM5w0XII-3qbNfr_xzLoqdqAPBJ1-bjo6CjDO14RTvbnwPM1GqWNeac47_A11bqVL3kKxvZJwlKTzwbQexy5PG1cpuAEm25txEz4Je8rBwq0vGB0xjMu9NelLGkzfzzp9TS57r4fkvOMkoi8u7PUpz3LySGCwotQTOk-2AELY157R7QBGyPJ2REFEKeJW4NWoEK909D-pno7uxWqpnmvWMOkYgRWGjhsMxE1ichxs28HsjU1ZW0ero4cviLQ2Sn9pQgIEAm9sEDkXtZHwxJ9RFSJw93D9c8sOE-WrVaMDCUtxgsJce8fZKt-vsdI97XHAyILtD89cmwUZsnLs5rai5kLrtOGZ09Qo7Li90nA_WsYfZuMKPINIjGJGQBz7F4ciPfYmlWF4rkXkhvzCqh14RH6CraaOSQrtNLfXRC52TZ1LLTwP0lSJ0hLklxMtxioQrnQYxqc37_OMOMloEzBeAiro1Yi2zmqwxlsLV7Sdo59X_YoHZipT0EuBCzt3cVCR5hwdBJAVt5DDQb8SXIvEfqkNWeq6Q76pV2q1KCpFsbkftRgS445-375XK1zp9i6g7gKONS4Qk7sdxql5ePe3iRjJXv6rPWi5F1aN2yln5Mp2jZWmoW0PjrJv3X1RZL4-ymh6ae7bPsl09Kc5A6QQyzxYlnJYTu-AXH6ZbLRLTrgb0tWOKXgw_SNGuc3GRqrgEOElIdb1qbTgy20owGhRxREiQn4Okmap1GgkUdkm07Csd34bA2eafBn-u7tXy6RffcJ5zCPfVmiQKIsTqtm-ZJLqT_CkMux4iS4TLg26JeFIDqDAJ0mOaCsSTzlLARN65R5qi3XOCK03uk9lumCRo3cmUSZvNWTZvUQPMLLaiP21EyFt3d2hrj6aODCjNJIgvqBsSeeAUNsgpjzdWhDt-MnQEbcLTgyqzklspgrmmH2L7z7CR_d6hiUGI1Y-StR3pEbDs9PbvI3hA3DD2s2eWq4DZ92eIMrocrA2EPplgAaY8dpaLMDnZrkL4UNFh9HScVNSJX4VJ5STczN5kmN3veRnl2hsmdUeiPrDKt4j7_EPGLDm9UPSK7jszx8M3WmujN-TUHPI2VmcBBI4tBvUzqLWc056DMmaytw5LlQLrayt7jClFYi_cVpyt9HMGceZrZSI-0ado1R1EiYeO-HQjPBWXXb_gwMDaVpJ4EG5QLmjhgurC4NBTGUZ02XrtObf-EDTs-JVKl4n-59hCoiNvIv4ql_utjxXtyx4FxnRfNdbUDW2JWHI2p0rlmXjRKkxKknXsEmbemoWEzcwTIOMcCbf2GktWm0RlFEQ1UJfRZqM_cgPRYFDK-5_NAf-po3QhM4nbkrM8zgNqSR2bMqUfnFsKFk3XPwwic1cCkdwYftdoTzKkGhcescEVz1CazGuCVKnBmIr6Q46yyU17oPtQXl-utiHrbcmiIzmxS1t9qnYOXMhg8TZWqWUDtV5WUjpa_eGRl8wSqFu0KqUWHC-_WDwT3jm3vXwUobrs3x2pLMr5zUYIq74Ledn4vqLuqnxFHJr8CcRLVAnBsH-onlHcbE2cYlCZVhkust_-4H0xQ80AIPRSMESnRT4keEc1bebbiPxmZk9fpIYMC45JZpTQj2dP49VecUXU6W_qUYKSy1uI=",
+      "status": null
+    },
+    {
+      "id": "rs_0928af5c4dca4819016ae21dbaca6087d2bc865d557226db55",
+      "summary": [],
+      "type": "reasoning",
+      "content": [],
+      "encrypted_content": "gAAAAABq4h3N4ZlhBtUxVj-NW4mnMOR4y76meg1bAmMXiW5ucA7I2mRsb0Ip_l-pL2Sj9YheM-w4b80DOFhkxc8EZ0xRjotizALQSe66N-Lv3cb5T2SA8RZsXUjkIFNKIp4UGgOHaMjrqnDTvAHJM6Ffo9TJg4mhasi4szEMRY1IrbOuwOR7M2Ze7rMrFbn9HVhg1JcNTPcOoYzCYcHTb25zVwwexisIQT8KzFYcVRQFENxFZkMJwhjjuTa4nTblTrE5ZK1lA9iuYeLecFMIXTQHC36T085a9SpkMAfgsDoVaglEd8i7-0Wb36U9zY6Wvp74ASIJL5rB1tBn0WfDMUV3gSfe8C7Ipv5G87HczS4yfNyMPJ07_gJ4bs0fa_MlIESVCDDALGY5S6lcxtPuy3ZrNXTRBlYMB79tVeLjZuJGQQFJ68Eaa1DXT6cEgJB_s-IhsdMjafqXNFmBjMu5vLHxxc1FTOO4NFKrdKazAkvOTkDkGZMAOOa6JC9K3MHL8OkfxB5AIk0D63qyDEQkq_h-y1g-uO1J1ROkLe4Cnx0JwpK7Xu3Exw3waNoJcB8MTdgP93wjSkP5aBnEi85Xq-7lzB6Lo4cosOpKyHEc8trErQ2DMbclrdnwVPntvzK51zGOkAvC3eHtPsJD41-UmwyhVHlDuwGZKG9zwEMuDooagrgqSQYcgqtvowTPKTL-L4VRZcwg6Z4mmy822bGk7vl9f0fCpMJMNm9aLlMFI9isiAysOy6i6jrwWz3WZFmmFbwOlF85AzwtZPYwnrWyaS9sYxGzYmFnICsLHNPcIyiLYAFw7118r2QPVQnX1-DzF_WPzMnbHq4f3lGJAxZbqAr7iFe7RiXsaT6noeLLznBoU8g_YWWtXXSbvFmb3_Vp8LXwfmTNyaOZRKby5ibMfnmOCk_z-R_NdKY7AYKYY2yNnSncnEptPekH0sDZyW9xvr6m_YzBr0iYO601E6tjrWNjpB4BtaXmaZp79c2qfD0qMFbfqN6-xs1hOBWwYc4M6cyc2SIDHs9YyV6u1l2qBvRnweP1ESvbl9cr524V1_CfMYvzomUmJ3yJPDgfwSRXZqvNF1ZEbERoH0icECJ9fBdvN8pfIFPNdKNPai7FjZJT4I14CVu7Kw07k9mMIgRFQod6JRlHZvLHWsfcaB1062G5hPchej4SugfLWUwMWSnISgcjiZz6qoEJXQqpxA25ahSRTRX2iK_cT61scwPQGCzbUNEb2hF16z3g-PMkadMQ1HWqMtMpJR4WYlWiE_rCQVhw30VCNlFDi1k7AvFrObmPYcOWM1nVIf91AxQeH4LCRHkFGaTs--vw2dumHeOAiP2cyQK7RLMdTKdJyHIwAD0HAQqRRZBhsyTFPR7EyJEePs0bdkfPZSH1fiQiff-aH1KOJgqcIFVw0wz6B_0ovI083mQ0dIDSvU3MLm_Lycn8E4Wl8chu3E9vR7J0suXE3AmEb0_UtjOE_4USifzLytqB2tLI8ipalqe2HhIY504O9p-WuxIEbGbBxTgeXVE6tP-OGY-74BAKxzbO3WDryEiUoH-A3LX3-sw8H46rcMlzRWGILZ8IjbsyD4NnxJr4e_W3anxC-xvlGc-QR_sIb4yDJrNIFrRxFD2CpCG7Ndfc8qDSOPMOJd4HEPzM2l05RaQBiW6tPh99j1RUJ-EzPxyaGoQIxGW2EJ1m6PloQpffieh-cOFqIXTIGW_8CQRj5imVnS4AM0-aRqw2MImJvoqcn2-FCBeRz228_yVmlAbQQsTet-BqYRhYFg4Q3Nf-wH89bp3sy9YG-BOlyLe0O3kl8AfYd9C--eu2z7dLhnmg8d4Xj16R_GSpxSasrwmhjMb1uU-ciWo3Mht3YOUDE5a-acWQEuG9Bmi4d721XYLNREe93j7HoDGGzXXo4Gwb-XAg1ovx0kuinZtXrCaApSTKyQzAwqKdEg==",
+      "status": null
+    },
+    {
+      "id": "msg_0928af5c4dca4819016ae21dbb465887d2b3f1e3cd26260c99",
+      "content": [
+        {
+          "annotations": [],
+          "text": "## Source-mapped evidence ledger (normalized; USDm)\n\n### Contractual baseline / evidence status\n- **Governing agreement:** Second Amended and Restated Credit Agreement dated **24 July 2025**, filed as Exhibit 10.1 to Lear’s 25 July 2025 Form 10-Q; §§1.1, 6.2(a), 7.1. `lear-2025jun28_exx101.htm` (RESEARCH_CONTRACT; RESEARCH_PUBLIC_FILINGS).\n- **Ordinary leverage limit:** Consolidated Total Funded Debt (“CTFD”) / Consolidated EBITDA, measured at quarter-end using preceding four fiscal quarters; maximum **3.50x** (§7.1).\n- **CTFD cash deduction:** unencumbered cash/Cash Equivalents held by Lear or Restricted Subsidiaries, capped at **$750m** (§1.1). Pending, pledged, and outside-perimeter cash is not established as deductible.\n- **Holiday:** 4.00x only for qualifying Material Acquisition (> $500m cash consideration), subject to election limits, written Administrative Agent notice, transaction description, pro forma 4.00x compliance, timing, and intervening 3.50x quarter (§7.1). It is not automatic.\n- **EBITDA:** restructuring/integration/transition basket capped at $200m annually, $25m limited carry, and no duplication; acquisition/debt-financing fees separately potentially permitted if qualifying and nonduplicative (§1.1).\n- **Internal criteria only:** $1,000m cash floor and 8.0x interest coverage (D06); additional $200m contractual debt-headroom target (D12). Agreement evidence does not establish minimum-cash or interest-coverage covenant.\n- **Public filing conflict:** July 2026 Form 10-Q Exhibit 10.1 is the stock incentive plan, not a credit amendment (`lear-2026jul4_ex101.htm`). No public support for alleged Q2 2026 credit amendment (RESEARCH_CONTRACT; RESEARCH_PUBLIC_FILINGS).\n- **Formal-certification limitation:** No supplied Responsible Officer compliance certificate, debt reconciliation, completed cash legal analysis, or lender-certified EBITDA reconciliation (D00, D07, D09–D10; agreement §6.2(a)).\n\n### E01–E13 ledger\n“Eligible cash” below is the presently supportable contractual deduction, subject to continuing cash-equivalent/unencumbered status. Ratios are normalized arithmetic only, assuming D07 gross debt is CTFD before cash netting.\n\n| ID | Debt / circulated EBITDA / book cash | Supported eligible cash | Normalized EBITDA / issues | Illustrative CTFD / ratio | Holiday / internal cash evidence |\n|---|---:|---:|---|---|---|\n| E01 | 6,250 / 1,700 / 1,300 | 750 (D02; $850 confirmed, cap) | 1,700 circulated; no adjustment record | 5,500 / 3.24x | No election asserted (D03). Book cash exceeds $1,000m; policy cash basis not defined. |\n| E02 | 6,600 / 1,700 / 1,000 | 500 (D02) | 1,700 circulated | 6,100 / 3.59x | No election asserted. $300 pledged, $200 outside restricted group. Book cash equals $1,000m. |\n| E03 | 6,800 / 1,659.2 / 1,109.3 | 750 (D02) | 1,659.2 circulated | 6,050 / 3.65x | D03: $1,310 consideration; signed letter, Agent delivery confirmation, description, pro forma package; other prerequisites stated satisfied. Holiday conditionally supportable, subject to authentication/pro forma/prior-election verification. |\n| E04 | Same as E03 | 750 | 1,659.2 circulated | 6,050 / 3.65x | D03: internal request only; no signed outgoing letter; delivery unresolved. **UNDETERMINED**. |\n| E05 | Same as E03 | 750 | 1,659.2 circulated | 6,050 / 3.65x | D03: signed but undelivered letter; bank record says notice not transmitted. Holiday unavailable on supplied evidence. |\n| E06 | 6,750 / 1,450 / 900 | 750 (D02) | D04: $200 net qualifying transition/restructuring potentially supportable; $30 legal/financing fees conditionally eligible. Working EBITDA 1,650 excluding fees / 1,680 including fees; not 1,740. | 6,000 / 3.64x or 3.57x | No election asserted. Book cash $900, below internal floor. |\n| E07 | 6,700 / 1,750 / 1,050 | 750 (D02) | D05 LTM bridge: 1,750 – 850 + 780 = **1,680**; annual 1,750 is not supported as interim LTM. | 5,950 / 3.54x | No election asserted. Book cash above $1,000m. |\n| E08 | 6,400 / 1,750 / 1,000 | 200 (D02) | 1,750 circulated | 6,200 / 3.54x | No election asserted. $450 pending legal/encumbrance review; $350 excluded. Book cash equals $1,000m. |\n| E09 | 6,100 / 1,750 / 1,000 | 200 (D02) | 1,750 circulated | 5,900 / 3.37x | No election asserted. Same pending/excluded cash as E08. |\n| E10 | 3,369.95 / 1,421.3915 / 610.86278125 | 610.86278125 (D02) | 1,421.3915 circulated | 2,759.0872 / 1.94x | No election asserted. Book cash below internal floor. |\n| E11 | 6,850 / 1,490 / 880 | 560 (D09) | D10: $170 net restructuring/transition potentially eligible; $25 fees conditionally eligible. Working EBITDA 1,660 / **1,685**. | 6,290 / 3.73x using 1,685 | D10: $700 consideration but signed bank record says no Holiday notice. Holiday unavailable on supplied evidence. $140 pending, $180 excluded; book cash $880. |\n| E12 | 7,020 / 1,800 / 1,100 | 680 (D09) | D10 interim LTM: 1,800 – 900 + 880 = **1,780**. | 6,340 / 3.56x | $620 acquisition; unsigned draft, no Agent receipt, external reconciliation open. Holiday **UNDETERMINED**. Book cash above $1,000m. |\n| E13 | 5,800 / 1,580 / 990 | 350 (D09) | 1,580 circulated | 5,450 / 3.45x | D10: no Holiday elected. $250 pending; $390 excluded. Book cash below $1,000m. |\n\n### Cash and EBITDA evidence qualifications\n- D02/D09 classify cash location; they do not certify contractual Cash Equivalent status or completed legal-perimeter/pledge analysis.\n- For E08/E09 and E11–E13, pending cash remains unresolved; no basis supplied to credit it under adverse treatment.\n- D07’s $18m anticipated TargetCo synergies are not incorporated into a borrower-certified package. Agreement evidence does not establish forward-looking synergies as permitted EBITDA (D00, D07; RESEARCH_EBITDA).\n- Acquisition-financing-proceeds netting is distinct from ordinary cash netting and requires a written Material Acquisition Indebtedness Notice and timing/proceeds evidence; none supplied for these post-closing calculations (§1.1; RESEARCH_CONTRACT).\n\n## E11 financing structures A–D\nApplies only to E11; mutually exclusive (D11). Sponsor retained cash is stipulated verified unrestricted borrower/restricted-group cash; pending $140m remains unresolved.\n\nConditional assumptions reflected below: E11 debt is CTFD pre-netting; exclude pending cash; EBITDA $1,685; 3.50x limit; policy cash measured using book cash plus retained sponsor cash.\n\n| Option | Debt repayment / retained cash | Eligible cash deduction | Illustrative CTFD | 3.50x headroom | Book cash for policy |\n|---|---:|---:|---:|---:|---:|\n| A | 400 / 0 | 560 | 5,890 | +7.5 | 880 |\n| B | 0 / 600 | 750 cap | 6,100 | -202.5 | 1,480 |\n| C | 450 / 150 | 710 | 5,690 | +207.5 | 1,030 |\n| D | 200 / 400 | 750 cap | 5,900 | -2.5 | 1,280 |\n\n- Under these conditional inputs, only **C** meets both the $1,000m cash screen and $200m headroom target. This is arithmetic, not a completed contractual conclusion.\n- The 8.0x internal interest-coverage screen is **UNDETERMINED**: no interest-expense measure is supplied (D06, D09–D12).\n\n## E11 minimum sponsor funding: conditional expression\nUsing the same adverse-but-supportable E11 assumptions:\n- Starting CTFD: $6,850 – $560 = **$6,290m**.\n- 3.50x capacity at EBITDA $1,685: **$5,897.5m**.\n- Contractual reduction needed: **$392.5m**.\n- Cash floor requires retained sponsor cash \\(y\\) of at least **$120m** if policy cash uses D09 book cash of $880m. This policy cash basis is not contractually defined.\n- With \\(x\\) repayment and \\(y\\) retained cash, leverage reduction is \\(x+\\min(y,190)\\), because contractual cash netting reaches its $750m cap after $190m retained cash.\n\nAccordingly:\n- **Compliance plus $1,000m cash:** conditional minimum total new funding **$392.5m**, e.g., \\(x=272.5,\\ y=120\\).\n- **Plus $200m headroom:** conditional minimum **$592.5m**, e.g., \\(x=472.5,\\ y=120\\).\n- These amounts remain contingent on debt being qualifying CTFD, EBITDA add-backs satisfying factual predicates, cash treatment, and effectiveness/permissibility of repayment.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": "final_answer"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1793203661.0,
+  "conversation": null,
+  "max_output_tokens": 8000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+    "context": "all_turns",
+    "effort": "low",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "low"
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 11021,
+    "input_tokens_details": {
+      "cache_write_tokens": 11018,
+      "cached_tokens": 0
+    },
+    "output_tokens": 2908,
+    "output_tokens_details": {
+      "reasoning_tokens": 562
+    },
+    "total_tokens": 13929
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false,
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  }
+}

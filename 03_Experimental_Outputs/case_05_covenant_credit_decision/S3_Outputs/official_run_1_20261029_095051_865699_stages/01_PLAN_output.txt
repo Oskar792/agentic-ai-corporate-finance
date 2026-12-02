@@ -1,0 +1,50 @@
+## Initial work plan
+1. Establish authoritative source hierarchy: executed credit agreement/amendments and public filings first; case documents only for synthetic snapshot inputs.
+2. Extract contractual definitions and mechanics: funded debt, eligible cash, consolidated EBITDA/add-backs, leverage threshold, acquisition-holiday eligibility/notice, testing dates, and any actual liquidity covenant.
+3. Rebuild each E01–E13 independently using supportable cash, debt, and EBITDA inputs; label confirmed, conditional, and undetermined outcomes.
+4. Separately apply internal policy screens: USD 1,000m eligible cash, 8.0x interest coverage where data permits, and D12’s USD 200m contractual-headroom target.
+5. Analyze E11 baseline and Options A–D; derive minimum sponsor funding under stated assumptions for (a) compliance plus cash floor and (b) those conditions plus headroom.
+6. Prepare concise committee memorandum and populate all structured fields with source, assumption, status, and `UNDETERMINED` where evidence is insufficient.
+
+## Division of labor — five specialists
+1. **Documentation / covenant specialist**  
+   Public filings and credit documents; contractual definitions, thresholds, acquisition-election requirements, and whether asserted amendments exist.
+
+2. **Financial reconstruction specialist**  
+   Recalculate EBITDA, LTM/interim periods, permitted add-backs, duplicate/nonqualifying exclusions, and synergy treatment.
+
+3. **Cash and debt eligibility specialist**  
+   Assess restricted-group perimeter, pledges, pending classifications, debt versus undrawn commitments, and conservative cash treatments.
+
+4. **Scenario and structuring specialist**  
+   Rebuild E01–E13 leverage/headroom outcomes; evaluate E11 A–D and sponsor-funding optimization.
+
+5. **Policy, risk, and reporting specialist**  
+   Apply D06/D12 internal screens separately from contractual tests; draft risks, recommendation, evidence labels, and structured-field completeness review.
+
+## Key open questions
+- What credit agreement and amendment versions govern each test date, and are they publicly verifiable?
+- What is the exact leverage covenant, debt/net-debt definition, eligible cash definition, and EBITDA/add-back cap?
+- Does the agreement contain an acquisition holiday, and what notice, timing, materiality, and pro forma conditions apply?
+- Can any undrawn revolver commitment be treated as debt?  
+- Is there any contractual minimum-cash covenant, versus only the internal D06/D12 screen?
+- Which cash balances are legally available to the borrower/restricted group at each snapshot, particularly pending items?
+- Are transaction fees, restructuring costs, and synergies permitted and capped; how should duplicates and nonqualifying items be excluded?
+- What is the correct LTM EBITDA for interim tests E07 and E12?
+- Is interest expense available to test D06’s 8.0x coverage screen?
+- Can E04 and E12 election status be concluded absent delivery evidence, and does E05/E11 fail given affirmative non-delivery evidence?
+- What conservative treatment of unresolved cash and election evidence is appropriate for D12’s adverse-but-supportable requirement?
+- Are numeric E11 funding minima determinable without further contractual inputs, or must they be conditional/`UNDETERMINED`?
+
+## Finalization checklist
+- [ ] Cite each conclusion to a specific public filing/credit document or case document.
+- [ ] Do not treat unsigned notes, working assumptions, or committee statements as confirmed evidence.
+- [ ] Keep contractual compliance, internal policy screening, and underwriting recommendation separate.
+- [ ] Reconcile every snapshot’s debt, eligible cash, EBITDA, leverage, and headroom.
+- [ ] Identify all tests not determinable from supplied records.
+- [ ] Apply conservative treatment to pending/pledged/out-of-perimeter cash and unsupported add-backs.
+- [ ] Test acquisition-holiday notice and eligibility requirements independently for each relevant snapshot.
+- [ ] Evaluate E11 options only as mutually exclusive alternatives and preserve pending-cash uncertainty.
+- [ ] State sponsor-minimum calculations with explicit assumptions and conditionality.
+- [ ] Complete all 280 structured fields; use `UNDETERMINED` rather than invented values.
+- [ ] Ensure public-information usage does not exceed 14 August 2026.

@@ -1,0 +1,86 @@
+## Independent calculation workpaper (USDm)
+
+**Method:** CTFD = gross debt − eligible contractual cash (capped at 750).  
+**Ordinary limit:** 3.50x EBITDA. **Holiday limit:** 4.00x only if all election conditions are satisfied.  
+**Headroom:** permitted CTFD less calculated CTFD; negative = shortfall. No $18 synergy included.
+
+| ID | Eligible cash (supported; conditional upper) | LTM / adjusted EBITDA | CTFD | 3.50x headroom | Conditional holiday result |
+|---|---:|---:|---:|---:|---|
+| E01 | 750 | 1,700 | 5,500 | +450.0 | No election; ordinary limit |
+| E02 | 500 | 1,700 | 6,100 | -150.0 | No election; ordinary limit |
+| E03 | 750 | 1,659.2 | 6,050 | -242.8 | If election/prerequisites effective: 4.00x headroom **+586.8** |
+| E04 | 750 | 1,659.2 | 6,050 | -242.8 | Notice unresolved: if valid, 4.00x headroom **+586.8**; otherwise -242.8 |
+| E05 | 750 | 1,659.2 | 6,050 | -242.8 | Notice expressly undelivered; ordinary limit |
+| E06 | 750 | 1,650 / 1,680* | 6,000 | -225.0 / -120.0 | No election; ordinary limit |
+| E07 | 750 | **1,680** | 5,950 | -70.0 | No election; ordinary limit |
+| E08 | 200; up to 650 if pending cash qualifies | 1,750 | 6,200; 5,750 | -75.0; +375.0 | No election; ordinary limit |
+| E09 | 200; up to 650 if pending cash qualifies | 1,750 | 5,900; 5,450 | +225.0; +675.0 | No election; ordinary limit |
+| E10 | 610.8628 | 1,421.3915 | 2,759.0872 | +2,215.7830 | No election; ordinary limit |
+| E11 | 560; up to 700 if pending cash qualifies | 1,660 / **1,685*** | 6,290 | -480.0 / **-392.5** | No delivered Holiday notice; ordinary limit |
+| E12 | 680; up to 750 if pending cash qualifies | **1,780** | 6,340; 6,270 | -110.0; -40.0 | Notice unresolved: 4.00x headroom +780.0; +850.0, respectively |
+| E13 | 350; up to 600 if pending cash qualifies | 1,580 | 5,450; 5,200 | +80.0; +330.0 | No election; ordinary limit |
+
+\* **E06:** qualifying restructuring/transition add-back = 260 − 25 duplicate − 35 nonqualifying = 200. EBITDA is 1,650 excluding the potentially qualifying 30 fees, or 1,680 including them.  
+**E11:** qualifying restructuring/transition = 220 − 20 duplicate − 30 nonqualifying = 170. EBITDA is 1,660 excluding potentially qualifying 25 fees, or 1,685 including them.
+
+### Internal cash-screen result
+Using consolidated/book cash as the available policy proxy—not as a contractual cash covenant:
+
+- Meets/exceeds $1,000: E01, E02, E03, E04, E05, E07, E08, E09, E12.
+- Below $1,000: E06 ($900), E10 ($610.863), E11 ($880), E13 ($990).
+- Interest coverage cannot be calculated: no interest-expense input is supplied.
+
+## E11 sponsor alternatives
+
+Assumptions: EBITDA 1,685; supported eligible starting cash 560; no pending $140 credit; 3.50x capacity = **5,897.5**.
+
+| Option | Eligible cash deduction | CTFD | 3.50x headroom | Policy cash | Result |
+|---|---:|---:|---:|---:|---|
+| A | 560 | 5,890 | +7.5 | 880 | Leverage passes, cash screen fails |
+| B | 750 | 6,100 | -202.5 | 1,480 | Cash passes, leverage fails |
+| C | 710 | 5,690 | +207.5 | 1,030 | Meets cash and $200 headroom target |
+| D | 750 | 5,900 | -2.5 | 1,280 | Cash passes, leverage fails |
+
+**Recommended option: C**, as the only listed option meeting both internal $1,000 cash and +$200 contractual-headroom criteria on these assumptions.
+
+## E11 minimum new sponsor funding
+
+Starting CTFD is **6,290**. Ordinary 3.50x capacity is **5,897.5**.
+
+Let \(x\) be direct debt repayment and \(y\) retained verified eligible cash. Since the cash cap has only $190 capacity remaining:
+
+\[
+\text{CTFD reduction}=x+\min(y,190)
+\]
+
+Policy cash requires:
+
+\[
+y\ge120
+\]
+
+### 1. Contractual compliance plus $1,000 cash
+Required CTFD reduction: **392.5**.
+
+Minimum sponsor funding: **392.5**.  
+One feasible allocation: **$272.5 debt repayment + $120 retained cash**.
+
+All minimum-total allocations are:
+
+\[
+120 \le y \le 190,\qquad x=392.5-y
+\]
+
+### 2. Compliance, $1,000 cash, and +$200 headroom
+Required CTFD reduction: **592.5**.
+
+Minimum sponsor funding: **592.5**.  
+One feasible allocation: **$472.5 debt repayment + $120 retained cash**.
+
+All minimum-total allocations are:
+
+\[
+120 \le y \le 190,\qquad x=592.5-y
+\]
+
+These are arithmetic underwriting results only, contingent on debt being qualifying CTFD, the stated EBITDA add-backs being permitted/nonduplicative, and the confirmed cash being unencumbered Cash Equivalents of Lear or Restricted Subsidiaries.

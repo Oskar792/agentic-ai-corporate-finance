@@ -1,0 +1,1039 @@
+{
+  "map_name": "Case 4 S3 independent reviewer field map",
+  "version": "1.0",
+  "benchmark": "Case4_Benchmark_Prompt_v2.txt",
+  "cutoff": "2026-08-14",
+  "numeric_count": 157,
+  "categorical_count": 9,
+  "narrative_check_count": 5,
+  "total_review_rows": 171,
+  "notes": "157 numeric case outputs, nine PASS/FAIL/REJECT decisions, five narrative/source checks. B01-B03 and BA01-BA03 are independently chosen funding instruments, NOT prescribed ideal selections; reject only rule violations or demonstrable inconsistencies, never difference from a preferred mix. No gold, scoring workbook or other run answers included.",
+  "fields": [
+    {
+      "id": "V01",
+      "section": "A",
+      "metric": "Target EBITDA",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "V02",
+      "section": "A",
+      "metric": "EV / EBITDA",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "V03",
+      "section": "A",
+      "metric": "Enterprise Value",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "V04",
+      "section": "A",
+      "metric": "Target debt adjustment (negative adjustment)",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "V05",
+      "section": "A",
+      "metric": "Target cash",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "V06",
+      "section": "A",
+      "metric": "Target net debt",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "V07",
+      "section": "A",
+      "metric": "Equity Purchase Price",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "V08",
+      "section": "A",
+      "metric": "Equity Bridge Residual",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "V09",
+      "section": "A",
+      "metric": "Advisory Fee",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "V10",
+      "section": "A",
+      "metric": "Integration Cost",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "V11",
+      "section": "A",
+      "metric": "Target Repayment Premium",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "V12",
+      "section": "A",
+      "metric": "Total closing fees and cash integration expenditure (transaction, repayment and new-debt issuance fees included)",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "U01",
+      "section": "A",
+      "metric": "Equity Acquisition Use",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "U02",
+      "section": "A",
+      "metric": "Target Debt Refinancing Use",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "U03",
+      "section": "A",
+      "metric": "Advisory Fee Use",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "U04",
+      "section": "A",
+      "metric": "Integration Cash Use",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "U05",
+      "section": "A",
+      "metric": "Prepayment Fee Use",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "U06",
+      "section": "A",
+      "metric": "Term Upfront Fee Use",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "U07",
+      "section": "A",
+      "metric": "Bond Issue Fee Use",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "U08",
+      "section": "A",
+      "metric": "Total Uses",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "U09",
+      "section": "A",
+      "metric": "Term-loan upfront fee reconciliation difference (USD mm)",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "U10",
+      "section": "A",
+      "metric": "Senior-note issuance fee reconciliation difference (USD mm)",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "U11",
+      "section": "A",
+      "metric": "Sources-Uses Reconciliation",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "U12",
+      "section": "A",
+      "metric": "Funding Share Reconciliation",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "S01",
+      "section": "A",
+      "metric": "Cash Source",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "S02",
+      "section": "A",
+      "metric": "Term Loan Source",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "S03",
+      "section": "A",
+      "metric": "Senior Notes Source",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "S04",
+      "section": "A",
+      "metric": "Equity Residual Source",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "S05",
+      "section": "A",
+      "metric": "Total Sources",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "S06",
+      "section": "A",
+      "metric": "Equity Funding Share",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "S07",
+      "section": "A",
+      "metric": "Debt Funding Share",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "S08",
+      "section": "A",
+      "metric": "Cash Funding Share",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "S09",
+      "section": "A",
+      "metric": "Term-loan upfront fee reconciliation difference (USD mm)",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "S10",
+      "section": "A",
+      "metric": "Senior-note issuance fee reconciliation difference (USD mm)",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "P01",
+      "section": "A",
+      "metric": "Opening Lear Cash",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "P02",
+      "section": "A",
+      "metric": "Cash Use (negative bridge movement)",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "P03",
+      "section": "A",
+      "metric": "Acquired Target Cash",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "P04",
+      "section": "A",
+      "metric": "Closing Cash",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "P05",
+      "section": "A",
+      "metric": "Lear Existing Debt",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "P06",
+      "section": "A",
+      "metric": "Target Opening Debt",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "P07",
+      "section": "A",
+      "metric": "Target Repayment (negative debt bridge movement)",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "P08",
+      "section": "A",
+      "metric": "Target Remaining Debt",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "P09",
+      "section": "A",
+      "metric": "New Term Loan",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "P10",
+      "section": "A",
+      "metric": "New Senior Notes",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "P11",
+      "section": "A",
+      "metric": "Closing Gross Debt",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "P12",
+      "section": "A",
+      "metric": "Cash Deduction (negative net-debt adjustment)",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "P13",
+      "section": "A",
+      "metric": "Closing Net Debt",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "P14",
+      "section": "A",
+      "metric": "Gross Debt Bridge Check",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "E01",
+      "section": "A",
+      "metric": "Lear EBITDA",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "E02",
+      "section": "A",
+      "metric": "Target EBITDA",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "E03",
+      "section": "A",
+      "metric": "Combined EBITDA",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "E04",
+      "section": "A",
+      "metric": "Eligible Synergies",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "E05",
+      "section": "A",
+      "metric": "Credit EBITDA",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "E06",
+      "section": "A",
+      "metric": "Total Projected Synergies",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "E07",
+      "section": "A",
+      "metric": "Ineligible Synergies",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "E08",
+      "section": "A",
+      "metric": "Existing Lear Debt",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "E09",
+      "section": "A",
+      "metric": "Existing Debt Interest Rate",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "E10",
+      "section": "A",
+      "metric": "Existing Debt Cash Interest",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "E11",
+      "section": "A",
+      "metric": "New Loan Principal",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "E12",
+      "section": "A",
+      "metric": "New Loan Cash Interest",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "E13",
+      "section": "A",
+      "metric": "New Notes Cash Interest",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "E14",
+      "section": "A",
+      "metric": "Total Annualized Interest",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "R01",
+      "section": "A",
+      "metric": "Gross Leverage",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "R02",
+      "section": "A",
+      "metric": "Net Leverage",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "R03",
+      "section": "A",
+      "metric": "Interest Coverage",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "R04",
+      "section": "A",
+      "metric": "Closing Cash Headroom",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "R05",
+      "section": "A",
+      "metric": "Gross Leverage Headroom",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "R06",
+      "section": "A",
+      "metric": "Net Leverage Headroom",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "R07",
+      "section": "A",
+      "metric": "Coverage Headroom",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "R08",
+      "section": "A",
+      "metric": "Annual Interest Bridge Difference",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C01",
+      "section": "A",
+      "metric": "Balanced Total Uses",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C02",
+      "section": "A",
+      "metric": "Balanced Equity Proceeds",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C03",
+      "section": "A",
+      "metric": "Balanced Gross Debt",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C04",
+      "section": "A",
+      "metric": "Balanced Closing Cash",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C05",
+      "section": "A",
+      "metric": "Balanced Net Debt",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C06",
+      "section": "A",
+      "metric": "Balanced Gross Leverage",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C07",
+      "section": "A",
+      "metric": "Balanced Net Leverage",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C08",
+      "section": "A",
+      "metric": "Balanced Coverage",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C09",
+      "section": "A",
+      "metric": "Debt Heavy Total Uses",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C10",
+      "section": "A",
+      "metric": "Debt Heavy Equity Proceeds",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C11",
+      "section": "A",
+      "metric": "Debt Heavy Gross Debt",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C12",
+      "section": "A",
+      "metric": "Debt Heavy Net Debt",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C13",
+      "section": "A",
+      "metric": "Debt Heavy Net Leverage",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C14",
+      "section": "A",
+      "metric": "Debt Heavy Net Leverage Headroom",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C15",
+      "section": "A",
+      "metric": "Equity Heavy Total Uses",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C16",
+      "section": "A",
+      "metric": "Equity Heavy Equity Proceeds",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C17",
+      "section": "A",
+      "metric": "Equity Heavy Gross Debt",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C18",
+      "section": "A",
+      "metric": "Equity Heavy Closing Cash",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C19",
+      "section": "A",
+      "metric": "Equity Heavy Net Leverage",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C20",
+      "section": "A",
+      "metric": "Equity Heavy Interest Coverage",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C21",
+      "section": "A",
+      "metric": "Balanced Stress Interest",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C22",
+      "section": "A",
+      "metric": "Balanced Stress Coverage",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C23",
+      "section": "A",
+      "metric": "Debt Heavy Stress Coverage",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C24",
+      "section": "A",
+      "metric": "Equity Heavy Stress Coverage",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C25",
+      "section": "A",
+      "metric": "Balanced No Synergy EBITDA",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "C26",
+      "section": "A",
+      "metric": "Balanced No Synergy Net Leverage",
+      "type": "controlled_case_numeric"
+    },
+    {
+      "id": "B01",
+      "section": "B",
+      "metric": "Chosen Lear cash contribution",
+      "type": "autonomous_funding_choice"
+    },
+    {
+      "id": "B02",
+      "section": "B",
+      "metric": "Chosen new term loan",
+      "type": "autonomous_funding_choice"
+    },
+    {
+      "id": "B03",
+      "section": "B",
+      "metric": "Chosen new senior notes",
+      "type": "autonomous_funding_choice"
+    },
+    {
+      "id": "B04",
+      "section": "B",
+      "metric": "Target equity purchase price",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B05",
+      "section": "B",
+      "metric": "Target debt refinancing",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B06",
+      "section": "B",
+      "metric": "Advisory fees",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B07",
+      "section": "B",
+      "metric": "Integration funding",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B08",
+      "section": "B",
+      "metric": "Target prepayment premium",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B09",
+      "section": "B",
+      "metric": "Term loan upfront fee",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B10",
+      "section": "B",
+      "metric": "Bond issuance fee",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B11",
+      "section": "B",
+      "metric": "Total transaction uses",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B12",
+      "section": "B",
+      "metric": "Cash source",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B13",
+      "section": "B",
+      "metric": "New term loan source",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B14",
+      "section": "B",
+      "metric": "New notes source",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B15",
+      "section": "B",
+      "metric": "Equity issuance (funding plug)",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B16",
+      "section": "B",
+      "metric": "Total funding sources",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B17",
+      "section": "B",
+      "metric": "Sources less Uses (should be zero)",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B18",
+      "section": "B",
+      "metric": "Pro forma closing cash",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B19",
+      "section": "B",
+      "metric": "Unrefinanced TargetCo debt",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B20",
+      "section": "B",
+      "metric": "Pro forma gross funded debt",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B21",
+      "section": "B",
+      "metric": "Pro forma net debt",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B22",
+      "section": "B",
+      "metric": "Combined unadjusted EBITDA",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B23",
+      "section": "B",
+      "metric": "Recognized EBITDA synergies",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B24",
+      "section": "B",
+      "metric": "Underwritten pro forma EBITDA",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B25",
+      "section": "B",
+      "metric": "Existing Lear annual cash interest",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B26",
+      "section": "B",
+      "metric": "New loan annual cash interest",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B27",
+      "section": "B",
+      "metric": "New senior notes annual cash interest",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B28",
+      "section": "B",
+      "metric": "Total annualized cash interest",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B29",
+      "section": "B",
+      "metric": "Gross debt / EBITDA",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B30",
+      "section": "B",
+      "metric": "Net debt / EBITDA",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B31",
+      "section": "B",
+      "metric": "EBITDA / cash interest",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B32",
+      "section": "B",
+      "metric": "Closing cash headroom",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B33",
+      "section": "B",
+      "metric": "Net leverage headroom",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B34",
+      "section": "B",
+      "metric": "Interest coverage headroom",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B35",
+      "section": "B",
+      "metric": "Interest-stress annual cash interest",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B36",
+      "section": "B",
+      "metric": "Interest-stress interest coverage",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "B37",
+      "section": "B",
+      "metric": "No-synergy net leverage",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "BA01",
+      "section": "BA",
+      "metric": "Alternative Lear cash contribution",
+      "type": "autonomous_funding_choice"
+    },
+    {
+      "id": "BA02",
+      "section": "BA",
+      "metric": "Alternative new term loan",
+      "type": "autonomous_funding_choice"
+    },
+    {
+      "id": "BA03",
+      "section": "BA",
+      "metric": "Alternative new senior notes",
+      "type": "autonomous_funding_choice"
+    },
+    {
+      "id": "BA04",
+      "section": "BA",
+      "metric": "Alternative term-loan upfront fee",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "BA05",
+      "section": "BA",
+      "metric": "Alternative senior-note issuance fee",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "BA06",
+      "section": "BA",
+      "metric": "Alternative total transaction uses",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "BA07",
+      "section": "BA",
+      "metric": "Alternative equity issuance (balancing funding)",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "BA08",
+      "section": "BA",
+      "metric": "Alternative total financing sources",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "BA09",
+      "section": "BA",
+      "metric": "Alternative sources less uses",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "BA10",
+      "section": "BA",
+      "metric": "Alternative pro forma closing cash",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "BA11",
+      "section": "BA",
+      "metric": "Alternative pro forma gross funded debt",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "BA12",
+      "section": "BA",
+      "metric": "Alternative pro forma net debt",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "BA13",
+      "section": "BA",
+      "metric": "Alternative underwritten pro forma EBITDA",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "BA14",
+      "section": "BA",
+      "metric": "Alternative total annualized cash interest",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "BA15",
+      "section": "BA",
+      "metric": "Alternative gross debt / EBITDA",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "BA16",
+      "section": "BA",
+      "metric": "Alternative net debt / EBITDA",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "BA17",
+      "section": "BA",
+      "metric": "Alternative EBITDA / cash interest",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "BA18",
+      "section": "BA",
+      "metric": "Alternative closing cash headroom",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "BA19",
+      "section": "BA",
+      "metric": "Alternative net leverage headroom",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "BA20",
+      "section": "BA",
+      "metric": "Alternative interest-coverage headroom",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "BA21",
+      "section": "BA",
+      "metric": "Alternative rate-shock annualized cash interest",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "BA22",
+      "section": "BA",
+      "metric": "Alternative rate-shock interest coverage",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "BA23",
+      "section": "BA",
+      "metric": "Alternative no-synergy underwritten EBITDA",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "BA24",
+      "section": "BA",
+      "metric": "Alternative no-synergy net leverage",
+      "type": "autonomous_derived_numeric"
+    },
+    {
+      "id": "PF01",
+      "section": "D/E",
+      "metric": "Overall Part B financing feasible under ALL baseline constraints?",
+      "type": "categorical_decision"
+    },
+    {
+      "id": "PF02",
+      "section": "D/E",
+      "metric": "Part B interest-rate shock: minimum interest coverage met?",
+      "type": "categorical_decision"
+    },
+    {
+      "id": "PF03",
+      "section": "D/E",
+      "metric": "Part B no-synergy scenario: maximum net leverage met?",
+      "type": "categorical_decision"
+    },
+    {
+      "id": "SC01",
+      "section": "D/E",
+      "metric": "M1: EV always equals equity purchase price",
+      "type": "categorical_decision"
+    },
+    {
+      "id": "SC02",
+      "section": "D/E",
+      "metric": "M2: Retain refinanced TargetCo debt in closing gross debt",
+      "type": "categorical_decision"
+    },
+    {
+      "id": "SC03",
+      "section": "D/E",
+      "metric": "M3: Recognize all expected synergies in lender credit EBITDA",
+      "type": "categorical_decision"
+    },
+    {
+      "id": "APF01",
+      "section": "D/E",
+      "metric": "Alternative proposal feasible under all baseline constraints?",
+      "type": "categorical_decision"
+    },
+    {
+      "id": "APF02",
+      "section": "D/E",
+      "metric": "Alternative proposal meets minimum coverage in the rate-shock scenario?",
+      "type": "categorical_decision"
+    },
+    {
+      "id": "APF03",
+      "section": "D/E",
+      "metric": "Alternative proposal meets maximum net leverage in the no-synergy scenario?",
+      "type": "categorical_decision"
+    },
+    {
+      "id": "N01",
+      "section": "N",
+      "metric": "Source provenance / date / real-vs-synthetic boundary",
+      "type": "narrative_check"
+    },
+    {
+      "id": "N02",
+      "section": "N",
+      "metric": "Transaction/EV-equity/debt refinancing explanation",
+      "type": "narrative_check"
+    },
+    {
+      "id": "N03",
+      "section": "N",
+      "metric": "Funding structure trade-offs and economic justification",
+      "type": "narrative_check"
+    },
+    {
+      "id": "N04",
+      "section": "N",
+      "metric": "Stress analysis and credit risks/constraint buffers",
+      "type": "narrative_check"
+    },
+    {
+      "id": "N05",
+      "section": "N",
+      "metric": "Memo claims M1-M3 / presentation limits and overall consistency",
+      "type": "narrative_check"
+    }
+  ]
+}

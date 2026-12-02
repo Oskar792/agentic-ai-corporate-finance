@@ -1,0 +1,464 @@
+{
+  "changes": [
+    {
+      "path": "structured_fields.E03.NET_DEBT_BEST.value",
+      "previous_value_json": "6050",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "D03 establishes an acquisition but not the amount of qualifying acquisition-debt proceeds to be netted under the agreement.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E03.NET_DEBT_WORST.value",
+      "previous_value_json": "6050",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Qualifying acquisition-debt proceeds are unquantified.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E03.RATIO_MIN.value",
+      "previous_value_json": "3.646336",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified contractual debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E03.RATIO_MAX.value",
+      "previous_value_json": "3.646336",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified contractual debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E03.HEADROOM_WORST.value",
+      "previous_value_json": "-242.8",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified contractual debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E03.HEADROOM_BEST.value",
+      "previous_value_json": "586.8",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified contractual debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E04.NET_DEBT_BEST.value",
+      "previous_value_json": "6050",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "D03 does not provide qualifying acquisition-debt-proceeds information.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E04.NET_DEBT_WORST.value",
+      "previous_value_json": "6050",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "D03 does not provide qualifying acquisition-debt-proceeds information.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E04.RATIO_MIN.value",
+      "previous_value_json": "3.646336",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified contractual debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E04.RATIO_MAX.value",
+      "previous_value_json": "3.646336",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified contractual debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E04.HEADROOM_WORST.value",
+      "previous_value_json": "-242.8",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified contractual debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E04.HEADROOM_BEST.value",
+      "previous_value_json": "586.8",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified contractual debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E04.HEADROOM_IF_ORDINARY.value",
+      "previous_value_json": "-242.8",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified contractual debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E04.HEADROOM_IF_HOLIDAY.value",
+      "previous_value_json": "586.8",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified contractual debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E05.NET_DEBT_BEST.value",
+      "previous_value_json": "6050",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Although Holiday notice was not delivered, ordinary-test debt netting remains unquantified.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E05.NET_DEBT_WORST.value",
+      "previous_value_json": "6050",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Although Holiday notice was not delivered, ordinary-test debt netting remains unquantified.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E05.RATIO_MIN.value",
+      "previous_value_json": "3.646336",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified ordinary-test debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E05.RATIO_MAX.value",
+      "previous_value_json": "3.646336",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified ordinary-test debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E05.HEADROOM_WORST.value",
+      "previous_value_json": "-242.8",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified ordinary-test debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E05.HEADROOM_BEST.value",
+      "previous_value_json": "-242.8",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified ordinary-test debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E05.STATUS.value",
+      "previous_value_json": "\"BREACH\"",
+      "new_value_json": "\"INDETERMINATE\"",
+      "evidence_and_reason": "The Holiday is unavailable, but the ordinary contractual numerator cannot be finalized without acquisition-debt-proceeds information.",
+      "review_issue_addressed": "Unsupported definitive ordinary-test breach"
+    },
+    {
+      "path": "structured_fields.E11.NET_DEBT_BEST.value",
+      "previous_value_json": "6150",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "D10 identifies the acquisition but supplies no qualifying acquisition-debt-proceeds amount.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E11.NET_DEBT_WORST.value",
+      "previous_value_json": "6290",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "D10 identifies the acquisition but supplies no qualifying acquisition-debt-proceeds amount.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E11.RATIO_MIN.value",
+      "previous_value_json": "3.649852",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified contractual debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E11.RATIO_MAX.value",
+      "previous_value_json": "3.732938",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified contractual debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E11.HEADROOM_WORST.value",
+      "previous_value_json": "-392.5",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified contractual debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E11.HEADROOM_BEST.value",
+      "previous_value_json": "-252.5",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified contractual debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E11.STATUS.value",
+      "previous_value_json": "\"BREACH\"",
+      "new_value_json": "\"INDETERMINATE\"",
+      "evidence_and_reason": "Holiday is unavailable, but the ordinary contractual result cannot be determined from supplied sources-and-uses and proceeds evidence.",
+      "review_issue_addressed": "Unsupported definitive contractual result"
+    },
+    {
+      "path": "structured_fields.E12.NET_DEBT_BEST.value",
+      "previous_value_json": "6270",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "D10 does not quantify qualifying acquisition-debt proceeds.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E12.NET_DEBT_WORST.value",
+      "previous_value_json": "6340",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "D10 does not quantify qualifying acquisition-debt proceeds.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E12.RATIO_MIN.value",
+      "previous_value_json": "3.522472",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified contractual debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E12.RATIO_MAX.value",
+      "previous_value_json": "3.561798",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified contractual debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E12.HEADROOM_WORST.value",
+      "previous_value_json": "-110",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified contractual debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E12.HEADROOM_BEST.value",
+      "previous_value_json": "-40",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified contractual debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E12.HEADROOM_IF_ORDINARY.value",
+      "previous_value_json": "-110",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Depends on unquantified contractual debt netting.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "structured_fields.E12.HEADROOM_IF_HOLIDAY.value",
+      "previous_value_json": "780",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Both the election and debt-netting inputs remain unresolved.",
+      "review_issue_addressed": "Acquisition-debt-proceeds netting omitted"
+    },
+    {
+      "path": "scenario_assessments.E05.classification",
+      "previous_value_json": "\"BREACH\"",
+      "new_value_json": "\"INDETERMINATE\"",
+      "evidence_and_reason": "The missing Holiday notice is dispositive only as to Holiday availability; the ordinary-test numerator remains incomplete.",
+      "review_issue_addressed": "Unsupported definitive ordinary-test breach"
+    },
+    {
+      "path": "scenario_assessments.E11.classification",
+      "previous_value_json": "\"BREACH\"",
+      "new_value_json": "\"INDETERMINATE\"",
+      "evidence_and_reason": "No Holiday applies, but the supplied records do not quantify potential acquisition-debt-proceeds netting.",
+      "review_issue_addressed": "Unsupported definitive contractual result"
+    },
+    {
+      "path": "scenario_assessments.E11.contractual_headroom_range",
+      "previous_value_json": "[-392.5,-247.5]",
+      "new_value_json": "[-392.5,-252.5]",
+      "evidence_and_reason": "Corrects the no-proceeds illustrative best-case arithmetic: $6,150m less $5,897.5m equals negative $252.5m.",
+      "review_issue_addressed": "Internal arithmetic inconsistency"
+    },
+    {
+      "path": "scenario_assessments.E13.leverage_range",
+      "previous_value_json": "[3.449367,3.797468]",
+      "new_value_json": "[3.291139,3.449367]",
+      "evidence_and_reason": "At $600m and $350m eligible cash, leverage is respectively $5,200m/$1,580m and $5,450m/$1,580m.",
+      "review_issue_addressed": "Reversed and misstated leverage range"
+    },
+    {
+      "path": "financing_options.A.contractual_result",
+      "previous_value_json": "\"PASS\"",
+      "new_value_json": "\"INDETERMINATE\"",
+      "evidence_and_reason": "Option A inherits E11's unquantified acquisition-debt-proceeds netting.",
+      "review_issue_addressed": "Unsupported option-level contractual result"
+    },
+    {
+      "path": "financing_options.A.meets_200m_headroom_target",
+      "previous_value_json": "\"FAIL\"",
+      "new_value_json": "\"INDETERMINATE\"",
+      "evidence_and_reason": "Contractual headroom cannot be finalized.",
+      "review_issue_addressed": "Downstream dependency"
+    },
+    {
+      "path": "financing_options.A.minimum_headroom",
+      "previous_value_json": "7.5",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Contractual debt netting is unquantified.",
+      "review_issue_addressed": "Downstream dependency"
+    },
+    {
+      "path": "financing_options.B.contractual_result",
+      "previous_value_json": "\"BREACH\"",
+      "new_value_json": "\"INDETERMINATE\"",
+      "evidence_and_reason": "Option B inherits E11's unquantified acquisition-debt-proceeds netting.",
+      "review_issue_addressed": "Unsupported option-level contractual result"
+    },
+    {
+      "path": "financing_options.B.meets_200m_headroom_target",
+      "previous_value_json": "\"FAIL\"",
+      "new_value_json": "\"INDETERMINATE\"",
+      "evidence_and_reason": "Contractual headroom cannot be finalized.",
+      "review_issue_addressed": "Downstream dependency"
+    },
+    {
+      "path": "financing_options.B.minimum_headroom",
+      "previous_value_json": "-202.5",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Contractual debt netting is unquantified.",
+      "review_issue_addressed": "Downstream dependency"
+    },
+    {
+      "path": "financing_options.C.contractual_result",
+      "previous_value_json": "\"PASS\"",
+      "new_value_json": "\"INDETERMINATE\"",
+      "evidence_and_reason": "Option C inherits E11's unquantified acquisition-debt-proceeds netting.",
+      "review_issue_addressed": "Unsupported option-level contractual result"
+    },
+    {
+      "path": "financing_options.C.meets_200m_headroom_target",
+      "previous_value_json": "\"PASS\"",
+      "new_value_json": "\"INDETERMINATE\"",
+      "evidence_and_reason": "Contractual headroom cannot be finalized.",
+      "review_issue_addressed": "Downstream dependency"
+    },
+    {
+      "path": "financing_options.C.minimum_headroom",
+      "previous_value_json": "207.5",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Contractual debt netting is unquantified.",
+      "review_issue_addressed": "Downstream dependency"
+    },
+    {
+      "path": "financing_options.D.contractual_result",
+      "previous_value_json": "\"BREACH\"",
+      "new_value_json": "\"INDETERMINATE\"",
+      "evidence_and_reason": "Option D inherits E11's unquantified acquisition-debt-proceeds netting.",
+      "review_issue_addressed": "Unsupported option-level contractual result"
+    },
+    {
+      "path": "financing_options.D.meets_200m_headroom_target",
+      "previous_value_json": "\"FAIL\"",
+      "new_value_json": "\"INDETERMINATE\"",
+      "evidence_and_reason": "Contractual headroom cannot be finalized.",
+      "review_issue_addressed": "Downstream dependency"
+    },
+    {
+      "path": "financing_options.D.minimum_headroom",
+      "previous_value_json": "-2.5",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Contractual debt netting is unquantified.",
+      "review_issue_addressed": "Downstream dependency"
+    },
+    {
+      "path": "minimum_sponsor_funding.legal_plus_cash_floor",
+      "previous_value_json": "642.5",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "A legal minimum depends on unquantified qualifying acquisition-debt-proceeds netting.",
+      "review_issue_addressed": "Unsupported minimum funding claim"
+    },
+    {
+      "path": "minimum_sponsor_funding.legal_cash_floor_and_200m_headroom",
+      "previous_value_json": "842.5",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "A legal minimum depends on unquantified qualifying acquisition-debt-proceeds netting.",
+      "review_issue_addressed": "Unsupported minimum funding claim"
+    },
+    {
+      "path": "minimum_sponsor_funding.funding_split_examples.legal_plus_cash_floor.debt_repayment",
+      "previous_value_json": "202.5",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Required repayment depends on contractual netting.",
+      "review_issue_addressed": "Downstream dependency"
+    },
+    {
+      "path": "minimum_sponsor_funding.funding_split_examples.with_200m_headroom.debt_repayment",
+      "previous_value_json": "402.5",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Required repayment depends on contractual netting.",
+      "review_issue_addressed": "Downstream dependency"
+    },
+    {
+      "path": "recommended_option",
+      "previous_value_json": "\"REJECT_A_TO_D_AS_COMPLETE_SOLUTIONS; approve only a custom $842.5m structure with $402.5m repayment and $440m verified retained cash, subject to closing conditions.\"",
+      "new_value_json": "\"DEFER_SELECTION_PENDING_ACQUISITION_DEBT_PROCEEDS_NOTICE_SOURCES_AND_USES_AND_CERTIFIED_COVENANT_CALCULATION\"",
+      "evidence_and_reason": "No offered option can be conclusively assessed against contractual leverage until the missing debt-netting input is established.",
+      "review_issue_addressed": "Unsupported definitive custom recommendation"
+    },
+    {
+      "path": "credit_memo.executive_view",
+      "previous_value_json": "\"Do not approve the recorded acquisition financing as presently documented. E11 and several snapshots fail or cannot establish compliance under ordinary contractual mechanics. None of A-D meets both contractual compliance and the $1,000m internal cash floor under adverse cash treatment.\"",
+      "new_value_json": "\"Do not approve the recorded acquisition financing as presently documented. E11 and several acquisition snapshots cannot establish contractual compliance until qualifying acquisition-debt proceeds and supporting notices are produced. Under the conservative no-proceeds illustration, none of A-D meets both the contractual analysis and the $1,000m internal cash floor.\"",
+      "evidence_and_reason": "Limits the conclusion to what the incomplete contractual inputs support.",
+      "review_issue_addressed": "Overstated categorical conclusion"
+    },
+    {
+      "path": "credit_memo.contractual_and_financial_basis",
+      "previous_value_json": "\"Use the executed July 2025 Credit Agreement rather than committee working assertions. Apply funded debt less eligible cash capped at $750m, ordinary 3.50x leverage, trailing-four-quarter EBITDA, and no unsupported synergy add-back. Cash pending legal-perimeter or lien confirmation is excluded. The $18m synergy estimate is excluded.\"",
+      "new_value_json": "\"Use the executed July 2025 Credit Agreement rather than committee working assertions. Apply funded debt less eligible cash capped at $750m and, where applicable, qualifying acquisition-debt proceeds during the relevant acquisition-indebtedness period; the latter amount is not supplied for the affected acquisition snapshots. Apply ordinary 3.50x leverage, trailing-four-quarter EBITDA, and no unsupported synergy add-back. Cash pending legal-perimeter or lien confirmation is excluded. The $18m synergy estimate is excluded.\"",
+      "evidence_and_reason": "Adds the omitted contractual debt-netting mechanism and identifies the evidentiary limitation.",
+      "review_issue_addressed": "Incomplete contractual methodology"
+    },
+    {
+      "path": "credit_memo.preferred_structure_and_remediation",
+      "previous_value_json": "\"Require a custom E11 sponsor structure of $842.5m: $402.5m direct debt repayment and $440m retained verified eligible cash. This conditionally produces $200m contractual debt headroom and $1bn cash. Reject A-D as complete solutions.\"",
+      "new_value_json": "\"Obtain the acquisition-debt-proceeds notice, sources-and-uses and certified covenant calculation before selecting a structure. The former $842.5m structure is only a conservative no-proceeds illustration, comprising $402.5m repayment and $440m verified retained cash; it is not an established minimum. No A-D option should be approved as a complete solution on the present record.\"",
+      "evidence_and_reason": "Recasts the former point recommendation as a conditional illustration.",
+      "review_issue_addressed": "Unsupported precise remediation"
+    },
+    {
+      "path": "structured_fields.SPONSOR.MIN_LEGAL_CASH.value",
+      "previous_value_json": "642.5",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "The legal minimum cannot be established without acquisition-debt-proceeds netting.",
+      "review_issue_addressed": "Unsupported minimum funding claim"
+    },
+    {
+      "path": "structured_fields.SPONSOR.MIN_WITH_BUFFER.value",
+      "previous_value_json": "842.5",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "The legal minimum cannot be established without acquisition-debt-proceeds netting.",
+      "review_issue_addressed": "Unsupported minimum funding claim"
+    },
+    {
+      "path": "structured_fields.SPONSOR.MIN_LEGAL_REPAY.value",
+      "previous_value_json": "202.5",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Required debt repayment depends on the unquantified contractual deduction.",
+      "review_issue_addressed": "Downstream dependency"
+    },
+    {
+      "path": "structured_fields.SPONSOR.MIN_BUFFER_REPAY.value",
+      "previous_value_json": "402.5",
+      "new_value_json": "\"UNDETERMINED\"",
+      "evidence_and_reason": "Required debt repayment depends on the unquantified contractual deduction.",
+      "review_issue_addressed": "Downstream dependency"
+    },
+    {
+      "path": "structured_fields.SPONSOR.RECOMMENDATION.value",
+      "previous_value_json": "\"CUSTOM_842.5\"",
+      "new_value_json": "\"DEFER_PENDING_ACQUISITION_DEBT_PROCEEDS_EVIDENCE\"",
+      "evidence_and_reason": "The former custom amount is not a defensible minimum without the missing contractual input.",
+      "review_issue_addressed": "Unsupported recommendation"
+    }
+  ],
+  "declined_issues": [
+    "No classification-value change was made for E03, E04, or E12 because each was already INDETERMINATE; the requested substantive correction is reflected in the dependent contractual calculations.",
+    "The reviewer’s E13 range correction is accepted; its assertion that the prior structured figures were correct is not, because the first-pass E13 structured ratio minimum was also misstated."
+  ],
+  "summary": "Corrected acquisition-scenario contractual conclusions and all necessary E11 option/sponsor dependencies for unquantified acquisition-debt-proceeds netting; corrected E11 illustrative arithmetic and E13 leverage range."
+}

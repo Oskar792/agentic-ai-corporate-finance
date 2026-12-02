@@ -1,0 +1,56 @@
+## Research memo — financing mechanics (public cutoff: 14 Aug 2026)
+
+### Authoritative public contractual evidence
+**Lear Second Amended and Restated Credit Agreement, dated 24 Jul 2025, SEC Exhibit 10.1**  
+URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm`
+
+- **Section 7.1:** quarterly Consolidated Leverage Ratio limit is **3.50x**. A maximum **4.00x Acquisition Holiday** may be elected up to three times for a Material Acquisition, through the fourth full fiscal quarter after closing, but requires: (i) 4.00x pro forma compliance at closing and (ii) written notice to the Administrative Agent plus transaction description and pro forma ratio. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+- **Definitions—Consolidated Total Funded Debt / Consolidated Leverage Ratio:** funded debt is borrowed-money indebtedness, net of only unencumbered Company/Restricted-Subsidiary cash and Cash Equivalents, subject to a **$750m cash-netting cap**. It is not a gross-debt covenant and does not make undrawn commitments funded debt. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+- **Definitions—Material Acquisition / Material Acquisition Indebtedness Period:** acquisition cash consideration above **$500m** is material. A separate pre-closing debt-proceeds netting item exists only after delivery of a written Material Acquisition Indebtedness Notice and ends at the earlier of six months or the acquisition closing. It therefore cannot be assumed for a post-closing E11 Q4 test. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+- **Section 6.2(a):** quarterly reporting requires a Responsible Officer certificate and Compliance Certificate with detailed Section 7.1 calculations. None is supplied for the synthetic snapshots. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+**Public corroboration—Lear Form 10-Q, filed 31 Jul 2026, period ended 4 Jul 2026**  
+URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm`  
+It identifies the facility as a $2.0bn unsecured revolver, reports no outstanding revolver borrowings at July 4, and describes maximum-leverage covenants; this does not support counting unused availability as debt. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))
+
+### D06 policy screen
+D06’s **$1,000m liquidity floor** and **8.0x interest-coverage minimum** are internal screening criteria, not terms found in Section 7.1. The public agreement instead permits only capped netting of eligible cash; it has no stated $1bn minimum-cash covenant. The available packet provides no E11 interest expense, nor a lender-defined coverage calculation. Therefore the 8.0x screen is **UNDETERMINED**, not passed or failed.
+
+### E11: sponsor mechanics and conditional numerical implications
+**Synthetic sources:** D09–D12, dated 12–13 Aug 2026; no public URLs. Under D09’s adverse treatment, only **$560m** of E11 cash is confirmed unrestricted/restricted-group cash; the $140m pending item and $180m excluded item should not reduce covenant debt.
+
+D10’s stated adjustments support, subject to certification:
+- EBITDA: $1,490 + ($220 − $20 duplicate − $30 nonqualifying) + $25 fees = **$1,685m**.
+- The $170m restructuring/transition adjustment is within the agreement’s $200m annual unusual/restructuring basket; the $25m acquisition/debt-financing fee is separately contemplated by the EBITDA definition. However, no certified reconciliation establishes all classification, timing, or “without duplication” conditions. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+Using only these conditional inputs:
+- Contractual funded debt = $6,850 − min($560, $750) = **$6,290m**.
+- 3.50x debt capacity = **$5,897.5m**.
+- Baseline contractual shortfall = **$392.5m**; leverage ≈ **3.73x**.
+- E11’s $700m assumed acquisition is above the $500m materiality threshold, but D10 affirmatively records no Holiday notice delivery. Thus the **4.00x holiday cannot be treated as elected**. Even if it were evidenced, eligibility and pro forma closing evidence remain required.
+
+**Economic distinction**
+- **Direct repayment (x):** reduces funded debt dollar-for-dollar and therefore improves covenant headroom without increasing cash.
+- **Retained eligible sponsor cash (y):** improves D06/D12 liquidity dollar-for-dollar, but improves covenant debt only until total eligible nettable cash reaches the $750m contractual cap. Starting from $560m, only the first **$190m** of retained cash reduces funded debt.
+- **Pending cash:** D11 keeps the $140m unresolved under every option; it should not be assumed eligible in D12’s adverse-but-supportable analysis.
+- **Post-funding policy liquidity:** D12 uses cash after funding; sponsor dollars used for repayment do not remain cash.
+
+### E11 Options A–D (conditional)
+Using the above methodology:
+
+| Option | Contractual result | $1bn policy cash result |
+|---|---:|---:|
+| A: $400 repayment | Passes 3.50x; about $7.5m debt headroom | Fails: $560m |
+| B: $600 retained cash | Fails 3.50x by about $202.5m | Passes: $1,160m |
+| C: $450 repayment / $150 cash | Passes; about $207.5m headroom | Fails: $710m |
+| D: $200 repayment / $400 cash | Fails 3.50x by about $2.5m | Fails: $960m |
+
+Accordingly, **none of A–D simultaneously satisfies contractual compliance and the $1bn internal cash floor** on adverse cash treatment.
+
+### Minimum-funding expressions, not a recommendation
+Assuming the above EBITDA, 3.50x threshold, $560m eligible initial cash, and that $200m “headroom” means dollar capacity below maximum contractual funded debt:
+
+1. **Compliance plus $1bn cash:** minimum is **$642.5m**, comprising at least **$440m retained cash** and **$202.5m direct repayment**.  
+2. **Those conditions plus $200m contractual debt headroom:** minimum is **$842.5m**, comprising **$440m retained cash** and **$402.5m repayment**.
+
+Open issues: whether D12 intends “$200m headroom” as funded-debt capacity rather than ratio headroom; debt-balance reconciliation; borrower/restricted-group status and encumbrance status of cash; timing and certification of EBITDA items; interest expense; and any executed transaction, notice, or amendment documentation.

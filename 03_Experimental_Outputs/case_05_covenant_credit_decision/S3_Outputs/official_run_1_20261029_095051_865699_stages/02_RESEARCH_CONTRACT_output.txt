@@ -1,0 +1,44 @@
+## Research-contract memo — Lear covenant documentation
+
+**Governing document.** The controlling public agreement located is Lear’s **Second Amended and Restated Credit Agreement dated July 24, 2025** (“Credit Agreement”), filed as Exhibit 10.1 to the July 25, 2025 Form 10-Q. It replaced the prior facility and extended the $2.0bn revolver to July 24, 2030. Lear’s latest pre-cutoff 10-Q (filed July 31, 2026) still describes that $2.0bn agreement and reports no revolver borrowings at July 4, 2026. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm))
+
+* Exact public URLs:  
+  * https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm  
+  * https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm  
+  * https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-2026jul4_ex101.htm  
+* The purported “new Q2 Exhibit 10.1 credit amendment” is **mismatched**: Exhibit 10.1 to Lear’s July 31, 2026 10-Q is the 2019 Long-Term Stock Incentive Plan, not a credit-agreement amendment. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm))  
+* Earlier 2021/2023 agreement exhibits are superseded for this analysis by the July 24, 2025 restatement.
+
+### Contractual covenant mechanics
+
+1. **Ordinary leverage limit:** Section 7.1: Consolidated Leverage Ratio may not exceed **3.50:1.00** at each fiscal-quarter end, measured over the four consecutive fiscal quarters then ended. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+2. **Ratio/debt/cash:** “Consolidated Leverage Ratio” is Consolidated Total Funded Debt / Consolidated EBITDA. Funded debt is principal amount of consolidated **Indebtedness for borrowed money** required to appear on a GAAP balance sheet, less:
+   * unencumbered cash and Cash Equivalents of Lear/restricted subsidiaries, capped at **$750m**;
+   * a separate, temporary specified-financing-proceeds deduction during a properly noticed Material Acquisition Indebtedness Period; and
+   * qualifying Hybrid Securities amounts.  
+   There is no generic “net debt” definition. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+3. **Cash eligibility:** Cash must be both (i) unencumbered and (ii) held by Lear or a Restricted Subsidiary; cash/netting is capped at $750m. “Cash Equivalents” includes GAAP cash/cash equivalents and specified investments. Pledged, outside-perimeter, and legally unresolved balances cannot be assumed eligible. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+4. **Undrawn revolver:** An undrawn commitment is not outstanding principal borrowed money and should not be included in funded debt under the ordinary covenant. The agreement’s special requirement to assume full use of an **incremental** revolving commitment applies to incremental-facility testing, not routine Section 7.1 compliance. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+5. **EBITDA:** Consolidated EBITDA begins with Consolidated Net Income and allows enumerated adjustments, without duplication. Relevant items include: restructuring/integration/transition and similar items under a **$200m annual aggregate cap**, plus only $25m carryforward/back; and fees/costs incurred in connection with the agreement, an acquisition, or permitted debt financing. Acquired restricted-subsidiary EBITDA is included for the relevant fiscal period. There is no express general synergy/run-rate add-back in the located definition. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))  
+   * **E06 / D04:** $260m is not supportable as a one-line add-back: $25m duplicate and $35m nonqualifying leave $200m potentially qualifying under clause (h), exactly at the annual cap; the separately expensed $30m legal/financing costs require proof of the specified transaction nexus.  
+   * **E11 / D10:** $220m less $20m duplicate and $30m nonqualifying leaves $170m potentially qualifying; the separate $25m fees need clause-(i) support.  
+   * Circulated EBITDA figures are not lender-certified reconciliations; contractual EBITDA cannot be finally certified from the packet.
+
+6. **No contractual liquidity/coverage test identified:** Section 7.1 is a leverage covenant. The agreement text located does **not** impose a $1,000m minimum-cash covenant or 8.0x interest-coverage covenant. Those are internal screens in D06/D12, not contract terms.
+
+### Acquisition Holiday
+
+A “Material Acquisition” is an acquisition by Lear/restricted subsidiary after closing for aggregate **cash consideration over $500m**. Section 7.1 permits no more than **three** holidays during the agreement term: limit rises to **4.00x** from closing through the fourth full fiscal quarter thereafter, provided pro-forma leverage is no greater than 4.00x immediately after closing. Lear must give the Administrative Agent **written notice** of the holiday plus transaction description identifying target/assets, purchase price, and pro-forma ratio. Following a holiday, the covenant must revert to 3.50x for one quarter-end before another holiday. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+**Case-document implications / uncertainties:**
+
+* **E03 (D03):** $1,310m consideration clears the value threshold. Signed letter, Agent delivery confirmation, description and pro-forma package support notice, but validity remains conditional on proving an actual qualifying acquisition, pro-forma ≤4.00x, and no more than two previous elections.
+* **E04 (D03):** internal request email is not contractual written notice to Agent; no signed outgoing letter and delivery unresolved. **UNDETERMINED**, not elected.
+* **E05 (D03):** affirmative evidence that signed notice was not transmitted: **holiday unavailable** on supplied evidence.
+* **E11 (D10):** $700m clears value threshold, but affirmative non-delivery means **holiday unavailable**.
+* **E12 (D10):** $620m clears value threshold if it was a qualifying acquisition, but unsigned draft/no Agent receipt makes election **UNDETERMINED**.
+* Material Acquisition Indebtedness Notice is distinct from a Holiday notice; it only enables the pre-closing temporary financing-proceeds deduction and requires written Agent notice specifying financing and expected issuance date. No case evidence establishes it. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))

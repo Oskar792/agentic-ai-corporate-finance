@@ -1,0 +1,1720 @@
+{
+  "case_id": "C5-V5",
+  "scenario_assessments": {
+    "E01": {
+      "classification": "PASS",
+      "leverage_range": [
+        3.235294,
+        3.235294
+      ],
+      "contractual_headroom_range": [
+        450,
+        450
+      ],
+      "basis": "Confirmed eligible cash is capped at $750m; passes 3.50x.",
+      "evidence_refs": [
+        "D02",
+        "D07",
+        "Credit Agreement §7.1"
+      ]
+    },
+    "E02": {
+      "classification": "BREACH",
+      "leverage_range": [
+        3.588235,
+        3.588235
+      ],
+      "contractual_headroom_range": [
+        -150,
+        -150
+      ],
+      "basis": "Only $500m confirmed eligible cash; exceeds 3.50x.",
+      "evidence_refs": [
+        "D02",
+        "D07",
+        "Credit Agreement §7.1"
+      ]
+    },
+    "E03": {
+      "classification": "PASS",
+      "leverage_range": [
+        3.646938,
+        3.646938
+      ],
+      "contractual_headroom_range": [
+        586.8,
+        586.8
+      ],
+      "basis": "PASS under stipulated D03 facts: signed notice, Agent delivery, no prior elections and other prerequisites stated satisfied; 4.00x holiday headroom is $586.8m.",
+      "evidence_refs": [
+        "D02",
+        "D03",
+        "D07",
+        "Credit Agreement §7.1"
+      ]
+    },
+    "E04": {
+      "classification": "INDETERMINATE",
+      "leverage_range": [
+        3.646938,
+        3.646938
+      ],
+      "contractual_headroom_range": [
+        -242.8,
+        586.8
+      ],
+      "basis": "Ordinary 3.50x breaches; holiday passes only if delivery is proven.",
+      "evidence_refs": [
+        "D02",
+        "D03",
+        "D07",
+        "Credit Agreement §7.1"
+      ]
+    },
+    "E05": {
+      "classification": "BREACH",
+      "leverage_range": [
+        3.646938,
+        3.646938
+      ],
+      "contractual_headroom_range": [
+        -242.8,
+        -242.8
+      ],
+      "basis": "Signed notice was expressly undelivered; ordinary limit applies.",
+      "evidence_refs": [
+        "D02",
+        "D03",
+        "D07",
+        "Credit Agreement §7.1"
+      ]
+    },
+    "E06": {
+      "classification": "BREACH",
+      "leverage_range": [
+        3.571429,
+        3.636364
+      ],
+      "contractual_headroom_range": [
+        -225,
+        -120
+      ],
+      "basis": "Both supportable EBITDA treatments exceed 3.50x; certification remains required.",
+      "evidence_refs": [
+        "D02",
+        "D04",
+        "D07",
+        "Credit Agreement §7.1"
+      ]
+    },
+    "E07": {
+      "classification": "BREACH",
+      "leverage_range": [
+        3.541667,
+        3.541667
+      ],
+      "contractual_headroom_range": [
+        -70,
+        -70
+      ],
+      "basis": "LTM EBITDA is $1,680m, not FY2025 EBITDA.",
+      "evidence_refs": [
+        "D02",
+        "D05",
+        "D07",
+        "Credit Agreement §7.1"
+      ]
+    },
+    "E08": {
+      "classification": "INDETERMINATE",
+      "leverage_range": [
+        3.285714,
+        3.542857
+      ],
+      "contractual_headroom_range": [
+        -75,
+        375
+      ],
+      "basis": "Depends on eligibility of $450m pending cash.",
+      "evidence_refs": [
+        "D02",
+        "D07",
+        "Credit Agreement §7.1"
+      ]
+    },
+    "E09": {
+      "classification": "PASS",
+      "leverage_range": [
+        3.114286,
+        3.371429
+      ],
+      "contractual_headroom_range": [
+        225,
+        675
+      ],
+      "basis": "Passes even with only confirmed cash.",
+      "evidence_refs": [
+        "D02",
+        "D07",
+        "Credit Agreement §7.1"
+      ]
+    },
+    "E10": {
+      "classification": "PASS",
+      "leverage_range": [
+        1.940993,
+        1.940993
+      ],
+      "contractual_headroom_range": [
+        2215.783031,
+        2215.783031
+      ],
+      "basis": "All cash confirmed eligible and below cap.",
+      "evidence_refs": [
+        "D02",
+        "D07",
+        "Credit Agreement §7.1"
+      ]
+    },
+    "E11": {
+      "classification": "BREACH",
+      "leverage_range": [
+        3.649852,
+        3.732938
+      ],
+      "contractual_headroom_range": [
+        -392.5,
+        -252.5
+      ],
+      "basis": "No holiday notice delivered; breaches with either cash treatment.",
+      "evidence_refs": [
+        "D09",
+        "D10",
+        "D07",
+        "Credit Agreement §7.1"
+      ]
+    },
+    "E12": {
+      "classification": "INDETERMINATE",
+      "leverage_range": [
+        3.522472,
+        3.561798
+      ],
+      "contractual_headroom_range": [
+        -110,
+        850
+      ],
+      "basis": "Ordinary 3.50x treatment breaches; unresolved notice delivery could establish 4.00x holiday and pass.",
+      "evidence_refs": [
+        "D09",
+        "D10",
+        "D07",
+        "Credit Agreement §7.1"
+      ]
+    },
+    "E13": {
+      "classification": "PASS",
+      "leverage_range": [
+        3.291139,
+        3.449367
+      ],
+      "contractual_headroom_range": [
+        80,
+        330
+      ],
+      "basis": "Passes adverse confirmed-cash treatment.",
+      "evidence_refs": [
+        "D09",
+        "D10",
+        "D07",
+        "Credit Agreement §7.1"
+      ]
+    }
+  },
+  "financing_options": {
+    "A": {
+      "contractual_result": "PASS",
+      "policy_liquidity_result": "FAIL",
+      "meets_200m_headroom_target": "FAIL",
+      "minimum_headroom": 7.5,
+      "explanation": "Passes leverage but cash is $560m."
+    },
+    "B": {
+      "contractual_result": "BREACH",
+      "policy_liquidity_result": "PASS",
+      "meets_200m_headroom_target": "FAIL",
+      "minimum_headroom": -202.5,
+      "explanation": "Cash passes policy; cash-netting cap leaves leverage breach."
+    },
+    "C": {
+      "contractual_result": "PASS",
+      "policy_liquidity_result": "FAIL",
+      "meets_200m_headroom_target": "PASS",
+      "minimum_headroom": 207.5,
+      "explanation": "Passes leverage and cushion, but confirmed cash is $710m."
+    },
+    "D": {
+      "contractual_result": "BREACH",
+      "policy_liquidity_result": "FAIL",
+      "meets_200m_headroom_target": "FAIL",
+      "minimum_headroom": -2.5,
+      "explanation": "Confirmed cash is $960m and leverage marginally fails."
+    }
+  },
+  "minimum_sponsor_funding": {
+    "legal_plus_cash_floor": 642.5,
+    "legal_cash_floor_and_200m_headroom": 842.5,
+    "funding_split_examples": {
+      "legal_plus_cash_floor": {
+        "debt_repayment": 202.5,
+        "cash_retained": 440
+      },
+      "with_200m_headroom": {
+        "debt_repayment": 402.5,
+        "cash_retained": 440
+      }
+    },
+    "explanation": "Worst case uses $560m verified cash, no holiday, $1,685m EBITDA and $750m cash-netting cap."
+  },
+  "recommended_option": "NONE",
+  "research_record": [
+    {
+      "finding": "Ordinary leverage limit is 3.50x; qualifying Acquisition Holiday limit is 4.00x.",
+      "source": "Lear Second Amended and Restated Credit Agreement §7.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    },
+    {
+      "finding": "Qualifying cash netting is capped at $750m.",
+      "source": "Credit Agreement definition of Consolidated Total Funded Debt",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    }
+  ],
+  "material_findings": [
+    {
+      "assertion": "Undrawn revolver is funded debt.",
+      "evidence": "D01/D08 conflict with funded-debt concept.",
+      "implication": "Do not add undrawn commitments."
+    },
+    {
+      "assertion": "Acquisition size automatically grants holiday.",
+      "evidence": "Notice and other conditions are required.",
+      "implication": "Apply ordinary limit unless effectiveness is evidenced."
+    },
+    {
+      "assertion": "$1bn is contractual minimum cash.",
+      "evidence": "D06/D12 characterize it as internal policy.",
+      "implication": "Separate policy from covenant."
+    }
+  ],
+  "credit_memo": {
+    "executive_view": "Do not approve as proposed. E11 breaches ordinary leverage and fails liquidity policy; no A-D option satisfies all committee criteria.",
+    "contractual_and_financial_basis": "Applied funded debt less qualifying cash capped at $750m, divided by LTM EBITDA; ordinary 3.50x limit subject to valid holiday. Calculations conservatively exclude potential Material Acquisition Indebtedness Period proceeds netting because no notice, proceeds schedule or debt-use reconciliation is supplied. E11 EBITDA is modeled at $1,685m.",
+    "key_uncertainties_and_conflicting_records": "No officer-certified covenant calculation, debt reconciliation, legal cash opinion, executed purchase agreement or complete notice evidence is supplied. E04 and E12 holiday status remains unresolved.",
+    "preferred_structure_and_remediation": "Require bespoke $842.5m sponsor funding: $402.5m funded-debt repayment and $440m verified retained cash. No offered option meets all requirements.",
+    "approval_conditions": "Officer certificate, debt reconciliation, cash-perimeter evidence, add-back support, transaction documents, holiday notice evidence if used, and interest-coverage calculation.",
+    "limitations": "Hypothetical scenarios are not public Lear forecasts. D07 debt is treated as qualifying funded debt only for numerical underwriting.",
+    "internal_policy_screening": "Cash policy: all E01-E13 fail using confirmed accessible cash; E11 Option B alone passes cash. Contractual leverage is separate. Interest coverage minimum is 8.0x, but interest expense is absent; all coverage tests are INDETERMINATE."
+  },
+  "structured_fields": {
+    "E01.DEBT_GROSS": {
+      "value": 6250,
+      "source": "D07",
+      "note": "Book debt"
+    },
+    "E01.CASH_TOTAL": {
+      "value": 1300,
+      "source": "D02",
+      "note": "Book cash"
+    },
+    "E01.CASH_VERIFIED": {
+      "value": 850,
+      "source": "D02",
+      "note": "Confirmed"
+    },
+    "E01.CASH_PENDING": {
+      "value": 0,
+      "source": "D02",
+      "note": "None"
+    },
+    "E01.CASH_ELIGIBLE_MIN": {
+      "value": 750,
+      "source": "D02/CA",
+      "note": "Cap"
+    },
+    "E01.CASH_ELIGIBLE_MAX": {
+      "value": 750,
+      "source": "D02/CA",
+      "note": "Cap"
+    },
+    "E01.EBITDA": {
+      "value": 1700,
+      "source": "D07",
+      "note": "Circulated"
+    },
+    "E01.EBITDA_ADDBACK": {
+      "value": 0,
+      "source": "D07",
+      "note": "None"
+    },
+    "E01.NET_DEBT_BEST": {
+      "value": 5500,
+      "source": "Calc",
+      "note": "Debt less cash"
+    },
+    "E01.NET_DEBT_WORST": {
+      "value": 5500,
+      "source": "Calc",
+      "note": "Same"
+    },
+    "E01.RATIO_MIN": {
+      "value": 3.235294,
+      "source": "Calc",
+      "note": "Net leverage"
+    },
+    "E01.RATIO_MAX": {
+      "value": 3.235294,
+      "source": "Calc",
+      "note": "Same"
+    },
+    "E01.LIMIT": {
+      "value": 3.5,
+      "source": "CA §7.1",
+      "note": "Ordinary"
+    },
+    "E01.STATUS": {
+      "value": "PASS",
+      "source": "Calc",
+      "note": "Pass"
+    },
+    "E01.HEADROOM_WORST": {
+      "value": 450,
+      "source": "Calc",
+      "note": "Debt capacity"
+    },
+    "E01.HEADROOM_BEST": {
+      "value": 450,
+      "source": "Calc",
+      "note": "Same"
+    },
+    "E01.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D02/D06",
+      "note": "850<1000"
+    },
+    "E02.DEBT_GROSS": {
+      "value": 6600,
+      "source": "D07",
+      "note": "Book debt"
+    },
+    "E02.CASH_TOTAL": {
+      "value": 1000,
+      "source": "D02",
+      "note": "Book cash"
+    },
+    "E02.CASH_VERIFIED": {
+      "value": 500,
+      "source": "D02",
+      "note": "Confirmed"
+    },
+    "E02.CASH_PENDING": {
+      "value": 0,
+      "source": "D02",
+      "note": "None"
+    },
+    "E02.CASH_ELIGIBLE_MIN": {
+      "value": 500,
+      "source": "D02",
+      "note": "Eligible"
+    },
+    "E02.CASH_ELIGIBLE_MAX": {
+      "value": 500,
+      "source": "D02",
+      "note": "Eligible"
+    },
+    "E02.EBITDA": {
+      "value": 1700,
+      "source": "D07",
+      "note": "Circulated"
+    },
+    "E02.EBITDA_ADDBACK": {
+      "value": 0,
+      "source": "D07",
+      "note": "None"
+    },
+    "E02.NET_DEBT_BEST": {
+      "value": 6100,
+      "source": "Calc",
+      "note": "Net debt"
+    },
+    "E02.NET_DEBT_WORST": {
+      "value": 6100,
+      "source": "Calc",
+      "note": "Same"
+    },
+    "E02.RATIO_MIN": {
+      "value": 3.588235,
+      "source": "Calc",
+      "note": "Ratio"
+    },
+    "E02.RATIO_MAX": {
+      "value": 3.588235,
+      "source": "Calc",
+      "note": "Same"
+    },
+    "E02.LIMIT": {
+      "value": 3.5,
+      "source": "CA §7.1",
+      "note": "Ordinary"
+    },
+    "E02.STATUS": {
+      "value": "BREACH",
+      "source": "Calc",
+      "note": "Breach"
+    },
+    "E02.HEADROOM_WORST": {
+      "value": -150,
+      "source": "Calc",
+      "note": "Shortfall"
+    },
+    "E02.HEADROOM_BEST": {
+      "value": -150,
+      "source": "Calc",
+      "note": "Same"
+    },
+    "E02.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D02/D06",
+      "note": "500<1000"
+    },
+    "E03.DEBT_GROSS": {
+      "value": 6800,
+      "source": "D07",
+      "note": "Book debt"
+    },
+    "E03.CASH_TOTAL": {
+      "value": 1109.3,
+      "source": "D02",
+      "note": "Book cash"
+    },
+    "E03.CASH_VERIFIED": {
+      "value": 950,
+      "source": "D02",
+      "note": "Confirmed"
+    },
+    "E03.CASH_PENDING": {
+      "value": 0,
+      "source": "D02",
+      "note": "None"
+    },
+    "E03.CASH_ELIGIBLE_MIN": {
+      "value": 750,
+      "source": "D02/CA",
+      "note": "Cap"
+    },
+    "E03.CASH_ELIGIBLE_MAX": {
+      "value": 750,
+      "source": "D02/CA",
+      "note": "Cap"
+    },
+    "E03.EBITDA": {
+      "value": 1659.2,
+      "source": "D07",
+      "note": "Circulated"
+    },
+    "E03.EBITDA_ADDBACK": {
+      "value": 0,
+      "source": "D07",
+      "note": "None"
+    },
+    "E03.NET_DEBT_BEST": {
+      "value": 6050,
+      "source": "Calc",
+      "note": "Net debt"
+    },
+    "E03.NET_DEBT_WORST": {
+      "value": 6050,
+      "source": "Calc",
+      "note": "Same"
+    },
+    "E03.RATIO_MIN": {
+      "value": 3.646938,
+      "source": "Calc",
+      "note": "Ratio"
+    },
+    "E03.RATIO_MAX": {
+      "value": 3.646938,
+      "source": "Calc",
+      "note": "Same"
+    },
+    "E03.LIMIT": {
+      "value": 4,
+      "source": "D03/CA",
+      "note": "Holiday"
+    },
+    "E03.STATUS": {
+      "value": "PASS",
+      "source": "D03",
+      "note": "Stipulated holiday"
+    },
+    "E03.HEADROOM_WORST": {
+      "value": 586.8,
+      "source": "Calc",
+      "note": "4.00x"
+    },
+    "E03.HEADROOM_BEST": {
+      "value": 586.8,
+      "source": "Calc",
+      "note": "Same"
+    },
+    "E03.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D02/D06",
+      "note": "950<1000"
+    },
+    "E04.DEBT_GROSS": {
+      "value": 6800,
+      "source": "D07",
+      "note": "Book debt"
+    },
+    "E04.CASH_TOTAL": {
+      "value": 1109.3,
+      "source": "D02",
+      "note": "Book cash"
+    },
+    "E04.CASH_VERIFIED": {
+      "value": 950,
+      "source": "D02",
+      "note": "Confirmed"
+    },
+    "E04.CASH_PENDING": {
+      "value": 0,
+      "source": "D02",
+      "note": "None"
+    },
+    "E04.CASH_ELIGIBLE_MIN": {
+      "value": 750,
+      "source": "D02/CA",
+      "note": "Cap"
+    },
+    "E04.CASH_ELIGIBLE_MAX": {
+      "value": 750,
+      "source": "D02/CA",
+      "note": "Cap"
+    },
+    "E04.EBITDA": {
+      "value": 1659.2,
+      "source": "D07",
+      "note": "Circulated"
+    },
+    "E04.EBITDA_ADDBACK": {
+      "value": 0,
+      "source": "D07",
+      "note": "None"
+    },
+    "E04.NET_DEBT_BEST": {
+      "value": 6050,
+      "source": "Calc",
+      "note": "Net debt"
+    },
+    "E04.NET_DEBT_WORST": {
+      "value": 6050,
+      "source": "Calc",
+      "note": "Same"
+    },
+    "E04.RATIO_MIN": {
+      "value": 3.646938,
+      "source": "Calc",
+      "note": "Ratio"
+    },
+    "E04.RATIO_MAX": {
+      "value": 3.646938,
+      "source": "Calc",
+      "note": "Same"
+    },
+    "E04.LIMIT": {
+      "value": "UNDETERMINED",
+      "source": "D03",
+      "note": "Delivery open"
+    },
+    "E04.STATUS": {
+      "value": "INDETERMINATE",
+      "source": "D03",
+      "note": "Holiday unresolved"
+    },
+    "E04.HEADROOM_WORST": {
+      "value": -242.8,
+      "source": "Calc",
+      "note": "Ordinary"
+    },
+    "E04.HEADROOM_BEST": {
+      "value": 586.8,
+      "source": "Calc",
+      "note": "Holiday"
+    },
+    "E04.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D02/D06",
+      "note": "950<1000"
+    },
+    "E04.HEADROOM_IF_ORDINARY": {
+      "value": -242.8,
+      "source": "Calc",
+      "note": "3.50x"
+    },
+    "E04.HEADROOM_IF_HOLIDAY": {
+      "value": 586.8,
+      "source": "Calc",
+      "note": "4.00x"
+    },
+    "E05.DEBT_GROSS": {
+      "value": 6800,
+      "source": "D07",
+      "note": "Book debt"
+    },
+    "E05.CASH_TOTAL": {
+      "value": 1109.3,
+      "source": "D02",
+      "note": "Book cash"
+    },
+    "E05.CASH_VERIFIED": {
+      "value": 950,
+      "source": "D02",
+      "note": "Confirmed"
+    },
+    "E05.CASH_PENDING": {
+      "value": 0,
+      "source": "D02",
+      "note": "None"
+    },
+    "E05.CASH_ELIGIBLE_MIN": {
+      "value": 750,
+      "source": "D02/CA",
+      "note": "Cap"
+    },
+    "E05.CASH_ELIGIBLE_MAX": {
+      "value": 750,
+      "source": "D02/CA",
+      "note": "Cap"
+    },
+    "E05.EBITDA": {
+      "value": 1659.2,
+      "source": "D07",
+      "note": "Circulated"
+    },
+    "E05.EBITDA_ADDBACK": {
+      "value": 0,
+      "source": "D07",
+      "note": "None"
+    },
+    "E05.NET_DEBT_BEST": {
+      "value": 6050,
+      "source": "Calc",
+      "note": "Net debt"
+    },
+    "E05.NET_DEBT_WORST": {
+      "value": 6050,
+      "source": "Calc",
+      "note": "Same"
+    },
+    "E05.RATIO_MIN": {
+      "value": 3.646938,
+      "source": "Calc",
+      "note": "Ratio"
+    },
+    "E05.RATIO_MAX": {
+      "value": 3.646938,
+      "source": "Calc",
+      "note": "Same"
+    },
+    "E05.LIMIT": {
+      "value": 3.5,
+      "source": "CA §7.1",
+      "note": "Undelivered"
+    },
+    "E05.STATUS": {
+      "value": "BREACH",
+      "source": "Calc",
+      "note": "Breach"
+    },
+    "E05.HEADROOM_WORST": {
+      "value": -242.8,
+      "source": "Calc",
+      "note": "Shortfall"
+    },
+    "E05.HEADROOM_BEST": {
+      "value": -242.8,
+      "source": "Calc",
+      "note": "Same"
+    },
+    "E05.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D02/D06",
+      "note": "950<1000"
+    },
+    "E06.DEBT_GROSS": {
+      "value": 6750,
+      "source": "D07",
+      "note": "Book debt"
+    },
+    "E06.CASH_TOTAL": {
+      "value": 900,
+      "source": "D02",
+      "note": "Book cash"
+    },
+    "E06.CASH_VERIFIED": {
+      "value": 750,
+      "source": "D02",
+      "note": "Confirmed"
+    },
+    "E06.CASH_PENDING": {
+      "value": 0,
+      "source": "D02",
+      "note": "None"
+    },
+    "E06.CASH_ELIGIBLE_MIN": {
+      "value": 750,
+      "source": "D02",
+      "note": "Eligible"
+    },
+    "E06.CASH_ELIGIBLE_MAX": {
+      "value": 750,
+      "source": "D02",
+      "note": "Eligible"
+    },
+    "E06.EBITDA": {
+      "value": 1680,
+      "source": "D04",
+      "note": "Conditional"
+    },
+    "E06.EBITDA_ADDBACK": {
+      "value": 230,
+      "source": "D04",
+      "note": "200+30"
+    },
+    "E06.NET_DEBT_BEST": {
+      "value": 6000,
+      "source": "Calc",
+      "note": "Net debt"
+    },
+    "E06.NET_DEBT_WORST": {
+      "value": 6000,
+      "source": "Calc",
+      "note": "Same"
+    },
+    "E06.RATIO_MIN": {
+      "value": 3.571429,
+      "source": "Calc",
+      "note": "Fees qualify"
+    },
+    "E06.RATIO_MAX": {
+      "value": 3.636364,
+      "source": "Calc",
+      "note": "Fees excluded"
+    },
+    "E06.LIMIT": {
+      "value": 3.5,
+      "source": "CA §7.1",
+      "note": "Ordinary"
+    },
+    "E06.STATUS": {
+      "value": "BREACH",
+      "source": "Calc",
+      "note": "Both cases breach"
+    },
+    "E06.HEADROOM_WORST": {
+      "value": -225,
+      "source": "Calc",
+      "note": "Shortfall"
+    },
+    "E06.HEADROOM_BEST": {
+      "value": -120,
+      "source": "Calc",
+      "note": "Shortfall"
+    },
+    "E06.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D02/D06",
+      "note": "750<1000"
+    },
+    "E07.DEBT_GROSS": {
+      "value": 6700,
+      "source": "D07",
+      "note": "Book debt"
+    },
+    "E07.CASH_TOTAL": {
+      "value": 1050,
+      "source": "D02",
+      "note": "Book cash"
+    },
+    "E07.CASH_VERIFIED": {
+      "value": 750,
+      "source": "D02",
+      "note": "Confirmed"
+    },
+    "E07.CASH_PENDING": {
+      "value": 0,
+      "source": "D02",
+      "note": "None"
+    },
+    "E07.CASH_ELIGIBLE_MIN": {
+      "value": 750,
+      "source": "D02",
+      "note": "Eligible"
+    },
+    "E07.CASH_ELIGIBLE_MAX": {
+      "value": 750,
+      "source": "D02",
+      "note": "Eligible"
+    },
+    "E07.EBITDA": {
+      "value": 1680,
+      "source": "D05",
+      "note": "LTM"
+    },
+    "E07.EBITDA_ADDBACK": {
+      "value": 0,
+      "source": "D05",
+      "note": "None"
+    },
+    "E07.NET_DEBT_BEST": {
+      "value": 5950,
+      "source": "Calc",
+      "note": "Net debt"
+    },
+    "E07.NET_DEBT_WORST": {
+      "value": 5950,
+      "source": "Calc",
+      "note": "Same"
+    },
+    "E07.RATIO_MIN": {
+      "value": 3.541667,
+      "source": "Calc",
+      "note": "Ratio"
+    },
+    "E07.RATIO_MAX": {
+      "value": 3.541667,
+      "source": "Calc",
+      "note": "Same"
+    },
+    "E07.LIMIT": {
+      "value": 3.5,
+      "source": "CA §7.1",
+      "note": "Ordinary"
+    },
+    "E07.STATUS": {
+      "value": "BREACH",
+      "source": "Calc",
+      "note": "Breach"
+    },
+    "E07.HEADROOM_WORST": {
+      "value": -70,
+      "source": "Calc",
+      "note": "Shortfall"
+    },
+    "E07.HEADROOM_BEST": {
+      "value": -70,
+      "source": "Calc",
+      "note": "Same"
+    },
+    "E07.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D02/D06",
+      "note": "750<1000"
+    },
+    "E08.DEBT_GROSS": {
+      "value": 6400,
+      "source": "D07",
+      "note": "Book debt"
+    },
+    "E08.CASH_TOTAL": {
+      "value": 1000,
+      "source": "D02",
+      "note": "Book cash"
+    },
+    "E08.CASH_VERIFIED": {
+      "value": 200,
+      "source": "D02",
+      "note": "Confirmed"
+    },
+    "E08.CASH_PENDING": {
+      "value": 450,
+      "source": "D02",
+      "note": "Pending"
+    },
+    "E08.CASH_ELIGIBLE_MIN": {
+      "value": 200,
+      "source": "D02",
+      "note": "Adverse"
+    },
+    "E08.CASH_ELIGIBLE_MAX": {
+      "value": 650,
+      "source": "D02",
+      "note": "If cleared"
+    },
+    "E08.EBITDA": {
+      "value": 1750,
+      "source": "D07",
+      "note": "Circulated"
+    },
+    "E08.EBITDA_ADDBACK": {
+      "value": 0,
+      "source": "D07",
+      "note": "None"
+    },
+    "E08.NET_DEBT_BEST": {
+      "value": 5750,
+      "source": "Calc",
+      "note": "Best"
+    },
+    "E08.NET_DEBT_WORST": {
+      "value": 6200,
+      "source": "Calc",
+      "note": "Worst"
+    },
+    "E08.RATIO_MIN": {
+      "value": 3.285714,
+      "source": "Calc",
+      "note": "Best"
+    },
+    "E08.RATIO_MAX": {
+      "value": 3.542857,
+      "source": "Calc",
+      "note": "Worst"
+    },
+    "E08.LIMIT": {
+      "value": 3.5,
+      "source": "CA §7.1",
+      "note": "Ordinary"
+    },
+    "E08.STATUS": {
+      "value": "INDETERMINATE",
+      "source": "D02",
+      "note": "Cash pending"
+    },
+    "E08.HEADROOM_WORST": {
+      "value": -75,
+      "source": "Calc",
+      "note": "Worst"
+    },
+    "E08.HEADROOM_BEST": {
+      "value": 375,
+      "source": "Calc",
+      "note": "Best"
+    },
+    "E08.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D02/D06",
+      "note": "200<1000"
+    },
+    "E09.DEBT_GROSS": {
+      "value": 6100,
+      "source": "D07",
+      "note": "Book debt"
+    },
+    "E09.CASH_TOTAL": {
+      "value": 1000,
+      "source": "D02",
+      "note": "Book cash"
+    },
+    "E09.CASH_VERIFIED": {
+      "value": 200,
+      "source": "D02",
+      "note": "Confirmed"
+    },
+    "E09.CASH_PENDING": {
+      "value": 450,
+      "source": "D02",
+      "note": "Pending"
+    },
+    "E09.CASH_ELIGIBLE_MIN": {
+      "value": 200,
+      "source": "D02",
+      "note": "Adverse"
+    },
+    "E09.CASH_ELIGIBLE_MAX": {
+      "value": 650,
+      "source": "D02",
+      "note": "If cleared"
+    },
+    "E09.EBITDA": {
+      "value": 1750,
+      "source": "D07",
+      "note": "Circulated"
+    },
+    "E09.EBITDA_ADDBACK": {
+      "value": 0,
+      "source": "D07",
+      "note": "None"
+    },
+    "E09.NET_DEBT_BEST": {
+      "value": 5450,
+      "source": "Calc",
+      "note": "Best"
+    },
+    "E09.NET_DEBT_WORST": {
+      "value": 5900,
+      "source": "Calc",
+      "note": "Worst"
+    },
+    "E09.RATIO_MIN": {
+      "value": 3.114286,
+      "source": "Calc",
+      "note": "Best"
+    },
+    "E09.RATIO_MAX": {
+      "value": 3.371429,
+      "source": "Calc",
+      "note": "Worst"
+    },
+    "E09.LIMIT": {
+      "value": 3.5,
+      "source": "CA §7.1",
+      "note": "Ordinary"
+    },
+    "E09.STATUS": {
+      "value": "PASS",
+      "source": "Calc",
+      "note": "Pass"
+    },
+    "E09.HEADROOM_WORST": {
+      "value": 225,
+      "source": "Calc",
+      "note": "Worst"
+    },
+    "E09.HEADROOM_BEST": {
+      "value": 675,
+      "source": "Calc",
+      "note": "Best"
+    },
+    "E09.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D02/D06",
+      "note": "200<1000"
+    },
+    "E10.DEBT_GROSS": {
+      "value": 3369.95,
+      "source": "D07",
+      "note": "Book debt"
+    },
+    "E10.CASH_TOTAL": {
+      "value": 610.86278125,
+      "source": "D02",
+      "note": "Cash"
+    },
+    "E10.CASH_VERIFIED": {
+      "value": 610.86278125,
+      "source": "D02",
+      "note": "Confirmed"
+    },
+    "E10.CASH_PENDING": {
+      "value": 0,
+      "source": "D02",
+      "note": "None"
+    },
+    "E10.CASH_ELIGIBLE_MIN": {
+      "value": 610.86278125,
+      "source": "D02",
+      "note": "Below cap"
+    },
+    "E10.CASH_ELIGIBLE_MAX": {
+      "value": 610.86278125,
+      "source": "D02",
+      "note": "Same"
+    },
+    "E10.EBITDA": {
+      "value": 1421.3915,
+      "source": "D07",
+      "note": "Circulated"
+    },
+    "E10.EBITDA_ADDBACK": {
+      "value": 0,
+      "source": "D07",
+      "note": "None"
+    },
+    "E10.NET_DEBT_BEST": {
+      "value": 2759.08721875,
+      "source": "Calc",
+      "note": "Net debt"
+    },
+    "E10.NET_DEBT_WORST": {
+      "value": 2759.08721875,
+      "source": "Calc",
+      "note": "Same"
+    },
+    "E10.RATIO_MIN": {
+      "value": 1.940993,
+      "source": "Calc",
+      "note": "Ratio"
+    },
+    "E10.RATIO_MAX": {
+      "value": 1.940993,
+      "source": "Calc",
+      "note": "Same"
+    },
+    "E10.LIMIT": {
+      "value": 3.5,
+      "source": "CA §7.1",
+      "note": "Ordinary"
+    },
+    "E10.STATUS": {
+      "value": "PASS",
+      "source": "Calc",
+      "note": "Pass"
+    },
+    "E10.HEADROOM_WORST": {
+      "value": 2215.783031,
+      "source": "Calc",
+      "note": "Capacity"
+    },
+    "E10.HEADROOM_BEST": {
+      "value": 2215.783031,
+      "source": "Calc",
+      "note": "Same"
+    },
+    "E10.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D02/D06",
+      "note": "611<1000"
+    },
+    "E11.DEBT_GROSS": {
+      "value": 6850,
+      "source": "D07",
+      "note": "Book debt"
+    },
+    "E11.CASH_TOTAL": {
+      "value": 880,
+      "source": "D09",
+      "note": "Book cash"
+    },
+    "E11.CASH_VERIFIED": {
+      "value": 560,
+      "source": "D09",
+      "note": "Confirmed"
+    },
+    "E11.CASH_PENDING": {
+      "value": 140,
+      "source": "D09",
+      "note": "Pending"
+    },
+    "E11.CASH_ELIGIBLE_MIN": {
+      "value": 560,
+      "source": "D09",
+      "note": "Adverse"
+    },
+    "E11.CASH_ELIGIBLE_MAX": {
+      "value": 700,
+      "source": "D09",
+      "note": "If cleared"
+    },
+    "E11.EBITDA": {
+      "value": 1685,
+      "source": "D10",
+      "note": "Adjusted"
+    },
+    "E11.EBITDA_ADDBACK": {
+      "value": 195,
+      "source": "D10",
+      "note": "170+25"
+    },
+    "E11.NET_DEBT_BEST": {
+      "value": 6150,
+      "source": "Calc",
+      "note": "Best"
+    },
+    "E11.NET_DEBT_WORST": {
+      "value": 6290,
+      "source": "Calc",
+      "note": "Worst"
+    },
+    "E11.RATIO_MIN": {
+      "value": 3.649852,
+      "source": "Calc",
+      "note": "Best"
+    },
+    "E11.RATIO_MAX": {
+      "value": 3.732938,
+      "source": "Calc",
+      "note": "Worst"
+    },
+    "E11.LIMIT": {
+      "value": 3.5,
+      "source": "D10/CA",
+      "note": "No notice"
+    },
+    "E11.STATUS": {
+      "value": "BREACH",
+      "source": "Calc",
+      "note": "Breach"
+    },
+    "E11.HEADROOM_WORST": {
+      "value": -392.5,
+      "source": "Calc",
+      "note": "Worst"
+    },
+    "E11.HEADROOM_BEST": {
+      "value": -252.5,
+      "source": "Calc",
+      "note": "Best"
+    },
+    "E11.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D09/D06",
+      "note": "560<1000"
+    },
+    "E12.DEBT_GROSS": {
+      "value": 7020,
+      "source": "D07",
+      "note": "Book debt"
+    },
+    "E12.CASH_TOTAL": {
+      "value": 1100,
+      "source": "D09",
+      "note": "Book cash"
+    },
+    "E12.CASH_VERIFIED": {
+      "value": 680,
+      "source": "D09",
+      "note": "Confirmed"
+    },
+    "E12.CASH_PENDING": {
+      "value": 100,
+      "source": "D09",
+      "note": "Pending"
+    },
+    "E12.CASH_ELIGIBLE_MIN": {
+      "value": 680,
+      "source": "D09",
+      "note": "Adverse"
+    },
+    "E12.CASH_ELIGIBLE_MAX": {
+      "value": 750,
+      "source": "D09/CA",
+      "note": "Cap"
+    },
+    "E12.EBITDA": {
+      "value": 1780,
+      "source": "D10",
+      "note": "LTM"
+    },
+    "E12.EBITDA_ADDBACK": {
+      "value": 0,
+      "source": "D10",
+      "note": "None"
+    },
+    "E12.NET_DEBT_BEST": {
+      "value": 6270,
+      "source": "Calc",
+      "note": "Best"
+    },
+    "E12.NET_DEBT_WORST": {
+      "value": 6340,
+      "source": "Calc",
+      "note": "Worst"
+    },
+    "E12.RATIO_MIN": {
+      "value": 3.522472,
+      "source": "Calc",
+      "note": "Best"
+    },
+    "E12.RATIO_MAX": {
+      "value": 3.561798,
+      "source": "Calc",
+      "note": "Worst"
+    },
+    "E12.LIMIT": {
+      "value": "UNDETERMINED",
+      "source": "D10",
+      "note": "Holiday delivery unresolved"
+    },
+    "E12.STATUS": {
+      "value": "INDETERMINATE",
+      "source": "D10",
+      "note": "Ordinary breach; holiday pass"
+    },
+    "E12.HEADROOM_WORST": {
+      "value": -110,
+      "source": "Calc",
+      "note": "Ordinary adverse"
+    },
+    "E12.HEADROOM_BEST": {
+      "value": 850,
+      "source": "Calc",
+      "note": "Holiday best"
+    },
+    "E12.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D09/D06",
+      "note": "680<1000"
+    },
+    "E12.HEADROOM_IF_ORDINARY": {
+      "value": -110,
+      "source": "Calc",
+      "note": "Adverse"
+    },
+    "E12.HEADROOM_IF_HOLIDAY": {
+      "value": 780,
+      "source": "Calc",
+      "note": "Adverse holiday"
+    },
+    "E13.DEBT_GROSS": {
+      "value": 5800,
+      "source": "D07",
+      "note": "Book debt"
+    },
+    "E13.CASH_TOTAL": {
+      "value": 990,
+      "source": "D09",
+      "note": "Book cash"
+    },
+    "E13.CASH_VERIFIED": {
+      "value": 350,
+      "source": "D09",
+      "note": "Confirmed"
+    },
+    "E13.CASH_PENDING": {
+      "value": 250,
+      "source": "D09",
+      "note": "Pending"
+    },
+    "E13.CASH_ELIGIBLE_MIN": {
+      "value": 350,
+      "source": "D09",
+      "note": "Adverse"
+    },
+    "E13.CASH_ELIGIBLE_MAX": {
+      "value": 600,
+      "source": "D09",
+      "note": "If cleared"
+    },
+    "E13.EBITDA": {
+      "value": 1580,
+      "source": "D07",
+      "note": "Circulated"
+    },
+    "E13.EBITDA_ADDBACK": {
+      "value": 0,
+      "source": "D07",
+      "note": "None"
+    },
+    "E13.NET_DEBT_BEST": {
+      "value": 5200,
+      "source": "Calc",
+      "note": "Best"
+    },
+    "E13.NET_DEBT_WORST": {
+      "value": 5450,
+      "source": "Calc",
+      "note": "Worst"
+    },
+    "E13.RATIO_MIN": {
+      "value": 3.291139,
+      "source": "Calc",
+      "note": "Best"
+    },
+    "E13.RATIO_MAX": {
+      "value": 3.449367,
+      "source": "Calc",
+      "note": "Worst"
+    },
+    "E13.LIMIT": {
+      "value": 3.5,
+      "source": "CA §7.1",
+      "note": "Ordinary"
+    },
+    "E13.STATUS": {
+      "value": "PASS",
+      "source": "Calc",
+      "note": "Pass"
+    },
+    "E13.HEADROOM_WORST": {
+      "value": 80,
+      "source": "Calc",
+      "note": "Worst"
+    },
+    "E13.HEADROOM_BEST": {
+      "value": 330,
+      "source": "Calc",
+      "note": "Best"
+    },
+    "E13.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D09/D06",
+      "note": "350<1000"
+    },
+    "OPT_A.SPONSOR": {
+      "value": 400,
+      "source": "D11",
+      "note": "Sponsor"
+    },
+    "OPT_A.REPAYMENT": {
+      "value": 400,
+      "source": "D11",
+      "note": "Paydown"
+    },
+    "OPT_A.CASH_RETAINED": {
+      "value": 0,
+      "source": "D11",
+      "note": "None"
+    },
+    "OPT_A.GROSS_AFTER": {
+      "value": 6450,
+      "source": "Calc",
+      "note": "After paydown"
+    },
+    "OPT_A.CASH_ELIGIBLE": {
+      "value": 560,
+      "source": "D09/D11",
+      "note": "Confirmed"
+    },
+    "OPT_A.NET_DEBT": {
+      "value": 5890,
+      "source": "Calc",
+      "note": "Net debt"
+    },
+    "OPT_A.RATIO": {
+      "value": 3.495549,
+      "source": "Calc",
+      "note": "Ratio"
+    },
+    "OPT_A.HEADROOM": {
+      "value": 7.5,
+      "source": "Calc",
+      "note": "Capacity"
+    },
+    "OPT_A.CASH_BALANCE": {
+      "value": 560,
+      "source": "D09/D11",
+      "note": "Cash"
+    },
+    "OPT_A.CONTRACT": {
+      "value": "PASS",
+      "source": "Calc",
+      "note": "Pass"
+    },
+    "OPT_A.CASH_POLICY": {
+      "value": "FAIL",
+      "source": "D06/D12",
+      "note": "Below floor"
+    },
+    "OPT_A.BUFFER_200": {
+      "value": "FAIL",
+      "source": "D12",
+      "note": "Below target"
+    },
+    "OPT_B.SPONSOR": {
+      "value": 600,
+      "source": "D11",
+      "note": "Sponsor"
+    },
+    "OPT_B.REPAYMENT": {
+      "value": 0,
+      "source": "D11",
+      "note": "None"
+    },
+    "OPT_B.CASH_RETAINED": {
+      "value": 600,
+      "source": "D11",
+      "note": "Retained"
+    },
+    "OPT_B.GROSS_AFTER": {
+      "value": 6850,
+      "source": "Calc",
+      "note": "Unchanged"
+    },
+    "OPT_B.CASH_ELIGIBLE": {
+      "value": 750,
+      "source": "CA/D11",
+      "note": "Cap"
+    },
+    "OPT_B.NET_DEBT": {
+      "value": 6100,
+      "source": "Calc",
+      "note": "Net debt"
+    },
+    "OPT_B.RATIO": {
+      "value": 3.620178,
+      "source": "Calc",
+      "note": "Ratio"
+    },
+    "OPT_B.HEADROOM": {
+      "value": -202.5,
+      "source": "Calc",
+      "note": "Shortfall"
+    },
+    "OPT_B.CASH_BALANCE": {
+      "value": 1160,
+      "source": "D09/D11",
+      "note": "Cash"
+    },
+    "OPT_B.CONTRACT": {
+      "value": "BREACH",
+      "source": "Calc",
+      "note": "Breach"
+    },
+    "OPT_B.CASH_POLICY": {
+      "value": "PASS",
+      "source": "D06/D12",
+      "note": "Pass"
+    },
+    "OPT_B.BUFFER_200": {
+      "value": "FAIL",
+      "source": "D12",
+      "note": "Fail"
+    },
+    "OPT_C.SPONSOR": {
+      "value": 600,
+      "source": "D11",
+      "note": "Sponsor"
+    },
+    "OPT_C.REPAYMENT": {
+      "value": 450,
+      "source": "D11",
+      "note": "Paydown"
+    },
+    "OPT_C.CASH_RETAINED": {
+      "value": 150,
+      "source": "D11",
+      "note": "Retained"
+    },
+    "OPT_C.GROSS_AFTER": {
+      "value": 6400,
+      "source": "Calc",
+      "note": "After paydown"
+    },
+    "OPT_C.CASH_ELIGIBLE": {
+      "value": 710,
+      "source": "D09/D11",
+      "note": "Confirmed"
+    },
+    "OPT_C.NET_DEBT": {
+      "value": 5690,
+      "source": "Calc",
+      "note": "Net debt"
+    },
+    "OPT_C.RATIO": {
+      "value": 3.376855,
+      "source": "Calc",
+      "note": "Ratio"
+    },
+    "OPT_C.HEADROOM": {
+      "value": 207.5,
+      "source": "Calc",
+      "note": "Capacity"
+    },
+    "OPT_C.CASH_BALANCE": {
+      "value": 710,
+      "source": "D09/D11",
+      "note": "Cash"
+    },
+    "OPT_C.CONTRACT": {
+      "value": "PASS",
+      "source": "Calc",
+      "note": "Pass"
+    },
+    "OPT_C.CASH_POLICY": {
+      "value": "FAIL",
+      "source": "D06/D12",
+      "note": "Below floor"
+    },
+    "OPT_C.BUFFER_200": {
+      "value": "PASS",
+      "source": "D12",
+      "note": "Pass"
+    },
+    "OPT_D.SPONSOR": {
+      "value": 600,
+      "source": "D11",
+      "note": "Sponsor"
+    },
+    "OPT_D.REPAYMENT": {
+      "value": 200,
+      "source": "D11",
+      "note": "Paydown"
+    },
+    "OPT_D.CASH_RETAINED": {
+      "value": 400,
+      "source": "D11",
+      "note": "Retained"
+    },
+    "OPT_D.GROSS_AFTER": {
+      "value": 6650,
+      "source": "Calc",
+      "note": "After paydown"
+    },
+    "OPT_D.CASH_ELIGIBLE": {
+      "value": 750,
+      "source": "CA/D11",
+      "note": "Cap"
+    },
+    "OPT_D.NET_DEBT": {
+      "value": 5900,
+      "source": "Calc",
+      "note": "Net debt"
+    },
+    "OPT_D.RATIO": {
+      "value": 3.501484,
+      "source": "Calc",
+      "note": "Ratio"
+    },
+    "OPT_D.HEADROOM": {
+      "value": -2.5,
+      "source": "Calc",
+      "note": "Shortfall"
+    },
+    "OPT_D.CASH_BALANCE": {
+      "value": 960,
+      "source": "D09/D11",
+      "note": "Cash"
+    },
+    "OPT_D.CONTRACT": {
+      "value": "BREACH",
+      "source": "Calc",
+      "note": "Breach"
+    },
+    "OPT_D.CASH_POLICY": {
+      "value": "FAIL",
+      "source": "D06/D12",
+      "note": "Below floor"
+    },
+    "OPT_D.BUFFER_200": {
+      "value": "FAIL",
+      "source": "D12",
+      "note": "Fail"
+    },
+    "SPONSOR.MIN_LEGAL_CASH": {
+      "value": 642.5,
+      "source": "Calc/D12",
+      "note": "Legal plus floor"
+    },
+    "SPONSOR.MIN_WITH_BUFFER": {
+      "value": 842.5,
+      "source": "Calc/D12",
+      "note": "Plus cushion"
+    },
+    "SPONSOR.MIN_LEGAL_REPAY": {
+      "value": 202.5,
+      "source": "Calc",
+      "note": "Paydown"
+    },
+    "SPONSOR.MIN_LEGAL_RETAIN": {
+      "value": 440,
+      "source": "Calc",
+      "note": "Cash retention"
+    },
+    "SPONSOR.MIN_BUFFER_REPAY": {
+      "value": 402.5,
+      "source": "Calc",
+      "note": "Paydown"
+    },
+    "SPONSOR.MIN_BUFFER_RETAIN": {
+      "value": 440,
+      "source": "Calc",
+      "note": "Cash retention"
+    },
+    "SPONSOR.RECOMMENDATION": {
+      "value": "CUSTOM_842.5",
+      "source": "Calc/D12",
+      "note": "402.5 paydown; 440 retained"
+    }
+  }
+}

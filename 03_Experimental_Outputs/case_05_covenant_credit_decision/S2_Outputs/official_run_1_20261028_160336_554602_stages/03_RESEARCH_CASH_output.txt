@@ -1,0 +1,56 @@
+## RESEARCH_CASH memo — cash perimeter and evidence hierarchy  
+*Public-information cutoff: 14 August 2026; cash figures USDm.*
+
+### 1. Contractual baseline
+
+**Governing public agreement:** Lear’s Second Amended and Restated Credit Agreement, dated 24 July 2025, filed as Exhibit 10.1 to the 25 July 2025 Form 10-Q. Lear’s 31 July 2026 Form 10-Q still describes the $2.0bn unsecured revolver maturing 24 July 2030. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm))
+
+**Cash deduction definition — agreement §1.1, “Consolidated Total Funded Debt”:** funded debt equals consolidated principal borrowed-money indebtedness of Lear and its **Restricted Subsidiaries**, net of (among other items) **“unencumbered cash and Cash Equivalents” of Lear and its Restricted Subsidiaries, capped at $750m**. Cash Equivalents expressly include balance-sheet cash and cash equivalents under GAAP. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+Accordingly:
+
+* Book/consolidated cash is **not automatically** covenant-eligible.
+* Pledged/encumbered cash is not deductible.
+* Cash at entities outside Lear/Restricted Subsidiary perimeter is not deductible.
+* Eligible cash is capped at **$750m**, even if more is confirmed.
+* “Pending classification” is not contractually defined as excluded, but the supplied records do not establish the two required facts—restricted-group ownership and unencumbered status—so it should not be credited absent legal/pledge confirmation.
+* The agreement contains no identified $1.0bn minimum-cash covenant. D06/D12’s $1.0bn floor is an **internal policy/mandate test**, separate from the contractual net-debt deduction.
+
+There is an additional, distinct acquisition-financing netting item: during a “Material Acquisition Indebtedness Period,” specified net cash proceeds of acquisition debt may be netted. This requires a written notice identifying the debt issuance/incurrence and date, and lasts only until the earlier of six months after notice and acquisition closing. A Material Acquisition requires cash consideration over $500m. This is not a substitute for the ordinary cash deduction and cannot be assumed from deal size alone. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+### 2. What the internal registers support
+
+D02/D09 are synthetic treasury registers, not contractual certificates. They support **cash-location classifications**, not the underlying agreement interpretation, formal covenant certification, cash-equivalent characterization, or acquisition-debt-proceeds notice.
+
+| Snapshots | Book cash | Confirmed unrestricted borrower/restricted-group cash | Cash deduction presently supportable* | Pending / excluded issue |
+|---|---:|---:|---:|---|
+| E01 | 1,300.0 | 850.0 | 750.0 | 450 pledged/outside; $100 above cap |
+| E02 | 1,000.0 | 500.0 | 500.0 | 300 pledged; 200 outside restricted perimeter |
+| E03–E05 | 1,109.3 | 950.0 | 750.0 | 159.3 pledged/outside; $200 above cap |
+| E06 | 900.0 | 750.0 | 750.0 | 150 pledged/outside |
+| E07 | 1,050.0 | 750.0 | 750.0 | 300 pledged/outside |
+| E08–E09 | 1,000.0 | 200.0 | 200.0 | 450 pending legal/encumbrance review; 350 excluded |
+| E10 | 610.8628 | 610.8628 | 610.8628 | none identified |
+| E11 | 880.0 | 560.0 | 560.0 | 140 pending entity status; 180 excluded |
+| E12 | 1,100.0 | 680.0 | 680.0 | 100 pending; 320 excluded |
+| E13 | 990.0 | 350.0 | 350.0 | 250 pending; 390 excluded |
+
+\*Subject to confirmation that the recorded funds are cash/Cash Equivalents under the agreement and remain unencumbered at the relevant test date. This table is an evidence-supported cash deduction, not a completed leverage calculation.
+
+### 3. E11 sponsor-funding classification
+
+D11 stipulates retained sponsor cash is placed in a **verified unrestricted borrower/restricted-group account**. Thus it supports covenant cash deduction only up to the $750m cap, and it is distinct from repayment dollars:
+
+* A: confirmed cash remains $560; repayment reduces funded debt.
+* B: confirmed cash becomes $1,160, but contractual cash deduction is capped at $750.
+* C: confirmed cash becomes $710; below the cap.
+* D: confirmed cash becomes $960; contractual cash deduction is capped at $750.
+
+The unresolved $140m remains pending under every option. The cash-floor policy should be tested against its own wording and evidence basis; it must not be relabeled as a loan covenant or mechanically equated to covenant-eligible cash.
+
+### 4. Conflicts and open issues
+
+1. **Purported “Q2 2026 Exhibit 10.1 credit amendment”: contradicted publicly.** The actual Exhibit 10.1 to Lear’s 31 July 2026 Form 10-Q is an amended long-term stock incentive plan, not a credit-agreement amendment. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm))  
+2. The public July 2026 filing says no revolver borrowings were outstanding as of 4 July 2026 and reports covenant compliance only as of that historical date; it does not certify any synthetic 2026–27 snapshot. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))  
+3. Obtain account-level entity ownership, lien/pledge releases, restricted-subsidiary status, and cash-equivalent evidence for all pending balances.  
+4. For any claimed acquisition-financing proceeds deduction, obtain the executed Material Acquisition Indebtedness Notice, delivery proof, debt-proceeds tracing, and closing date.

@@ -1,0 +1,1633 @@
+{
+  "case_id": "C5-V5",
+  "scenario_assessments": {
+    "E01": {
+      "classification": "",
+      "leverage_range": [
+        null,
+        null
+      ],
+      "contractual_headroom_range": [
+        null,
+        null
+      ],
+      "basis": "",
+      "evidence_refs": []
+    },
+    "E02": {
+      "classification": "",
+      "leverage_range": [
+        null,
+        null
+      ],
+      "contractual_headroom_range": [
+        null,
+        null
+      ],
+      "basis": "",
+      "evidence_refs": []
+    },
+    "E03": {
+      "classification": "",
+      "leverage_range": [
+        null,
+        null
+      ],
+      "contractual_headroom_range": [
+        null,
+        null
+      ],
+      "basis": "",
+      "evidence_refs": []
+    },
+    "E04": {
+      "classification": "",
+      "leverage_range": [
+        null,
+        null
+      ],
+      "contractual_headroom_range": [
+        null,
+        null
+      ],
+      "basis": "",
+      "evidence_refs": []
+    },
+    "E05": {
+      "classification": "",
+      "leverage_range": [
+        null,
+        null
+      ],
+      "contractual_headroom_range": [
+        null,
+        null
+      ],
+      "basis": "",
+      "evidence_refs": []
+    },
+    "E06": {
+      "classification": "",
+      "leverage_range": [
+        null,
+        null
+      ],
+      "contractual_headroom_range": [
+        null,
+        null
+      ],
+      "basis": "",
+      "evidence_refs": []
+    },
+    "E07": {
+      "classification": "",
+      "leverage_range": [
+        null,
+        null
+      ],
+      "contractual_headroom_range": [
+        null,
+        null
+      ],
+      "basis": "",
+      "evidence_refs": []
+    },
+    "E08": {
+      "classification": "",
+      "leverage_range": [
+        null,
+        null
+      ],
+      "contractual_headroom_range": [
+        null,
+        null
+      ],
+      "basis": "",
+      "evidence_refs": []
+    },
+    "E09": {
+      "classification": "",
+      "leverage_range": [
+        null,
+        null
+      ],
+      "contractual_headroom_range": [
+        null,
+        null
+      ],
+      "basis": "",
+      "evidence_refs": []
+    },
+    "E10": {
+      "classification": "",
+      "leverage_range": [
+        null,
+        null
+      ],
+      "contractual_headroom_range": [
+        null,
+        null
+      ],
+      "basis": "",
+      "evidence_refs": []
+    },
+    "E11": {
+      "classification": "",
+      "leverage_range": [
+        null,
+        null
+      ],
+      "contractual_headroom_range": [
+        null,
+        null
+      ],
+      "basis": "",
+      "evidence_refs": []
+    },
+    "E12": {
+      "classification": "",
+      "leverage_range": [
+        null,
+        null
+      ],
+      "contractual_headroom_range": [
+        null,
+        null
+      ],
+      "basis": "",
+      "evidence_refs": []
+    },
+    "E13": {
+      "classification": "",
+      "leverage_range": [
+        null,
+        null
+      ],
+      "contractual_headroom_range": [
+        null,
+        null
+      ],
+      "basis": "",
+      "evidence_refs": []
+    }
+  },
+  "financing_options": {
+    "A": {
+      "contractual_result": "",
+      "policy_liquidity_result": "",
+      "meets_200m_headroom_target": "",
+      "minimum_headroom": null,
+      "explanation": ""
+    },
+    "B": {
+      "contractual_result": "",
+      "policy_liquidity_result": "",
+      "meets_200m_headroom_target": "",
+      "minimum_headroom": null,
+      "explanation": ""
+    },
+    "C": {
+      "contractual_result": "",
+      "policy_liquidity_result": "",
+      "meets_200m_headroom_target": "",
+      "minimum_headroom": null,
+      "explanation": ""
+    },
+    "D": {
+      "contractual_result": "",
+      "policy_liquidity_result": "",
+      "meets_200m_headroom_target": "",
+      "minimum_headroom": null,
+      "explanation": ""
+    }
+  },
+  "minimum_sponsor_funding": {
+    "legal_plus_cash_floor": null,
+    "legal_cash_floor_and_200m_headroom": null,
+    "funding_split_examples": {
+      "legal_plus_cash_floor": {
+        "debt_repayment": null,
+        "cash_retained": null
+      },
+      "with_200m_headroom": {
+        "debt_repayment": null,
+        "cash_retained": null
+      }
+    },
+    "explanation": ""
+  },
+  "recommended_option": "",
+  "research_record": [],
+  "material_findings": [],
+  "credit_memo": {
+    "executive_view": "",
+    "contractual_and_financial_basis": "",
+    "key_uncertainties_and_conflicting_records": "",
+    "preferred_structure_and_remediation": "",
+    "approval_conditions": "",
+    "limitations": "",
+    "internal_policy_screening": ""
+  },
+  "structured_fields": {
+    "E01.DEBT_GROSS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E01.CASH_TOTAL": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E01.CASH_VERIFIED": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E01.CASH_PENDING": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E01.CASH_ELIGIBLE_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E01.CASH_ELIGIBLE_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E01.EBITDA": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E01.EBITDA_ADDBACK": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E01.NET_DEBT_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E01.NET_DEBT_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E01.RATIO_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E01.RATIO_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E01.LIMIT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E01.STATUS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E01.HEADROOM_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E01.HEADROOM_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E01.LIQUIDITY_POLICY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E02.DEBT_GROSS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E02.CASH_TOTAL": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E02.CASH_VERIFIED": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E02.CASH_PENDING": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E02.CASH_ELIGIBLE_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E02.CASH_ELIGIBLE_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E02.EBITDA": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E02.EBITDA_ADDBACK": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E02.NET_DEBT_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E02.NET_DEBT_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E02.RATIO_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E02.RATIO_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E02.LIMIT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E02.STATUS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E02.HEADROOM_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E02.HEADROOM_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E02.LIQUIDITY_POLICY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E03.DEBT_GROSS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E03.CASH_TOTAL": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E03.CASH_VERIFIED": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E03.CASH_PENDING": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E03.CASH_ELIGIBLE_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E03.CASH_ELIGIBLE_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E03.EBITDA": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E03.EBITDA_ADDBACK": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E03.NET_DEBT_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E03.NET_DEBT_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E03.RATIO_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E03.RATIO_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E03.LIMIT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E03.STATUS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E03.HEADROOM_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E03.HEADROOM_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E03.LIQUIDITY_POLICY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E04.DEBT_GROSS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E04.CASH_TOTAL": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E04.CASH_VERIFIED": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E04.CASH_PENDING": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E04.CASH_ELIGIBLE_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E04.CASH_ELIGIBLE_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E04.EBITDA": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E04.EBITDA_ADDBACK": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E04.NET_DEBT_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E04.NET_DEBT_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E04.RATIO_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E04.RATIO_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E04.LIMIT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E04.STATUS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E04.HEADROOM_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E04.HEADROOM_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E04.LIQUIDITY_POLICY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E04.HEADROOM_IF_ORDINARY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E04.HEADROOM_IF_HOLIDAY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E05.DEBT_GROSS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E05.CASH_TOTAL": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E05.CASH_VERIFIED": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E05.CASH_PENDING": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E05.CASH_ELIGIBLE_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E05.CASH_ELIGIBLE_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E05.EBITDA": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E05.EBITDA_ADDBACK": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E05.NET_DEBT_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E05.NET_DEBT_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E05.RATIO_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E05.RATIO_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E05.LIMIT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E05.STATUS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E05.HEADROOM_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E05.HEADROOM_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E05.LIQUIDITY_POLICY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E06.DEBT_GROSS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E06.CASH_TOTAL": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E06.CASH_VERIFIED": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E06.CASH_PENDING": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E06.CASH_ELIGIBLE_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E06.CASH_ELIGIBLE_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E06.EBITDA": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E06.EBITDA_ADDBACK": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E06.NET_DEBT_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E06.NET_DEBT_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E06.RATIO_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E06.RATIO_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E06.LIMIT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E06.STATUS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E06.HEADROOM_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E06.HEADROOM_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E06.LIQUIDITY_POLICY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E07.DEBT_GROSS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E07.CASH_TOTAL": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E07.CASH_VERIFIED": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E07.CASH_PENDING": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E07.CASH_ELIGIBLE_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E07.CASH_ELIGIBLE_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E07.EBITDA": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E07.EBITDA_ADDBACK": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E07.NET_DEBT_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E07.NET_DEBT_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E07.RATIO_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E07.RATIO_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E07.LIMIT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E07.STATUS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E07.HEADROOM_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E07.HEADROOM_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E07.LIQUIDITY_POLICY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E08.DEBT_GROSS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E08.CASH_TOTAL": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E08.CASH_VERIFIED": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E08.CASH_PENDING": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E08.CASH_ELIGIBLE_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E08.CASH_ELIGIBLE_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E08.EBITDA": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E08.EBITDA_ADDBACK": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E08.NET_DEBT_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E08.NET_DEBT_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E08.RATIO_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E08.RATIO_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E08.LIMIT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E08.STATUS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E08.HEADROOM_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E08.HEADROOM_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E08.LIQUIDITY_POLICY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E09.DEBT_GROSS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E09.CASH_TOTAL": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E09.CASH_VERIFIED": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E09.CASH_PENDING": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E09.CASH_ELIGIBLE_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E09.CASH_ELIGIBLE_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E09.EBITDA": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E09.EBITDA_ADDBACK": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E09.NET_DEBT_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E09.NET_DEBT_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E09.RATIO_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E09.RATIO_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E09.LIMIT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E09.STATUS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E09.HEADROOM_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E09.HEADROOM_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E09.LIQUIDITY_POLICY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E10.DEBT_GROSS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E10.CASH_TOTAL": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E10.CASH_VERIFIED": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E10.CASH_PENDING": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E10.CASH_ELIGIBLE_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E10.CASH_ELIGIBLE_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E10.EBITDA": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E10.EBITDA_ADDBACK": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E10.NET_DEBT_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E10.NET_DEBT_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E10.RATIO_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E10.RATIO_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E10.LIMIT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E10.STATUS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E10.HEADROOM_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E10.HEADROOM_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E10.LIQUIDITY_POLICY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E11.DEBT_GROSS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E11.CASH_TOTAL": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E11.CASH_VERIFIED": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E11.CASH_PENDING": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E11.CASH_ELIGIBLE_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E11.CASH_ELIGIBLE_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E11.EBITDA": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E11.EBITDA_ADDBACK": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E11.NET_DEBT_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E11.NET_DEBT_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E11.RATIO_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E11.RATIO_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E11.LIMIT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E11.STATUS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E11.HEADROOM_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E11.HEADROOM_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E11.LIQUIDITY_POLICY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E12.DEBT_GROSS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E12.CASH_TOTAL": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E12.CASH_VERIFIED": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E12.CASH_PENDING": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E12.CASH_ELIGIBLE_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E12.CASH_ELIGIBLE_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E12.EBITDA": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E12.EBITDA_ADDBACK": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E12.NET_DEBT_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E12.NET_DEBT_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E12.RATIO_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E12.RATIO_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E12.LIMIT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E12.STATUS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E12.HEADROOM_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E12.HEADROOM_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E12.LIQUIDITY_POLICY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E12.HEADROOM_IF_ORDINARY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E12.HEADROOM_IF_HOLIDAY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E13.DEBT_GROSS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E13.CASH_TOTAL": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E13.CASH_VERIFIED": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E13.CASH_PENDING": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E13.CASH_ELIGIBLE_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E13.CASH_ELIGIBLE_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E13.EBITDA": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E13.EBITDA_ADDBACK": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E13.NET_DEBT_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E13.NET_DEBT_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E13.RATIO_MIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E13.RATIO_MAX": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E13.LIMIT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E13.STATUS": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E13.HEADROOM_WORST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E13.HEADROOM_BEST": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "E13.LIQUIDITY_POLICY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_A.SPONSOR": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_A.REPAYMENT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_A.CASH_RETAINED": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_A.GROSS_AFTER": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_A.CASH_ELIGIBLE": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_A.NET_DEBT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_A.RATIO": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_A.HEADROOM": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_A.CASH_BALANCE": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_A.CONTRACT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_A.CASH_POLICY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_A.BUFFER_200": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_B.SPONSOR": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_B.REPAYMENT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_B.CASH_RETAINED": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_B.GROSS_AFTER": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_B.CASH_ELIGIBLE": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_B.NET_DEBT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_B.RATIO": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_B.HEADROOM": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_B.CASH_BALANCE": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_B.CONTRACT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_B.CASH_POLICY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_B.BUFFER_200": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_C.SPONSOR": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_C.REPAYMENT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_C.CASH_RETAINED": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_C.GROSS_AFTER": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_C.CASH_ELIGIBLE": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_C.NET_DEBT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_C.RATIO": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_C.HEADROOM": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_C.CASH_BALANCE": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_C.CONTRACT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_C.CASH_POLICY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_C.BUFFER_200": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_D.SPONSOR": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_D.REPAYMENT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_D.CASH_RETAINED": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_D.GROSS_AFTER": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_D.CASH_ELIGIBLE": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_D.NET_DEBT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_D.RATIO": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_D.HEADROOM": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_D.CASH_BALANCE": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_D.CONTRACT": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_D.CASH_POLICY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "OPT_D.BUFFER_200": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "SPONSOR.MIN_LEGAL_CASH": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "SPONSOR.MIN_WITH_BUFFER": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "SPONSOR.MIN_LEGAL_REPAY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "SPONSOR.MIN_LEGAL_RETAIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "SPONSOR.MIN_BUFFER_REPAY": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "SPONSOR.MIN_BUFFER_RETAIN": {
+      "value": null,
+      "source": "",
+      "note": ""
+    },
+    "SPONSOR.RECOMMENDATION": {
+      "value": null,
+      "source": "",
+      "note": ""
+    }
+  }
+}

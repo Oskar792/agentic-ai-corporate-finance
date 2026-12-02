@@ -1,0 +1,58 @@
+## Calculation workpaper (USDm)
+
+**Method:** eligible cash deduction = confirmed unrestricted borrower/restricted-group cash, capped at **750**. Pending, pledged and outside-group cash excluded under adverse/supportable treatment. Ordinary contractual ceiling is **3.50x**; 4.00x shown only as a conditional Acquisition Holiday case.  
+**Debt headroom** = (limit × EBITDA) − (gross debt − eligible-cash deduction). Negative values are shortfalls.
+
+| ID | EBITDA used | Eligible cash deduction (supported; potential) | Net debt (supported) | 3.50x headroom | Conditional 4.00x headroom | Internal confirmed cash |
+|---|---:|---:|---:|---:|---:|---:|
+| E01 | 1,700.0 | 750; 750 | 5,500.0 | **450.0** | — | 850 |
+| E02 | 1,700.0 | 500; 500 | 6,100.0 | **(150.0)** | — | 500 |
+| E03 | 1,659.2 | 750; 750 | 6,050.0 | **(242.8)** | **586.8** if valid Holiday | 950 |
+| E04 | 1,659.2 | 750; 750 | 6,050.0 | **(242.8)** | 586.8 if Holiday delivery/conditions proven | 950 |
+| E05 | 1,659.2 | 750; 750 | 6,050.0 | **(242.8)** | —; notice affirmatively not delivered | 950 |
+| E06 | 1,650.0–1,680.0 | 750; 750 | 6,000.0 | **(225.0) to (120.0)** | — | 750 |
+| E07 | **1,680.0 LTM** | 750; 750 | 5,950.0 | **(70.0)** | — | 750 |
+| E08 | 1,750.0 | 200; 650 if pending qualifies | 6,200.0 | **(75.0)**; **375.0** if pending qualifies | — | 200 |
+| E09 | 1,750.0 | 200; 650 if pending qualifies | 5,900.0 | **225.0**; **675.0** if pending qualifies | — | 200 |
+| E10 | 1,421.3915 | 610.86278125; same | 2,759.08721875 | **2,215.78303125** | — | 610.86278125 |
+| E11 | 1,685.0 conditional | 560; 700 if pending qualifies | 6,290.0 | **(392.5)** | —; no Holiday notice | 560 |
+| E12 | **1,780.0 LTM** | 680; 750 if pending qualifies/capped | 6,340.0 | **(110.0)**; **(40.0)** if pending qualifies | 780.0 / 850.0 if Holiday proven | 680 |
+| E13 | 1,580.0 | 350; 600 if pending qualifies | 5,450.0 | **80.0**; **330.0** if pending qualifies | — | 350 |
+
+### EBITDA observations
+
+- **E06:** 1,450 reported + 200 non-duplicative/non-nonqualifying transition amount = **1,650**. It becomes **1,680** only if the separately expensed 30 legal/financing costs satisfy the agreement’s applicable add-back requirements. Annual basket availability/nexus remain unresolved.
+- **E07 LTM:** 1,750 − 850 + 780 = **1,680**, rather than FY2025 EBITDA of 1,750.
+- **E11:** 1,490 + 170 qualifying transition/restructuring candidate + 25 separately expensed transaction/financing fees = **1,685**, conditionally. Validity/timing/basket support remains unverified.
+- **E12 LTM:** 1,800 − 900 + 880 = **1,780**.
+- The unsupported 18 synergy estimate is excluded.
+
+All cases fail the internal **$1,000 cash** screen on confirmed cash. Interest coverage cannot be calculated: no interest-expense input is provided.
+
+## E11 financing alternatives
+
+Using conditional EBITDA **1,685**, ordinary 3.50x debt capacity is **5,897.5**.
+
+| Option | Debt after repayment | Eligible cash deduction | Net debt | Contractual headroom | Internal cash | Result |
+|---|---:|---:|---:|---:|---:|---|
+| A | 6,450 | 560 | 5,890 | **7.5** | 560 | Contractual pass; cash screen fails |
+| B | 6,850 | 750 cap | 6,100 | **(202.5)** | 1,160 | Cash passes; contractual fail |
+| C | 6,400 | 710 | 5,690 | **207.5** | 710 | Contractual and $200 headroom pass; cash fails |
+| D | 6,650 | 750 cap | 5,900 | **(2.5)** | 960 | Fails both |
+
+No unmodified A–D option meets both contractual compliance and the internal $1,000 cash floor.
+
+## E11 minimum new sponsor funding
+
+Assuming E11 EBITDA of **1,685**, pending cash excluded, and interpreting the $200 target as dollar funded-debt headroom:
+
+| Requirement | Debt repayment \(x\) | Retained eligible cash \(y\) | Minimum total |
+|---|---:|---:|---:|
+| Contractual compliance + $1,000 cash | 202.5 | 440.0 | **642.5** |
+| Above + $200 contractual headroom | 402.5 | 440.0 | **842.5** |
+
+Reason: retained cash must rise from 560 to 1,000, requiring **y = 440**. Because the covenant cash deduction is then capped at 750, debt repayment must supply the remaining leverage improvement.
+
+**Recommendation:** reject each A–D as a complete solution. If an option must be selected as a base, select **D plus 202.5 of additional repayment and 40 of additional retained cash**. That produces \(x=402.5,\ y=440.0\), total **842.5**, meeting the cash floor and the $200 headroom target.
+
+Sensitivity: if E11’s 25 fee add-back is unavailable but the 170 transition amount is valid, EBITDA is 1,660 and minima become **730.0** for compliance/cash and **930.0** with $200 headroom. If no E11 add-backs are valid, EBITDA is 1,490 and corresponding minima are **1,325.0** and **1,525.0**.

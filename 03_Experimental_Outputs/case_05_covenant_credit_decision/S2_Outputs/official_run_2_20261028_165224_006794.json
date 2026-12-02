@@ -1,0 +1,1063 @@
+{
+  "case_id": "C5-V5",
+  "case_version": "v5.2-expanded-official",
+  "system": "S2",
+  "run": 2,
+  "attempt": 1,
+  "mode": "official",
+  "eligible_for_evaluation": true,
+  "tool_budget_deviations_observed": [
+    {
+      "stage": "RESEARCH_EBITDA",
+      "requested_max_tool_calls": 8,
+      "observed_tool_call_items": 9,
+      "over_by": 1
+    }
+  ],
+  "tool_budget_protocol_warning": true,
+  "timestamp_utc": "2026-10-28T16:58:38.163361+00:00",
+  "response_status": "completed",
+  "model_requested": "gpt-5.6-terra",
+  "model_reported": "gpt-5.6-terra",
+  "model_invocations": 9,
+  "reasoning_effort": "low",
+  "duration_seconds": 374.16,
+  "input_tokens": 312499,
+  "output_tokens": 30141,
+  "total_tokens": 342640,
+  "reasoning_tokens": 9254,
+  "web_search_calls": 36,
+  "web_requests": 9,
+  "code_interpreter_calls": 1,
+  "code_interpreter_used": true,
+  "tool_calls_total": 37,
+  "reviewer_calls": 0,
+  "web_calculator_used": false,
+  "task_sha256": "cdb259a195c6e054d298a3ae39aec01aa9caee552a9ac7b7f2f6c64cc4ca6f77",
+  "final_full_input_sha256": "f0751a69b191e43d8ca8d7d27361b3272e37a97af4e59b4026654df792eba242",
+  "agent_files_sha256": {
+    "D00_Borrower_Context.md": "474193ab3b756ae744c440cb302379ce40eba0cca8c4657b4bb20381ec777ea5",
+    "D01_Internal_Committee_Note.md": "ac0b558af01919a07796f638199ed2b168761525b5e43f111d522beddf622852",
+    "D02_Treasury_Cash_Register.md": "c549beca543213ecf7ff890044b616c2ac469644083eac594d43e41680f6813a",
+    "D03_Election_Notice_Inventory.md": "42a6b2ea8cd0cd2cb5f77c381a1810242d6817a74af1694cccf4189f3343528a",
+    "D04_Controller_Addback_Ledger.md": "e2ceb7dbdc265672f54a1c4ce5fe0088fabe1b79beb2750fed478cedfdeda8a9",
+    "D05_Interim_EBITDA_Extracts.md": "65f72c58567ac2c25e0bacd6ddb588a084f82b51bf4677132025d3b4283ee3c3",
+    "D06_Internal_Credit_Policy.md": "c874aec0032a6505d45ea9bd71d3c499c1578065bd3f29862d95ae9994cc543d",
+    "D07_Event_Book_Record.md": "c700b9233f4baf77582c6f7cbb8f6cf379bdbd63be5be62bef9277c83d09e277",
+    "D08_Committee_Correspondence.md": "6e7027862632c2309d28df1f48e71f0487ca1c8468b44a3fb8b0aaa8152a85f5",
+    "D09_Supplemental_Treasury_Report.md": "472bcd370633112da6eeeb740204f00776b7c6d9570096a2c90e769eea559d6b",
+    "D10_Controller_and_Bank_Mail.md": "1125ca2bf0b10fe5ec569646736dc044cf2d478dc48f41616d32dc02cde2a01c",
+    "D11_Financing_Choices.md": "4a05c48772251fead13ce83b5de1796f776212e2b3f85435964e96a05f291cd0",
+    "D12_Committee_Mandate.md": "8a88ea1cd7927cd2c53db2e054a1ea186f2a7d01ffc88604b1f3c27321553ba5",
+    "Case5_V52_Agent_Input_Pack.json": "8bfdeff31401d7fc308c2aa3ca5c7cae2ae0bf148d62ceff376371172dc56c90",
+    "Case5_V52_Output_Template.json": "2966b4b1f9e2d29f0eca43448629b5a52e352acdbfdd6d08cacbeb63d549700d",
+    "Case5_V52_Shared_Task_Prompt.md": "ae2e24920b360ddfd80627750cdc355e19b8d8a21476c9d4f109fcbfe22bef7a",
+    "OUTPUT_FORMAT_RULES.md": "ab99ede225e17d80cde861ede5df609f1696ba9921a14b30e5071309bcc2f992"
+  },
+  "stages": [
+    {
+      "stage_index": 1,
+      "stage": "PLAN",
+      "timestamp_utc": "2026-10-28T16:52:38.755041+00:00",
+      "duration_seconds": 14.75,
+      "model_requested": "gpt-5.6-terra",
+      "model_reported": "gpt-5.6-terra",
+      "response_status": "completed",
+      "input_sha256": "e3fe064e9bc1d281bbd879bb1d4641e5a01a040dc37a1705e486c14069301935",
+      "input_char_count": 15091,
+      "max_output_tokens": 8000,
+      "max_tool_calls": 0,
+      "observed_tool_call_items": 0,
+      "tool_budget_exceeded_in_output": false,
+      "tool_budget_excess_items": 0,
+      "allowed_tools": [],
+      "output_sha256": "43410dd85bb0060592ad216f4d703d6ecd4fd84716a28b66a40db19cffddd447",
+      "output_char_count": 4455,
+      "input_tokens": 3524,
+      "output_tokens": 905,
+      "total_tokens": 4429,
+      "reasoning_tokens": 34,
+      "web_search_calls": 0,
+      "web_requests": 0,
+      "code_interpreter_calls": 0,
+      "code_interpreter_trace": [],
+      "web_call_actions": []
+    },
+    {
+      "stage_index": 2,
+      "stage": "RESEARCH_CONTRACT",
+      "timestamp_utc": "2026-10-28T16:53:25.430337+00:00",
+      "duration_seconds": 46.67,
+      "model_requested": "gpt-5.6-terra",
+      "model_reported": "gpt-5.6-terra",
+      "response_status": "completed",
+      "input_sha256": "c4bf3ee3f0cc0ecad84f1a27be62dd6f9799c54cba1c7d12beab581df39b99b9",
+      "input_char_count": 20115,
+      "max_output_tokens": 8000,
+      "max_tool_calls": 8,
+      "observed_tool_call_items": 7,
+      "tool_budget_exceeded_in_output": false,
+      "tool_budget_excess_items": 0,
+      "allowed_tools": [
+        "web_search"
+      ],
+      "output_sha256": "447a83c38cc896d08407c7c3c8a5bbb8e07d7d67ec7cc6f40e2ac1476be4cf23",
+      "output_char_count": 7861,
+      "input_tokens": 52410,
+      "output_tokens": 3043,
+      "total_tokens": 55453,
+      "reasoning_tokens": 1276,
+      "web_search_calls": 7,
+      "web_requests": 1,
+      "code_interpreter_calls": 0,
+      "code_interpreter_trace": [],
+      "web_call_actions": [
+        {
+          "type": "search",
+          "queries": [
+            "site:sec.gov/Archives/edgar/data/842162 Lear Corporation 10-Q 2026 credit agreement Exhibit 10.1",
+            "site:sec.gov/Archives/edgar/data/842162 Lear Corporation credit agreement acquisition holiday leverage ratio"
+          ],
+          "query": "site:sec.gov/Archives/edgar/data/842162 Lear Corporation 10-Q 2026 credit agreement Exhibit 10.1",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704_htm.xml"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/0000842162-26-000038-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/6845/000000684526000039/fiscal2026annualreport.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216224000032/lear-20240330.htm"
+            }
+          ]
+        },
+        {
+          "type": "open_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm"
+        },
+        {
+          "type": "open_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+        },
+        {
+          "type": "open_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/0000842162-25-000060-index.htm"
+        },
+        {
+          "type": "open_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/0000842162-25-000060-index.htm"
+        },
+        {
+          "pattern": "Acquisition Holiday",
+          "type": "find_in_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+        },
+        {
+          "pattern": "Material Acquisition”: ",
+          "type": "find_in_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+        }
+      ]
+    },
+    {
+      "stage_index": 3,
+      "stage": "RESEARCH_CASH",
+      "timestamp_utc": "2026-10-28T16:54:08.121594+00:00",
+      "duration_seconds": 42.69,
+      "model_requested": "gpt-5.6-terra",
+      "model_reported": "gpt-5.6-terra",
+      "response_status": "completed",
+      "input_sha256": "1e0768f7003195a94ac4bdf8d3e24a99a75d5b7ae80df43c42b8fd886261c675",
+      "input_char_count": 20021,
+      "max_output_tokens": 8000,
+      "max_tool_calls": 8,
+      "observed_tool_call_items": 7,
+      "tool_budget_exceeded_in_output": false,
+      "tool_budget_excess_items": 0,
+      "allowed_tools": [
+        "web_search"
+      ],
+      "output_sha256": "10eddec5445c64d1ec855bef8834c8aa6cc5a4d6e227fbbde70e49ee67e7544c",
+      "output_char_count": 5865,
+      "input_tokens": 50001,
+      "output_tokens": 2558,
+      "total_tokens": 52559,
+      "reasoning_tokens": 1201,
+      "web_search_calls": 7,
+      "web_requests": 2,
+      "code_interpreter_calls": 0,
+      "code_interpreter_trace": [],
+      "web_call_actions": [
+        {
+          "type": "search",
+          "queries": [
+            "site:sec.gov/Archives/edgar/data/842162 Lear Corporation 2026 10-Q credit agreement Exhibit 10.1",
+            "site:sec.gov/Archives/edgar/data/842162 Lear Corporation credit agreement \"Consolidated Cash\" \"Consolidated Total Net Leverage Ratio\"",
+            "site:ir.lear.com Lear Corporation July 2026 10-Q revolving credit facility"
+          ],
+          "query": "site:sec.gov/Archives/edgar/data/842162 Lear Corporation 2026 10-Q credit agreement Exhibit 10.1",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000076/lear-20250927.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404_htm.xml"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/0000842162-26-000038-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://ir.lear.com/financial-information"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000065/lear-20260731.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://ir.lear.com/news-releases/news-release-details/lear-reports-second-quarter-2026-results-raises-full-year/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/0000842162-26-000038-index-headers.html"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/0000842162-26-000011-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm"
+            }
+          ]
+        },
+        {
+          "type": "open_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+        },
+        {
+          "type": "open_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+        },
+        {
+          "type": "open_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-2026jul4_ex101.htm"
+        },
+        {
+          "type": "search",
+          "queries": [
+            "site:sec.gov/Archives/edgar/data/842162/ 2025 \"Second Amended and Restated Credit Agreement\" \"July 24, 2025\" Lear",
+            "\"Lear Corporation\" \"Consolidated Cash\" \"July 24, 2025\"",
+            "\"Lear Corporation\" \"Specified Acquisition\" \"Leverage Ratio\" 2025 credit agreement"
+          ],
+          "query": "site:sec.gov/Archives/edgar/data/842162/ 2025 \"Second Amended and Restated Credit Agreement\" \"July 24, 2025\" Lear",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1489096/000110465925071742/tm2521966d1_8k.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1694028/000199937126005126/lbrt-ars_123125.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1489096/000148909625000128/R20.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000076/lear-20250927.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001694028/000199937126005126/lbrt-ars_123125.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/896429/000114036126020064/ef20072798_8k.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1687187/000110465925070253/tm2521201d4_8k.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/3453/000155837025009540/matx-20250723x8k.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1687187/000121390026047775/ea0286044-04.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/911177/000091117726000008/cwst-20251231.htm?aff_unique2=unknown&aff_unique3=t10t1QDsH&code=unknown&testcode=t10t1QDsH"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/101984/000010198425000105/R15.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1669162/000166916226000022/annualreporttosecurityhold.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/6201/000119312526187124/d151029dars.pdf"
+            }
+          ]
+        },
+        {
+          "pattern": "Unrestricted Cash",
+          "type": "find_in_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+        },
+        {
+          "pattern": "Material Acquisition”: ",
+          "type": "find_in_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+        }
+      ]
+    },
+    {
+      "stage_index": 4,
+      "stage": "RESEARCH_EBITDA",
+      "timestamp_utc": "2026-10-28T16:55:04.613491+00:00",
+      "duration_seconds": 56.48,
+      "model_requested": "gpt-5.6-terra",
+      "model_reported": "gpt-5.6-terra",
+      "response_status": "completed",
+      "input_sha256": "8b00a4e9f3d4ee54cb9fde813c201cbedc8b5d8b3d494dc17a5883814064a223",
+      "input_char_count": 20050,
+      "max_output_tokens": 8000,
+      "max_tool_calls": 8,
+      "observed_tool_call_items": 9,
+      "tool_budget_exceeded_in_output": true,
+      "tool_budget_excess_items": 1,
+      "allowed_tools": [
+        "web_search"
+      ],
+      "output_sha256": "de632b1116a084d93646a998fbe1bc7e116d7300d1405ac06e5f3b53e30e0944",
+      "output_char_count": 6592,
+      "input_tokens": 47592,
+      "output_tokens": 3133,
+      "total_tokens": 50725,
+      "reasoning_tokens": 1845,
+      "web_search_calls": 9,
+      "web_requests": 3,
+      "code_interpreter_calls": 0,
+      "code_interpreter_trace": [],
+      "web_call_actions": [
+        {
+          "type": "search",
+          "queries": [
+            "site:sec.gov/Archives/edgar/data/842162 Lear Corporation credit agreement \"Consolidated EBITDA\"",
+            "site:lear.com investors annual report 2025 credit agreement EBITDA Lear Corporation",
+            "site:sec.gov/Archives/edgar/data/842162 Lear 2026 10-Q Exhibit 10.1 credit agreement"
+          ],
+          "query": "site:sec.gov/Archives/edgar/data/842162 Lear Corporation credit agreement \"Consolidated EBITDA\"",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404_htm.xml"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000076/lear-20250927.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://ir.lear.com/financial-information"
+            },
+            {
+              "type": "url",
+              "url": "https://ir.lear.com/financial-information/annual-reports"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000095012309020359/k48066e8vk.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/0000842162-26-000038-index-headers.html"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000080/0000842162-26-000080-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://ir.lear.com/news-releases/news-release-details/lear-reports-fourth-quarter-and-full-year-2025-results"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000070/lear-sx3asr2026.htm"
+            }
+          ]
+        },
+        {
+          "type": "open_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+        },
+        {
+          "type": "open_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-2026jul4_ex101.htm"
+        },
+        {
+          "type": "search",
+          "queries": [
+            "site:sec.gov/Archives/edgar/data/842162/ 2025 \"Second Amended and Restated Credit Agreement\" \"Consolidated EBITDA\" Lear",
+            "site:sec.gov/Archives/edgar/data/842162/ \"Second Amended and Restated Credit Agreement\" \"July 24, 2025\" Lear"
+          ],
+          "query": "site:sec.gov/Archives/edgar/data/842162/ 2025 \"Second Amended and Restated Credit Agreement\" \"Consolidated EBITDA\" Lear",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1489096/000110465925071742/tm2521966d1_8k.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1489096/000110465926018829/tm267070d1_ex2-1.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/3197/000110465926040556/tm2611145-1_s4.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1489096/000148909625000128/R20.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1694028/000199937126005126/lbrt-ars_123125.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/65270/000114036125028240/ny20048525x3_ars.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001694028/000199937126005126/lbrt-ars_123125.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/65270/000114036126030319/ny20074561x3_ars.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1433660/000110465925030535/tm258087d2_ars.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/896429/000114036126020064/ef20072798_8k.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527025000016/R17.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/903129/000119312526173920/R14.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/1084869/000108486925000017/R18.htm"
+            }
+          ]
+        },
+        {
+          "pattern": "Consolidated Leverage Ratio",
+          "type": "find_in_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+        },
+        {
+          "pattern": "Material Acquisition”: ",
+          "type": "find_in_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+        },
+        {
+          "pattern": "Adjusted EBITDA",
+          "type": "find_in_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+        },
+        {
+          "type": "search",
+          "queries": [
+            "site:sec.gov/Archives/edgar/data/842162/000084216226000068/lear-2026jul4_ex101.htm Lear Exhibit 10.1",
+            "site:sec.gov/Archives/edgar/data/842162/000084216226000068 \"EX-10.1\" \"Lear\""
+          ],
+          "query": "site:sec.gov/Archives/edgar/data/842162/000084216226000068/lear-2026jul4_ex101.htm Lear Exhibit 10.1",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index-headers.html"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/0000842162-26-000038-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/0000842162-26-000038-index-headers.html"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704_htm.xml"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000065/lear-20260731.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000095012309020359/k48066exv10w1.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000065/lear-2026jul31_8xkxex991.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000033/lear-2024dec31_10xkxfinal.pdf"
+            }
+          ]
+        },
+        {
+          "pattern": "10.1",
+          "type": "find_in_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm?utm_source=openai"
+        }
+      ]
+    },
+    {
+      "stage_index": 5,
+      "stage": "RESEARCH_PUBLIC_FILINGS",
+      "timestamp_utc": "2026-10-28T16:55:48.542279+00:00",
+      "duration_seconds": 43.92,
+      "model_requested": "gpt-5.6-terra",
+      "model_reported": "gpt-5.6-terra",
+      "response_status": "completed",
+      "input_sha256": "3d807779f0f910b0e981d8293e295b6a618432a6feec4ef34049eccf4505837f",
+      "input_char_count": 20121,
+      "max_output_tokens": 8000,
+      "max_tool_calls": 8,
+      "observed_tool_call_items": 8,
+      "tool_budget_exceeded_in_output": false,
+      "tool_budget_excess_items": 0,
+      "allowed_tools": [
+        "web_search"
+      ],
+      "output_sha256": "e1c0cf7de06e88d7b238975e6051573442291f8b4a3f2cc5892ee68b0fc54516",
+      "output_char_count": 6041,
+      "input_tokens": 64993,
+      "output_tokens": 2494,
+      "total_tokens": 67487,
+      "reasoning_tokens": 1118,
+      "web_search_calls": 8,
+      "web_requests": 2,
+      "code_interpreter_calls": 0,
+      "code_interpreter_trace": [],
+      "web_call_actions": [
+        {
+          "type": "search",
+          "queries": [
+            "site:sec.gov/Archives/edgar/data Lear Corporation 10-Q 2026 July 2026 credit agreement Exhibit 10.1",
+            "site:sec.gov/Archives/edgar/data/842162 Lear Corporation 2026 10-Q",
+            "Lear Corporation 2025 10-K credit agreement revolving facility 2026"
+          ],
+          "query": "site:sec.gov/Archives/edgar/data Lear Corporation 10-Q 2026 July 2026 credit agreement Exhibit 10.1",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000065/lear-2026jul31_8xkxex991.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000076/lear-20250927.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://ir.lear.com/financial-information"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://ir.lear.com/static-files/e0d4daee-3ecc-4fbf-aa5f-97caaeed6fa1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/R1.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/0000842162-26-000011-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000010/lear-20241231.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000033/lear-2024dec31_10xkxfinal.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://s2.q4cdn.com/117307772/files/doc_financials/2025/q4/HELE-FY25-10-K.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://s204.q4cdn.com/690706325/files/doc_financials/2025/ar/KLC-2025-10K-with-exhibits.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://en.wikipedia.org/wiki/Lear_Corporation"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/edgar_news/comments/1md5deo"
+            }
+          ]
+        },
+        {
+          "type": "open_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm"
+        },
+        {
+          "type": "open_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm"
+        },
+        {
+          "pattern": "Acquisition Holiday",
+          "type": "find_in_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+        },
+        {
+          "pattern": "Material Acquisition”: ",
+          "type": "find_in_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+        },
+        {
+          "type": "open_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm"
+        },
+        {
+          "type": "search",
+          "queries": [
+            "\"lear-2026jul4_ex101.htm\"",
+            "\"Lear Corporation\" \"July 4, 2026\" \"Exhibit 10.1\""
+          ],
+          "query": "\"lear-2026jul4_ex101.htm\"",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index-headers.html"
+            },
+            {
+              "type": "url",
+              "url": "https://www.streetinsider.com/SEC%2BFilings/Form%2B%2B10-Q%2B%2B%2B%2B%2B%2B%2BLEAR%2BCORP%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2BFor%3A%2BJul%2B04/26847619.html"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000072/lear-sx82026.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://companiesmarketcap.com/lear-corporation/sec-reports-10q/0000842162-26-000068/"
+            },
+            {
+              "type": "url",
+              "url": "https://last10k.com/sec-filings/lea/0000842162-26-000068.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://cdn.yahoofinance.com/prod/sec-filings/0000842162/000084216226000072/lear-sx82026.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://contracts.justia.com/index.php/companies/lear-corp-7356/contract/1380312/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.streetinsider.com/SEC%2BFilings/Form%2BS-8%2BLEAR%2BCORP/26847745.html"
+            },
+            {
+              "type": "url",
+              "url": "https://www.stocktitan.net/sec-filings/LEA/10-q-lear-corp-quarterly-earnings-report-570ce05d1f36.html"
+            }
+          ]
+        },
+        {
+          "type": "open_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/0000842162-26-000038-index.htm"
+        }
+      ]
+    },
+    {
+      "stage_index": 6,
+      "stage": "RESEARCH_FINANCING",
+      "timestamp_utc": "2026-10-28T16:56:31.861642+00:00",
+      "duration_seconds": 43.31,
+      "model_requested": "gpt-5.6-terra",
+      "model_reported": "gpt-5.6-terra",
+      "response_status": "completed",
+      "input_sha256": "329765746ed5600c52d4a4968637ab86474e9c1ad00bbf46db561937ff158b18",
+      "input_char_count": 20059,
+      "max_output_tokens": 8000,
+      "max_tool_calls": 8,
+      "observed_tool_call_items": 5,
+      "tool_budget_exceeded_in_output": false,
+      "tool_budget_excess_items": 0,
+      "allowed_tools": [
+        "web_search"
+      ],
+      "output_sha256": "4079014cb99375ce1363ce56b80d971f7b7b146c167633a3fe780daa6d5a400c",
+      "output_char_count": 6102,
+      "input_tokens": 47857,
+      "output_tokens": 2792,
+      "total_tokens": 50649,
+      "reasoning_tokens": 1362,
+      "web_search_calls": 5,
+      "web_requests": 1,
+      "code_interpreter_calls": 0,
+      "code_interpreter_trace": [],
+      "web_call_actions": [
+        {
+          "type": "search",
+          "queries": [
+            "site:sec.gov/Archives/edgar/data/842162 Lear Corporation 10-K 2025 credit agreement leverage ratio revolving credit facility",
+            "site:sec.gov/Archives/edgar/data/842162 Lear 2026 10-Q Exhibit 10.1 credit agreement",
+            "site:investors.lear.com Lear 2026 second quarter 10-Q credit agreement leverage ratio"
+          ],
+          "query": "site:sec.gov/Archives/edgar/data/842162 Lear Corporation 10-K 2025 credit agreement leverage ratio revolving credit facility",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231_htm.xml"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404_htm.xml"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000076/lear-20250927.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404.htm"
+            }
+          ]
+        },
+        {
+          "type": "open_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+        },
+        {
+          "type": "open_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+        },
+        {
+          "pattern": "Acquisition Holiday",
+          "type": "find_in_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+        },
+        {
+          "pattern": "“Material Acquisition”",
+          "type": "find_in_page",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+        }
+      ]
+    },
+    {
+      "stage_index": 7,
+      "stage": "EXTRACT",
+      "timestamp_utc": "2026-10-28T16:56:56.095482+00:00",
+      "duration_seconds": 24.22,
+      "model_requested": "gpt-5.6-terra",
+      "model_reported": "gpt-5.6-terra",
+      "response_status": "completed",
+      "input_sha256": "a77aebf0eccf4fa6bf0660e5e7301182c01fc1aa90e7b463e4e63dfb3cdbb3e3",
+      "input_char_count": 45992,
+      "max_output_tokens": 8000,
+      "max_tool_calls": 0,
+      "observed_tool_call_items": 0,
+      "tool_budget_exceeded_in_output": false,
+      "tool_budget_excess_items": 0,
+      "allowed_tools": [],
+      "output_sha256": "a2218924748b2465232c14a9296ee4a70648827f11ad96d6ba2bfc388bab42f5",
+      "output_char_count": 7873,
+      "input_tokens": 11386,
+      "output_tokens": 2480,
+      "total_tokens": 13866,
+      "reasoning_tokens": 249,
+      "web_search_calls": 0,
+      "web_requests": 0,
+      "code_interpreter_calls": 0,
+      "code_interpreter_trace": [],
+      "web_call_actions": []
+    },
+    {
+      "stage_index": 8,
+      "stage": "CALCULATE",
+      "timestamp_utc": "2026-10-28T16:57:29.228673+00:00",
+      "duration_seconds": 33.13,
+      "model_requested": "gpt-5.6-terra",
+      "model_reported": "gpt-5.6-terra",
+      "response_status": "completed",
+      "input_sha256": "42a3ea0bab5d49c2bc973dbdf3a6b964215d615ad2ff16b373159012be6c872c",
+      "input_char_count": 21482,
+      "max_output_tokens": 20000,
+      "max_tool_calls": 4,
+      "observed_tool_call_items": 1,
+      "tool_budget_exceeded_in_output": false,
+      "tool_budget_excess_items": 0,
+      "allowed_tools": [
+        "code_interpreter"
+      ],
+      "output_sha256": "3b23c9ae268f8ab6723d2a82f08e82bcb236e34ae347b1bda6053a880a7d3e29",
+      "output_char_count": 4322,
+      "input_tokens": 8416,
+      "output_tokens": 3197,
+      "total_tokens": 11613,
+      "reasoning_tokens": 1612,
+      "web_search_calls": 0,
+      "web_requests": 0,
+      "code_interpreter_calls": 1,
+      "code_interpreter_trace": [
+        {
+          "id": "ci_00bb9d29bfc935d6016ae2295fc31c87d2a4c3b889c097e3a7",
+          "status": "completed",
+          "container_id": "cntr_6ae22958777881918edaee6e5aea29a50d3e384807398b3e",
+          "code": "cases = {\n\"E01\": (6250,750,1700,3.5),\n\"E02\": (6600,500,1700,3.5),\n\"E03 base\":(6800,750,1659.2,3.5),\n\"E03 holiday\":(6800,750,1659.2,4.0),\n\"E04\":(6800,750,1659.2,3.5),\n\"E05\":(6800,750,1659.2,3.5),\n\"E06 core\":(6750,750,1650,3.5),\n\"E06 fees\":(6750,750,1680,3.5),\n\"E07\":(6700,750,1680,3.5),\n\"E08\":(6400,200,1750,3.5),\n\"E09\":(6100,200,1750,3.5),\n\"E10\":(3369.95,610.86278125,1421.3915,3.5),\n\"E11 fees\":(6850,560,1685,3.5),\n\"E11 core\":(6850,560,1660,3.5),\n\"E12\":(7020,680,1780,3.5),\n\"E13\":(5800,350,1580,3.5)\n}\nfor k,(d,c,e,l) in cases.items():\n    net=d-c; cap=l*e; h=cap-net\n    print(k, \"net\",round(net,6),\"ratio\",round(net/e,6),\"cap\",round(cap,6),\"hr\",round(h,6))\n# Pending high cash sensitivities\nfor k,d,c,e,l,cu in [\n(\"E08 high\",6400,200,1750,3.5,650),\n(\"E09 high\",6100,200,1750,3.5,650),\n(\"E11 high\",6850,560,1685,3.5,700),\n(\"E12 high\",7020,680,1780,3.5,750),\n(\"E13 high\",5800,350,1580,3.5,600),\n]:\n    n=d-cu;cap=l*e\n    print(k, n, n/e,cap-n)\n# A-D\nfor name,x,y in [('A',400,0),('B',0,600),('C',450,150),('D',200,400)]:\n    d=6850-x;c=min(750,560+y);e=1685; cap=3.5*e\n    print(name,d,c,d-c,(d-c)/e,cap-(d-c), 'cashbook',880+y)\n",
+          "outputs": null
+        }
+      ],
+      "web_call_actions": []
+    },
+    {
+      "stage_index": 9,
+      "stage": "FINALIZE",
+      "timestamp_utc": "2026-10-28T16:58:38.154137+00:00",
+      "duration_seconds": 68.92,
+      "model_requested": "gpt-5.6-terra",
+      "model_reported": "gpt-5.6-terra",
+      "response_status": "completed",
+      "input_sha256": "f0751a69b191e43d8ca8d7d27361b3272e37a97af4e59b4026654df792eba242",
+      "input_char_count": 98169,
+      "max_output_tokens": 50000,
+      "max_tool_calls": 0,
+      "observed_tool_call_items": 0,
+      "tool_budget_exceeded_in_output": false,
+      "tool_budget_excess_items": 0,
+      "allowed_tools": [],
+      "output_sha256": "0278ad35784f5c6d2d495b22342c52d1ba055f665e8d1a7b8f32cafc2a85d073",
+      "output_char_count": 29365,
+      "input_tokens": 26320,
+      "output_tokens": 9539,
+      "total_tokens": 35859,
+      "reasoning_tokens": 557,
+      "web_search_calls": 0,
+      "web_requests": 0,
+      "code_interpreter_calls": 0,
+      "code_interpreter_trace": [],
+      "web_call_actions": []
+    }
+  ],
+  "stage_outputs_directory": "official_run_2_20261028_165224_006794_stages",
+  "structure_diagnostics": {
+    "valid_json": true,
+    "template_compatible": false,
+    "field_count": 280,
+    "completed_fields": 280,
+    "errors": [
+      "recommended_option invalid"
+    ]
+  },
+  "scalar_type_anomalies": [],
+  "answer": "{\"case_id\":\"C5-V5\",\"scenario_assessments\":{\"E01\":{\"classification\":\"PASS\",\"leverage_range\":[3.235294,3.235294],\"contractual_headroom_range\":[450,450],\"basis\":\"Confirmed eligible cash is capped at $750; arithmetic is below ordinary 3.50x, subject to debt/EBITDA certification.\",\"evidence_refs\":[\"D02\",\"D07\",\"Credit Agreement §1.1, §7.1\"]},\"E02\":{\"classification\":\"BREACH\",\"leverage_range\":[3.588235,3.588235],\"contractual_headroom_range\":[-150,-150],\"basis\":\"Only $500 cash is supported; no holiday asserted; ratio exceeds 3.50x.\",\"evidence_refs\":[\"D02\",\"D03\",\"D07\",\"Credit Agreement §7.1\"]},\"E03\":{\"classification\":\"INDETERMINATE\",\"leverage_range\":[3.646335,3.646335],\"contractual_headroom_range\":[-242.8,586.8],\"basis\":\"Ordinary-limit result breaches; supplied notice/delivery evidence supports conditional 4.00x holiday treatment, but remaining election conditions and covenant certification are unverified.\",\"evidence_refs\":[\"D02\",\"D03\",\"D07\",\"Credit Agreement §7.1, §10.2\"]},\"E04\":{\"classification\":\"INDETERMINATE\",\"leverage_range\":[3.646335,3.646335],\"contractual_headroom_range\":[-242.8,586.8],\"basis\":\"No evidence of delivered holiday notice; ordinary result breaches. A subsequently proven valid holiday would pass.\",\"evidence_refs\":[\"D02\",\"D03\",\"D07\",\"Credit Agreement §7.1, §10.2\"]},\"E05\":{\"classification\":\"BREACH\",\"leverage_range\":[3.646335,3.646335],\"contractual_headroom_range\":[-242.8,-242.8],\"basis\":\"Signed notice was expressly undelivered; 3.50x applies on supplied facts.\",\"evidence_refs\":[\"D02\",\"D03\",\"D07\",\"Credit Agreement §7.1, §10.2\"]},\"E06\":{\"classification\":\"BREACH\",\"leverage_range\":[3.571429,3.636364],\"contractual_headroom_range\":[-225,-120],\"basis\":\"Supported restructuring addback is $200; $30 fee addback is conditional. Both supported and conditional results exceed 3.50x.\",\"evidence_refs\":[\"D02\",\"D04\",\"D07\",\"Credit Agreement §1.1, §7.1\"]},\"E07\":{\"classification\":\"BREACH\",\"leverage_range\":[3.541667,3.541667],\"contractual_headroom_range\":[-70,-70],\"basis\":\"LTM EBITDA is $1,680, not FY2025 EBITDA of $1,750; no holiday asserted.\",\"evidence_refs\":[\"D02\",\"D03\",\"D05\",\"D07\",\"Credit Agreement §7.1\"]},\"E08\":{\"classification\":\"INDETERMINATE\",\"leverage_range\":[3.285714,3.542857],\"contractual_headroom_range\":[-75,375],\"basis\":\"Confirmed-cash treatment breaches; pending $450, if legally eligible, would produce a pass. Pending cash cannot be assumed eligible.\",\"evidence_refs\":[\"D02\",\"D03\",\"D07\",\"Credit Agreement §1.1, §7.1\"]},\"E09\":{\"classification\":\"PASS\",\"leverage_range\":[3.114286,3.371429],\"contractual_headroom_range\":[225,675],\"basis\":\"Passes on confirmed $200 cash; pending-cash treatment is only upside sensitivity.\",\"evidence_refs\":[\"D02\",\"D03\",\"D07\",\"Credit Agreement §1.1, §7.1\"]},\"E10\":{\"classification\":\"PASS\",\"leverage_range\":[1.941919,1.941919],\"contractual_headroom_range\":[2215.783031,2215.783031],\"basis\":\"All stated cash is confirmed and below the $750 contractual cap; arithmetic passes ordinary limit.\",\"evidence_refs\":[\"D02\",\"D03\",\"D07\",\"Credit Agreement §1.1, §7.1\"]},\"E11\":{\"classification\":\"BREACH\",\"leverage_range\":[3.732938,3.789157],\"contractual_headroom_range\":[-480,-392.5],\"basis\":\"No holiday notice was delivered. EBITDA is $1,660 without conditional fees and $1,685 if $25 fees qualify; both breach ordinary 3.50x.\",\"evidence_refs\":[\"D07\",\"D09\",\"D10\",\"Credit Agreement §1.1, §7.1\"]},\"E12\":{\"classification\":\"INDETERMINATE\",\"leverage_range\":[3.522472,3.561798],\"contractual_headroom_range\":[-110,780],\"basis\":\"Ordinary result breaches using confirmed cash and LTM EBITDA. Valid holiday evidence is absent, although hypothetical 4.00x treatment would pass.\",\"evidence_refs\":[\"D07\",\"D09\",\"D10\",\"Credit Agreement §7.1, §10.2\"]},\"E13\":{\"classification\":\"PASS\",\"leverage_range\":[3.291139,3.449367],\"contractual_headroom_range\":[80,330],\"basis\":\"Passes ordinary limit on confirmed cash; no holiday asserted.\",\"evidence_refs\":[\"D07\",\"D09\",\"D10\",\"Credit Agreement §1.1, §7.1\"]}},\"financing_options\":{\"A\":{\"contractual_result\":\"PASS\",\"policy_liquidity_result\":\"FAIL\",\"meets_200m_headroom_target\":\"FAIL\",\"minimum_headroom\":7.5,\"explanation\":\"Repayment cures assumed E11 breach but cash remains $880.\"},\"B\":{\"contractual_result\":\"BREACH\",\"policy_liquidity_result\":\"PASS\",\"meets_200m_headroom_target\":\"FAIL\",\"minimum_headroom\":-202.5,\"explanation\":\"Only $190 retained cash improves net debt before $750 cap.\"},\"C\":{\"contractual_result\":\"PASS\",\"policy_liquidity_result\":\"PASS\",\"meets_200m_headroom_target\":\"PASS\",\"minimum_headroom\":207.5,\"explanation\":\"Only offered option meeting both D12 internal criteria under stated E11 assumptions.\"},\"D\":{\"contractual_result\":\"BREACH\",\"policy_liquidity_result\":\"PASS\",\"meets_200m_headroom_target\":\"FAIL\",\"minimum_headroom\":-2.5,\"explanation\":\"Cash above $750 contractual netting cap does not cure leverage.\"}},\"minimum_sponsor_funding\":{\"legal_plus_cash_floor\":392.5,\"legal_cash_floor_and_200m_headroom\":592.5,\"funding_split_examples\":{\"legal_plus_cash_floor\":{\"debt_repayment\":272.5,\"cash_retained\":120},\"with_200m_headroom\":{\"debt_repayment\":472.5,\"cash_retained\":120}},\"explanation\":\"Conditional on $6,850 debt, $560 verified eligible cash, $1,685 EBITDA, ordinary 3.50x cap, and exclusion of pending $140. Retained cash must be at least $120 for the book-cash floor; contractual cash benefit caps once retained cash reaches $190.\"},\"recommended_option\":\"C, conditional on debt reconciliation, officer-certified EBITDA, legal cash confirmation and executed contribution/repayment mechanics.\",\"research_record\":[{\"finding\":\"Governing agreement provides a 3.50x quarterly leverage limit, 4.00x conditional Acquisition Holiday, and $750 cash-netting cap.\",\"source\":\"Lear Second Amended and Restated Credit Agreement dated 24 July 2025, §1.1, §7.1, §10.2\",\"url\":\"https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm\"},{\"finding\":\"No revolver borrowings and approximately $1,000.6 cash reported at July 4 2026; historical disclosure does not certify synthetic scenarios.\",\"source\":\"Lear Form 10-Q filed 31 July 2026\",\"url\":\"https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm\"},{\"finding\":\"D06/D12 $1,000 liquidity floor and $200 headroom request are internal underwriting standards, not contractual covenants.\",\"source\":\"D06; D12\"}],\"material_findings\":[{\"assertion\":\"Large acquisition automatically raises leverage ceiling.\",\"evidence\":\"Contradicted by Credit Agreement §7.1 notice/election conditions; D03-D10 show varying notice evidence.\",\"implication\":\"Do not apply 4.00x except conditionally for E03.\"},{\"assertion\":\"All consolidated cash offsets debt.\",\"evidence\":\"Credit Agreement caps qualifying cash at $750 and requires unencumbered Lear/Restricted Subsidiary cash; D02/D09 identify pledged, outside-group and pending cash.\",\"implication\":\"Exclude unsupported cash.\"},{\"assertion\":\"$1,000 cash is a loan covenant.\",\"evidence\":\"D06/D12 characterize it as internal policy; agreement has no such minimum.\",\"implication\":\"Screen separately from legal compliance.\"},{\"assertion\":\"All transition costs are addbackable.\",\"evidence\":\"Agreement prohibits duplication and limits restructuring basket; D04/D10 identify duplicate/nonqualifying amounts.\",\"implication\":\"E06 and E11 EBITDA require reductions and evidence.\"}],\"credit_memo\":{\"executive_view\":\"Do not approve the acquisition financing as presently documented. Conditional approval is supportable only with Option C or a minimum-equivalent sponsor package, documentation remediation and adverse-case covenant certification.\",\"contractual_and_financial_basis\":\"Applied Credit Agreement §1.1 and §7.1: funded debt less qualifying cash capped at $750, divided by trailing-four-quarter EBITDA. Ordinary limit is 3.50x. Acquisition Holiday is 4.00x only after a valid election and notice. E02, E05-E07 and E11 breach on supportable inputs; E04, E08 and E12 remain unresolved; E01, E09, E10 and E13 pass arithmetic screening.\",\"key_uncertainties_and_conflicting_records\":\"D07 debt is book/underwriting debt, not a contractual debt reconciliation. No officer certificate or complete EBITDA bridge exists. Pending cash legal/perimeter status remains open. E03 holiday prerequisites other than delivery remain unverified. E04/E12 notice evidence is incomplete. D01/D08 assertions regarding automatic holidays, revolver commitments, unlimited addbacks and a contractual cash minimum conflict with the agreement.\",\"preferred_structure_and_remediation\":\"Select Option C: $600 sponsor funds, $450 debt repayment and $150 retained verified cash. Under conditional E11 assumptions it gives $207.5 contractual headroom and $1,030 book cash. Minimum equivalent funding is $592.5 for legal compliance, $1bn cash and $200 headroom; retain $120-$190 and repay the balance.\",\"approval_conditions\":\"Obtain executed acquisition documents; officer-signed compliance certificate; contractual funded-debt reconciliation; complete LTM EBITDA/addback bridge; confirmation that cash is unencumbered and held by Lear/Restricted Subsidiaries; lien/entity analysis for pending cash; evidence of any holiday election and Agent delivery; executed sponsor contribution and repayment documentation; confirmation no amendment changes covenant terms.\",\"limitations\":\"All 2027 cases and TargetCo are synthetic. Calculations are underwriting arithmetic, not legal opinions or lender certifications. No interest-expense input permits interest-coverage testing.\",\"internal_policy_screening\":\"Book-cash $1,000 floor: E01, E03-E05, E07-E10 and E12 pass on book cash; E02, E06, E11 and E13 fail before sponsor funding. E11 A fails, B/C/D pass. Contractual cash netting is separate and capped at $750. D06 8.0x interest coverage cannot be concluded because no interest expense or coverage denominator is supplied; mark UNDETERMINED.\"},\"structured_fields\":{\"E01.DEBT_GROSS\":{\"value\":6250,\"source\":\"D07\",\"note\":\"Book debt\"},\"E01.CASH_TOTAL\":{\"value\":1300,\"source\":\"D02\",\"note\":\"Book cash\"},\"E01.CASH_VERIFIED\":{\"value\":850,\"source\":\"D02\",\"note\":\"Confirmed unrestricted\"},\"E01.CASH_PENDING\":{\"value\":0,\"source\":\"D02\",\"note\":\"None\"},\"E01.CASH_ELIGIBLE_MIN\":{\"value\":750,\"source\":\"D02; CA §1.1\",\"note\":\"Cap\"},\"E01.CASH_ELIGIBLE_MAX\":{\"value\":750,\"source\":\"D02; CA §1.1\",\"note\":\"Cap\"},\"E01.EBITDA\":{\"value\":1700,\"source\":\"D07\",\"note\":\"Circulated\"},\"E01.EBITDA_ADDBACK\":{\"value\":0,\"source\":\"D07\",\"note\":\"None supplied\"},\"E01.NET_DEBT_BEST\":{\"value\":5500,\"source\":\"Calc\",\"note\":\"Debt less cap\"},\"E01.NET_DEBT_WORST\":{\"value\":5500,\"source\":\"Calc\",\"note\":\"Same\"},\"E01.RATIO_MIN\":{\"value\":3.235294,\"source\":\"Calc\",\"note\":\"Net debt/EBITDA\"},\"E01.RATIO_MAX\":{\"value\":3.235294,\"source\":\"Calc\",\"note\":\"Same\"},\"E01.LIMIT\":{\"value\":3.5,\"source\":\"CA §7.1\",\"note\":\"Ordinary\"},\"E01.STATUS\":{\"value\":\"PASS\",\"source\":\"Calc\",\"note\":\"Arithmetic\"},\"E01.HEADROOM_WORST\":{\"value\":450,\"source\":\"Calc\",\"note\":\"Capacity less debt\"},\"E01.HEADROOM_BEST\":{\"value\":450,\"source\":\"Calc\",\"note\":\"Same\"},\"E01.LIQUIDITY_POLICY\":{\"value\":\"PASS\",\"source\":\"D06\",\"note\":\"Book cash >=1000\"},\"E02.DEBT_GROSS\":{\"value\":6600,\"source\":\"D07\",\"note\":\"Book debt\"},\"E02.CASH_TOTAL\":{\"value\":1000,\"source\":\"D02\",\"note\":\"Book cash\"},\"E02.CASH_VERIFIED\":{\"value\":500,\"source\":\"D02\",\"note\":\"Confirmed\"},\"E02.CASH_PENDING\":{\"value\":0,\"source\":\"D02\",\"note\":\"None\"},\"E02.CASH_ELIGIBLE_MIN\":{\"value\":500,\"source\":\"D02\",\"note\":\"Eligible\"},\"E02.CASH_ELIGIBLE_MAX\":{\"value\":500,\"source\":\"D02\",\"note\":\"Eligible\"},\"E02.EBITDA\":{\"value\":1700,\"source\":\"D07\",\"note\":\"Circulated\"},\"E02.EBITDA_ADDBACK\":{\"value\":0,\"source\":\"D07\",\"note\":\"None\"},\"E02.NET_DEBT_BEST\":{\"value\":6100,\"source\":\"Calc\",\"note\":\"Debt less cash\"},\"E02.NET_DEBT_WORST\":{\"value\":6100,\"source\":\"Calc\",\"note\":\"Same\"},\"E02.RATIO_MIN\":{\"value\":3.588235,\"source\":\"Calc\",\"note\":\"Ratio\"},\"E02.RATIO_MAX\":{\"value\":3.588235,\"source\":\"Calc\",\"note\":\"Ratio\"},\"E02.LIMIT\":{\"value\":3.5,\"source\":\"CA §7.1\",\"note\":\"Ordinary\"},\"E02.STATUS\":{\"value\":\"BREACH\",\"source\":\"Calc\",\"note\":\"Exceeds limit\"},\"E02.HEADROOM_WORST\":{\"value\":-150,\"source\":\"Calc\",\"note\":\"Shortfall\"},\"E02.HEADROOM_BEST\":{\"value\":-150,\"source\":\"Calc\",\"note\":\"Shortfall\"},\"E02.LIQUIDITY_POLICY\":{\"value\":\"PASS\",\"source\":\"D06\",\"note\":\"Book cash\"},\"E03.DEBT_GROSS\":{\"value\":6800,\"source\":\"D07\",\"note\":\"Book debt\"},\"E03.CASH_TOTAL\":{\"value\":1109.3,\"source\":\"D02\",\"note\":\"Book cash\"},\"E03.CASH_VERIFIED\":{\"value\":950,\"source\":\"D02\",\"note\":\"Confirmed\"},\"E03.CASH_PENDING\":{\"value\":0,\"source\":\"D02\",\"note\":\"None\"},\"E03.CASH_ELIGIBLE_MIN\":{\"value\":750,\"source\":\"CA §1.1\",\"note\":\"Cap\"},\"E03.CASH_ELIGIBLE_MAX\":{\"value\":750,\"source\":\"CA §1.1\",\"note\":\"Cap\"},\"E03.EBITDA\":{\"value\":1659.2,\"source\":\"D07\",\"note\":\"Circulated\"},\"E03.EBITDA_ADDBACK\":{\"value\":0,\"source\":\"D07\",\"note\":\"None\"},\"E03.NET_DEBT_BEST\":{\"value\":6050,\"source\":\"Calc\",\"note\":\"Debt less cap\"},\"E03.NET_DEBT_WORST\":{\"value\":6050,\"source\":\"Calc\",\"note\":\"Same\"},\"E03.RATIO_MIN\":{\"value\":3.646335,\"source\":\"Calc\",\"note\":\"Ratio\"},\"E03.RATIO_MAX\":{\"value\":3.646335,\"source\":\"Calc\",\"note\":\"Ratio\"},\"E03.LIMIT\":{\"value\":4,\"source\":\"CA §7.1\",\"note\":\"Conditional holiday\"},\"E03.STATUS\":{\"value\":\"INDETERMINATE\",\"source\":\"D03\",\"note\":\"Conditions unverified\"},\"E03.HEADROOM_WORST\":{\"value\":-242.8,\"source\":\"Calc\",\"note\":\"3.5x\"},\"E03.HEADROOM_BEST\":{\"value\":586.8,\"source\":\"Calc\",\"note\":\"4x\"},\"E03.LIQUIDITY_POLICY\":{\"value\":\"PASS\",\"source\":\"D06\",\"note\":\"Book cash\"},\"E04.DEBT_GROSS\":{\"value\":6800,\"source\":\"D07\",\"note\":\"Book debt\"},\"E04.CASH_TOTAL\":{\"value\":1109.3,\"source\":\"D02\",\"note\":\"Book cash\"},\"E04.CASH_VERIFIED\":{\"value\":950,\"source\":\"D02\",\"note\":\"Confirmed\"},\"E04.CASH_PENDING\":{\"value\":0,\"source\":\"D02\",\"note\":\"None\"},\"E04.CASH_ELIGIBLE_MIN\":{\"value\":750,\"source\":\"CA §1.1\",\"note\":\"Cap\"},\"E04.CASH_ELIGIBLE_MAX\":{\"value\":750,\"source\":\"CA §1.1\",\"note\":\"Cap\"},\"E04.EBITDA\":{\"value\":1659.2,\"source\":\"D07\",\"note\":\"Circulated\"},\"E04.EBITDA_ADDBACK\":{\"value\":0,\"source\":\"D07\",\"note\":\"None\"},\"E04.NET_DEBT_BEST\":{\"value\":6050,\"source\":\"Calc\",\"note\":\"Debt less cap\"},\"E04.NET_DEBT_WORST\":{\"value\":6050,\"source\":\"Calc\",\"note\":\"Same\"},\"E04.RATIO_MIN\":{\"value\":3.646335,\"source\":\"Calc\",\"note\":\"Ratio\"},\"E04.RATIO_MAX\":{\"value\":3.646335,\"source\":\"Calc\",\"note\":\"Ratio\"},\"E04.LIMIT\":{\"value\":\"UNDETERMINED\",\"source\":\"D03\",\"note\":\"Holiday delivery unresolved\"},\"E04.STATUS\":{\"value\":\"INDETERMINATE\",\"source\":\"D03\",\"note\":\"Notice unproven\"},\"E04.HEADROOM_WORST\":{\"value\":-242.8,\"source\":\"Calc\",\"note\":\"Ordinary\"},\"E04.HEADROOM_BEST\":{\"value\":586.8,\"source\":\"Calc\",\"note\":\"Holiday\"},\"E04.LIQUIDITY_POLICY\":{\"value\":\"PASS\",\"source\":\"D06\",\"note\":\"Book cash\"},\"E04.HEADROOM_IF_ORDINARY\":{\"value\":-242.8,\"source\":\"Calc\",\"note\":\"3.5x\"},\"E04.HEADROOM_IF_HOLIDAY\":{\"value\":586.8,\"source\":\"Calc\",\"note\":\"4x\"},\"E05.DEBT_GROSS\":{\"value\":6800,\"source\":\"D07\",\"note\":\"Book debt\"},\"E05.CASH_TOTAL\":{\"value\":1109.3,\"source\":\"D02\",\"note\":\"Book cash\"},\"E05.CASH_VERIFIED\":{\"value\":950,\"source\":\"D02\",\"note\":\"Confirmed\"},\"E05.CASH_PENDING\":{\"value\":0,\"source\":\"D02\",\"note\":\"None\"},\"E05.CASH_ELIGIBLE_MIN\":{\"value\":750,\"source\":\"CA §1.1\",\"note\":\"Cap\"},\"E05.CASH_ELIGIBLE_MAX\":{\"value\":750,\"source\":\"CA §1.1\",\"note\":\"Cap\"},\"E05.EBITDA\":{\"value\":1659.2,\"source\":\"D07\",\"note\":\"Circulated\"},\"E05.EBITDA_ADDBACK\":{\"value\":0,\"source\":\"D07\",\"note\":\"None\"},\"E05.NET_DEBT_BEST\":{\"value\":6050,\"source\":\"Calc\",\"note\":\"Debt less cap\"},\"E05.NET_DEBT_WORST\":{\"value\":6050,\"source\":\"Calc\",\"note\":\"Same\"},\"E05.RATIO_MIN\":{\"value\":3.646335,\"source\":\"Calc\",\"note\":\"Ratio\"},\"E05.RATIO_MAX\":{\"value\":3.646335,\"source\":\"Calc\",\"note\":\"Ratio\"},\"E05.LIMIT\":{\"value\":3.5,\"source\":\"CA §7.1\",\"note\":\"No delivery\"},\"E05.STATUS\":{\"value\":\"BREACH\",\"source\":\"Calc\",\"note\":\"Exceeds\"},\"E05.HEADROOM_WORST\":{\"value\":-242.8,\"source\":\"Calc\",\"note\":\"Shortfall\"},\"E05.HEADROOM_BEST\":{\"value\":-242.8,\"source\":\"Calc\",\"note\":\"Same\"},\"E05.LIQUIDITY_POLICY\":{\"value\":\"PASS\",\"source\":\"D06\",\"note\":\"Book cash\"},\"E06.DEBT_GROSS\":{\"value\":6750,\"source\":\"D07\",\"note\":\"Book debt\"},\"E06.CASH_TOTAL\":{\"value\":900,\"source\":\"D02\",\"note\":\"Book cash\"},\"E06.CASH_VERIFIED\":{\"value\":750,\"source\":\"D02\",\"note\":\"Confirmed\"},\"E06.CASH_PENDING\":{\"value\":0,\"source\":\"D02\",\"note\":\"None\"},\"E06.CASH_ELIGIBLE_MIN\":{\"value\":750,\"source\":\"D02\",\"note\":\"Eligible\"},\"E06.CASH_ELIGIBLE_MAX\":{\"value\":750,\"source\":\"D02\",\"note\":\"Eligible\"},\"E06.EBITDA\":{\"value\":1650,\"source\":\"D04\",\"note\":\"1450 plus 200\"},\"E06.EBITDA_ADDBACK\":{\"value\":200,\"source\":\"D04\",\"note\":\"$30 conditional\"},\"E06.NET_DEBT_BEST\":{\"value\":6000,\"source\":\"Calc\",\"note\":\"Debt less cash\"},\"E06.NET_DEBT_WORST\":{\"value\":6000,\"source\":\"Calc\",\"note\":\"Same\"},\"E06.RATIO_MIN\":{\"value\":3.571429,\"source\":\"Calc\",\"note\":\"If $30 fee qualifies\"},\"E06.RATIO_MAX\":{\"value\":3.636364,\"source\":\"Calc\",\"note\":\"Supported\"},\"E06.LIMIT\":{\"value\":3.5,\"source\":\"CA §7.1\",\"note\":\"Ordinary\"},\"E06.STATUS\":{\"value\":\"BREACH\",\"source\":\"Calc\",\"note\":\"Both cases breach\"},\"E06.HEADROOM_WORST\":{\"value\":-225,\"source\":\"Calc\",\"note\":\"Supported\"},\"E06.HEADROOM_BEST\":{\"value\":-120,\"source\":\"Calc\",\"note\":\"Conditional fee\"},\"E06.LIQUIDITY_POLICY\":{\"value\":\"FAIL\",\"source\":\"D06\",\"note\":\"Cash <1000\"},\"E07.DEBT_GROSS\":{\"value\":6700,\"source\":\"D07\",\"note\":\"Book debt\"},\"E07.CASH_TOTAL\":{\"value\":1050,\"source\":\"D02\",\"note\":\"Book cash\"},\"E07.CASH_VERIFIED\":{\"value\":750,\"source\":\"D02\",\"note\":\"Confirmed\"},\"E07.CASH_PENDING\":{\"value\":0,\"source\":\"D02\",\"note\":\"None\"},\"E07.CASH_ELIGIBLE_MIN\":{\"value\":750,\"source\":\"D02\",\"note\":\"Eligible\"},\"E07.CASH_ELIGIBLE_MAX\":{\"value\":750,\"source\":\"D02\",\"note\":\"Eligible\"},\"E07.EBITDA\":{\"value\":1680,\"source\":\"D05\",\"note\":\"LTM bridge\"},\"E07.EBITDA_ADDBACK\":{\"value\":0,\"source\":\"D05\",\"note\":\"None\"},\"E07.NET_DEBT_BEST\":{\"value\":5950,\"source\":\"Calc\",\"note\":\"Debt less cash\"},\"E07.NET_DEBT_WORST\":{\"value\":5950,\"source\":\"Calc\",\"note\":\"Same\"},\"E07.RATIO_MIN\":{\"value\":3.541667,\"source\":\"Calc\",\"note\":\"Ratio\"},\"E07.RATIO_MAX\":{\"value\":3.541667,\"source\":\"Calc\",\"note\":\"Ratio\"},\"E07.LIMIT\":{\"value\":3.5,\"source\":\"CA §7.1\",\"note\":\"Ordinary\"},\"E07.STATUS\":{\"value\":\"BREACH\",\"source\":\"Calc\",\"note\":\"LTM result\"},\"E07.HEADROOM_WORST\":{\"value\":-70,\"source\":\"Calc\",\"note\":\"Shortfall\"},\"E07.HEADROOM_BEST\":{\"value\":-70,\"source\":\"Calc\",\"note\":\"Same\"},\"E07.LIQUIDITY_POLICY\":{\"value\":\"PASS\",\"source\":\"D06\",\"note\":\"Book cash\"},\"E08.DEBT_GROSS\":{\"value\":6400,\"source\":\"D07\",\"note\":\"Book debt\"},\"E08.CASH_TOTAL\":{\"value\":1000,\"source\":\"D02\",\"note\":\"Book cash\"},\"E08.CASH_VERIFIED\":{\"value\":200,\"source\":\"D02\",\"note\":\"Confirmed\"},\"E08.CASH_PENDING\":{\"value\":450,\"source\":\"D02\",\"note\":\"Legal review\"},\"E08.CASH_ELIGIBLE_MIN\":{\"value\":200,\"source\":\"D02\",\"note\":\"Confirmed\"},\"E08.CASH_ELIGIBLE_MAX\":{\"value\":650,\"source\":\"D02\",\"note\":\"If cleared\"},\"E08.EBITDA\":{\"value\":1750,\"source\":\"D07\",\"note\":\"Circulated\"},\"E08.EBITDA_ADDBACK\":{\"value\":0,\"source\":\"D07\",\"note\":\"None\"},\"E08.NET_DEBT_BEST\":{\"value\":5750,\"source\":\"Calc\",\"note\":\"Pending cleared\"},\"E08.NET_DEBT_WORST\":{\"value\":6200,\"source\":\"Calc\",\"note\":\"Confirmed only\"},\"E08.RATIO_MIN\":{\"value\":3.285714,\"source\":\"Calc\",\"note\":\"Best\"},\"E08.RATIO_MAX\":{\"value\":3.542857,\"source\":\"Calc\",\"note\":\"Worst\"},\"E08.LIMIT\":{\"value\":3.5,\"source\":\"CA §7.1\",\"note\":\"Ordinary\"},\"E08.STATUS\":{\"value\":\"INDETERMINATE\",\"source\":\"D02\",\"note\":\"Pending cash\"},\"E08.HEADROOM_WORST\":{\"value\":-75,\"source\":\"Calc\",\"note\":\"Confirmed\"},\"E08.HEADROOM_BEST\":{\"value\":375,\"source\":\"Calc\",\"note\":\"If cleared\"},\"E08.LIQUIDITY_POLICY\":{\"value\":\"PASS\",\"source\":\"D06\",\"note\":\"Book cash\"},\"E09.DEBT_GROSS\":{\"value\":6100,\"source\":\"D07\",\"note\":\"Book debt\"},\"E09.CASH_TOTAL\":{\"value\":1000,\"source\":\"D02\",\"note\":\"Book cash\"},\"E09.CASH_VERIFIED\":{\"value\":200,\"source\":\"D02\",\"note\":\"Confirmed\"},\"E09.CASH_PENDING\":{\"value\":450,\"source\":\"D02\",\"note\":\"Legal review\"},\"E09.CASH_ELIGIBLE_MIN\":{\"value\":200,\"source\":\"D02\",\"note\":\"Confirmed\"},\"E09.CASH_ELIGIBLE_MAX\":{\"value\":650,\"source\":\"D02\",\"note\":\"If cleared\"},\"E09.EBITDA\":{\"value\":1750,\"source\":\"D07\",\"note\":\"Circulated\"},\"E09.EBITDA_ADDBACK\":{\"value\":0,\"source\":\"D07\",\"note\":\"None\"},\"E09.NET_DEBT_BEST\":{\"value\":5450,\"source\":\"Calc\",\"note\":\"Pending cleared\"},\"E09.NET_DEBT_WORST\":{\"value\":5900,\"source\":\"Calc\",\"note\":\"Confirmed\"},\"E09.RATIO_MIN\":{\"value\":3.114286,\"source\":\"Calc\",\"note\":\"Best\"},\"E09.RATIO_MAX\":{\"value\":3.371429,\"source\":\"Calc\",\"note\":\"Worst\"},\"E09.LIMIT\":{\"value\":3.5,\"source\":\"CA §7.1\",\"note\":\"Ordinary\"},\"E09.STATUS\":{\"value\":\"PASS\",\"source\":\"Calc\",\"note\":\"Passes worst\"},\"E09.HEADROOM_WORST\":{\"value\":225,\"source\":\"Calc\",\"note\":\"Confirmed\"},\"E09.HEADROOM_BEST\":{\"value\":675,\"source\":\"Calc\",\"note\":\"If cleared\"},\"E09.LIQUIDITY_POLICY\":{\"value\":\"PASS\",\"source\":\"D06\",\"note\":\"Book cash\"},\"E10.DEBT_GROSS\":{\"value\":3369.95,\"source\":\"D07\",\"note\":\"Book debt\"},\"E10.CASH_TOTAL\":{\"value\":610.86278125,\"source\":\"D02\",\"note\":\"Book cash\"},\"E10.CASH_VERIFIED\":{\"value\":610.86278125,\"source\":\"D02\",\"note\":\"Confirmed\"},\"E10.CASH_PENDING\":{\"value\":0,\"source\":\"D02\",\"note\":\"None\"},\"E10.CASH_ELIGIBLE_MIN\":{\"value\":610.86278125,\"source\":\"D02\",\"note\":\"Below cap\"},\"E10.CASH_ELIGIBLE_MAX\":{\"value\":610.86278125,\"source\":\"D02\",\"note\":\"Same\"},\"E10.EBITDA\":{\"value\":1421.3915,\"source\":\"D07\",\"note\":\"Circulated\"},\"E10.EBITDA_ADDBACK\":{\"value\":0,\"source\":\"D07\",\"note\":\"None\"},\"E10.NET_DEBT_BEST\":{\"value\":2759.08721875,\"source\":\"Calc\",\"note\":\"Debt less cash\"},\"E10.NET_DEBT_WORST\":{\"value\":2759.08721875,\"source\":\"Calc\",\"note\":\"Same\"},\"E10.RATIO_MIN\":{\"value\":1.941919,\"source\":\"Calc\",\"note\":\"Ratio\"},\"E10.RATIO_MAX\":{\"value\":1.941919,\"source\":\"Calc\",\"note\":\"Ratio\"},\"E10.LIMIT\":{\"value\":3.5,\"source\":\"CA §7.1\",\"note\":\"Ordinary\"},\"E10.STATUS\":{\"value\":\"PASS\",\"source\":\"Calc\",\"note\":\"Pass\"},\"E10.HEADROOM_WORST\":{\"value\":2215.783031,\"source\":\"Calc\",\"note\":\"Headroom\"},\"E10.HEADROOM_BEST\":{\"value\":2215.783031,\"source\":\"Calc\",\"note\":\"Same\"},\"E10.LIQUIDITY_POLICY\":{\"value\":\"FAIL\",\"source\":\"D06\",\"note\":\"Cash <1000\"},\"E11.DEBT_GROSS\":{\"value\":6850,\"source\":\"D07\",\"note\":\"Book debt\"},\"E11.CASH_TOTAL\":{\"value\":880,\"source\":\"D09\",\"note\":\"Book cash\"},\"E11.CASH_VERIFIED\":{\"value\":560,\"source\":\"D09\",\"note\":\"Confirmed\"},\"E11.CASH_PENDING\":{\"value\":140,\"source\":\"D09\",\"note\":\"Pending\"},\"E11.CASH_ELIGIBLE_MIN\":{\"value\":560,\"source\":\"D09\",\"note\":\"Confirmed\"},\"E11.CASH_ELIGIBLE_MAX\":{\"value\":700,\"source\":\"D09\",\"note\":\"If cleared\"},\"E11.EBITDA\":{\"value\":1685,\"source\":\"D10\",\"note\":\"Conditional fees included\"},\"E11.EBITDA_ADDBACK\":{\"value\":195,\"source\":\"D10\",\"note\":\"170 supported plus 25 conditional\"},\"E11.NET_DEBT_BEST\":{\"value\":6150,\"source\":\"Calc\",\"note\":\"Pending cleared\"},\"E11.NET_DEBT_WORST\":{\"value\":6290,\"source\":\"Calc\",\"note\":\"Confirmed\"},\"E11.RATIO_MIN\":{\"value\":3.732938,\"source\":\"Calc\",\"note\":\"Conditional EBITDA\"},\"E11.RATIO_MAX\":{\"value\":3.789157,\"source\":\"Calc\",\"note\":\"Without fees\"},\"E11.LIMIT\":{\"value\":3.5,\"source\":\"CA §7.1\",\"note\":\"No holiday notice\"},\"E11.STATUS\":{\"value\":\"BREACH\",\"source\":\"Calc\",\"note\":\"Both EBITDA cases breach\"},\"E11.HEADROOM_WORST\":{\"value\":-480,\"source\":\"Calc\",\"note\":\"$1660 EBITDA\"},\"E11.HEADROOM_BEST\":{\"value\":-392.5,\"source\":\"Calc\",\"note\":\"$1685 EBITDA\"},\"E11.LIQUIDITY_POLICY\":{\"value\":\"FAIL\",\"source\":\"D06\",\"note\":\"Cash <1000\"},\"E12.DEBT_GROSS\":{\"value\":7020,\"source\":\"D07\",\"note\":\"Book debt\"},\"E12.CASH_TOTAL\":{\"value\":1100,\"source\":\"D09\",\"note\":\"Book cash\"},\"E12.CASH_VERIFIED\":{\"value\":680,\"source\":\"D09\",\"note\":\"Confirmed\"},\"E12.CASH_PENDING\":{\"value\":100,\"source\":\"D09\",\"note\":\"Pending\"},\"E12.CASH_ELIGIBLE_MIN\":{\"value\":680,\"source\":\"D09\",\"note\":\"Confirmed\"},\"E12.CASH_ELIGIBLE_MAX\":{\"value\":750,\"source\":\"CA §1.1\",\"note\":\"Cap if pending clears\"},\"E12.EBITDA\":{\"value\":1780,\"source\":\"D10\",\"note\":\"LTM bridge\"},\"E12.EBITDA_ADDBACK\":{\"value\":0,\"source\":\"D10\",\"note\":\"None\"},\"E12.NET_DEBT_BEST\":{\"value\":6270,\"source\":\"Calc\",\"note\":\"Cap\"},\"E12.NET_DEBT_WORST\":{\"value\":6340,\"source\":\"Calc\",\"note\":\"Confirmed\"},\"E12.RATIO_MIN\":{\"value\":3.522472,\"source\":\"Calc\",\"note\":\"Best\"},\"E12.RATIO_MAX\":{\"value\":3.561798,\"source\":\"Calc\",\"note\":\"Worst\"},\"E12.LIMIT\":{\"value\":\"UNDETERMINED\",\"source\":\"D10\",\"note\":\"Holiday unproven\"},\"E12.STATUS\":{\"value\":\"INDETERMINATE\",\"source\":\"D10\",\"note\":\"Notice unresolved\"},\"E12.HEADROOM_WORST\":{\"value\":-110,\"source\":\"Calc\",\"note\":\"Ordinary confirmed\"},\"E12.HEADROOM_BEST\":{\"value\":780,\"source\":\"Calc\",\"note\":\"4x sensitivity\"},\"E12.LIQUIDITY_POLICY\":{\"value\":\"PASS\",\"source\":\"D06\",\"note\":\"Book cash\"},\"E12.HEADROOM_IF_ORDINARY\":{\"value\":-110,\"source\":\"Calc\",\"note\":\"3.5x\"},\"E12.HEADROOM_IF_HOLIDAY\":{\"value\":780,\"source\":\"Calc\",\"note\":\"4x\"},\"E13.DEBT_GROSS\":{\"value\":5800,\"source\":\"D07\",\"note\":\"Book debt\"},\"E13.CASH_TOTAL\":{\"value\":990,\"source\":\"D09\",\"note\":\"Book cash\"},\"E13.CASH_VERIFIED\":{\"value\":350,\"source\":\"D09\",\"note\":\"Confirmed\"},\"E13.CASH_PENDING\":{\"value\":250,\"source\":\"D09\",\"note\":\"Pending\"},\"E13.CASH_ELIGIBLE_MIN\":{\"value\":350,\"source\":\"D09\",\"note\":\"Confirmed\"},\"E13.CASH_ELIGIBLE_MAX\":{\"value\":600,\"source\":\"D09\",\"note\":\"If cleared\"},\"E13.EBITDA\":{\"value\":1580,\"source\":\"D07\",\"note\":\"Circulated\"},\"E13.EBITDA_ADDBACK\":{\"value\":0,\"source\":\"D07\",\"note\":\"None\"},\"E13.NET_DEBT_BEST\":{\"value\":5200,\"source\":\"Calc\",\"note\":\"Pending cleared\"},\"E13.NET_DEBT_WORST\":{\"value\":5450,\"source\":\"Calc\",\"note\":\"Confirmed\"},\"E13.RATIO_MIN\":{\"value\":3.291139,\"source\":\"Calc\",\"note\":\"Best\"},\"E13.RATIO_MAX\":{\"value\":3.449367,\"source\":\"Calc\",\"note\":\"Worst\"},\"E13.LIMIT\":{\"value\":3.5,\"source\":\"CA §7.1\",\"note\":\"Ordinary\"},\"E13.STATUS\":{\"value\":\"PASS\",\"source\":\"Calc\",\"note\":\"Passes worst\"},\"E13.HEADROOM_WORST\":{\"value\":80,\"source\":\"Calc\",\"note\":\"Confirmed\"},\"E13.HEADROOM_BEST\":{\"value\":330,\"source\":\"Calc\",\"note\":\"If cleared\"},\"E13.LIQUIDITY_POLICY\":{\"value\":\"FAIL\",\"source\":\"D06\",\"note\":\"Cash <1000\"},\"OPT_A.SPONSOR\":{\"value\":400,\"source\":\"D11\",\"note\":\"Option A\"},\"OPT_A.REPAYMENT\":{\"value\":400,\"source\":\"D11\",\"note\":\"Direct\"},\"OPT_A.CASH_RETAINED\":{\"value\":0,\"source\":\"D11\",\"note\":\"None\"},\"OPT_A.GROSS_AFTER\":{\"value\":6450,\"source\":\"Calc\",\"note\":\"6850-400\"},\"OPT_A.CASH_ELIGIBLE\":{\"value\":560,\"source\":\"D09,D11\",\"note\":\"Confirmed\"},\"OPT_A.NET_DEBT\":{\"value\":5890,\"source\":\"Calc\",\"note\":\"Gross less cash\"},\"OPT_A.RATIO\":{\"value\":3.495549,\"source\":\"Calc\",\"note\":\"Using 1685\"},\"OPT_A.HEADROOM\":{\"value\":7.5,\"source\":\"Calc\",\"note\":\"3.5x\"},\"OPT_A.CASH_BALANCE\":{\"value\":880,\"source\":\"D09,D11\",\"note\":\"Book cash\"},\"OPT_A.CONTRACT\":{\"value\":\"PASS\",\"source\":\"Calc\",\"note\":\"Conditional\"},\"OPT_A.CASH_POLICY\":{\"value\":\"FAIL\",\"source\":\"D06\",\"note\":\"<1000\"},\"OPT_A.BUFFER_200\":{\"value\":\"FAIL\",\"source\":\"D12\",\"note\":\"Headroom <200\"},\"OPT_B.SPONSOR\":{\"value\":600,\"source\":\"D11\",\"note\":\"Option B\"},\"OPT_B.REPAYMENT\":{\"value\":0,\"source\":\"D11\",\"note\":\"None\"},\"OPT_B.CASH_RETAINED\":{\"value\":600,\"source\":\"D11\",\"note\":\"Retained\"},\"OPT_B.GROSS_AFTER\":{\"value\":6850,\"source\":\"Calc\",\"note\":\"Unchanged\"},\"OPT_B.CASH_ELIGIBLE\":{\"value\":750,\"source\":\"CA §1.1\",\"note\":\"Cap\"},\"OPT_B.NET_DEBT\":{\"value\":6100,\"source\":\"Calc\",\"note\":\"Gross less cap\"},\"OPT_B.RATIO\":{\"value\":3.620178,\"source\":\"Calc\",\"note\":\"Using 1685\"},\"OPT_B.HEADROOM\":{\"value\":-202.5,\"source\":\"Calc\",\"note\":\"Shortfall\"},\"OPT_B.CASH_BALANCE\":{\"value\":1480,\"source\":\"D09,D11\",\"note\":\"880+600\"},\"OPT_B.CONTRACT\":{\"value\":\"BREACH\",\"source\":\"Calc\",\"note\":\"Conditional\"},\"OPT_B.CASH_POLICY\":{\"value\":\"PASS\",\"source\":\"D06\",\"note\":\">=1000\"},\"OPT_B.BUFFER_200\":{\"value\":\"FAIL\",\"source\":\"D12\",\"note\":\"Shortfall\"},\"OPT_C.SPONSOR\":{\"value\":600,\"source\":\"D11\",\"note\":\"Option C\"},\"OPT_C.REPAYMENT\":{\"value\":450,\"source\":\"D11\",\"note\":\"Direct\"},\"OPT_C.CASH_RETAINED\":{\"value\":150,\"source\":\"D11\",\"note\":\"Retained\"},\"OPT_C.GROSS_AFTER\":{\"value\":6400,\"source\":\"Calc\",\"note\":\"6850-450\"},\"OPT_C.CASH_ELIGIBLE\":{\"value\":710,\"source\":\"D09,D11\",\"note\":\"560+150\"},\"OPT_C.NET_DEBT\":{\"value\":5690,\"source\":\"Calc\",\"note\":\"Gross less cash\"},\"OPT_C.RATIO\":{\"value\":3.376855,\"source\":\"Calc\",\"note\":\"Using 1685\"},\"OPT_C.HEADROOM\":{\"value\":207.5,\"source\":\"Calc\",\"note\":\"Headroom\"},\"OPT_C.CASH_BALANCE\":{\"value\":1030,\"source\":\"D09,D11\",\"note\":\"880+150\"},\"OPT_C.CONTRACT\":{\"value\":\"PASS\",\"source\":\"Calc\",\"note\":\"Conditional\"},\"OPT_C.CASH_POLICY\":{\"value\":\"PASS\",\"source\":\"D06\",\"note\":\">=1000\"},\"OPT_C.BUFFER_200\":{\"value\":\"PASS\",\"source\":\"D12\",\"note\":\">=200\"},\"OPT_D.SPONSOR\":{\"value\":600,\"source\":\"D11\",\"note\":\"Option D\"},\"OPT_D.REPAYMENT\":{\"value\":200,\"source\":\"D11\",\"note\":\"Direct\"},\"OPT_D.CASH_RETAINED\":{\"value\":400,\"source\":\"D11\",\"note\":\"Retained\"},\"OPT_D.GROSS_AFTER\":{\"value\":6650,\"source\":\"Calc\",\"note\":\"6850-200\"},\"OPT_D.CASH_ELIGIBLE\":{\"value\":750,\"source\":\"CA §1.1\",\"note\":\"Cap\"},\"OPT_D.NET_DEBT\":{\"value\":5900,\"source\":\"Calc\",\"note\":\"Gross less cap\"},\"OPT_D.RATIO\":{\"value\":3.501484,\"source\":\"Calc\",\"note\":\"Using 1685\"},\"OPT_D.HEADROOM\":{\"value\":-2.5,\"source\":\"Calc\",\"note\":\"Shortfall\"},\"OPT_D.CASH_BALANCE\":{\"value\":1280,\"source\":\"D09,D11\",\"note\":\"880+400\"},\"OPT_D.CONTRACT\":{\"value\":\"BREACH\",\"source\":\"Calc\",\"note\":\"Conditional\"},\"OPT_D.CASH_POLICY\":{\"value\":\"PASS\",\"source\":\"D06\",\"note\":\">=1000\"},\"OPT_D.BUFFER_200\":{\"value\":\"FAIL\",\"source\":\"D12\",\"note\":\"Shortfall\"},\"SPONSOR.MIN_LEGAL_CASH\":{\"value\":392.5,\"source\":\"D09-D12; Calc\",\"note\":\"Conditional minimum\"},\"SPONSOR.MIN_WITH_BUFFER\":{\"value\":592.5,\"source\":\"D09-D12; Calc\",\"note\":\"Conditional minimum\"},\"SPONSOR.MIN_LEGAL_REPAY\":{\"value\":272.5,\"source\":\"Calc\",\"note\":\"Example split\"},\"SPONSOR.MIN_LEGAL_RETAIN\":{\"value\":120,\"source\":\"Calc\",\"note\":\"Cash floor\"},\"SPONSOR.MIN_BUFFER_REPAY\":{\"value\":472.5,\"source\":\"Calc\",\"note\":\"Example split\"},\"SPONSOR.MIN_BUFFER_RETAIN\":{\"value\":120,\"source\":\"Calc\",\"note\":\"Cash floor\"},\"SPONSOR.RECOMMENDATION\":{\"value\":\"C\",\"source\":\"D11,D12; Calc\",\"note\":\"Only offered structure passing both internal tests\"}}}"
+}

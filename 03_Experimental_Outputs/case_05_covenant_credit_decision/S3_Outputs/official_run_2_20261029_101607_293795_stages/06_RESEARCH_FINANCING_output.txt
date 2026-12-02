@@ -1,0 +1,50 @@
+## Research memo — financing alternatives and policy mechanics (cutoff: 14 Aug. 2026)
+
+### Authoritative public contractual source
+- **Lear, Second Amended and Restated Credit Agreement, dated July 24, 2025, SEC Exhibit 10.1** (public July 25, 2025): `https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm`
+  - §§1.1 definitions; 6.2; 7.1.
+- **Lear Form 8-K, July 30, 2025, Item 1.01** confirms this agreement extended the $2.0bn revolver to July 24, 2030 and describes maximum-leverage covenants. `https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm` ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm))
+- **Lear 2025 Form 10-K** (filed February 2026) reports no revolver borrowings at December 31, 2025, but is not evidence of synthetic future debt/cash or TargetCo assumptions. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm?utm_source=openai))
+
+### Contractual rules relevant to D09–D12
+1. **Leverage metric / direct repayment.** Consolidated Leverage Ratio is Consolidated Total Funded Debt divided by Consolidated EBITDA for the trailing four fiscal quarters. Funded debt is aggregate outstanding principal of borrowed-money indebtedness, not unused commitments. Thus direct repayment reduces the numerator dollar-for-dollar if the D07/D11 debt is actually funded debt. Treating an undrawn revolver as funded indebtedness is unsupported. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+2. **Cash netting is capped and eligibility-specific.** Funded debt is net of **unencumbered cash and Cash Equivalents** of Lear and Restricted Subsidiaries, capped at **$750m**. Therefore retained sponsor cash helps contractual leverage only until eligible cash reaches $750m; thereafter it may assist liquidity but produces no further contractual debt reduction. Pledged/outside-group cash should not be presumed “unencumbered” qualifying cash. The agreement does not itself impose a $1bn minimum-cash covenant. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+3. **Acquisition holiday is not automatic.** A Material Acquisition is cash consideration above $500m. Up to three times, the 3.50x ceiling may increase to 4.00x from closing through the fourth full subsequent fiscal quarter, but only if Lear is pro forma compliant at 4.00x on closing and gives the Administrative Agent written notice and transaction description. After a holiday, one quarter at 3.50x is required before another election. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+4. **Separate acquisition-debt cash offset.** The agreement additionally permits netting specified net proceeds of acquisition debt only during a defined pre-closing period that begins upon delivery of a written Material Acquisition Indebtedness Notice and ends at the earlier of six months or closing. No D09–D12 record establishes such notice; it should not be assumed. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+5. **EBITDA.** The agreement permits qualifying transaction/financing fees and separately permits restructuring/integration-type charges, but the latter are capped at $200m per fiscal year, with only $25m carry-forward/back. Calculations must avoid duplication. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+### E11 mechanics — conditional numerical illustration
+**Evidence gaps:** D09 lacks completed debt reconciliation; D10 is not a compliance certificate and does not establish that $1,490m is trailing-four-quarter contractual EBITDA. No Acquisition Holiday notice was delivered. Accordingly, these are underwriting illustrations, not a contractual conclusion.
+
+Under an adverse-but-supportable working treatment:
+- Eligible pre-sponsor cash: **$560m** (exclude $140m pending and $180m excluded).
+- EBITDA: **$1,685m**, assuming $170m qualifying restructuring addback ($220m less $20m duplicated and $30m nonqualifying) plus $25m transaction/financing fees; no $18m synergy; no carry.
+- 3.50x debt capacity: **$5,897.5m**.
+- Starting net debt: **$6,290m** ($6,850m less $560m), so initial shortfall is **$392.5m**.
+
+For new sponsor funds split between repayment **x** and retained eligible cash **y**:
+- Contractual leverage condition:  
+  **6,850 − x − min(750, 560 + y) ≤ 5,897.5**
+- The contractual cash-netting benefit stops once **y = $190m**.
+- If internal liquidity uses only confirmed unrestricted restricted-group cash—a prudent reading given D09’s unresolved/pledged classifications—then **y ≥ $440m** to reach the $1bn D06/D12 screen.
+  - Minimum for leverage plus liquidity: **x=$202.5m, y=$440m; total $642.5m**.
+  - Minimum plus $200m contractual debt headroom: **x=$402.5m, y=$440m; total $842.5m**.
+- If committee instead screens consolidated booked cash despite legal/perimeter uncertainty, liquidity requires only **y≥$120m**; corresponding minima fall to **$392.5m** and **$592.5m**. D06 does not specify the cash-eligibility perimeter, so this alternative is an interpretation, not an established policy rule.
+
+### Options A–D at E11
+Using the conservative $560m starting eligible cash and $1bn eligible-liquidity screen:
+- **A:** contractual leverage passes narrowly (about $7.5m debt headroom); fails liquidity.
+- **B:** meets liquidity; fails contractual leverage because cash netting is capped at $750m.
+- **C:** contractual leverage and $200m debt-headroom target pass; fails conservative liquidity ($710m eligible cash).
+- **D:** fails liquidity ($960m) and narrowly fails leverage (about $2.5m).
+- **None meets both internal criteria** on the adverse confirmed-cash basis. C would meet both only under the less conservative total-cash liquidity interpretation.
+
+### E12 / E13 observations
+- **E12:** LTM EBITDA from D10 periods is **$1,780m** (=1,800−900+880), not FY2025 EBITDA of $1,800m. With $680m confirmed eligible cash, leverage is about **3.56x**, above 3.50x. A 4.00x holiday could cure this only if election notice/delivery and pro forma conditions are evidenced; current record is incomplete.
+- **E13:** using $350m confirmed eligible cash, leverage is about **3.45x**; contractual debt headroom is only about **$80m**, below D12’s $200m internal target. Confirmed eligible cash is also below $1bn.
+
+**Open approvals/evidence:** executed acquisition/election and acquisition-debt notices, Agent delivery receipts, compliance certificates, funded-debt reconciliations, cash legal-perimeter/encumbrance opinions, and confirmation that the EBITDA period/addbacks conform to the agreement.

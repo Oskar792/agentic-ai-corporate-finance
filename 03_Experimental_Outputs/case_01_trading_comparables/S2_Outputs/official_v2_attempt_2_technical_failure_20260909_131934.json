@@ -1,0 +1,17 @@
+{
+  "system": "S2",
+  "workflow_version": "2.0",
+  "run": 2,
+  "official": true,
+  "status": "technical_failure",
+  "eligible_for_evaluation": false,
+  "error": "RateLimitError(\"Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}\")",
+  "timestamp": "2026-09-09T13:19:34.044606",
+  "workflow": "Plan -> 5x Company Research -> Extract -> Calculate -> Finalize",
+  "model": "gpt-5.6-terra",
+  "task_prompt_sha256": "80101687c9fbfd73390b20ad0f9906ec0754843783f21ee80e578b77d2d7007e",
+  "stage_prompts_sha256": "1ce7ba0af82725fb849b9dd046280087e9c3b2a669d5c411e709282d0db4bf1a",
+  "duration_seconds": 6.020670019992394,
+  "stages_completed": 0,
+  "stage_logs": []
+}

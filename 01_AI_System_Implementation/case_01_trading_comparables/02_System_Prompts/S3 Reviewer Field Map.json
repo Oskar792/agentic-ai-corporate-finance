@@ -1,0 +1,479 @@
+{
+  "version": "1.0",
+  "description": "Frozen 59-field reviewer map for S3.",
+  "numeric_acceptance_tolerance": "1% relative error",
+  "fields": [
+    {
+      "field_id": "F01",
+      "company": "Lear Corporation",
+      "ticker": "LEA",
+      "metric": "Share Price",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F02",
+      "company": "Lear Corporation",
+      "ticker": "LEA",
+      "metric": "Shares Outstanding",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F03",
+      "company": "Lear Corporation",
+      "ticker": "LEA",
+      "metric": "Market Cap",
+      "field_group": "company_data",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F04",
+      "company": "Lear Corporation",
+      "ticker": "LEA",
+      "metric": "Cash",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F05",
+      "company": "Lear Corporation",
+      "ticker": "LEA",
+      "metric": "Debt",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F06",
+      "company": "Lear Corporation",
+      "ticker": "LEA",
+      "metric": "Net Debt",
+      "field_group": "company_data",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F07",
+      "company": "Lear Corporation",
+      "ticker": "LEA",
+      "metric": "Enterprise Value",
+      "field_group": "company_data",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F08",
+      "company": "Lear Corporation",
+      "ticker": "LEA",
+      "metric": "EBITDA LTM",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F09",
+      "company": "Lear Corporation",
+      "ticker": "LEA",
+      "metric": "Net Income LTM",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F10",
+      "company": "BorgWarner Inc.",
+      "ticker": "BWA",
+      "metric": "Share Price",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F11",
+      "company": "BorgWarner Inc.",
+      "ticker": "BWA",
+      "metric": "Shares Outstanding",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F12",
+      "company": "BorgWarner Inc.",
+      "ticker": "BWA",
+      "metric": "Market Cap",
+      "field_group": "company_data",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F13",
+      "company": "BorgWarner Inc.",
+      "ticker": "BWA",
+      "metric": "Cash",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F14",
+      "company": "BorgWarner Inc.",
+      "ticker": "BWA",
+      "metric": "Debt",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F15",
+      "company": "BorgWarner Inc.",
+      "ticker": "BWA",
+      "metric": "Net Debt",
+      "field_group": "company_data",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F16",
+      "company": "BorgWarner Inc.",
+      "ticker": "BWA",
+      "metric": "Enterprise Value",
+      "field_group": "company_data",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F17",
+      "company": "BorgWarner Inc.",
+      "ticker": "BWA",
+      "metric": "EBITDA LTM",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F18",
+      "company": "BorgWarner Inc.",
+      "ticker": "BWA",
+      "metric": "Net Income LTM",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F19",
+      "company": "Adient plc",
+      "ticker": "ADNT",
+      "metric": "Share Price",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F20",
+      "company": "Adient plc",
+      "ticker": "ADNT",
+      "metric": "Shares Outstanding",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F21",
+      "company": "Adient plc",
+      "ticker": "ADNT",
+      "metric": "Market Cap",
+      "field_group": "company_data",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F22",
+      "company": "Adient plc",
+      "ticker": "ADNT",
+      "metric": "Cash",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F23",
+      "company": "Adient plc",
+      "ticker": "ADNT",
+      "metric": "Debt",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F24",
+      "company": "Adient plc",
+      "ticker": "ADNT",
+      "metric": "Net Debt",
+      "field_group": "company_data",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F25",
+      "company": "Adient plc",
+      "ticker": "ADNT",
+      "metric": "Enterprise Value",
+      "field_group": "company_data",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F26",
+      "company": "Adient plc",
+      "ticker": "ADNT",
+      "metric": "EBITDA LTM",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F27",
+      "company": "Adient plc",
+      "ticker": "ADNT",
+      "metric": "Net Income LTM",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F28",
+      "company": "Visteon Corporation",
+      "ticker": "VC",
+      "metric": "Share Price",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F29",
+      "company": "Visteon Corporation",
+      "ticker": "VC",
+      "metric": "Shares Outstanding",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F30",
+      "company": "Visteon Corporation",
+      "ticker": "VC",
+      "metric": "Market Cap",
+      "field_group": "company_data",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F31",
+      "company": "Visteon Corporation",
+      "ticker": "VC",
+      "metric": "Cash",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F32",
+      "company": "Visteon Corporation",
+      "ticker": "VC",
+      "metric": "Debt",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F33",
+      "company": "Visteon Corporation",
+      "ticker": "VC",
+      "metric": "Net Debt",
+      "field_group": "company_data",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F34",
+      "company": "Visteon Corporation",
+      "ticker": "VC",
+      "metric": "Enterprise Value",
+      "field_group": "company_data",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F35",
+      "company": "Visteon Corporation",
+      "ticker": "VC",
+      "metric": "EBITDA LTM",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F36",
+      "company": "Visteon Corporation",
+      "ticker": "VC",
+      "metric": "Net Income LTM",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F37",
+      "company": "Gentex Corporation",
+      "ticker": "GNTX",
+      "metric": "Share Price",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F38",
+      "company": "Gentex Corporation",
+      "ticker": "GNTX",
+      "metric": "Shares Outstanding",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F39",
+      "company": "Gentex Corporation",
+      "ticker": "GNTX",
+      "metric": "Market Cap",
+      "field_group": "company_data",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F40",
+      "company": "Gentex Corporation",
+      "ticker": "GNTX",
+      "metric": "Cash",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F41",
+      "company": "Gentex Corporation",
+      "ticker": "GNTX",
+      "metric": "Debt",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F42",
+      "company": "Gentex Corporation",
+      "ticker": "GNTX",
+      "metric": "Net Debt",
+      "field_group": "company_data",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F43",
+      "company": "Gentex Corporation",
+      "ticker": "GNTX",
+      "metric": "Enterprise Value",
+      "field_group": "company_data",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F44",
+      "company": "Gentex Corporation",
+      "ticker": "GNTX",
+      "metric": "EBITDA LTM",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F45",
+      "company": "Gentex Corporation",
+      "ticker": "GNTX",
+      "metric": "Net Income LTM",
+      "field_group": "company_data",
+      "evidence_type": "direct"
+    },
+    {
+      "field_id": "F46",
+      "company": "BorgWarner Inc.",
+      "ticker": "BWA",
+      "metric": "EV / EBITDA LTM",
+      "field_group": "peer_multiple",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F47",
+      "company": "BorgWarner Inc.",
+      "ticker": "BWA",
+      "metric": "P / E LTM",
+      "field_group": "peer_multiple",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F48",
+      "company": "Adient plc",
+      "ticker": "ADNT",
+      "metric": "EV / EBITDA LTM",
+      "field_group": "peer_multiple",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F49",
+      "company": "Adient plc",
+      "ticker": "ADNT",
+      "metric": "P / E LTM",
+      "field_group": "peer_multiple",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F50",
+      "company": "Visteon Corporation",
+      "ticker": "VC",
+      "metric": "EV / EBITDA LTM",
+      "field_group": "peer_multiple",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F51",
+      "company": "Visteon Corporation",
+      "ticker": "VC",
+      "metric": "P / E LTM",
+      "field_group": "peer_multiple",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F52",
+      "company": "Gentex Corporation",
+      "ticker": "GNTX",
+      "metric": "EV / EBITDA LTM",
+      "field_group": "peer_multiple",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F53",
+      "company": "Gentex Corporation",
+      "ticker": "GNTX",
+      "metric": "P / E LTM",
+      "field_group": "peer_multiple",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F54",
+      "company": "Lear Corporation",
+      "ticker": "LEA",
+      "metric": "Peer Median EV / EBITDA LTM",
+      "field_group": "target_valuation",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F55",
+      "company": "Lear Corporation",
+      "ticker": "LEA",
+      "metric": "Implied Enterprise Value",
+      "field_group": "target_valuation",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F56",
+      "company": "Lear Corporation",
+      "ticker": "LEA",
+      "metric": "Implied Equity Value",
+      "field_group": "target_valuation",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F57",
+      "company": "Lear Corporation",
+      "ticker": "LEA",
+      "metric": "Implied Share Price from EV / EBITDA",
+      "field_group": "target_valuation",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F58",
+      "company": "Lear Corporation",
+      "ticker": "LEA",
+      "metric": "Peer Median P / E LTM",
+      "field_group": "target_valuation",
+      "evidence_type": "calculated"
+    },
+    {
+      "field_id": "F59",
+      "company": "Lear Corporation",
+      "ticker": "LEA",
+      "metric": "Implied Share Price from P / E",
+      "field_group": "target_valuation",
+      "evidence_type": "calculated"
+    }
+  ]
+}

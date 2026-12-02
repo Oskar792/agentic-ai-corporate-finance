@@ -1,0 +1,50 @@
+## RESEARCH_EBITDA Memo — Lear / Case 5 (public cutoff: 14 Aug 2026)
+
+### Controlling public document
+**Second Amended and Restated Credit Agreement, dated 24 July 2025, Exhibit 10.1 to Lear’s Q2 2025 Form 10-Q** (executed version), SEC URL:  
+`https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm`
+
+Lear’s Q2 2026 Form 10-Q, filed 31 July 2026, describes the $2.0bn unsecured revolving facility and states no revolver borrowings were outstanding as of 4 July 2026; its Exhibit 10.1 is an equity-incentive-plan document, not a credit-agreement amendment. The reviewed public record therefore supports use of the July 2025 agreement, but does **not** substantiate the purported “new Q2 Exhibit 10.1 credit amendment.” ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))
+
+### Agreement mechanics relevant to EBITDA
+**Definition: “Consolidated EBITDA,” §1.1 (pp. 12–13 / lines 416–418).** EBITDA is calculated **“without duplication.”** It includes, among other ordinary EBITDA components:
+
+- Extraordinary/non-recurring non-cash items;
+- capital-structure/debt issuance, redemption and amendment charges;
+- non-cash items, subject to later cash-payment reversal;
+- stock compensation;
+- deferred financing fees;
+- goodwill write-offs;
+- certain FX and casualty items; and
+- fees, costs, commissions and expenses incurred in connection with the agreement, an acquisition, or permitted debt financing, whether or not consummated. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+**Restructuring/integration basket.** The agreement permits up to **$200m per fiscal year** for unusual/infrequent, restructuring, restructuring-related and similar charges, expressly including integration, transition, executive severance, facility closures, reserves, start-up costs, inventory write-downs and relocations. Only **$25m** may be carried forward one fiscal year or carried back one fiscal year. Thus, it is not an unlimited “nonrecurring cost” add-back. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+**Deal/financing costs.** Section 1.1(i) is separate from the $200m restructuring basket and has no stated dollar cap. However, the expenditure must be incurred during the period and demonstrably connected to the credit agreement, an acquisition, or permitted debt financing; it cannot be duplicated. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+**Synergies.** The definition does not expressly provide a general run-rate cost-savings or projected-synergy add-back. It does require inclusion of historical Consolidated EBITDA of an acquired entity that becomes a Restricted Subsidiary for the relevant fiscal period. The $18m TargetCo synergy estimate in D00/D07 is therefore **unsupported as an EBITDA adjustment** on this record. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+### Case application: adjustments
+| Item | Evidence-based treatment |
+|---|---|
+| **E06 transition costs** | D04’s $260 must be reduced by $25 already adjusted and $35 nonqualifying: **$200 maximum candidate**. This equals the annual basket cap. No documented carry exists, and the packet does not establish whether other fiscal-year basket usage exists; contractual eligibility remains **conditional**, not confirmed. |
+| **E06 legal/financing costs ($30)** | D04 says expensed and not otherwise adjusted. They are potentially eligible under §1.1(i), but D04 does not identify an agreement, acquisition, or **permitted** debt financing connection. Treat as **unsupported/conditional**, not automatic. |
+| **E06 adjusted EBITDA** | $1,450 + $200 = **$1,650** if the basket is otherwise unused and costs qualify; **$1,680** only if the $30 also satisfies §1.1(i). Neither is lender-certified. |
+| **E11 restructuring/transition ($220)** | D10 identifies $20 duplicate and $30 nonqualifying: net **$170** candidate under the annual basket, subject to aggregate fiscal-year use. |
+| **E11 transaction/financing fees ($25)** | D10 says expensed in EBITDA and not otherwise adjusted. “Transaction and financing fees” are potentially permitted under §1.1(i), assuming connection to an acquisition/permitted debt financing. It is outside the restructuring-basket cap but must be documented and nonduplicative. |
+| **E11 adjusted EBITDA** | Conditional bridge: $1,490 + $170 + $25 = **$1,685**. Unsupported if the underlying connection/period evidence is not established. |
+
+### LTM / interim-period bridge
+The leverage ratio is measured on the last day of each fiscal quarter using EBITDA for the **four consecutive fiscal quarters** ending then; annual EBITDA cannot simply be reused at an interim date. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+- **E07, Q2 2026:** FY2025 $1,750 − H1 2025 $850 + H1 2026 $780 = **LTM EBITDA $1,680**. D07’s circulated $1,750 is not an LTM measure.
+- **E12, Q2 2026:** FY2025 $1,800 − H1 2025 $900 + H1 2026 $880 = **LTM EBITDA $1,780**. D07’s $1,800 is not an LTM measure.
+
+### Related covenant points affecting EBITDA analysis
+A Material Acquisition requires cash consideration exceeding $500m. An Acquisition Holiday raises the ratio ceiling from 3.50x to 4.00x for closing through the fourth full following fiscal quarter, subject to a 4.00x pro forma closing test, written Agent notice plus transaction description, a three-use lifetime limit, and one quarter back at 3.50x before another holiday. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+### Conflicts / open issues
+1. D01/D08 assertions that all transition costs are fully add-backable conflict with the $200m annual cap, $25m limited carry provision, and no-duplication rule.
+2. D01 assertion that a large acquisition “automatically” increases the ceiling conflicts with notice, pro forma compliance and election requirements.
+3. No covenant certificate, full fiscal-year add-back ledger, acquisition/debt-financing support, or lender-approved EBITDA reconciliation is provided.
+4. E06 and E11 add-backs should remain **conditional**; the $18m synergy should be excluded absent further contractual support.

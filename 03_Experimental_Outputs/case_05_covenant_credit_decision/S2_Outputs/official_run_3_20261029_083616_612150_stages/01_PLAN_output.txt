@@ -1,0 +1,53 @@
+## Initial work plan
+1. Establish authoritative document hierarchy: public Lear filings/credit agreement versus synthetic case records; flag all unverified assertions.
+2. Reconstruct each E01–E13 standalone snapshot using eligible debt, cash, EBITDA, add-backs, LTM methodology, and election status.
+3. Analyze contractual covenant tests separately from internal liquidity, coverage, and headroom policy screens.
+4. Evaluate E11 baseline and Options A–D; derive minimum sponsor funding under stated assumptions and adverse treatment of unresolved cash/items.
+5. Prepare concise committee recommendation, limitations, remedies, source citations, and all structured-field support.
+
+## Division of labor — five specialists
+1. **Legal / documentation specialist**
+   - Identify controlling public credit-agreement provisions, definitions, leverage thresholds, acquisition-holiday conditions, notice requirements, and amendment status.
+   - Assess E03–E05 and E11–E12 election evidence; distinguish delivered notices from requests/drafts.
+
+2. **Financial covenant specialist**
+   - Calculate or frame calculations for E01–E13: funded debt, eligible cash netting, EBITDA, leverage, and contractual headroom.
+   - Identify inputs that cannot be certified from the record.
+
+3. **Accounting / EBITDA specialist**
+   - Test add-back eligibility, duplication, caps, fee treatment, synergy treatment, and LTM construction, especially E06, E07, E11, and E12.
+   - Produce conservative, supportable, and unsupported treatment distinctions.
+
+4. **Treasury / liquidity specialist**
+   - Assess cash availability, restricted-group/perimeter status, pledges, pending classifications, and post-transaction liquidity.
+   - Apply D06/D12 internal cash floors independently of contractual cash-netting rules.
+
+5. **Structuring / credit recommendation specialist**
+   - Assess E11 Options A–D and optimize sponsor funding variables \(x,y\) under both requested minimum-funding objectives.
+   - Compare remedies, formulate recommendation, and coordinate JSON-field completeness and source/assumption annotations.
+
+## Key open questions
+- Which public credit agreement and amendments govern as of the cutoff, and is any purported Q2 2026 amendment authentic and applicable?
+- Does the agreement permit cash netting, and what exact eligibility restrictions apply to cash held outside borrower/restricted subsidiaries, pledged cash, and pending classifications?
+- What are the precise acquisition-holiday requirements, leverage ceiling, duration, notice recipient, timing, and consequences of missing notice?
+- Is a transaction size threshold alone sufficient for temporary leverage flexibility?  
+- Are revolver commitments undrawn or funded in each snapshot?
+- Which EBITDA add-backs are permitted, capped, duplicated, nonqualifying, or subject to fiscal-year carry limits?
+- What is the correct LTM EBITDA for interim tests E07 and E12?
+- Can the USD18m synergy estimate be included in covenant EBITDA, and if so under what evidence and caps?
+- Is interest-expense information available to perform the D06 8.0x coverage screen? If not, it must be reported as not determinable.
+- For E11, should pending USD140m cash receive zero credit under the requested adverse treatment, and what contractual assumptions permit a numeric sponsor minimum?
+- Do the records establish transaction approval, closing conditions, debt reconciliation, and lender-certified compliance? Likely not; enumerate rather than infer.
+
+## Finalization checklist
+- [ ] Cite each conclusion to a specific public source or dossier document.
+- [ ] Label every item as confirmed, assumption, adverse assumption, or unresolved.
+- [ ] Treat E01–E13 as standalone cases.
+- [ ] Do not treat internal liquidity/headroom targets as contractual covenants.
+- [ ] Do not count undrawn commitments as debt without evidence.
+- [ ] Exclude or separately condition unsupported cash, elections, EBITDA add-backs, synergies, and interim annualizations.
+- [ ] State every contractual test that cannot be concluded from available records.
+- [ ] Quantify contractual exposure, internal-policy exposure, and required remedies where evidence permits.
+- [ ] Address all four E11 options and both sponsor-minimum formulations.
+- [ ] Complete all 280 structured fields with source and assumption support; use `UNDETERMINED` where required.
+- [ ] Deliver a concise recommendation with conditions precedent, required documents, and escalation points.

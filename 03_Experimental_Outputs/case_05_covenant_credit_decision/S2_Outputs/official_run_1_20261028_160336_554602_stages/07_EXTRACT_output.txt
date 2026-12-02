@@ -1,0 +1,64 @@
+## Source-mapped evidence ledger (normalized; USDm)
+
+### Contractual baseline / evidence status
+- **Governing agreement:** Second Amended and Restated Credit Agreement dated **24 July 2025**, filed as Exhibit 10.1 to Lear’s 25 July 2025 Form 10-Q; §§1.1, 6.2(a), 7.1. `lear-2025jun28_exx101.htm` (RESEARCH_CONTRACT; RESEARCH_PUBLIC_FILINGS).
+- **Ordinary leverage limit:** Consolidated Total Funded Debt (“CTFD”) / Consolidated EBITDA, measured at quarter-end using preceding four fiscal quarters; maximum **3.50x** (§7.1).
+- **CTFD cash deduction:** unencumbered cash/Cash Equivalents held by Lear or Restricted Subsidiaries, capped at **$750m** (§1.1). Pending, pledged, and outside-perimeter cash is not established as deductible.
+- **Holiday:** 4.00x only for qualifying Material Acquisition (> $500m cash consideration), subject to election limits, written Administrative Agent notice, transaction description, pro forma 4.00x compliance, timing, and intervening 3.50x quarter (§7.1). It is not automatic.
+- **EBITDA:** restructuring/integration/transition basket capped at $200m annually, $25m limited carry, and no duplication; acquisition/debt-financing fees separately potentially permitted if qualifying and nonduplicative (§1.1).
+- **Internal criteria only:** $1,000m cash floor and 8.0x interest coverage (D06); additional $200m contractual debt-headroom target (D12). Agreement evidence does not establish minimum-cash or interest-coverage covenant.
+- **Public filing conflict:** July 2026 Form 10-Q Exhibit 10.1 is the stock incentive plan, not a credit amendment (`lear-2026jul4_ex101.htm`). No public support for alleged Q2 2026 credit amendment (RESEARCH_CONTRACT; RESEARCH_PUBLIC_FILINGS).
+- **Formal-certification limitation:** No supplied Responsible Officer compliance certificate, debt reconciliation, completed cash legal analysis, or lender-certified EBITDA reconciliation (D00, D07, D09–D10; agreement §6.2(a)).
+
+### E01–E13 ledger
+“Eligible cash” below is the presently supportable contractual deduction, subject to continuing cash-equivalent/unencumbered status. Ratios are normalized arithmetic only, assuming D07 gross debt is CTFD before cash netting.
+
+| ID | Debt / circulated EBITDA / book cash | Supported eligible cash | Normalized EBITDA / issues | Illustrative CTFD / ratio | Holiday / internal cash evidence |
+|---|---:|---:|---|---|---|
+| E01 | 6,250 / 1,700 / 1,300 | 750 (D02; $850 confirmed, cap) | 1,700 circulated; no adjustment record | 5,500 / 3.24x | No election asserted (D03). Book cash exceeds $1,000m; policy cash basis not defined. |
+| E02 | 6,600 / 1,700 / 1,000 | 500 (D02) | 1,700 circulated | 6,100 / 3.59x | No election asserted. $300 pledged, $200 outside restricted group. Book cash equals $1,000m. |
+| E03 | 6,800 / 1,659.2 / 1,109.3 | 750 (D02) | 1,659.2 circulated | 6,050 / 3.65x | D03: $1,310 consideration; signed letter, Agent delivery confirmation, description, pro forma package; other prerequisites stated satisfied. Holiday conditionally supportable, subject to authentication/pro forma/prior-election verification. |
+| E04 | Same as E03 | 750 | 1,659.2 circulated | 6,050 / 3.65x | D03: internal request only; no signed outgoing letter; delivery unresolved. **UNDETERMINED**. |
+| E05 | Same as E03 | 750 | 1,659.2 circulated | 6,050 / 3.65x | D03: signed but undelivered letter; bank record says notice not transmitted. Holiday unavailable on supplied evidence. |
+| E06 | 6,750 / 1,450 / 900 | 750 (D02) | D04: $200 net qualifying transition/restructuring potentially supportable; $30 legal/financing fees conditionally eligible. Working EBITDA 1,650 excluding fees / 1,680 including fees; not 1,740. | 6,000 / 3.64x or 3.57x | No election asserted. Book cash $900, below internal floor. |
+| E07 | 6,700 / 1,750 / 1,050 | 750 (D02) | D05 LTM bridge: 1,750 – 850 + 780 = **1,680**; annual 1,750 is not supported as interim LTM. | 5,950 / 3.54x | No election asserted. Book cash above $1,000m. |
+| E08 | 6,400 / 1,750 / 1,000 | 200 (D02) | 1,750 circulated | 6,200 / 3.54x | No election asserted. $450 pending legal/encumbrance review; $350 excluded. Book cash equals $1,000m. |
+| E09 | 6,100 / 1,750 / 1,000 | 200 (D02) | 1,750 circulated | 5,900 / 3.37x | No election asserted. Same pending/excluded cash as E08. |
+| E10 | 3,369.95 / 1,421.3915 / 610.86278125 | 610.86278125 (D02) | 1,421.3915 circulated | 2,759.0872 / 1.94x | No election asserted. Book cash below internal floor. |
+| E11 | 6,850 / 1,490 / 880 | 560 (D09) | D10: $170 net restructuring/transition potentially eligible; $25 fees conditionally eligible. Working EBITDA 1,660 / **1,685**. | 6,290 / 3.73x using 1,685 | D10: $700 consideration but signed bank record says no Holiday notice. Holiday unavailable on supplied evidence. $140 pending, $180 excluded; book cash $880. |
+| E12 | 7,020 / 1,800 / 1,100 | 680 (D09) | D10 interim LTM: 1,800 – 900 + 880 = **1,780**. | 6,340 / 3.56x | $620 acquisition; unsigned draft, no Agent receipt, external reconciliation open. Holiday **UNDETERMINED**. Book cash above $1,000m. |
+| E13 | 5,800 / 1,580 / 990 | 350 (D09) | 1,580 circulated | 5,450 / 3.45x | D10: no Holiday elected. $250 pending; $390 excluded. Book cash below $1,000m. |
+
+### Cash and EBITDA evidence qualifications
+- D02/D09 classify cash location; they do not certify contractual Cash Equivalent status or completed legal-perimeter/pledge analysis.
+- For E08/E09 and E11–E13, pending cash remains unresolved; no basis supplied to credit it under adverse treatment.
+- D07’s $18m anticipated TargetCo synergies are not incorporated into a borrower-certified package. Agreement evidence does not establish forward-looking synergies as permitted EBITDA (D00, D07; RESEARCH_EBITDA).
+- Acquisition-financing-proceeds netting is distinct from ordinary cash netting and requires a written Material Acquisition Indebtedness Notice and timing/proceeds evidence; none supplied for these post-closing calculations (§1.1; RESEARCH_CONTRACT).
+
+## E11 financing structures A–D
+Applies only to E11; mutually exclusive (D11). Sponsor retained cash is stipulated verified unrestricted borrower/restricted-group cash; pending $140m remains unresolved.
+
+Conditional assumptions reflected below: E11 debt is CTFD pre-netting; exclude pending cash; EBITDA $1,685; 3.50x limit; policy cash measured using book cash plus retained sponsor cash.
+
+| Option | Debt repayment / retained cash | Eligible cash deduction | Illustrative CTFD | 3.50x headroom | Book cash for policy |
+|---|---:|---:|---:|---:|---:|
+| A | 400 / 0 | 560 | 5,890 | +7.5 | 880 |
+| B | 0 / 600 | 750 cap | 6,100 | -202.5 | 1,480 |
+| C | 450 / 150 | 710 | 5,690 | +207.5 | 1,030 |
+| D | 200 / 400 | 750 cap | 5,900 | -2.5 | 1,280 |
+
+- Under these conditional inputs, only **C** meets both the $1,000m cash screen and $200m headroom target. This is arithmetic, not a completed contractual conclusion.
+- The 8.0x internal interest-coverage screen is **UNDETERMINED**: no interest-expense measure is supplied (D06, D09–D12).
+
+## E11 minimum sponsor funding: conditional expression
+Using the same adverse-but-supportable E11 assumptions:
+- Starting CTFD: $6,850 – $560 = **$6,290m**.
+- 3.50x capacity at EBITDA $1,685: **$5,897.5m**.
+- Contractual reduction needed: **$392.5m**.
+- Cash floor requires retained sponsor cash \(y\) of at least **$120m** if policy cash uses D09 book cash of $880m. This policy cash basis is not contractually defined.
+- With \(x\) repayment and \(y\) retained cash, leverage reduction is \(x+\min(y,190)\), because contractual cash netting reaches its $750m cap after $190m retained cash.
+
+Accordingly:
+- **Compliance plus $1,000m cash:** conditional minimum total new funding **$392.5m**, e.g., \(x=272.5,\ y=120\).
+- **Plus $200m headroom:** conditional minimum **$592.5m**, e.g., \(x=472.5,\ y=120\).
+- These amounts remain contingent on debt being qualifying CTFD, EBITDA add-backs satisfying factual predicates, cash treatment, and effectiveness/permissibility of repayment.

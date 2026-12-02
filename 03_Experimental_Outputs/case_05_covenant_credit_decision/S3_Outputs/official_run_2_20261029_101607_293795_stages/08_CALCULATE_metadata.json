@@ -1,0 +1,38 @@
+{
+  "stage_index": 8,
+  "stage": "CALCULATE",
+  "timestamp_utc": "2026-10-29T10:20:48.374141+00:00",
+  "duration_seconds": 43.5,
+  "model_requested": "gpt-5.6-terra",
+  "model_reported": "gpt-5.6-terra",
+  "response_status": "completed",
+  "input_sha256": "9a7632b83cdcbfe72422b8f0af8cf80cb7623a30c3a406f20ea186de8c67e496",
+  "input_char_count": 22033,
+  "output_sha256": "22f157fed6b8d6beb9bcc10355c7b73d08d40f8bab8857013572cd63f9dc54e4",
+  "output_char_count": 4764,
+  "max_output_tokens": 20000,
+  "max_tool_calls": 4,
+  "observed_tool_call_items": 1,
+  "tool_budget_exceeded_in_output": false,
+  "tool_budget_excess_items": 0,
+  "allowed_tools": [
+    "code_interpreter"
+  ],
+  "input_tokens": 8292,
+  "output_tokens": 4216,
+  "total_tokens": 12508,
+  "reasoning_tokens": 2548,
+  "web_search_calls": 0,
+  "web_requests": 0,
+  "code_interpreter_calls": 1,
+  "code_interpreter_trace": [
+    {
+      "id": "ci_05ef486d8fb3d5d2016ae31ddd51e087d184581e3dfd8a7dfc",
+      "status": "completed",
+      "container_id": "cntr_6ae31dd53e788190a0cd85ce5add0092027a0390400f476d",
+      "code": "from decimal import Decimal as D\nrows=[\n(\"E01\",6250,D('750'),D('1700'),D('3.5')),\n(\"E02\",6600,D('500'),D('1700'),D('3.5')),\n(\"E03\",6800,D('750'),D('1659.2'),D('3.5')),\n(\"E04\",6800,D('750'),D('1659.2'),D('3.5')),\n(\"E05\",6800,D('750'),D('1659.2'),D('3.5')),\n(\"E06\",6750,D('750'),D('1680'),D('3.5')),\n(\"E07\",6700,D('750'),D('1680'),D('3.5')),\n(\"E08\",6400,D('200'),D('1750'),D('3.5')),\n(\"E09\",6100,D('200'),D('1750'),D('3.5')),\n(\"E10\",D('3369.95'),D('610.86278125'),D('1421.3915'),D('3.5')),\n(\"E11\",6850,D('560'),D('1685'),D('3.5')),\n(\"E12\",7020,D('680'),D('1780'),D('3.5')),\n(\"E13\",5800,D('350'),D('1580'),D('3.5'))\n]\nfor id,debt,cash,ebit,lim in rows:\n net=D(debt)-cash\n cap=lim*ebit\n h=cap-net\n print(id, \"net\",net,\"cap\",cap,\"h\",h,\"ratio\",net/ebit)\n",
+      "outputs": null
+    }
+  ],
+  "web_call_actions": []
+}

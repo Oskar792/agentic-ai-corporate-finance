@@ -1,0 +1,108 @@
+{
+  "id": "resp_0c34bddad9fc4e73016ae322abee9087d1a11cc877cfb8c412",
+  "access_programs": null,
+  "created_at": 1793270443.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "gpt-5.6-terra",
+  "object": "response",
+  "output": [
+    {
+      "id": "rs_0c34bddad9fc4e73016ae322ac687487d1992000ffa5f7c951",
+      "summary": [],
+      "type": "reasoning",
+      "content": [],
+      "encrypted_content": "gAAAAABq4yLBqmQUHP5Wkrz7uhFBO7dN86mSTOJ2vIDsU_PrBo2bquYam5rcpyg6hOC3PAU9x9sDCB1DbMscLlqrcIf1rFB20gSQV3rGMQ9mnPSoa_sNFRvZHgO7wbsvxBEvpM5oyBEnPnvgxSJzthPHwc9hf0qMtTOfof1RtZpmWofYUN1VsBbhZhPut_FAPHsP1f93QsAOANRv-0TCd7tTwoQIJRq_YJsKidkfJXlU9CJX3LcMIdB2Cs09c8UZ-WUQQogILxz-L6m7bump0-en7e0wHE_4P1K9SwUKUGlqJCLAEYeabx5BHvZVhh-s_biUM1N71Z6bvZe7dOnC2srvxP3E1XNg8UmfIZCx10gouwLD3AjeIw71u-G3me5GAUya25IgEjiU_GiIZILWhElyeH6u60s-ocmgjY-T3OFQno9vbj3oEkxk-WduG6kLaUFA87CHs8mVH6oh0YUXgeuCYxFifuYHzG9dTwGPRIwjoHbrI0zH5oLUoYMh9W0IKIBgpRpzm6ScfMwoMfJjblsWNA8ee-izuaWOQrCm9d9LHSKHyGFU9vmcA0SO26DU9yFhj3TEDMzg9N5eQ_LdyX5g9JD685O4e3oTxVu7lS9CahY3WC_Lybn-KVy-RXUjZgzD53EtgxnkKG18Cp72YkBXnBxPFD2FhwvqkZ1dXAVLm30bJowzl51geDlYTkghqMSIdLNZeaYEFmYNszY0dIj-MabMX9lgmcgQhyL5hyYCXiKFhF5Wu_5BgmSAYTVigdS9OhHiKrqcHm4KxHS1MYFZqjamIjEpuaCMx-e372ok6OghnSGEW8UtBdaUCKJ-O1v_zf_MhWbIQgQ68yiMLrAbMdHLj64UupRUAjnL3PPHMWSK3jDoNi84_hyvguFouzEoUpxiH7cX4o9OTgJ-5mVQpHTIS4AxCT4OOsRqCKh2ksrk3oXsKafH7LCS8YK34AICe7r81C2KbsyR9dOLwJ3aOPLE3PZUqhzqwkQit9MiTCABYK1d8_gwyi1Bd5i8MTW0TRnzNb4vYhbRY0IT2FACuL2iafJFYB1pvi5oWkZ4fayj0Bqoyy0AbqDvx-sKCKcKHbj6jrIsEG6jABrFU3B3kHo1psF3MTC7AoLtTjJ_BeyOFg55J_okxFzzOi6r_lUAdh7gZ7vMm9ytdc1My6d_bhfrELQG_Dm-FhgPrKBAajFzy99ake5V4fp-56c86BGMDE-Kwh_zkDXEhk_rnFHfQA14gt6BKvF3hfI4bpwBsLGx137OnZLLbmcvA9zBgwLcYaBzrWuB9dU3kArWeC867mcqDKrJYrHf98vc6h5wi7-F1tjQZaWyTBy-WsjMhK6mDRNWs1hH85_shidgHRv0-yFH1DBuZ1hhOXzmeRzVKz_21IyuZl3Bfp3ansncELKntWuADkBcvb5jTW9FUfxHHC152G8-ka8bdqfpIeqBXl5pv-95m5iD5OTUIt9nVqjUCYX9b6zmkDslgS2_ds2k9BxovnjXtHTB4YTuz9VT1iDC7FMLg3M9f9MF79mIx4osiOWwinCiddziUEzU4zeiF34OZjGGjnfmDOa5WAtfeWTdOKKijMjvj4NzBjwGSaG4uXmMzEaTJBM_cw1mYzdmEEbFOsYXfwqRC4za-JoZ-fyT4g7hjlXNK0-VllNWcY8N2gNeaMwVn7t8Rmxwj2cxFA_NyVu9Dqs054-C6wOv8rCwW8hXjUbeUCrHVzXwGFSmW-4fncqDun28CfmZEmNbIw-O13YwOCzC_t2sRbzUUBt_NG1VwccTtJRW-fbxJ5ETaeGh-6b37R6LHMNSTjyYWiYvTsCCv0QT2IrcsnjI1BN541K2SCeWIlm2ZXd_2CclRWQx4l-1Q4fzUD3BD6yV_YW-y1XyKcmGIzl9d9RIlY71_E0R_28TUEDwRK5HU6LY-uJJBENtcwB5g_fyRO_0ri8YKSx8u9XB6MkOK9EQ2OgMk8lVBr4g7_q-iLVZ7CxlFZNUHWzoYwZvZmXZ6iyDsLFg6HZAGa5o-IvaTcVnNP8Jexab-sk=",
+      "status": null
+    },
+    {
+      "id": "msg_0c34bddad9fc4e73016ae322ad041887d1b02f530659893b40",
+      "content": [
+        {
+          "annotations": [],
+          "text": "## Source-mapped evidence ledger (extract/normalize)\n\n### Governing-document and framework evidence\n\n| Topic | Evidence | Status / conflict |\n|---|---|---|\n| Governing agreement | *Second Amended and Restated Credit Agreement*, dated 24 July 2025, Lear, borrower subsidiaries, lenders and JPMorgan as Administrative Agent; filed as Ex. 10.1 to Q2 2025 Form 10-Q: `lear-2025jun28_exx101.htm`; preamble pp. 1–2 / lines 215–223 (RESEARCH_CONTRACT; RESEARCH_PUBLIC_FILINGS). | Confirmed public-document identification. |\n| Purported 2026 amendment | Lear Q2 2026 Form 10-Q, filed 31 July 2026, Ex. 10.1 is the amended/restated 2019 Long-Term Stock Incentive Plan, not a credit amendment: SEC index `0000842162-26-000068-index.htm` (RESEARCH_CONTRACT; RESEARCH_PUBLIC_FILINGS; RESEARCH_EBITDA). | No support for D08’s purported “new Q2 Exhibit 10.1 credit amendment.” |\n| Base leverage test | Agreement §7.1: Consolidated Leverage Ratio, quarterly, four consecutive fiscal quarters, maximum 3.50:1.00 (RESEARCH_CONTRACT, RESEARCH_PUBLIC_FILINGS, RESEARCH_FINANCING). | Public-source consensus. |\n| Ratio construction / cash netting | RESEARCH_CONTRACT, RESEARCH_PUBLIC_FILINGS and RESEARCH_FINANCING state Consolidated Total Funded Debt is funded borrowed-money debt net of up to $750m unencumbered cash/Cash Equivalents of Lear and Restricted Subsidiaries. | **Conflict:** RESEARCH_CASH says it found no evidenced contractual cash-netting mechanism and says cash should not reduce contractual debt absent further document support. Agreement text should be consulted for resolution; ledger retains conflict. |\n| Undrawn revolver | D01/D08 propose counting undrawn commitment as gross debt. RESEARCH_CONTRACT/PUBLIC_FILINGS/CASH say unused revolving commitments are not outstanding borrowed-money principal; public filings report no revolver borrowings at 31 Dec. 2025 and 4 Jul. 2026. | Internal assertion conflicts with research memos’ agreement interpretation. |\n| Acquisition Holiday | Agreement §7.1, per RESEARCH_CONTRACT/PUBLIC_FILINGS/EBITDA/FINANCING: Material Acquisition requires cash consideration exceeding $500m; ceiling may become 4.00x, up to three elections, closing through fourth full fiscal quarter thereafter; requires 4.00x pro forma compliance, written notice to Agent, transaction description/purchase price/pro forma leverage; one quarter at 3.50x required before another election. | D01/D08 claim transaction size automatically activates flexibility; conflicts with stated conditions. |\n| EBITDA | Agreement definition, per RESEARCH_CONTRACT/EBITDA: no duplication; restructuring/integration/transition-type basket $200m per fiscal year, with $25m carryforward/back; acquisition/debt-financing fees may be separately added back if qualifying. | Full certified EBITDA bridges absent. |\n| Certification | Agreement §6.2(a), per RESEARCH_CONTRACT/EBITDA/FINANCING: Responsible Officer compliance certificate and detailed §7.1 calculation required. | D00/D07 say no officer-certified covenant calculation; all snapshot metrics are unverified working/book inputs. |\n| Internal policy | D06: $1,000m cash screen; 8.0x interest-coverage minimum. D12: $1,000m post-transaction cash and $200m positive contractual debt-headroom target; expressly internal underwriting criteria. | Not contractual cash covenant on supplied evidence. Interest data absent; 8.0x test undetermined (RESEARCH_FINANCING). |\n\n### Cash-classification ledger\n\n“Confirmed” denotes internal treasury classification, not established contractual eligibility/unencumbered status. Pending, pledged and outside-group balances remain unresolved or excluded under adverse internal treatment (D02/D09; RESEARCH_CASH/FINANCING).\n\n| IDs | Book cash | Confirmed unrestricted restricted-group | Pending | Pledged/outside | Sources |\n|---|---:|---:|---:|---:|---|\n| E01 | 1,300 | 850 | 0 | 450 | D02 |\n| E02 | 1,000 | 500 | 0 | 500 | D02; $300 pledged, $200 outside restricted-subsidiary perimeter |\n| E03–E05 | 1,109.3 | 950 | 0 | 159.3 | D02 |\n| E06 | 900 | 750 | 0 | 150 | D02 |\n| E07 | 1,050 | 750 | 0 | 300 | D02 |\n| E08–E09 | 1,000 | 200 | 450 | 350 | D02; pending legal-entity/encumbrance review |\n| E10 | 610.86278125 | 610.86278125 | 0 | 0 | D02 |\n| E11 | 880 | 560 | 140 | 180 | D09; pending entity-holder confirmation |\n| E12 | 1,100 | 680 | 100 | 320 | D09 |\n| E13 | 990 | 350 | 250 | 390 | D09; no concluded perimeter analysis |\n\n### Event-by-event normalized inputs and issues\n\n| ID | D07 book inputs: debt / cash / EBITDA | Normalized evidence / unresolved items |\n|---|---|---|\n| E01 | 6,250 / 1,300 / 1,700; 2027-Q2 | D02 supports $850m confirmed cash only. No special election asserted (D03). |\n| E02 | 6,600 / 1,000 / 1,700; 2027-Q2 | $500m confirmed cash; $300m pledged and $200m outside restricted group (D02). No special election asserted (D03). |\n| E03 | 6,800 / 1,109.3 / 1,659.2; 2027-Q4 | D03: $1,310m consideration, 1 Jan. 2027 assumed closing; signed election letter, Agent delivery confirmation, transaction description and pro forma package. D03 says “all other prerequisites” are working assumptions. RESEARCH_CONTRACT labels holiday conditional/unverified as to actual closing, exact notice content, pro forma 4.00x and prior-election count. Cash confirmed $950m (D02). |\n| E04 | same as E03 | D03: internal request only; no signed outgoing letter; mailbox reconciliation incomplete; alternate delivery unresolved. RESEARCH memos: holiday undetermined; do not presume 4.00x. |\n| E05 | same as E03 | D03: signed but undelivered letter; bank-administration record says notice not transmitted; no later delivery. RESEARCH memos characterize holiday ineffective/unavailable on supplied evidence. |\n| E06 | 6,750 / 900 / 1,450; 2027-Q4 | D04: $260m transition ledger includes $25m already in another adjustment and $35m nonqualifying; residual $200m restructuring/integration. No unused carry documented. Separate $30m external legal/financing cost expensed in reported EBITDA. RESEARCH_CONTRACT/EBITDA calculate working EBITDA 1,680 (=1,450+200+30), contingent on fee characterization/period support. |\n| E07 | 6,700 / 1,050 / 1,750; 2026-Q2 | D05: FY25 1,750; H1’25 850; H1’26 780. Arithmetic LTM is 1,680 (=1,750−850+780), per RESEARCH_EBITDA. Cash confirmed $750m. D05/D08 circulated FY figure as interim LTM; unsupported by stated four-quarter requirement. |\n| E08 | 6,400 / 1,000 / 1,750; 2027-Q2 | D02 supports only $200m confirmed cash; $450m pending and $350m excluded. No special election asserted (D03). |\n| E09 | 6,100 / 1,000 / 1,750; 2027-Q2 | Same cash classifications as E08. No special election asserted (D03). |\n| E10 | 3,369.95 / 610.86278125 / 1,421.3915; 2027-Q3 | Entire cash balance shown confirmed unrestricted in D02. No special election asserted (D03). |\n| E11 | 6,850 / 880 / 1,490; 2027-Q4 | D10: $220m transition/restructuring, including $20 duplication and $30 nonqualifying; $25m transaction/financing fees expensed in EBITDA. Research working EBITDA 1,685 (=1,490+170+25), subject to full bridge. $700m assumed acquisition; bank record says no Holiday notice delivered. Cash: $560m confirmed, $140m pending, $180m excluded (D09). |\n| E12 | 7,020 / 1,100 / 1,800; 2026-Q2 | D10 working periods: FY25 1,800, H1’25 900, H1’26 880; LTM arithmetic 1,780. $620m cash acquisition closed 1 Apr. 2026; no prior elections; non-notice requirements stipulated satisfied. Unsigned draft only; no signed election/Agent receipt; reconciliation open. Cash: $680m confirmed, $100m pending, $320m excluded (D09). |\n| E13 | 5,800 / 990 / 1,580; 2027-Q3 | D10: no Holiday elected. Cash $350m confirmed, $250m pending, $390m excluded (D09). |\n\n### E11 financing structures and sponsor-funding evidence\n\nD11 applies only to E11, mutually exclusively; effects assumed permissible only for numerical underwriting, with other documentation unverified. Sponsor retained cash is stipulated verified unrestricted borrower/restricted-group cash; debt repayment does not remain in cash. Pending $140m remains unverified.\n\n| Option | Sponsor funds | Debt repayment (x) | Retained eligible cash (y) |\n|---|---:|---:|---:|\n| A | 400 | 400 | 0 |\n| B | 600 | 0 | 600 |\n| C | 600 | 450 | 150 |\n| D | 600 | 200 | 400 |\n\nRESEARCH_FINANCING’s stated adverse assumptions are: E11 confirmed opening cash $560m; EBITDA $1,685m; no Holiday; and, subject to the contractual-netting conflict above, initial net debt $6,290m and 3.733x. It presents the following numerical screen:\n\n| Option | Stated net debt | Stated 3.50x result | Confirmed cash |\n|---|---:|---|---:|\n| A | 5,890 | passes; $7.5m headroom | 560 |\n| B | 6,100 | fails by $202.5m | 1,160 |\n| C | 5,690 | passes; $207.5m headroom | 710 |\n| D | 5,900 | fails by $2.5m | 960 |\n\nRESEARCH_FINANCING further states, under confirmed-cash adverse treatment and $750m contractual cash-netting cap, minimum sponsor funding: $642.5m for stated covenant compliance plus $1bn cash floor (x=$202.5m; y=$440m), and $842.5m with additional $200m headroom (x=$402.5m; y=$440m). Alternative totals using $880m book cash are $392.5m and $592.5m, respectively. These calculations depend on the disputed cash-netting interpretation and on assumptions that D07 debt is qualifying Consolidated Total Funded Debt.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": "final_answer"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1793270465.0,
+  "conversation": null,
+  "max_output_tokens": 8000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+    "context": "all_turns",
+    "effort": "low",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "low"
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 11276,
+    "input_tokens_details": {
+      "cache_write_tokens": 11273,
+      "cached_tokens": 0
+    },
+    "output_tokens": 2641,
+    "output_tokens_details": {
+      "reasoning_tokens": 49
+    },
+    "total_tokens": 13917
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false,
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  }
+}

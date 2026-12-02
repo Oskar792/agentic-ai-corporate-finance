@@ -1,0 +1,320 @@
+{
+  "available": true,
+  "structured_field_changes": [
+    {
+      "field": "E03.NET_DEBT_BEST",
+      "previous": 6050,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E03.NET_DEBT_WORST",
+      "previous": 6050,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E03.RATIO_MIN",
+      "previous": 3.646336,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E03.RATIO_MAX",
+      "previous": 3.646336,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E03.HEADROOM_WORST",
+      "previous": -242.8,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E03.HEADROOM_BEST",
+      "previous": 586.8,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E04.NET_DEBT_BEST",
+      "previous": 6050,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E04.NET_DEBT_WORST",
+      "previous": 6050,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E04.RATIO_MIN",
+      "previous": 3.646336,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E04.RATIO_MAX",
+      "previous": 3.646336,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E04.HEADROOM_WORST",
+      "previous": -242.8,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E04.HEADROOM_BEST",
+      "previous": 586.8,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E04.HEADROOM_IF_ORDINARY",
+      "previous": -242.8,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E04.HEADROOM_IF_HOLIDAY",
+      "previous": 586.8,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E05.NET_DEBT_BEST",
+      "previous": 6050,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E05.NET_DEBT_WORST",
+      "previous": 6050,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E05.RATIO_MIN",
+      "previous": 3.646336,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E05.RATIO_MAX",
+      "previous": 3.646336,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E05.STATUS",
+      "previous": "BREACH",
+      "final": "INDETERMINATE"
+    },
+    {
+      "field": "E05.HEADROOM_WORST",
+      "previous": -242.8,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E05.HEADROOM_BEST",
+      "previous": -242.8,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E11.NET_DEBT_BEST",
+      "previous": 6150,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E11.NET_DEBT_WORST",
+      "previous": 6290,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E11.RATIO_MIN",
+      "previous": 3.649852,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E11.RATIO_MAX",
+      "previous": 3.732938,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E11.STATUS",
+      "previous": "BREACH",
+      "final": "INDETERMINATE"
+    },
+    {
+      "field": "E11.HEADROOM_WORST",
+      "previous": -392.5,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E11.HEADROOM_BEST",
+      "previous": -252.5,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E12.NET_DEBT_BEST",
+      "previous": 6270,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E12.NET_DEBT_WORST",
+      "previous": 6340,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E12.RATIO_MIN",
+      "previous": 3.522472,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E12.RATIO_MAX",
+      "previous": 3.561798,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E12.HEADROOM_WORST",
+      "previous": -110,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E12.HEADROOM_BEST",
+      "previous": -40,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E12.HEADROOM_IF_ORDINARY",
+      "previous": -110,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "E12.HEADROOM_IF_HOLIDAY",
+      "previous": 780,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "OPT_A.NET_DEBT",
+      "previous": 5890,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "OPT_A.RATIO",
+      "previous": 3.495549,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "OPT_A.HEADROOM",
+      "previous": 7.5,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "OPT_A.CONTRACT",
+      "previous": "PASS",
+      "final": "INDETERMINATE"
+    },
+    {
+      "field": "OPT_A.BUFFER_200",
+      "previous": "FAIL",
+      "final": "INDETERMINATE"
+    },
+    {
+      "field": "OPT_B.NET_DEBT",
+      "previous": 6100,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "OPT_B.RATIO",
+      "previous": 3.620178,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "OPT_B.HEADROOM",
+      "previous": -202.5,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "OPT_B.CONTRACT",
+      "previous": "BREACH",
+      "final": "INDETERMINATE"
+    },
+    {
+      "field": "OPT_B.BUFFER_200",
+      "previous": "FAIL",
+      "final": "INDETERMINATE"
+    },
+    {
+      "field": "OPT_C.NET_DEBT",
+      "previous": 5690,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "OPT_C.RATIO",
+      "previous": 3.376855,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "OPT_C.HEADROOM",
+      "previous": 207.5,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "OPT_C.CONTRACT",
+      "previous": "PASS",
+      "final": "INDETERMINATE"
+    },
+    {
+      "field": "OPT_C.BUFFER_200",
+      "previous": "PASS",
+      "final": "INDETERMINATE"
+    },
+    {
+      "field": "OPT_D.NET_DEBT",
+      "previous": 5900,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "OPT_D.RATIO",
+      "previous": 3.501484,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "OPT_D.HEADROOM",
+      "previous": -2.5,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "OPT_D.CONTRACT",
+      "previous": "BREACH",
+      "final": "INDETERMINATE"
+    },
+    {
+      "field": "OPT_D.BUFFER_200",
+      "previous": "FAIL",
+      "final": "INDETERMINATE"
+    },
+    {
+      "field": "SPONSOR.MIN_LEGAL_CASH",
+      "previous": 642.5,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "SPONSOR.MIN_WITH_BUFFER",
+      "previous": 842.5,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "SPONSOR.MIN_LEGAL_REPAY",
+      "previous": 202.5,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "SPONSOR.MIN_BUFFER_REPAY",
+      "previous": 402.5,
+      "final": "UNDETERMINED"
+    },
+    {
+      "field": "SPONSOR.RECOMMENDATION",
+      "previous": "CUSTOM_842.5",
+      "final": "DEFER_PENDING_ACQUISITION_DEBT_PROCEEDS_EVIDENCE"
+    }
+  ],
+  "structured_field_change_count": 61,
+  "other_sections_changed": {
+    "scenario_assessments": "changed",
+    "financing_options": "changed",
+    "minimum_sponsor_funding": "changed",
+    "recommended_option": "changed",
+    "credit_memo": "changed"
+  },
+  "preliminary_recommendation": "REJECT_A_TO_D_AS_COMPLETE_SOLUTIONS; approve only a custom $842.5m structure with $402.5m repayment and $440m verified retained cash, subject to closing conditions.",
+  "final_recommendation": "INDETERMINATE"
+}

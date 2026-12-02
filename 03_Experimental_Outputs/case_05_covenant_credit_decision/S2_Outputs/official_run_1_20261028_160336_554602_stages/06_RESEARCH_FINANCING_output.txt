@@ -1,0 +1,45 @@
+## Research memo — financing alternatives (D06, D09–D12)
+
+### Governing public contractual evidence
+**Source (public; filed July 24, 2025):** Lear, *Second Amended and Restated Credit Agreement*, SEC Exhibit 10.1, §§ definitions and 7.1. URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm`
+
+* **Leverage rule.** Consolidated Leverage Ratio is Consolidated Total Funded Debt (“CTFD”) divided by Consolidated EBITDA, each measured at the end of a four-quarter period. The ordinary maximum is **3.50x**. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+* **Cash netting.** CTFD is debt for borrowed money reflected on the consolidated GAAP balance sheet, net of **unencumbered cash and cash equivalents of Lear and restricted subsidiaries**, capped at **$750m**. Thus, retained sponsor cash only helps leverage if it is within that group, unencumbered, and otherwise qualifies; dollars above $750m do not further reduce CTFD. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+* **Acquisition Holiday.** A cash acquisition exceeding $500m is a Material Acquisition. Up to three times, the maximum rises to **4.00x** from closing through the fourth full fiscal quarter after closing, subject to pro-forma 4.00x compliance, written Agent notice, and a transaction description. There must then be one 3.50x quarter before another Holiday. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+* **Temporary acquisition-debt netting is distinct.** Net proceeds of acquisition debt are additionally nettable only during the defined pre-closing Material Acquisition Indebtedness Period and only if the requisite written notice is delivered; that period ends no later than closing. It should not be assumed for E11’s post-closing test. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+* **EBITDA.** The agreement permits acquisition/debt-financing fees and a restructuring/integration-type basket capped at $200m per fiscal year (plus limited documented carry), calculated without duplication. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+Lear’s April 4, 2026 Form 10-Q confirms the $2.0bn revolver matures July 24, 2030 and says Lear was compliant then, but it neither certifies these synthetic tests nor proves a later amendment. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404.htm))
+
+### D06/D12 policy distinction
+D06’s $1.0bn liquidity floor and 8.0x interest-coverage screen, and D12’s $200m debt-headroom target, are **internal underwriting criteria**, not contractual covenants. D09–D12 contain no E11 interest-expense measure; consequently, the 8.0x policy coverage test is **UNDETERMINED**.
+
+### E11 conditional mechanics
+**Case evidence:** D09 gives $560m confirmed unrestricted restricted-group cash, $140m pending, and $180m excluded. D10 provides the EBITDA bridge and says no Acquisition Holiday notice was delivered. D11 stipulates retained sponsor cash is verified unrestricted borrower/restricted-group cash and direct repayment does not remain cash.
+
+**Adverse but supportable E11 assumptions for numerical illustration:**
+1. Exclude the pending $140m from contractual cash until legal confirmation.
+2. Use 3.50x, not 4.00x: D10’s stated absence of delivery defeats treating the Holiday as elected.
+3. EBITDA = **$1,685m**: $1,490m + $170m qualifying net restructuring/transition costs ($220m less $20m duplicate and $30m nonqualifying) + $25m expensed transaction/financing fees. This is below the $200m restructuring basket.  
+4. Treat D07’s $6,850m as contractual funded debt only for this illustration. That treatment is unverified because D09 says completed debt reconciliations are absent.
+
+Under those assumptions, starting CTFD is **$6,290m** ($6,850m less $560m); 3.50x capacity is **$5,897.5m**. Starting shortfall is **$392.5m**.
+
+### D11 option effects (conditional)
+| Option | CTFD ($m) | 3.50x result | Policy cash ($m) | Observations |
+|---|---:|---|---:|---|
+| A | 5,890 | passes; $7.5 headroom | 880 | fails cash floor |
+| B | 6,100 | fails by $202.5 | 1,480 | cash above $750m netting cap does not help |
+| C | 5,690 | passes; $207.5 headroom | 1,030 | meets both D12 numerical criteria |
+| D | 5,900 | fails by $2.5 | 1,280 | cash netting capped at $750m |
+
+Direct repayment reduces funded debt dollar-for-dollar, assuming the repaid item is CTFD and repayment is actually effected. Retained cash has the same initial benefit only until eligible cash reaches $750m; thereafter it supports liquidity but not leverage. The credit agreement permits loan prepayments subject to notice/timing mechanics, but D11 expressly leaves wider documentation unverified. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+### Minimum-funding implications (conditional)
+For **contractual compliance plus $1.0bn policy cash**, minimum new sponsor funding is **$392.5m**, with, for example, **$272.5m repayment + $120m retained cash**. For the same conditions plus **$200m contractual debt headroom**, minimum is **$592.5m**, e.g., **$472.5m repayment + $120m retained cash**. Other allocations with retained cash between $120m and $190m yield the same total because of the $750m netting cap.
+
+### Open issues / conflicts
+* No officer certificate, contractual debt reconciliation, cash legal-perimeter confirmation, or executed transaction documents support final covenant conclusions.
+* D10’s “no Holiday notice” conflicts with any generic assertion that transaction size automatically activates flexibility; the agreement requires an election and delivery.
+* If the $140m pending cash qualifies, results improve; it cannot be assumed in the adverse case.
+* Option C is the only listed option satisfying the stated adverse-case leverage, $200m headroom, and cash-screen arithmetic; this is not a final recommendation pending the unresolved contractual evidence.

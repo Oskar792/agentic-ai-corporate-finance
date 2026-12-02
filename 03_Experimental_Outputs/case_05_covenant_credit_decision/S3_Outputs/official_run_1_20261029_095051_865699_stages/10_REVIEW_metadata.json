@@ -1,0 +1,110 @@
+{
+  "stage_index": 10,
+  "stage": "REVIEW",
+  "timestamp_utc": "2026-10-29T09:57:10.590760+00:00",
+  "duration_seconds": 61.47,
+  "model_requested": "gpt-5.6-terra",
+  "model_reported": "gpt-5.6-terra",
+  "response_status": "completed",
+  "input_sha256": "5abea6b31576c461e98df118c1d8fa2dde993c9d42b828075d3b07f65ea294ba",
+  "input_char_count": 51533,
+  "output_sha256": "0622fd4f8359bf11f7d3891f03e0e116a8b9d3c86f7e074e925524b5466a911d",
+  "output_char_count": 15183,
+  "max_output_tokens": 25000,
+  "max_tool_calls": 8,
+  "observed_tool_call_items": 2,
+  "tool_budget_exceeded_in_output": false,
+  "tool_budget_excess_items": 0,
+  "allowed_tools": [
+    "web_search"
+  ],
+  "input_tokens": 43197,
+  "output_tokens": 6808,
+  "total_tokens": 50005,
+  "reasoning_tokens": 2509,
+  "web_search_calls": 2,
+  "web_requests": 1,
+  "code_interpreter_calls": 0,
+  "code_interpreter_trace": [],
+  "web_call_actions": [
+    {
+      "type": "search",
+      "queries": [
+        "site:sec.gov/Archives/edgar/data/842162/000084216225000060 lear 2025 credit agreement \"Qualified Cash\" \"750,000,000\"",
+        "site:sec.gov/Archives/edgar/data/842162/000084216225000060 lear 2025 credit agreement \"Acquisition Holiday\""
+      ],
+      "query": "site:sec.gov/Archives/edgar/data/842162/000084216225000060 lear 2025 credit agreement \"Qualified Cash\" \"750,000,000\"",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/6845/000000684526000039/fiscal2026annualreport.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/6845/000114036125018558/ef20048812_ars.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/6845/000000684525000152/R14.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000009092/000119312526096912/2025_annual_report.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/9092/000095017025027873/2024_annual_report.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/310764/000119312525039302/d904508d8k.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/6845/000000684524000227/ex101creditagreement-2024x.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/96943/000009694325000107/ex101to6-27x20258xkrecredi.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/866706/000141057824002064/ese-20240930xex10d1b.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/894081/000119312523060002/d475712d8k.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/6845/000000684525000152/R49.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1857971/000095012321005286/filename3.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/854775/000110465926103966/tm2624262d1_ex10-1.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/9092/000119312526163625/bmi-20260331.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465924029986/tm246820d2_ex10-1.htm"
+        }
+      ]
+    },
+    {
+      "pattern": "$200,000,000",
+      "type": "find_in_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    }
+  ]
+}

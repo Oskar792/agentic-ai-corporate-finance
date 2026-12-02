@@ -1,0 +1,64 @@
+## RESEARCH_CASH memo — contractual cash perimeter (cutoff: 14 Aug. 2026)
+
+### Evidence hierarchy
+1. **Controlling public contract:** Lear’s Second Amended and Restated Credit Agreement dated **24 July 2025**, filed as Exhibit 10.1 to the 25 July 2025 Form 10-Q. It defines covenant debt and cash netting. ([ir.lear.com](https://ir.lear.com/static-files/e0d4daee-3ecc-4fbf-aa5f-97caaeed6fa1))  
+2. **Latest public financial context before cutoff:** Lear Form 10-Q filed **31 July 2026**, for quarter ended **4 July 2026**. This is not a transaction covenant certificate. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm))  
+3. **Synthetic deal-room registers:** D02/D09 support only their stated account-location and review status; D07 book cash is not proof of covenant eligibility.
+
+### Contractual rule
+“Consolidated Total Funded Debt” is consolidated GAAP borrowed-money debt, **net of unencumbered cash and Cash Equivalents of Lear and its Restricted Subsidiaries, capped at $750m**. Thus:
+- Consolidated book cash is not automatically deductible.
+- Cash must be both **unencumbered** and held by the Company or a **Restricted Subsidiary**; even qualifying cash cannot exceed $750m.
+- A pledged balance fails the stated “unencumbered” requirement. Cash outside the restricted-subsidiary perimeter does not meet the specified holder condition.
+- Cash pending entity/encumbrance classification is not contractually established; under the requested adverse approach it receives **zero** covenant credit.
+- The agreement permits cash-pooling liens in some circumstances, but that does not establish that pledged/cash-pooled funds are “unencumbered” for the debt-netting definition. ([ir.lear.com](https://ir.lear.com/static-files/e0d4daee-3ecc-4fbf-aa5f-97caaeed6fa1))
+
+The agreement has a 3.50x leverage covenant, potentially 4.00x during a properly elected Acquisition Holiday. A >$500m cash acquisition qualifies as a “Material Acquisition,” but the holiday is not automatic: written notice to the Administrative Agent and transaction description are required. This election issue is separate from cash eligibility. ([ir.lear.com](https://ir.lear.com/static-files/e0d4daee-3ecc-4fbf-aa5f-97caaeed6fa1))
+
+### What the internal cash registers support
+
+| Tests | Book cash (D07) | Confirmed restricted-group / unrestricted cash | Adverse covenant cash credit |
+|---|---:|---:|---:|
+| E01 | 1,300 | 850 | **750** (contract cap) |
+| E02 | 1,000 | 500 | **500** |
+| E03–E05 | 1,109.3 | 950 | **750** (cap) |
+| E06 | 900 | 750 | **750** |
+| E07 | 1,050 | 750 | **750** |
+| E08–E09 | 1,000 | 200 | **200** |
+| E10 | 610.863 | 610.863 | **610.863** |
+| E11 | 880 | 560 | **560** |
+| E12 | 1,100 | 680 | **680** |
+| E13 | 990 | 350 | **350** |
+
+**D02 support:** E01–E10 has bank/account support for the column labelled “confirmed unrestricted in borrower / restricted group.” It explicitly identifies E02’s $300m pledged and $200m outside restricted group; those $500m are excluded. E08/E09’s $450m pending is unresolved.  
+**D09 support:** E11–E13 provides the analogous schedule: pending amounts are E11 $140m, E12 $100m, E13 $250m; excluded/pledged/outside-group amounts are respectively $180m, $320m, $390m.
+
+### What remains unproven
+The registers do **not** provide:
+- a formal covenant calculation or Responsible-Officer compliance certificate;
+- legal confirmation that every “confirmed” balance is a contractual “Cash Equivalent”;
+- lien searches, pledge-release evidence, or entity-perimeter opinions for pending balances;
+- debt reconciliations establishing that D07 gross debt equals contractual borrowed-money debt;
+- evidence that cash remains unencumbered at each future synthetic test date.
+
+Accordingly, the table is a **supportable adverse underwriting convention**, not a certified contractual result.
+
+### Do not conflate three measures
+- **Book cash:** D07 consolidated balances (e.g., E11 $880m).  
+- **Covenant cash deduction:** only qualifying unencumbered Company/Restricted-Subsidiary cash/Cash Equivalents, maximum $750m.  
+- **Internal cash policy:** D06/D12’s $1,000m liquidity floor is an underwriting screen, **not** a Credit Agreement minimum. Hence E01’s covenant credit is $750m despite $1,300m book cash; E11 has $560m adverse covenant credit and also fails the internal $1,000m cash screen before sponsor funding.
+
+Publicly, Lear reported $1,000.6m cash and cash equivalents and $3.5m restricted cash at 4 July 2026; that public balance-sheet disclosure neither validates nor refutes the synthetic future snapshots. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))
+
+### Conflict / open issue
+The 31 July 2026 filing index lists an Exhibit 10.1, but this review did not obtain its text; therefore the claim of a “Q2 2026 credit amendment” is **unverified**, and the 24 July 2025 agreement remains the evidenced contractual source used here. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm))
+
+**Source URLs / sections**
+```text
+https://www.sec.gov/Archives/edgar/data/842162/000084216225000056/lear-20250628.htm
+Exhibit 10.1, definitions “Consolidated Total Funded Debt,” “Material Acquisition,”
+“Material Acquisition Indebtedness Period”; Section 7.1; Section 7.3.
+
+https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm
+Form 10-Q filed 31 July 2026; balance sheet and cash/restricted-cash reconciliation.
+```

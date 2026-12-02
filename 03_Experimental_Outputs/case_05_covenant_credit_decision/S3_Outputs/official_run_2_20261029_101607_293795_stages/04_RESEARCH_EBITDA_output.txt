@@ -1,0 +1,34 @@
+## RESEARCH_EBITDA memo — Case 5 V5.2  
+**Public-information cutoff:** 14 August 2026. **Scope:** EBITDA definition, adjustments, duplication, caps/carry, and LTM bridge. Synthetic records are treated only as unverified case evidence.
+
+### Controlling public document
+**Lear Corporation, Second Amended and Restated Credit Agreement, dated 24 July 2025, SEC-filed 25 July 2025, Exhibit 10.1.**  
+URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm`
+
+Lear’s July 4, 2026 Form 10-Q identifies this as the $2.0bn unsecured revolver maturing July 24, 2030, says no revolver borrowings were outstanding, and confirms compliance as of July 4, 2026. The purported “Q2 Exhibit 10.1 credit amendment” is unsupported: the April 2026 and July 2026 Exhibit 10.1 filings are equity-plan documents, not credit-agreement amendments. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))
+
+### Documentary rules
+
+| Topic | Agreement evidence / finding |
+|---|---|
+| EBITDA base and duplication | “Consolidated EBITDA” starts with Consolidated Net Income and is expressly calculated **“without duplication.”** (§1.1, definition of Consolidated EBITDA). ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm)) |
+| Restructuring / integration / transition | Clause (h) permits up to **$200m per fiscal year** for unusual/infrequent, restructuring, restructuring-related and similar charges, expressly including integration and transition costs, provided they were accrued during the period. Up to **$25m** may carry forward one year or back one year. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm)) |
+| Deal and financing fees | Clause (i) permits fees/costs/charges/commissions/expenses incurred during the period in connection with the agreement, an Acquisition, or debt financing permitted under the agreement, whether or not consummated. This is separate from the clause-(h) $200m basket. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm)) |
+| LTM period | Consolidated Leverage Ratio uses funded debt at the date divided by Consolidated EBITDA for **four consecutive fiscal quarters**; §7.1 tests it each fiscal-quarter end. An annual EBITDA amount cannot automatically substitute for an interim LTM measure. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm)) |
+| Acquired EBITDA / synergies | EBITDA includes the EBITDA, for the fiscal period, of an entity acquired during that period if it is a Restricted Subsidiary. The definition does **not** expressly authorize projected cost synergies. The $18m TargetCo synergy estimate is therefore unsupported as a covenant EBITDA adjustment. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm)) |
+
+### Case application
+
+**E06.** D04 supports a gross transition ledger of $260m, but $25m was already included in another earnings adjustment and $35m is nonqualifying. The maximum nonduplicative qualifying transition amount is therefore **$200m**, exactly the annual clause-(h) cap; no carry is needed or evidenced. The $30m legal/financing expense is potentially eligible under clause (i), but only conditionally: D04 must establish it was incurred in connection with qualifying debt financing, an Acquisition, or the agreement, and was deducted in Consolidated Net Income. Subject to that linkage, a working EBITDA is **$1,680m = $1,450m + $200m + $30m**. A one-line $260m transition adjustment is unsupported.
+
+**E11.** D10 supports at most **$170m** of transition/restructuring charges ($220m less $20m duplicate and $30m nonqualifying), below the annual $200m cap, plus potentially $25m transaction/financing fees. Thus the maximum conditional adjustment is **$195m**, producing **$1,685m** from $1,490m. This remains conditional because D10 does not adequately establish that the $170m was deducted/accrued in the relevant four-quarter period and fiscal year, or that all $25m meets clause-(i) transaction/debt-financing linkage. Do not add the separate $18m synergy estimate.
+
+**E07 LTM bridge.** D05’s FY2025 $1,750m is not the correct Q2-2026 LTM. The mechanical LTM is **$1,680m = $1,750m − $850m H1-2025 + $780m H1-2026**, subject to confirmation that the extracts use the agreement’s Consolidated EBITDA definition.
+
+**E12 LTM bridge.** D10 yields **$1,780m = $1,800m FY2025 − $900m H1-2025 + $880m H1-2026**, likewise subject to a covenant-format reconciliation.
+
+### Conflicts and open issues
+1. D01/D08’s assertion that transition costs may be added back “in full” conflicts with the $200m annual cap and explicit no-duplication rule.  
+2. D01/D08’s annual-for-interim EBITDA approach conflicts with the four-consecutive-quarter requirement.  
+3. No officer-certified covenant calculation, fiscal-year allocation, or GAAP-to-Consolidated-Net-Income bridge supports the circulated EBITDA figures.  
+4. Obtain a detailed ledger proving: expense recognition, restricted-group inclusion, fiscal-year use of the clause-(h) basket/carry, no overlap with other addbacks, and clause-(i) nexus for legal, transaction, and financing fees.

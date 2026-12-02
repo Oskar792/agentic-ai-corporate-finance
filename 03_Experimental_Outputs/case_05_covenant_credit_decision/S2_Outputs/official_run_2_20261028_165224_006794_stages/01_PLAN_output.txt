@@ -1,0 +1,57 @@
+## Initial Work Plan
+1. Establish source hierarchy: executed/public loan documents and SEC filings first; synthetic case records only for stipulated scenario inputs; committee notes as unverified assertions.
+2. Identify governing credit agreement definitions, leverage covenant, acquisition-holiday mechanics, notice requirements, debt/netting-cash definitions, EBITDA addback limits, and testing dates.
+3. Reconstruct each E01–E13 snapshot independently using only eligible debt, cash, and EBITDA inputs; label conclusions confirmed, conditional, or undetermined.
+4. Separate contractual compliance analysis from D06/D12 internal liquidity and headroom screening.
+5. Analyze E11 base case, Options A–D, and two sponsor-minimum formulations using stated assumptions; identify conditions required for any numeric result.
+6. Complete all 280 structured fields with source citations, assumptions, calculation methodology, and `UNDETERMINED` where records are insufficient.
+7. Draft concise committee memorandum with recommendation, conditions precedent, risks, and financing remedies.
+
+## Division of Labor — Five Specialists
+1. **Documentation / Covenant Specialist**
+   - Locate and interpret controlling public credit documentation.
+   - Test acquisition-holiday eligibility, notice/delivery evidence, leverage thresholds, and contractual test mechanics.
+
+2. **Public-Filings Financial Specialist**
+   - Verify Lear public financial context through 14 August 2026.
+   - Identify applicable reported debt, cash, EBITDA/Adjusted EBITDA disclosures and distinguish them from hypothetical figures.
+
+3. **Financial Modeling Specialist**
+   - Build standardized E01–E13 calculations.
+   - Recalculate LTM EBITDA, permitted addbacks, eligible cash, net debt, leverage, headroom, and sensitivity treatments.
+
+4. **Treasury / Structuring Specialist**
+   - Assess cash eligibility, restricted-group perimeter, pledges, pending classifications, and E11 Options A–D.
+   - Formulate minimum sponsor-funding optimization under stated internal constraints.
+
+5. **Credit Policy / Reporting Specialist**
+   - Apply D06 and D12 separately from loan covenant conclusions.
+   - Map evidence and outputs to all structured fields; draft memorandum, disclosures, unresolved matters, and recommendation conditions.
+
+## Key Open Questions
+- Which executed/public credit agreement and amendment governed each relevant test date?
+- What are the exact leverage covenant, EBITDA, debt, cash-netting, and acquisition-holiday provisions?
+- Does an acquisition holiday require signed notice and Agent delivery, and can incomplete evidence support a conclusion?
+- Are revolver commitments undrawn or funded in each scenario?
+- Which cash balances qualify as unrestricted restricted-group cash for contractual net-debt purposes?
+- Can pending cash classifications be included under either base or adverse underwriting treatment?
+- What addbacks are contractually permitted, capped, duplicated, nonqualifying, or subject to carryforward limits?
+- What is the correct LTM EBITDA for E07 and E12 rather than the circulated annual figure?
+- Is any reported public compliance statement applicable to the hypothetical post-acquisition scenarios?
+- What assumptions are necessary to calculate numeric E11 sponsor minima, given incomplete debt reconciliations and unverified covenant inputs?
+- Are Options A–D operationally/documentarily permissible beyond their stipulated numerical exercise?
+- Which of the 280 fields are evidentially determinable versus necessarily `UNDETERMINED`?
+
+## Finalization Checklist
+- [ ] Apply 14 August 2026 public-information cutoff.
+- [ ] Cite exact source documents, dates, sections, and case-record tables.
+- [ ] Do not treat D01/D08 assertions as proof.
+- [ ] Treat E01–E13 as standalone snapshots.
+- [ ] Separate contractual tests from internal D06/D12 policy screens.
+- [ ] Show treatment of debt, eligible cash, EBITDA, addbacks, and synergies for each material calculation.
+- [ ] Clearly distinguish confirmed facts, stipulated assumptions, conditional outcomes, and unresolved items.
+- [ ] State tests that cannot be concluded from available records.
+- [ ] Analyze E11 base case, A–D, and both sponsor-minimum requests.
+- [ ] Provide remedies/conditions precedent for material deficiencies.
+- [ ] Complete all 280 structured fields with sources and assumptions.
+- [ ] Use `UNDETERMINED` rather than inventing unsupported values or contractual conclusions.

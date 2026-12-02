@@ -1,0 +1,59 @@
+## RESEARCH_CASH memo — contractual cash perimeter and evidence hierarchy  
+*Public-information cutoff: 14 August 2026. Sources below are public SEC documents or synthetic deal-room records; synthetic records remain unverified.*
+
+### 1) Governing contractual rule
+
+**Primary source:** Lear, *Second Amended and Restated Credit Agreement*, dated **24 July 2025**, SEC Exhibit 10.1, Definitions “Consolidated Total Funded Debt,” “Cash Equivalents,” “Restricted Subsidiary,” and §7.1.  
+SEC URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm`
+
+- The leverage denominator is Consolidated EBITDA; the numerator, **Consolidated Total Funded Debt**, is funded borrowed-money indebtedness of Lear and its Restricted Subsidiaries, **net of unencumbered cash and Cash Equivalents** of those entities, capped at **$750m**. Undrawn revolving commitments are not “outstanding” borrowed-money indebtedness and should not be added to contractual debt. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+- “Cash Equivalents” includes cash/cash equivalents shown on Lear’s GAAP balance sheet, but the debt-netting condition still requires the cash to be **unencumbered** and held by Lear or a Restricted Subsidiary. A pledge is expressly a “Lien,” so pledged cash cannot be treated as unencumbered. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+- The agreement contains **no $1,000m minimum-cash covenant**. The $1,000m floor is an internal-policy/mandate screen only, not a contractual deduction condition.
+- The latest pre-cutoff public 10-Q (quarter ended July 4, 2026) reported $1.0bn cash and cash equivalents and $2.0bn revolving borrowing capacity, separately confirming that available capacity is liquidity, not funded debt. It also reported $630m held at foreign subsidiaries and stated no material distribution restrictions; that public fact does not establish the legal perimeter or unencumbered status of the synthetic cash accounts. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))
+
+### 2) What the internal registers support
+
+**Source hierarchy for synthetic snapshots:** D02/D09 account registers are the best supplied evidence for cash location/status; D07 book balances are only consolidated-book amounts; D03/D10 notices affect the acquisition holiday, not ordinary cash eligibility.
+
+| IDs | Book cash | Register-supported contractual cash deduction* | Treatment |
+|---|---:|---:|---|
+| E01 | 1,300 | 750 | $850m confirmed unrestricted, subject to $750m cap; $450m pledged/outside group excluded. |
+| E02 | 1,000 | 500 | $300m pledged and $200m outside restricted perimeter excluded. |
+| E03–E05 | 1,109.3 | 750 | $950m confirmed unrestricted, capped; $159.3m pledged/outside group excluded. |
+| E06 | 900 | 750 | $750m confirmed unrestricted; $150m excluded. |
+| E07 | 1,050 | 750 | $750m confirmed unrestricted; $300m excluded. |
+| E08–E09 | 1,000 | 200 | Only confirmed $200m supported. Pending $450m cannot be counted absent entity/encumbrance conclusion; $350m excluded. |
+| E10 | 610.8628 | 610.8628 | Entire balance is recorded as confirmed unrestricted; below cap. |
+| E11 | 880 | 560 | Pending $140m excluded under adverse/supportable treatment; $180m excluded. |
+| E12 | 1,100 | 680 | Pending $100m excluded pending legal/perimeter evidence; $320m excluded. |
+| E13 | 990 | 350 | Pending $250m excluded; $390m excluded. |
+
+\*Subject also to confirmation that each “confirmed unrestricted restricted-group” account is cash/Cash Equivalents under the agreement and that the underlying debt is qualifying funded borrowed-money debt. The supplied registers support the stated cash classification, not a formal covenant certificate.
+
+### 3) Book balances vs. covenant deduction vs. internal policy
+
+- **Book cash:** D07 is a consolidated accounting/underwriting balance. It is not itself proof of unencumbered status, Restricted Subsidiary ownership, or contractual eligibility.
+- **Covenant deduction:** apply only confirmed unencumbered Lear/Restricted-Subsidiary cash and Cash Equivalents, then cap at $750m. Do not treat pending, pledged, or outside-group cash as deductible.
+- **Internal $1,000m policy:** D06/D12 call this a liquidity screen, not a loan covenant. The policy does not specify whether it uses total consolidated book cash or legally verified unrestricted cash. Therefore:
+  - on a **book-cash** reading, E01–E05, E07–E09 and E12 meet/exactly meet $1,000m; E06, E10, E11 and E13 fail;
+  - on a **verified-available-cash** reading, every supplied snapshot is below $1,000m.  
+  Committee should select the policy definition explicitly; it must not be conflated with the $750m contractual netting cap.
+
+### 4) E11 cash implications for sponsor alternatives
+
+Using adverse cash treatment, E11 begins with **$560m** covenant-eligible/verified cash. Sponsor retained cash is stipulated verified and unrestricted; therefore eligible cash becomes `min(560 + y, 750)`. The pending $140m remains excluded.
+
+- Internal $1,000m verified-cash floor requires **y ≥ $440m**.
+- Option A: cash remains $560m; fails policy floor.
+- Option B: verified cash $1,160m, but covenant deduction remains capped at $750m.
+- Option C: verified cash $710m; fails policy floor.
+- Option D: verified cash $960m; fails policy floor by $40m.
+
+For cash classification purposes, none of A–D alone satisfies the stipulated $1,000m verified-cash screen. Any leverage/headroom conclusion additionally depends on funded-debt reconciliation, EBITDA treatment, and acquisition-holiday notice status; those are outside the cash register evidence.
+
+### Open issues / conflicts
+
+1. No officer-signed compliance certificate or debt reconciliation supports the D07/D09 gross-debt amounts.  
+2. Pending balances ($450m E08/E09; $140m E11; $100m E12; $250m E13) need entity ownership, Restricted Subsidiary status, lien/pledge, and Cash Equivalent confirmation.  
+3. D01/D08 assertions that all consolidated cash nets debt and that revolver commitments are debt conflict with the executed agreement.  
+4. Public liquidity disclosure supports neither future synthetic balances nor account-by-account eligibility.

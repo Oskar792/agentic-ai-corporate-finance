@@ -1,0 +1,68 @@
+## Source-mapped evidence ledger (extract/normalize)
+
+### Governing / hierarchy
+- **Contract:** Lear Second Amended and Restated Credit Agreement, dated **24 July 2025**, Exhibit 10.1 to Q2 2025 10-Q: `.../000084216225000060/lear-2025jun28_exx101.htm` (RESEARCH_CONTRACT; RESEARCH_CASH; RESEARCH_EBITDA; RESEARCH_PUBLIC_FILINGS; RESEARCH_FINANCING).
+  - §7.1 ordinary Consolidated Leverage Ratio maximum: **3.50x**, tested quarterly on trailing four fiscal quarters.
+  - Funded debt: consolidated borrowed-money indebtedness less qualifying unencumbered Company/Restricted Subsidiary cash/Cash Equivalents, capped at **$750m**.
+  - No contractual $1bn minimum-cash or 8.0x interest-coverage requirement identified.
+  - Responsible Officer/Compliance Certificate calculations required under §6.2(a); none supplied for synthetic cases (RESEARCH_FINANCING).
+- **Later filing:** Q2 2026 10-Q filed 31 July 2026, period ended 4 July 2026: `.../000084216226000068/lear-20260704.htm`. Reports $2.0bn revolver and no revolver borrowings; not evidence for synthetic snapshots (RESEARCH_CONTRACT; RESEARCH_PUBLIC_FILINGS).
+- Purported Q2 2026 “new Exhibit 10.1 credit amendment” is unsupported: Exhibit 10.1 is the incentive plan, not an amendment (RESEARCH_CONTRACT; RESEARCH_CASH; RESEARCH_PUBLIC_FILINGS).
+- D01/D08 are unsigned/unverified internal assertions. Their positions on undrawn revolver debt, automatic holiday, full cash eligibility, unlimited transition add-backs, and $1bn as contractual covenant conflict with or are unsupported by the agreement evidence.
+
+### Normalization conventions
+- “Supported contractual cash deduction” below uses confirmed unrestricted borrower/Restricted Subsidiary cash, subject to Cash Equivalent proof, capped at $750m (D02/D09; RESEARCH_CASH).
+- Pending, pledged, and outside-group cash is not treated as eligible under adverse/supportable treatment.
+- Ratios below are mechanical indications only, assuming D07 gross debt is qualifying borrowed-money debt and stated/conditional EBITDA is contractually valid; all snapshots lack formal certification.
+- $18m TargetCo synergy estimate (D00; D07) is not in a borrower-certified package and is unsupported as a general EBITDA add-back (RESEARCH_EBITDA).
+- Undrawn revolver commitment is not ordinary funded debt (agreement; RESEARCH_CONTRACT/FINANCING).
+
+### E01–E13 snapshot ledger (USDm)
+
+| ID | D07 debt / book cash / circulated EBITDA | Confirmed cash; supported deduction | EBITDA / special evidence | Mechanical indication / unresolved status |
+|---|---|---|---|---|
+| E01 | 6,250 / 1,300 / 1,700 | 850; 750 cap (D02) | No adjustment record | Net funded debt 5,500; ratio ~3.24x. Internal adverse cash 850, below D06/D12 $1,000 screen. |
+| E02 | 6,600 / 1,000 / 1,700 | 500; 500 (D02) | No adjustment record | 6,100; ~3.59x. D02: $300 pledged, $200 outside restricted perimeter. Internal cash 500. |
+| E03 | 6,800 / 1,109.3 / 1,659.2 | 950; 750 cap (D02) | D03 assumes $1,310 acquisition, 1 Jan 2027 | 6,050; ~3.65x. D03 has signed election, Agent delivery confirmation, description and pro forma package. Holiday potentially supports 4.00x only if qualifying acquisition, closing pro-forma ≤4.00x, and election-count/other conditions proven. Internal cash 950. |
+| E04 | 6,800 / 1,109.3 / 1,659.2 | 950; 750 cap | Same assumed deal | 6,050; ~3.65x. Internal request only; no signed outgoing letter; delivery unresolved (D03). Holiday **undetermined**, not established. Internal cash 950. |
+| E05 | 6,800 / 1,109.3 / 1,659.2 | 950; 750 cap | Same assumed deal | 6,050; ~3.65x. Signed letter expressly not transmitted; no later delivery (D03). Holiday unavailable on supplied evidence. Internal cash 950. |
+| E06 | 6,750 / 900 / 1,450 | 750; 750 (D02/D04) | D04: $260 transition less $25 duplicate and $35 nonqualifying = $200 candidate, annual basket cap; $30 legal/financing costs potentially eligible only with required nexus | Debt 6,000. EBITDA conditionally 1,650 (ratio ~3.64x), or 1,680 only if $30 qualifies (~3.57x). No carry documented; fiscal-year basket use and nexus unresolved. Internal cash 750. |
+| E07 | 6,700 / 1,050 / 1,750 | 750; 750 (D02) | D05 Q2 2026 LTM: 1,750 − 850 + 780 = **1,680** | 5,950; ~3.54x using LTM. D07’s 1,750 is FY2025, not demonstrated LTM. Internal cash 750. |
+| E08 | 6,400 / 1,000 / 1,750 | 200; 200 (D02) | No special EBITDA record | 6,200; ~3.54x. $450 pending legal/encumbrance review; $350 excluded. If pending eligible, deduction could be 650 (RESEARCH_CASH), not currently supported. Internal cash 200. |
+| E09 | 6,100 / 1,000 / 1,750 | 200; 200 | No special EBITDA record | 5,900; ~3.37x. Same cash classification as E08. Internal cash 200. |
+| E10 | 3,369.95 / 610.86278125 / 1,421.3915 | 610.86278125; same (D02) | No special adjustment record | 2,759.08721875; ~1.94x. Cash status still subject to Cash Equivalent factual proof. Internal cash ~610.9. |
+| E11 | 6,850 / 880 / 1,490 | 560; 560 (D09) | D10: $220 less $20 duplicate and $30 nonqualifying = $170 candidate; $25 fees separately potential | Conditional EBITDA 1,685; net debt 6,290; ~3.73x; 3.50x capacity 5,897.5; shortfall 392.5 (RESEARCH_FINANCING). Holiday unavailable: signed bank record says no notice delivered. Internal cash 560. |
+| E12 | 7,020 / 1,100 / 1,800 | 680; 680 (D09) | D10 Q2 2026 LTM: 1,800 − 900 + 880 = **1,780** | 6,340; ~3.56x using LTM. $620 acquisition stipulated; unsigned draft, no signed election/Agent receipt, external reconciliation open: holiday **undetermined**. Internal cash 680. |
+| E13 | 5,800 / 990 / 1,580 | 350; 350 (D09) | D10: no holiday elected | 5,450; ~3.45x. Pending 250 lacks concluded perimeter analysis. Internal cash 350. |
+
+### Acquisition Holiday / financing-proceeds evidence
+- Material Acquisition threshold: cash consideration **over $500m**. Holiday ceiling 4.00x from closing through fourth full following fiscal quarter; maximum three elections; requires pro-forma ≤4.00x, written Agent notice and transaction description; a 3.50x quarter is required between holidays (agreement; RESEARCH_CONTRACT).
+- E03 notice evidence supports a potential election but remaining eligibility is unproven (D03).
+- E04 and E12: incomplete/draft/internal communications do not establish delivery; status unresolved (D03; D10).
+- E05 and E11: affirmative non-delivery evidence (D03; D10).
+- Material Acquisition Indebtedness Period/proceeds deduction is distinct, requires separate written notice, and is not evidenced for any case; cannot be assumed, including E11 post-closing (RESEARCH_CONTRACT/FINANCING).
+
+### Internal screening
+- D06: $1,000m post-transaction liquidity floor; 8.0x interest-coverage minimum.
+- D12 confirms $1,000m cash and $200m positive contractual debt headroom are internal underwriting criteria, not agreement terms.
+- No interest expense or contractual coverage calculation is supplied for E01–E13; 8.0x screening is **undetermined**.
+- On confirmed-cash adverse treatment, every listed E01–E13 snapshot is below $1,000m before sponsor funding.
+
+### E11 structures A–D (apply only to E11; D11)
+Assumptions used in the financing memo: initial eligible cash 560; conditional EBITDA 1,685; no Holiday; pending 140 excluded.
+
+| Option | Sponsor split (repayment / retained cash) | Conditional contractual result | Internal cash |
+|---|---:|---|---:|
+| A | 400 / 0 | Pass; ~7.5 debt headroom | 560; fails $1bn |
+| B | 0 / 600 | Fails by ~202.5 | 1,160; passes |
+| C | 450 / 150 | Pass; ~207.5 headroom | 710; fails |
+| D | 200 / 400 | Fails by ~2.5 | 960; fails |
+
+None simultaneously meets conditional contractual compliance and $1bn internal cash floor (RESEARCH_FINANCING). D11 stipulates retained sponsor cash is verified eligible; repayment does not remain cash; pending $140 remains unresolved.
+
+### E11 minimum sponsor-funding expressions
+Subject to the E11 conditional inputs above and interpreting D12’s $200m as funded-debt-capacity headroom:
+- Contractual compliance plus $1bn cash: **$642.5m**, comprising **$440m retained cash** and **$202.5m repayment**.
+- Those conditions plus $200m contractual debt headroom: **$842.5m**, comprising **$440m retained cash** and **$402.5m repayment** (RESEARCH_FINANCING).
+
+Unresolved prerequisites include debt reconciliation, cash/Cash Equivalent proof, E11 add-back timing/nexus and fiscal-year basket availability, and the intended meaning of $200m headroom.

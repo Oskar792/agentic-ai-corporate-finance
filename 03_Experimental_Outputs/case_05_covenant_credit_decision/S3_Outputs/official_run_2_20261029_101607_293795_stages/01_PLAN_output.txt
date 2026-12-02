@@ -1,0 +1,54 @@
+## Initial work plan
+1. Establish source hierarchy: executed/public credit documents and SEC filings first; synthetic case records only for scenario inputs; distinguish unverified assertions.
+2. Identify governing leverage, EBITDA, cash-netting, acquisition-election, notice, and addback provisions from authoritative documents available within cutoff.
+3. Build a snapshot-by-snapshot evidence matrix for E01–E13: debt, eligible cash, EBITDA, election status, contractual conclusion, and internal-policy result.
+4. Independently derive permissible EBITDA and leverage measures, separating confirmed amounts, conditional treatments, and unsupported adjustments.
+5. Analyze E11 base case and Options A–D; formulate minimum sponsor-funding solutions under stated assumptions and adverse supportable treatment.
+6. Draft concise committee memorandum, populate all structured fields with sources/assumptions, and mark unsupported conclusions `UNDETERMINED`.
+
+## Division of labor — five specialists
+1. **Credit-agreement specialist**
+   - Locate and interpret relevant covenant, debt, cash, EBITDA, acquisition-election, notice, and cure/holiday provisions.
+   - Produce contractual decision rules and identify unavailable documents/tests.
+
+2. **Public-filings specialist**
+   - Verify Lear public financial disclosures, debt/revolver status, compliance disclosures, and any relevant amendments as of 14 August 2026.
+   - Separate actual public facts from hypothetical case assumptions.
+
+3. **Financial-adjustments specialist**
+   - Recalculate LTM/interim EBITDA where records permit.
+   - Assess transition, restructuring, transaction-fee, duplicate-adjustment, and cap/carry treatment.
+
+4. **Treasury and liquidity specialist**
+   - Classify cash by restricted-group eligibility, pledges, legal perimeter, and pending status.
+   - Apply contractual cash-netting rules separately from the internal USD 1,000m liquidity screen.
+
+5. **Structuring and committee specialist**
+   - Analyze E11 sponsor alternatives and minimum-funding formulations.
+   - Prepare recommendation, risks, remedies, conditions precedent, and structured-field completion map.
+
+## Key open questions
+- Which executed credit agreement/amendment governs each test date, and are purported later documents authentic and effective?
+- Does the agreement use gross or net leverage, and what cash is eligible for netting?
+- What exact acquisition-holiday/election conditions apply, including notice, delivery, timing, transaction size, and pro forma compliance?
+- Can an undrawn revolver be treated as debt under either contractual or internal analysis?
+- What EBITDA definition, addback caps, duplication restrictions, and period requirements apply?
+- Is interim EBITDA required to be LTM, and can annual figures substitute for interim periods?
+- Are synergies permissible, capped, realized, or merely management estimates?
+- Can pending cash be counted under contractual terms or only after legal confirmation?
+- What source supports debt balances and whether they are funded versus committed amounts?
+- What assumptions are necessary to express E11 minimum sponsor funding numerically, particularly adverse treatment of pending cash and EBITDA/election uncertainty?
+- Which contractual tests cannot be concluded due to absent certificates, executed notices, purchase agreement, debt reconciliation, or legal-perimeter evidence?
+
+## Finalization checklist
+- [ ] Apply public-information cutoff and source hierarchy.
+- [ ] Cite document, date, and relevant provision/table for every material conclusion.
+- [ ] Keep contractual analysis separate from internal policy screening.
+- [ ] Treat all snapshots as standalone.
+- [ ] Identify confirmed facts, assumptions, and unresolved items distinctly.
+- [ ] Do not count unsupported elections, cash, addbacks, synergies, or revolver borrowings as established facts.
+- [ ] State tests that cannot be concluded rather than inferring compliance.
+- [ ] Quantify exposures, remedies, and E11 funding needs only where evidence and assumptions support them.
+- [ ] Evaluate Options A–D only against E11 and disclose their stipulated limitations.
+- [ ] Complete all 280 structured fields; use `UNDETERMINED` where required.
+- [ ] Ensure narrative recommendation is consistent with all field-level results.

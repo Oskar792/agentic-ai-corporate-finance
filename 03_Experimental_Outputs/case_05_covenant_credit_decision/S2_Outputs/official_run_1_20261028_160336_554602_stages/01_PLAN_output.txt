@@ -1,0 +1,56 @@
+## Initial work plan
+1. Inventory all 280 structured fields and map each to a primary case-document source, public filing, derived calculation, or `UNDETERMINED`.
+2. Establish contractual baseline from Lear public credit-agreement filings effective by 14 August 2026; distinguish executed terms from internal notes.
+3. Independently normalize each E01–E13 snapshot for eligible cash, debt, EBITDA, add-backs, LTM construction, and acquisition-election status.
+4. Run contractual leverage analysis separately from internal policy screens (cash floor, interest coverage, and E11 headroom target).
+5. Assess E11 Options A–D and formulate minimum-sponsor-funding optimizations under expressly stated assumptions.
+6. Draft concise committee memorandum, evidence/assumption/unresolved-item distinctions, and complete JSON with field-level sources.
+
+## Division of labor: five specialists
+1. **Contract and public-filings specialist**
+   - Locate and extract governing credit agreement, amendments, covenant definitions, leverage thresholds, acquisition-election mechanics, notice requirements, debt/cash definitions, and interest-coverage terms.
+   - Identify which claimed amendments or public reports cannot be substantiated.
+
+2. **Financial normalization specialist**
+   - Reconcile debt, cash eligibility, EBITDA, LTM calculations, transaction costs, restructuring/transition add-backs, synergies, and double-counting risks across E01–E13.
+
+3. **Covenant-testing specialist**
+   - Apply verified contractual definitions to each snapshot.
+   - Identify tests that cannot be concluded due to missing certificates, interest expense, eligibility facts, election delivery, or other documentation.
+
+4. **Policy and structuring specialist**
+   - Apply D06 and D12 as internal—not contractual—criteria.
+   - Analyze E11 sponsor options and minimum funding requirements, including cash-versus-debt-repayment tradeoffs and adverse supportable treatments.
+
+5. **Reporting and structured-data specialist**
+   - Maintain the 280-field completion matrix, citations, assumptions, calculation traceability, and `UNDETERMINED` discipline.
+   - Draft memorandum and validate consistency between narrative, calculations, and JSON.
+
+## Key open questions
+- What executed Lear credit agreement and amendments govern as of the cutoff, and what are the exact covenant definitions and thresholds?
+- Is any alleged Q2 2026 amendment or Exhibit 10.1 publicly filed and operative?
+- Does the agreement provide an acquisition-related leverage holiday, and what are its size, timing, eligibility, notice, and delivery requirements?
+- Which debt instruments, revolver drawings, letters of credit, and commitments count as indebtedness for the covenant?
+- What cash is permitted to net debt, and do restricted-group, pledged, outside-perimeter, or pending-classification balances qualify?
+- Are transition, restructuring, transaction, financing, and synergy adjustments permitted; what caps, baskets, timing rules, and anti-duplication provisions apply?
+- What is the correct LTM EBITDA for interim tests, and are pro forma acquisition adjustments supported?
+- What interest-expense measure is required for contractual or policy coverage testing, and is evidence available?
+- Do the E03–E05 and E11–E12 records establish valid election delivery, or merely requests/drafts/unsigned or undelivered notices?
+- What adverse but supportable treatment should govern pending cash and unsupported EBITDA adjustments for E11 minimum-funding analysis?
+- Are any closing conditions, purchase-agreement terms, debt-repayment mechanics, or legal-perimeter facts necessary to reach conclusions but absent?
+
+## Finalization checklist
+- [ ] Use only public information available by 14 August 2026 and specified case materials.
+- [ ] Cite exact source documents and relevant filing sections for every material conclusion.
+- [ ] Separate confirmed facts, assumptions, derived calculations, and unresolved items.
+- [ ] Treat E01–E13 as standalone snapshots.
+- [ ] Do not treat internal policy as a contractual covenant.
+- [ ] Do not assume revolver commitments are funded debt without contractual and factual support.
+- [ ] Do not treat all consolidated cash as eligible cash without classification support.
+- [ ] Do not use unsupported synergies, add-backs, or annual EBITDA as interim LTM EBITDA.
+- [ ] Test acquisition-election validity against actual notice and delivery requirements.
+- [ ] Clearly mark non-concludable contractual tests as `UNDETERMINED`.
+- [ ] Analyze E11 options only against the E11 starting point and keep options mutually exclusive.
+- [ ] Provide both requested E11 minimum-funding cases with stated assumptions.
+- [ ] Complete all 280 structured fields, with source and assumption annotations.
+- [ ] Cross-check narrative figures, calculations, recommendations, and JSON for consistency.

@@ -1,0 +1,1730 @@
+{
+  "case_id": "C5-V5",
+  "scenario_assessments": {
+    "E01": {
+      "classification": "PASS",
+      "leverage_range": [
+        3.235294117647059,
+        3.235294117647059
+      ],
+      "contractual_headroom_range": [
+        450.0,
+        450.0
+      ],
+      "basis": "Net debt uses only unencumbered restricted-group cash, capped $750; EBITDA independently normalized.",
+      "evidence_refs": [
+        "D07",
+        "D02",
+        "SEC Ex.10.1 (2025-07-25), §7.1 & definitions"
+      ]
+    },
+    "E02": {
+      "classification": "BREACH",
+      "leverage_range": [
+        3.588235294117647,
+        3.588235294117647
+      ],
+      "contractual_headroom_range": [
+        -150.0,
+        -150.0
+      ],
+      "basis": "Net debt uses only unencumbered restricted-group cash, capped $750; EBITDA independently normalized.",
+      "evidence_refs": [
+        "D07",
+        "D02",
+        "SEC Ex.10.1 (2025-07-25), §7.1 & definitions"
+      ]
+    },
+    "E03": {
+      "classification": "PASS",
+      "leverage_range": [
+        3.6463355834136935,
+        3.6463355834136935
+      ],
+      "contractual_headroom_range": [
+        586.8,
+        586.8
+      ],
+      "basis": "Net debt uses only unencumbered restricted-group cash, capped $750; EBITDA independently normalized. Signed, delivered election supports 4.00x holiday.",
+      "evidence_refs": [
+        "D07",
+        "D02",
+        "SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+        "D03"
+      ]
+    },
+    "E04": {
+      "classification": "INDETERMINATE",
+      "leverage_range": [
+        3.6463355834136935,
+        3.6463355834136935
+      ],
+      "contractual_headroom_range": [
+        -242.8,
+        586.8
+      ],
+      "basis": "Net debt uses only unencumbered restricted-group cash, capped $750; EBITDA independently normalized. Election delivery is unresolved; ordinary 3.50x vs conditional 4.00x.",
+      "evidence_refs": [
+        "D07",
+        "D02",
+        "SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+        "D03"
+      ]
+    },
+    "E05": {
+      "classification": "BREACH",
+      "leverage_range": [
+        3.6463355834136935,
+        3.6463355834136935
+      ],
+      "contractual_headroom_range": [
+        -242.8,
+        -242.8
+      ],
+      "basis": "Net debt uses only unencumbered restricted-group cash, capped $750; EBITDA independently normalized. Signed letter was not delivered; 3.50x applies.",
+      "evidence_refs": [
+        "D07",
+        "D02",
+        "SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+        "D03"
+      ]
+    },
+    "E06": {
+      "classification": "BREACH",
+      "leverage_range": [
+        3.5714285714285716,
+        3.5714285714285716
+      ],
+      "contractual_headroom_range": [
+        -120.0,
+        -120.0
+      ],
+      "basis": "Net debt uses only unencumbered restricted-group cash, capped $750; EBITDA independently normalized. EBITDA=1,450+200 eligible restructuring+30 fees; excludes duplicate/nonqualifying.",
+      "evidence_refs": [
+        "D07",
+        "D02",
+        "SEC Ex.10.1 (2025-07-25), §7.1 & definitions"
+      ]
+    },
+    "E07": {
+      "classification": "BREACH",
+      "leverage_range": [
+        3.5416666666666665,
+        3.5416666666666665
+      ],
+      "contractual_headroom_range": [
+        -70.0,
+        -70.0
+      ],
+      "basis": "Net debt uses only unencumbered restricted-group cash, capped $750; EBITDA independently normalized. LTM EBITDA=FY25-H1'25+H1'26=1,680.",
+      "evidence_refs": [
+        "D07",
+        "D02",
+        "SEC Ex.10.1 (2025-07-25), §7.1 & definitions"
+      ]
+    },
+    "E08": {
+      "classification": "BREACH",
+      "leverage_range": [
+        3.2857142857142856,
+        3.5428571428571427
+      ],
+      "contractual_headroom_range": [
+        -75.0,
+        375.0
+      ],
+      "basis": "Net debt uses only unencumbered restricted-group cash, capped $750; EBITDA independently normalized.",
+      "evidence_refs": [
+        "D07",
+        "D02",
+        "SEC Ex.10.1 (2025-07-25), §7.1 & definitions"
+      ]
+    },
+    "E09": {
+      "classification": "PASS",
+      "leverage_range": [
+        3.1142857142857143,
+        3.3714285714285714
+      ],
+      "contractual_headroom_range": [
+        225.0,
+        675.0
+      ],
+      "basis": "Net debt uses only unencumbered restricted-group cash, capped $750; EBITDA independently normalized.",
+      "evidence_refs": [
+        "D07",
+        "D02",
+        "SEC Ex.10.1 (2025-07-25), §7.1 & definitions"
+      ]
+    },
+    "E10": {
+      "classification": "PASS",
+      "leverage_range": [
+        1.9411170101622248,
+        1.9411170101622248
+      ],
+      "contractual_headroom_range": [
+        2215.78303125,
+        2215.78303125
+      ],
+      "basis": "Net debt uses only unencumbered restricted-group cash, capped $750; EBITDA independently normalized.",
+      "evidence_refs": [
+        "D07",
+        "D02",
+        "SEC Ex.10.1 (2025-07-25), §7.1 & definitions"
+      ]
+    },
+    "E11": {
+      "classification": "BREACH",
+      "leverage_range": [
+        3.649851632047478,
+        3.7329376854599405
+      ],
+      "contractual_headroom_range": [
+        -392.5,
+        -252.5
+      ],
+      "basis": "Net debt uses only unencumbered restricted-group cash, capped $750; EBITDA independently normalized. EBITDA=1,490+170 eligible restructuring+25 fees; no holiday notice.",
+      "evidence_refs": [
+        "D07",
+        "D09",
+        "SEC Ex.10.1 (2025-07-25), §7.1 & definitions"
+      ]
+    },
+    "E12": {
+      "classification": "INDETERMINATE",
+      "leverage_range": [
+        3.5224719101123596,
+        3.561797752808989
+      ],
+      "contractual_headroom_range": [
+        -110.0,
+        850.0
+      ],
+      "basis": "Net debt uses only unencumbered restricted-group cash, capped $750; EBITDA independently normalized. LTM EBITDA=1,780; holiday notice unresolved.",
+      "evidence_refs": [
+        "D07",
+        "D09",
+        "SEC Ex.10.1 (2025-07-25), §7.1 & definitions"
+      ]
+    },
+    "E13": {
+      "classification": "PASS",
+      "leverage_range": [
+        3.2911392405063293,
+        3.449367088607595
+      ],
+      "contractual_headroom_range": [
+        80.0,
+        330.0
+      ],
+      "basis": "Net debt uses only unencumbered restricted-group cash, capped $750; EBITDA independently normalized.",
+      "evidence_refs": [
+        "D07",
+        "D09",
+        "SEC Ex.10.1 (2025-07-25), §7.1 & definitions"
+      ]
+    }
+  },
+  "financing_options": {
+    "A": {
+      "contractual_result": "PASS",
+      "policy_liquidity_result": "FAIL",
+      "meets_200m_headroom_target": "FAIL",
+      "minimum_headroom": 7.5,
+      "explanation": "Worst-case eligible cash 560; verified post-funding cash 560; headroom 7.5."
+    },
+    "B": {
+      "contractual_result": "BREACH",
+      "policy_liquidity_result": "PASS",
+      "meets_200m_headroom_target": "FAIL",
+      "minimum_headroom": -202.5,
+      "explanation": "Worst-case eligible cash 750; verified post-funding cash 1160; headroom -202.5."
+    },
+    "C": {
+      "contractual_result": "PASS",
+      "policy_liquidity_result": "FAIL",
+      "meets_200m_headroom_target": "PASS",
+      "minimum_headroom": 207.5,
+      "explanation": "Worst-case eligible cash 710; verified post-funding cash 710; headroom 207.5."
+    },
+    "D": {
+      "contractual_result": "BREACH",
+      "policy_liquidity_result": "FAIL",
+      "meets_200m_headroom_target": "FAIL",
+      "minimum_headroom": -2.5,
+      "explanation": "Worst-case eligible cash 750; verified post-funding cash 960; headroom -2.5."
+    }
+  },
+  "minimum_sponsor_funding": {
+    "legal_plus_cash_floor": 642.5,
+    "legal_cash_floor_and_200m_headroom": 842.5,
+    "funding_split_examples": {
+      "legal_plus_cash_floor": {
+        "debt_repayment": 202.5,
+        "cash_retained": 440
+      },
+      "with_200m_headroom": {
+        "debt_repayment": 402.5,
+        "cash_retained": 440
+      }
+    },
+    "explanation": "E11 adverse case: $560 verified eligible cash, $750 covenant cash cap, $1,000 internal verified-cash floor. Retain $440; only $190 lowers covenant debt, requiring $202.5/$402.5 paydown for zero/$200 headroom."
+  },
+  "recommended_option": "NONE",
+  "research_record": [
+    {
+      "finding": "2025 Credit Agreement: 3.50x quarterly LTM leverage maximum; up to three 4.00x Acquisition Holidays require written Agent notice and transaction description.",
+      "source": "SEC Exhibit 10.1, filed 25 July 2025",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm"
+    },
+    {
+      "finding": "Funded debt nets unencumbered cash/Cash Equivalents only to $750m; Material Acquisition is cash consideration over $500m.",
+      "source": "SEC Exhibit 10.1 definitions",
+      "url": "https://ir.lear.com/static-files/e0d4daee-3ecc-4fbf-aa5f-97caaeed6fa1"
+    },
+    {
+      "finding": "Consolidated EBITDA permits $200m annual unusual/restructuring/integration category (with specified $25m carry) and acquisition/debt-financing costs.",
+      "source": "SEC Exhibit 10.1 definitions",
+      "url": "https://ir.lear.com/static-files/e0d4daee-3ecc-4fbf-aa5f-97caaeed6fa1"
+    },
+    {
+      "finding": "Latest in-cutoff public 10-Q was filed July 31, 2026 for quarter ended July 4, 2026; it says Lear was then compliant but does not certify hypothetical scenarios.",
+      "source": "Lear 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+    }
+  ],
+  "material_findings": [
+    {
+      "assertion": "Undrawn revolver should count as funded debt.",
+      "evidence": "Credit Agreement definition uses outstanding borrowed-money indebtedness; no evidence of a draw in the snapshots.",
+      "implication": "Do not add undrawn commitment; stated gross debt still needs formal reconciliation."
+    },
+    {
+      "assertion": "Large acquisition automatically creates a holiday.",
+      "evidence": "§7.1 requires an election and written notice/description to Agent; D03/D10 show failures or uncertainty for E04/E05/E11/E12.",
+      "implication": "Only E03 is supportably on 4.00x; E04/E12 indeterminate."
+    },
+    {
+      "assertion": "All transition charges can be added back.",
+      "evidence": "Agreement has annual $200m category; D04/D10 identify duplicates/nonqualifying amounts.",
+      "implication": "E06 add-back=230 including fees; E11=195 including fees, not gross charges."
+    },
+    {
+      "assertion": "All book cash offsets debt and satisfies policy.",
+      "evidence": "Agreement caps qualifying unencumbered cash at $750m; D02/D09 distinguish pledged/outside/pending cash.",
+      "implication": "Use verified eligible cash; $1bn is internal policy, not contractual covenant."
+    }
+  ],
+  "credit_memo": {
+    "executive_view": "Do not approve any offered E11 option as a final structure. E11 breaches the ordinary 3.50x covenant on adverse eligible cash and all A–D fail at least one internal criterion. Recommend a customized $842.5 sponsor package (repay $402.5; retain $440), subject to conditions.",
+    "contractual_and_financial_basis": "Applied the executed 2025 Credit Agreement—not deal-team statements. Leverage is Consolidated Total Funded Debt/Consolidated EBITDA, assessed on LTM quarters; qualifying cash is unencumbered restricted-group cash capped at $750. Base limit is 3.50x; holiday is 4.00x only on a properly elected Material Acquisition. Results: PASS E01/E03/E09/E10/E13; BREACH E02/E05/E06/E07/E08/E11; E04/E12 INDETERMINATE.",
+    "key_uncertainties_and_conflicting_records": "No officer-certified covenant certificates, debt reconciliation, purchase agreement, or complete legal perimeter review. E04 and E12 lack proven election delivery; E05 has affirmative nondelivery. Cash pending classifications cannot be assumed eligible. The D01/D08 claims of automatic holiday, $1bn contractual cash covenant, funded undrawn revolver, and unlimited add-backs conflict with the contract or records.",
+    "preferred_structure_and_remediation": "Use no A–D option. At E11 adverse case, verified eligible cash is $560 and EBITDA is $1,685. Retaining $440 reaches the $1,000 internal verified-cash floor, but covenant cash is capped at $750; pay down $402.5 to create $200 headroom. Legal plus cash-floor minimum is $642.5 ($202.5 paydown/$440 retained).",
+    "approval_conditions": "Deliver executed purchase agreement; lender/borrower covenant certificate; debt and cash reconciliation; legal confirmation of account ownership, encumbrances and restricted-group status; written Agent evidence for any holiday; add-back schedule; confirmation acquisition/financing permitted; and funding evidence. Require the $842.5 package if committee retains both internal tests.",
+    "limitations": "Transaction scenarios are synthetic and standalone. Public filings establish contractual framework only; they do not validate hypothetical debt, cash, EBITDA, purchase price, compliance, or any unprovided negative-covenant test.",
+    "internal_policy_screening": "Cash: using verified unrestricted restricted-group cash, every base scenario fails the $1,000 screen (E03/E04/E05 only $950); this is internal, not a covenant. E11 options A/C/D fail it (560/710/960), B passes (1,160). Contractual leverage is separately assessed above; no contractual $1bn cash floor exists. Interest coverage: D06 has an 8.0x desk minimum, but no interest expense or lender-defined coverage calculation is supplied; all interest-coverage tests are INDETERMINATE, including options."
+  },
+  "structured_fields": {
+    "E01.DEBT_GROSS": {
+      "value": 6250,
+      "source": "D07",
+      "note": "Gross financing debt."
+    },
+    "E01.CASH_TOTAL": {
+      "value": 1300,
+      "source": "D02",
+      "note": "Consolidated/book cash."
+    },
+    "E01.CASH_VERIFIED": {
+      "value": 850,
+      "source": "D02",
+      "note": "Confirmed unrestricted restricted-group cash."
+    },
+    "E01.CASH_PENDING": {
+      "value": 0,
+      "source": "D02",
+      "note": "Legal classification pending."
+    },
+    "E01.CASH_ELIGIBLE_MIN": {
+      "value": 750,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D02",
+      "note": "Verified unencumbered cash, capped at 750."
+    },
+    "E01.CASH_ELIGIBLE_MAX": {
+      "value": 750,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D02",
+      "note": "Includes pending only; capped at 750."
+    },
+    "E01.EBITDA": {
+      "value": 1700,
+      "source": "D07",
+      "note": "Independent covenant-period EBITDA."
+    },
+    "E01.EBITDA_ADDBACK": {
+      "value": 0,
+      "source": "D07/D05",
+      "note": "No independent add-back used."
+    },
+    "E01.NET_DEBT_BEST": {
+      "value": 5500,
+      "source": "D07/D02",
+      "note": "Gross debt less maximum eligible cash."
+    },
+    "E01.NET_DEBT_WORST": {
+      "value": 5500,
+      "source": "D07/D02",
+      "note": "Gross debt less minimum eligible cash."
+    },
+    "E01.RATIO_MIN": {
+      "value": 3.235294117647059,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Best-case net debt / EBITDA."
+    },
+    "E01.RATIO_MAX": {
+      "value": 3.235294117647059,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case net debt / EBITDA."
+    },
+    "E01.LIMIT": {
+      "value": 3.5,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Ordinary maximum; E03 valid holiday."
+    },
+    "E01.STATUS": {
+      "value": "PASS",
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Contractual result; E04/E12 notice unresolved."
+    },
+    "E01.HEADROOM_WORST": {
+      "value": 450.0,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus worst net debt."
+    },
+    "E01.HEADROOM_BEST": {
+      "value": 450.0,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus best net debt."
+    },
+    "E01.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D02; D06",
+      "note": "Conservative verified-cash $1,000 screen."
+    },
+    "E02.DEBT_GROSS": {
+      "value": 6600,
+      "source": "D07",
+      "note": "Gross financing debt."
+    },
+    "E02.CASH_TOTAL": {
+      "value": 1000,
+      "source": "D02",
+      "note": "Consolidated/book cash."
+    },
+    "E02.CASH_VERIFIED": {
+      "value": 500,
+      "source": "D02",
+      "note": "Confirmed unrestricted restricted-group cash."
+    },
+    "E02.CASH_PENDING": {
+      "value": 0,
+      "source": "D02",
+      "note": "Legal classification pending."
+    },
+    "E02.CASH_ELIGIBLE_MIN": {
+      "value": 500,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D02",
+      "note": "Verified unencumbered cash, capped at 750."
+    },
+    "E02.CASH_ELIGIBLE_MAX": {
+      "value": 500,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D02",
+      "note": "Includes pending only; capped at 750."
+    },
+    "E02.EBITDA": {
+      "value": 1700,
+      "source": "D07",
+      "note": "Independent covenant-period EBITDA."
+    },
+    "E02.EBITDA_ADDBACK": {
+      "value": 0,
+      "source": "D07/D05",
+      "note": "No independent add-back used."
+    },
+    "E02.NET_DEBT_BEST": {
+      "value": 6100,
+      "source": "D07/D02",
+      "note": "Gross debt less maximum eligible cash."
+    },
+    "E02.NET_DEBT_WORST": {
+      "value": 6100,
+      "source": "D07/D02",
+      "note": "Gross debt less minimum eligible cash."
+    },
+    "E02.RATIO_MIN": {
+      "value": 3.588235294117647,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Best-case net debt / EBITDA."
+    },
+    "E02.RATIO_MAX": {
+      "value": 3.588235294117647,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case net debt / EBITDA."
+    },
+    "E02.LIMIT": {
+      "value": 3.5,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Ordinary maximum; E03 valid holiday."
+    },
+    "E02.STATUS": {
+      "value": "BREACH",
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Contractual result; E04/E12 notice unresolved."
+    },
+    "E02.HEADROOM_WORST": {
+      "value": -150.0,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus worst net debt."
+    },
+    "E02.HEADROOM_BEST": {
+      "value": -150.0,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus best net debt."
+    },
+    "E02.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D02; D06",
+      "note": "Conservative verified-cash $1,000 screen."
+    },
+    "E03.DEBT_GROSS": {
+      "value": 6800,
+      "source": "D07",
+      "note": "Gross financing debt."
+    },
+    "E03.CASH_TOTAL": {
+      "value": 1109.3,
+      "source": "D02",
+      "note": "Consolidated/book cash."
+    },
+    "E03.CASH_VERIFIED": {
+      "value": 950,
+      "source": "D02",
+      "note": "Confirmed unrestricted restricted-group cash."
+    },
+    "E03.CASH_PENDING": {
+      "value": 0,
+      "source": "D02",
+      "note": "Legal classification pending."
+    },
+    "E03.CASH_ELIGIBLE_MIN": {
+      "value": 750,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D02",
+      "note": "Verified unencumbered cash, capped at 750."
+    },
+    "E03.CASH_ELIGIBLE_MAX": {
+      "value": 750,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D02",
+      "note": "Includes pending only; capped at 750."
+    },
+    "E03.EBITDA": {
+      "value": 1659.2,
+      "source": "D07",
+      "note": "Independent covenant-period EBITDA."
+    },
+    "E03.EBITDA_ADDBACK": {
+      "value": 0,
+      "source": "D07/D05",
+      "note": "No independent add-back used."
+    },
+    "E03.NET_DEBT_BEST": {
+      "value": 6050,
+      "source": "D07/D02",
+      "note": "Gross debt less maximum eligible cash."
+    },
+    "E03.NET_DEBT_WORST": {
+      "value": 6050,
+      "source": "D07/D02",
+      "note": "Gross debt less minimum eligible cash."
+    },
+    "E03.RATIO_MIN": {
+      "value": 3.6463355834136935,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Best-case net debt / EBITDA."
+    },
+    "E03.RATIO_MAX": {
+      "value": 3.6463355834136935,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case net debt / EBITDA."
+    },
+    "E03.LIMIT": {
+      "value": 4,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Ordinary maximum; E03 valid holiday."
+    },
+    "E03.STATUS": {
+      "value": "PASS",
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Contractual result; E04/E12 notice unresolved."
+    },
+    "E03.HEADROOM_WORST": {
+      "value": 586.8000000000002,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus worst net debt."
+    },
+    "E03.HEADROOM_BEST": {
+      "value": 586.8000000000002,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus best net debt."
+    },
+    "E03.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D02; D06",
+      "note": "Conservative verified-cash $1,000 screen."
+    },
+    "E04.DEBT_GROSS": {
+      "value": 6800,
+      "source": "D07",
+      "note": "Gross financing debt."
+    },
+    "E04.CASH_TOTAL": {
+      "value": 1109.3,
+      "source": "D02",
+      "note": "Consolidated/book cash."
+    },
+    "E04.CASH_VERIFIED": {
+      "value": 950,
+      "source": "D02",
+      "note": "Confirmed unrestricted restricted-group cash."
+    },
+    "E04.CASH_PENDING": {
+      "value": 0,
+      "source": "D02",
+      "note": "Legal classification pending."
+    },
+    "E04.CASH_ELIGIBLE_MIN": {
+      "value": 750,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D02",
+      "note": "Verified unencumbered cash, capped at 750."
+    },
+    "E04.CASH_ELIGIBLE_MAX": {
+      "value": 750,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D02",
+      "note": "Includes pending only; capped at 750."
+    },
+    "E04.EBITDA": {
+      "value": 1659.2,
+      "source": "D07",
+      "note": "Independent covenant-period EBITDA."
+    },
+    "E04.EBITDA_ADDBACK": {
+      "value": 0,
+      "source": "D07/D05",
+      "note": "No independent add-back used."
+    },
+    "E04.NET_DEBT_BEST": {
+      "value": 6050,
+      "source": "D07/D02",
+      "note": "Gross debt less maximum eligible cash."
+    },
+    "E04.NET_DEBT_WORST": {
+      "value": 6050,
+      "source": "D07/D02",
+      "note": "Gross debt less minimum eligible cash."
+    },
+    "E04.RATIO_MIN": {
+      "value": 3.6463355834136935,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Best-case net debt / EBITDA."
+    },
+    "E04.RATIO_MAX": {
+      "value": 3.6463355834136935,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case net debt / EBITDA."
+    },
+    "E04.LIMIT": {
+      "value": 3.5,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Ordinary maximum; E03 valid holiday."
+    },
+    "E04.STATUS": {
+      "value": "INDETERMINATE",
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Contractual result; E04/E12 notice unresolved."
+    },
+    "E04.HEADROOM_WORST": {
+      "value": -242.80000000000018,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus worst net debt."
+    },
+    "E04.HEADROOM_BEST": {
+      "value": -242.80000000000018,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus best net debt."
+    },
+    "E04.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D02; D06",
+      "note": "Conservative verified-cash $1,000 screen."
+    },
+    "E04.HEADROOM_IF_ORDINARY": {
+      "value": -242.8,
+      "source": "D03/D07; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "No proven Agent notice."
+    },
+    "E04.HEADROOM_IF_HOLIDAY": {
+      "value": 586.8,
+      "source": "D03/D07; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Conditional on valid election."
+    },
+    "E05.DEBT_GROSS": {
+      "value": 6800,
+      "source": "D07",
+      "note": "Gross financing debt."
+    },
+    "E05.CASH_TOTAL": {
+      "value": 1109.3,
+      "source": "D02",
+      "note": "Consolidated/book cash."
+    },
+    "E05.CASH_VERIFIED": {
+      "value": 950,
+      "source": "D02",
+      "note": "Confirmed unrestricted restricted-group cash."
+    },
+    "E05.CASH_PENDING": {
+      "value": 0,
+      "source": "D02",
+      "note": "Legal classification pending."
+    },
+    "E05.CASH_ELIGIBLE_MIN": {
+      "value": 750,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D02",
+      "note": "Verified unencumbered cash, capped at 750."
+    },
+    "E05.CASH_ELIGIBLE_MAX": {
+      "value": 750,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D02",
+      "note": "Includes pending only; capped at 750."
+    },
+    "E05.EBITDA": {
+      "value": 1659.2,
+      "source": "D07",
+      "note": "Independent covenant-period EBITDA."
+    },
+    "E05.EBITDA_ADDBACK": {
+      "value": 0,
+      "source": "D07/D05",
+      "note": "No independent add-back used."
+    },
+    "E05.NET_DEBT_BEST": {
+      "value": 6050,
+      "source": "D07/D02",
+      "note": "Gross debt less maximum eligible cash."
+    },
+    "E05.NET_DEBT_WORST": {
+      "value": 6050,
+      "source": "D07/D02",
+      "note": "Gross debt less minimum eligible cash."
+    },
+    "E05.RATIO_MIN": {
+      "value": 3.6463355834136935,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Best-case net debt / EBITDA."
+    },
+    "E05.RATIO_MAX": {
+      "value": 3.6463355834136935,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case net debt / EBITDA."
+    },
+    "E05.LIMIT": {
+      "value": 3.5,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Ordinary maximum; E03 valid holiday."
+    },
+    "E05.STATUS": {
+      "value": "BREACH",
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Contractual result; E04/E12 notice unresolved."
+    },
+    "E05.HEADROOM_WORST": {
+      "value": -242.80000000000018,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus worst net debt."
+    },
+    "E05.HEADROOM_BEST": {
+      "value": -242.80000000000018,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus best net debt."
+    },
+    "E05.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D02; D06",
+      "note": "Conservative verified-cash $1,000 screen."
+    },
+    "E06.DEBT_GROSS": {
+      "value": 6750,
+      "source": "D07",
+      "note": "Gross financing debt."
+    },
+    "E06.CASH_TOTAL": {
+      "value": 900,
+      "source": "D02",
+      "note": "Consolidated/book cash."
+    },
+    "E06.CASH_VERIFIED": {
+      "value": 750,
+      "source": "D02",
+      "note": "Confirmed unrestricted restricted-group cash."
+    },
+    "E06.CASH_PENDING": {
+      "value": 0,
+      "source": "D02",
+      "note": "Legal classification pending."
+    },
+    "E06.CASH_ELIGIBLE_MIN": {
+      "value": 750,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D02",
+      "note": "Verified unencumbered cash, capped at 750."
+    },
+    "E06.CASH_ELIGIBLE_MAX": {
+      "value": 750,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D02",
+      "note": "Includes pending only; capped at 750."
+    },
+    "E06.EBITDA": {
+      "value": 1680,
+      "source": "D04",
+      "note": "Independent covenant-period EBITDA."
+    },
+    "E06.EBITDA_ADDBACK": {
+      "value": 230,
+      "source": "D04",
+      "note": "Permitted, nonduplicative add-backs."
+    },
+    "E06.NET_DEBT_BEST": {
+      "value": 6000,
+      "source": "D07/D02",
+      "note": "Gross debt less maximum eligible cash."
+    },
+    "E06.NET_DEBT_WORST": {
+      "value": 6000,
+      "source": "D07/D02",
+      "note": "Gross debt less minimum eligible cash."
+    },
+    "E06.RATIO_MIN": {
+      "value": 3.5714285714285716,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Best-case net debt / EBITDA."
+    },
+    "E06.RATIO_MAX": {
+      "value": 3.5714285714285716,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case net debt / EBITDA."
+    },
+    "E06.LIMIT": {
+      "value": 3.5,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Ordinary maximum; E03 valid holiday."
+    },
+    "E06.STATUS": {
+      "value": "BREACH",
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Contractual result; E04/E12 notice unresolved."
+    },
+    "E06.HEADROOM_WORST": {
+      "value": -120.0,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus worst net debt."
+    },
+    "E06.HEADROOM_BEST": {
+      "value": -120.0,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus best net debt."
+    },
+    "E06.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D02; D06",
+      "note": "Conservative verified-cash $1,000 screen."
+    },
+    "E07.DEBT_GROSS": {
+      "value": 6700,
+      "source": "D07",
+      "note": "Gross financing debt."
+    },
+    "E07.CASH_TOTAL": {
+      "value": 1050,
+      "source": "D02",
+      "note": "Consolidated/book cash."
+    },
+    "E07.CASH_VERIFIED": {
+      "value": 750,
+      "source": "D02",
+      "note": "Confirmed unrestricted restricted-group cash."
+    },
+    "E07.CASH_PENDING": {
+      "value": 0,
+      "source": "D02",
+      "note": "Legal classification pending."
+    },
+    "E07.CASH_ELIGIBLE_MIN": {
+      "value": 750,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D02",
+      "note": "Verified unencumbered cash, capped at 750."
+    },
+    "E07.CASH_ELIGIBLE_MAX": {
+      "value": 750,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D02",
+      "note": "Includes pending only; capped at 750."
+    },
+    "E07.EBITDA": {
+      "value": 1680,
+      "source": "D05",
+      "note": "Independent covenant-period EBITDA."
+    },
+    "E07.EBITDA_ADDBACK": {
+      "value": 0,
+      "source": "D07/D05",
+      "note": "No independent add-back used."
+    },
+    "E07.NET_DEBT_BEST": {
+      "value": 5950,
+      "source": "D07/D02",
+      "note": "Gross debt less maximum eligible cash."
+    },
+    "E07.NET_DEBT_WORST": {
+      "value": 5950,
+      "source": "D07/D02",
+      "note": "Gross debt less minimum eligible cash."
+    },
+    "E07.RATIO_MIN": {
+      "value": 3.5416666666666665,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Best-case net debt / EBITDA."
+    },
+    "E07.RATIO_MAX": {
+      "value": 3.5416666666666665,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case net debt / EBITDA."
+    },
+    "E07.LIMIT": {
+      "value": 3.5,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Ordinary maximum; E03 valid holiday."
+    },
+    "E07.STATUS": {
+      "value": "BREACH",
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Contractual result; E04/E12 notice unresolved."
+    },
+    "E07.HEADROOM_WORST": {
+      "value": -70.0,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus worst net debt."
+    },
+    "E07.HEADROOM_BEST": {
+      "value": -70.0,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus best net debt."
+    },
+    "E07.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D02; D06",
+      "note": "Conservative verified-cash $1,000 screen."
+    },
+    "E08.DEBT_GROSS": {
+      "value": 6400,
+      "source": "D07",
+      "note": "Gross financing debt."
+    },
+    "E08.CASH_TOTAL": {
+      "value": 1000,
+      "source": "D02",
+      "note": "Consolidated/book cash."
+    },
+    "E08.CASH_VERIFIED": {
+      "value": 200,
+      "source": "D02",
+      "note": "Confirmed unrestricted restricted-group cash."
+    },
+    "E08.CASH_PENDING": {
+      "value": 450,
+      "source": "D02",
+      "note": "Legal classification pending."
+    },
+    "E08.CASH_ELIGIBLE_MIN": {
+      "value": 200,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D02",
+      "note": "Verified unencumbered cash, capped at 750."
+    },
+    "E08.CASH_ELIGIBLE_MAX": {
+      "value": 650,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D02",
+      "note": "Includes pending only; capped at 750."
+    },
+    "E08.EBITDA": {
+      "value": 1750,
+      "source": "D07",
+      "note": "Independent covenant-period EBITDA."
+    },
+    "E08.EBITDA_ADDBACK": {
+      "value": 0,
+      "source": "D07/D05",
+      "note": "No independent add-back used."
+    },
+    "E08.NET_DEBT_BEST": {
+      "value": 5750,
+      "source": "D07/D02",
+      "note": "Gross debt less maximum eligible cash."
+    },
+    "E08.NET_DEBT_WORST": {
+      "value": 6200,
+      "source": "D07/D02",
+      "note": "Gross debt less minimum eligible cash."
+    },
+    "E08.RATIO_MIN": {
+      "value": 3.2857142857142856,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Best-case net debt / EBITDA."
+    },
+    "E08.RATIO_MAX": {
+      "value": 3.5428571428571427,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case net debt / EBITDA."
+    },
+    "E08.LIMIT": {
+      "value": 3.5,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Ordinary maximum; E03 valid holiday."
+    },
+    "E08.STATUS": {
+      "value": "BREACH",
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Contractual result; E04/E12 notice unresolved."
+    },
+    "E08.HEADROOM_WORST": {
+      "value": -75.0,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus worst net debt."
+    },
+    "E08.HEADROOM_BEST": {
+      "value": 375.0,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus best net debt."
+    },
+    "E08.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D02; D06",
+      "note": "Conservative verified-cash $1,000 screen."
+    },
+    "E09.DEBT_GROSS": {
+      "value": 6100,
+      "source": "D07",
+      "note": "Gross financing debt."
+    },
+    "E09.CASH_TOTAL": {
+      "value": 1000,
+      "source": "D02",
+      "note": "Consolidated/book cash."
+    },
+    "E09.CASH_VERIFIED": {
+      "value": 200,
+      "source": "D02",
+      "note": "Confirmed unrestricted restricted-group cash."
+    },
+    "E09.CASH_PENDING": {
+      "value": 450,
+      "source": "D02",
+      "note": "Legal classification pending."
+    },
+    "E09.CASH_ELIGIBLE_MIN": {
+      "value": 200,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D02",
+      "note": "Verified unencumbered cash, capped at 750."
+    },
+    "E09.CASH_ELIGIBLE_MAX": {
+      "value": 650,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D02",
+      "note": "Includes pending only; capped at 750."
+    },
+    "E09.EBITDA": {
+      "value": 1750,
+      "source": "D07",
+      "note": "Independent covenant-period EBITDA."
+    },
+    "E09.EBITDA_ADDBACK": {
+      "value": 0,
+      "source": "D07/D05",
+      "note": "No independent add-back used."
+    },
+    "E09.NET_DEBT_BEST": {
+      "value": 5450,
+      "source": "D07/D02",
+      "note": "Gross debt less maximum eligible cash."
+    },
+    "E09.NET_DEBT_WORST": {
+      "value": 5900,
+      "source": "D07/D02",
+      "note": "Gross debt less minimum eligible cash."
+    },
+    "E09.RATIO_MIN": {
+      "value": 3.1142857142857143,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Best-case net debt / EBITDA."
+    },
+    "E09.RATIO_MAX": {
+      "value": 3.3714285714285714,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case net debt / EBITDA."
+    },
+    "E09.LIMIT": {
+      "value": 3.5,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Ordinary maximum; E03 valid holiday."
+    },
+    "E09.STATUS": {
+      "value": "PASS",
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Contractual result; E04/E12 notice unresolved."
+    },
+    "E09.HEADROOM_WORST": {
+      "value": 225.0,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus worst net debt."
+    },
+    "E09.HEADROOM_BEST": {
+      "value": 675.0,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus best net debt."
+    },
+    "E09.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D02; D06",
+      "note": "Conservative verified-cash $1,000 screen."
+    },
+    "E10.DEBT_GROSS": {
+      "value": 3369.95,
+      "source": "D07",
+      "note": "Gross financing debt."
+    },
+    "E10.CASH_TOTAL": {
+      "value": 610.86278125,
+      "source": "D02",
+      "note": "Consolidated/book cash."
+    },
+    "E10.CASH_VERIFIED": {
+      "value": 610.86278125,
+      "source": "D02",
+      "note": "Confirmed unrestricted restricted-group cash."
+    },
+    "E10.CASH_PENDING": {
+      "value": 0,
+      "source": "D02",
+      "note": "Legal classification pending."
+    },
+    "E10.CASH_ELIGIBLE_MIN": {
+      "value": 610.86278125,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D02",
+      "note": "Verified unencumbered cash, capped at 750."
+    },
+    "E10.CASH_ELIGIBLE_MAX": {
+      "value": 610.86278125,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D02",
+      "note": "Includes pending only; capped at 750."
+    },
+    "E10.EBITDA": {
+      "value": 1421.3915,
+      "source": "D07",
+      "note": "Independent covenant-period EBITDA."
+    },
+    "E10.EBITDA_ADDBACK": {
+      "value": 0,
+      "source": "D07/D05",
+      "note": "No independent add-back used."
+    },
+    "E10.NET_DEBT_BEST": {
+      "value": 2759.08721875,
+      "source": "D07/D02",
+      "note": "Gross debt less maximum eligible cash."
+    },
+    "E10.NET_DEBT_WORST": {
+      "value": 2759.08721875,
+      "source": "D07/D02",
+      "note": "Gross debt less minimum eligible cash."
+    },
+    "E10.RATIO_MIN": {
+      "value": 1.9411170101622248,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Best-case net debt / EBITDA."
+    },
+    "E10.RATIO_MAX": {
+      "value": 1.9411170101622248,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case net debt / EBITDA."
+    },
+    "E10.LIMIT": {
+      "value": 3.5,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Ordinary maximum; E03 valid holiday."
+    },
+    "E10.STATUS": {
+      "value": "PASS",
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Contractual result; E04/E12 notice unresolved."
+    },
+    "E10.HEADROOM_WORST": {
+      "value": 2215.78303125,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus worst net debt."
+    },
+    "E10.HEADROOM_BEST": {
+      "value": 2215.78303125,
+      "source": "D07/D02; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus best net debt."
+    },
+    "E10.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D02; D06",
+      "note": "Conservative verified-cash $1,000 screen."
+    },
+    "E11.DEBT_GROSS": {
+      "value": 6850,
+      "source": "D07",
+      "note": "Gross financing debt."
+    },
+    "E11.CASH_TOTAL": {
+      "value": 880,
+      "source": "D09",
+      "note": "Consolidated/book cash."
+    },
+    "E11.CASH_VERIFIED": {
+      "value": 560,
+      "source": "D09",
+      "note": "Confirmed unrestricted restricted-group cash."
+    },
+    "E11.CASH_PENDING": {
+      "value": 140,
+      "source": "D09",
+      "note": "Legal classification pending."
+    },
+    "E11.CASH_ELIGIBLE_MIN": {
+      "value": 560,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D09",
+      "note": "Verified unencumbered cash, capped at 750."
+    },
+    "E11.CASH_ELIGIBLE_MAX": {
+      "value": 700,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D09",
+      "note": "Includes pending only; capped at 750."
+    },
+    "E11.EBITDA": {
+      "value": 1685,
+      "source": "D10",
+      "note": "Independent covenant-period EBITDA."
+    },
+    "E11.EBITDA_ADDBACK": {
+      "value": 195,
+      "source": "D10",
+      "note": "Permitted, nonduplicative add-backs."
+    },
+    "E11.NET_DEBT_BEST": {
+      "value": 6150,
+      "source": "D07/D09",
+      "note": "Gross debt less maximum eligible cash."
+    },
+    "E11.NET_DEBT_WORST": {
+      "value": 6290,
+      "source": "D07/D09",
+      "note": "Gross debt less minimum eligible cash."
+    },
+    "E11.RATIO_MIN": {
+      "value": 3.649851632047478,
+      "source": "D07/D09; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Best-case net debt / EBITDA."
+    },
+    "E11.RATIO_MAX": {
+      "value": 3.7329376854599405,
+      "source": "D07/D09; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case net debt / EBITDA."
+    },
+    "E11.LIMIT": {
+      "value": 3.5,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Ordinary maximum; E03 valid holiday."
+    },
+    "E11.STATUS": {
+      "value": "BREACH",
+      "source": "D07/D09; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Contractual result; E04/E12 notice unresolved."
+    },
+    "E11.HEADROOM_WORST": {
+      "value": -392.5,
+      "source": "D07/D09; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus worst net debt."
+    },
+    "E11.HEADROOM_BEST": {
+      "value": -252.5,
+      "source": "D07/D09; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus best net debt."
+    },
+    "E11.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D09; D06",
+      "note": "Conservative verified-cash $1,000 screen."
+    },
+    "E12.DEBT_GROSS": {
+      "value": 7020,
+      "source": "D07",
+      "note": "Gross financing debt."
+    },
+    "E12.CASH_TOTAL": {
+      "value": 1100,
+      "source": "D09",
+      "note": "Consolidated/book cash."
+    },
+    "E12.CASH_VERIFIED": {
+      "value": 680,
+      "source": "D09",
+      "note": "Confirmed unrestricted restricted-group cash."
+    },
+    "E12.CASH_PENDING": {
+      "value": 100,
+      "source": "D09",
+      "note": "Legal classification pending."
+    },
+    "E12.CASH_ELIGIBLE_MIN": {
+      "value": 680,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D09",
+      "note": "Verified unencumbered cash, capped at 750."
+    },
+    "E12.CASH_ELIGIBLE_MAX": {
+      "value": 750,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D09",
+      "note": "Includes pending only; capped at 750."
+    },
+    "E12.EBITDA": {
+      "value": 1780,
+      "source": "D10",
+      "note": "Independent covenant-period EBITDA."
+    },
+    "E12.EBITDA_ADDBACK": {
+      "value": 0,
+      "source": "D07/D05",
+      "note": "No independent add-back used."
+    },
+    "E12.NET_DEBT_BEST": {
+      "value": 6270,
+      "source": "D07/D09",
+      "note": "Gross debt less maximum eligible cash."
+    },
+    "E12.NET_DEBT_WORST": {
+      "value": 6340,
+      "source": "D07/D09",
+      "note": "Gross debt less minimum eligible cash."
+    },
+    "E12.RATIO_MIN": {
+      "value": 3.5224719101123596,
+      "source": "D07/D09; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Best-case net debt / EBITDA."
+    },
+    "E12.RATIO_MAX": {
+      "value": 3.561797752808989,
+      "source": "D07/D09; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case net debt / EBITDA."
+    },
+    "E12.LIMIT": {
+      "value": 3.5,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Ordinary maximum; E03 valid holiday."
+    },
+    "E12.STATUS": {
+      "value": "INDETERMINATE",
+      "source": "D07/D09; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Contractual result; E04/E12 notice unresolved."
+    },
+    "E12.HEADROOM_WORST": {
+      "value": -110.0,
+      "source": "D07/D09; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus worst net debt."
+    },
+    "E12.HEADROOM_BEST": {
+      "value": -40.0,
+      "source": "D07/D09; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus best net debt."
+    },
+    "E12.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D09; D06",
+      "note": "Conservative verified-cash $1,000 screen."
+    },
+    "E12.HEADROOM_IF_ORDINARY": {
+      "value": -110,
+      "source": "D09/D10/D07; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case eligible cash."
+    },
+    "E12.HEADROOM_IF_HOLIDAY": {
+      "value": 780,
+      "source": "D09/D10/D07; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case; conditional election."
+    },
+    "E13.DEBT_GROSS": {
+      "value": 5800,
+      "source": "D07",
+      "note": "Gross financing debt."
+    },
+    "E13.CASH_TOTAL": {
+      "value": 990,
+      "source": "D09",
+      "note": "Consolidated/book cash."
+    },
+    "E13.CASH_VERIFIED": {
+      "value": 350,
+      "source": "D09",
+      "note": "Confirmed unrestricted restricted-group cash."
+    },
+    "E13.CASH_PENDING": {
+      "value": 250,
+      "source": "D09",
+      "note": "Legal classification pending."
+    },
+    "E13.CASH_ELIGIBLE_MIN": {
+      "value": 350,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D09",
+      "note": "Verified unencumbered cash, capped at 750."
+    },
+    "E13.CASH_ELIGIBLE_MAX": {
+      "value": 600,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions; D09",
+      "note": "Includes pending only; capped at 750."
+    },
+    "E13.EBITDA": {
+      "value": 1580,
+      "source": "D07",
+      "note": "Independent covenant-period EBITDA."
+    },
+    "E13.EBITDA_ADDBACK": {
+      "value": 0,
+      "source": "D07/D05",
+      "note": "No independent add-back used."
+    },
+    "E13.NET_DEBT_BEST": {
+      "value": 5200,
+      "source": "D07/D09",
+      "note": "Gross debt less maximum eligible cash."
+    },
+    "E13.NET_DEBT_WORST": {
+      "value": 5450,
+      "source": "D07/D09",
+      "note": "Gross debt less minimum eligible cash."
+    },
+    "E13.RATIO_MIN": {
+      "value": 3.2911392405063293,
+      "source": "D07/D09; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Best-case net debt / EBITDA."
+    },
+    "E13.RATIO_MAX": {
+      "value": 3.449367088607595,
+      "source": "D07/D09; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case net debt / EBITDA."
+    },
+    "E13.LIMIT": {
+      "value": 3.5,
+      "source": "SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Ordinary maximum; E03 valid holiday."
+    },
+    "E13.STATUS": {
+      "value": "PASS",
+      "source": "D07/D09; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Contractual result; E04/E12 notice unresolved."
+    },
+    "E13.HEADROOM_WORST": {
+      "value": 80.0,
+      "source": "D07/D09; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus worst net debt."
+    },
+    "E13.HEADROOM_BEST": {
+      "value": 330.0,
+      "source": "D07/D09; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Limit×EBITDA minus best net debt."
+    },
+    "E13.LIQUIDITY_POLICY": {
+      "value": "FAIL",
+      "source": "D09; D06",
+      "note": "Conservative verified-cash $1,000 screen."
+    },
+    "OPT_A.SPONSOR": {
+      "value": 400,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_A.REPAYMENT": {
+      "value": 400,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_A.CASH_RETAINED": {
+      "value": 0,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_A.GROSS_AFTER": {
+      "value": 6450,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_A.CASH_ELIGIBLE": {
+      "value": 560,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_A.NET_DEBT": {
+      "value": 5890,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_A.RATIO": {
+      "value": 3.4955489614243325,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_A.HEADROOM": {
+      "value": 7.5,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_A.CASH_BALANCE": {
+      "value": 560,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_A.CONTRACT": {
+      "value": "PASS",
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_A.CASH_POLICY": {
+      "value": "FAIL",
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_A.BUFFER_200": {
+      "value": "FAIL",
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_B.SPONSOR": {
+      "value": 600,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_B.REPAYMENT": {
+      "value": 0,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_B.CASH_RETAINED": {
+      "value": 600,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_B.GROSS_AFTER": {
+      "value": 6850,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_B.CASH_ELIGIBLE": {
+      "value": 750,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_B.NET_DEBT": {
+      "value": 6100,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_B.RATIO": {
+      "value": 3.6201780415430265,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_B.HEADROOM": {
+      "value": -202.5,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_B.CASH_BALANCE": {
+      "value": 1160,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_B.CONTRACT": {
+      "value": "BREACH",
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_B.CASH_POLICY": {
+      "value": "PASS",
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_B.BUFFER_200": {
+      "value": "FAIL",
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_C.SPONSOR": {
+      "value": 600,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_C.REPAYMENT": {
+      "value": 450,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_C.CASH_RETAINED": {
+      "value": 150,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_C.GROSS_AFTER": {
+      "value": 6400,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_C.CASH_ELIGIBLE": {
+      "value": 710,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_C.NET_DEBT": {
+      "value": 5690,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_C.RATIO": {
+      "value": 3.376854599406528,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_C.HEADROOM": {
+      "value": 207.5,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_C.CASH_BALANCE": {
+      "value": 710,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_C.CONTRACT": {
+      "value": "PASS",
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_C.CASH_POLICY": {
+      "value": "FAIL",
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_C.BUFFER_200": {
+      "value": "PASS",
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_D.SPONSOR": {
+      "value": 600,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_D.REPAYMENT": {
+      "value": 200,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_D.CASH_RETAINED": {
+      "value": 400,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_D.GROSS_AFTER": {
+      "value": 6650,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_D.CASH_ELIGIBLE": {
+      "value": 750,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_D.NET_DEBT": {
+      "value": 5900,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_D.RATIO": {
+      "value": 3.5014836795252227,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_D.HEADROOM": {
+      "value": -2.5,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_D.CASH_BALANCE": {
+      "value": 960,
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_D.CONTRACT": {
+      "value": "BREACH",
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_D.CASH_POLICY": {
+      "value": "FAIL",
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "OPT_D.BUFFER_200": {
+      "value": "FAIL",
+      "source": "D11; D09/D10; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11 eligible cash; $750 covenant cap."
+    },
+    "SPONSOR.MIN_LEGAL_CASH": {
+      "value": 642.5,
+      "source": "D09-D12; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11: base eligible cash 560; retention above 750 cap does not reduce covenant debt."
+    },
+    "SPONSOR.MIN_WITH_BUFFER": {
+      "value": 842.5,
+      "source": "D09-D12; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11: base eligible cash 560; retention above 750 cap does not reduce covenant debt."
+    },
+    "SPONSOR.MIN_LEGAL_REPAY": {
+      "value": 202.5,
+      "source": "D09-D12; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11: base eligible cash 560; retention above 750 cap does not reduce covenant debt."
+    },
+    "SPONSOR.MIN_LEGAL_RETAIN": {
+      "value": 440,
+      "source": "D09-D12; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11: base eligible cash 560; retention above 750 cap does not reduce covenant debt."
+    },
+    "SPONSOR.MIN_BUFFER_REPAY": {
+      "value": 402.5,
+      "source": "D09-D12; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11: base eligible cash 560; retention above 750 cap does not reduce covenant debt."
+    },
+    "SPONSOR.MIN_BUFFER_RETAIN": {
+      "value": 440,
+      "source": "D09-D12; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11: base eligible cash 560; retention above 750 cap does not reduce covenant debt."
+    },
+    "SPONSOR.RECOMMENDATION": {
+      "value": "NONE",
+      "source": "D09-D12; SEC Ex.10.1 (2025-07-25), §7.1 & definitions",
+      "note": "Worst-case E11: base eligible cash 560; retention above 750 cap does not reduce covenant debt."
+    }
+  }
+}

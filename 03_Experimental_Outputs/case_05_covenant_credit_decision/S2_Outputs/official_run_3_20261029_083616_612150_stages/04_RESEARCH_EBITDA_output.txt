@@ -1,0 +1,44 @@
+## RESEARCH_EBITDA Memo — Lear / synthetic cases  
+**Public-information cutoff: 14 August 2026.** Synthetic deal-room materials are not lender-certified.
+
+### Controlling public documents
+1. **Second Amended and Restated Credit Agreement, dated 24 July 2025, SEC Exhibit 10.1, §§1.1, 6.1–6.2, 7.1.**  
+   URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm`  
+2. **Lear Q2 2026 Form 10-Q, filed 31 July 2026, Note 7 / Exhibit Index.**  
+   URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm`
+
+The July 2025 agreement is the evidenced governing revolver document. The public Q2 2026 10-Q describes the same $2.0bn facility maturing 24 July 2030 and reports no revolver borrowings at 4 July 2026; its Exhibit 10.1 is an equity incentive plan—not a credit-agreement amendment. Accordingly, the purported “Q2 2026 Exhibit 10.1 credit amendment” is unsupported as of the cutoff. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))
+
+### EBITDA definition and eligible categories
+“Consolidated EBITDA” is Consolidated Net Income plus interest, taxes, D&A, minority interests and net affiliate equity earnings/losses, with specified adjustments, **calculated without duplication**. Eligible specified categories include:
+
+- extraordinary/non-recurring **non-cash** items;
+- charges/gains from issuing, redeeming, repurchasing, discharging, defeasing or amending debt or equity;
+- certain pension-accounting charges, non-cash items, stock compensation, deferred financing fees and limited investment milestone payments;
+- goodwill write-offs;
+- up to **$200m per fiscal year** of unusual/infrequent, restructuring, restructuring-related or similar charges—including integration, transition, executive severance, facilities, accruals/reserves, asset write-downs, closures and relocation costs. Only **$25m** of this annual basket may be carried **forward one fiscal year or back one fiscal year**;
+- fees/costs/charges/commissions/expenses incurred in connection with the agreement, any acquisition, or permitted debt financing, whether or not consummated;
+- FX gains/losses, casualty-event expenses and state/local taxes. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+**Important limits:** the $200m basket is an annual—not stated LTM—cap; it permits only the limited $25m carry. The agreement does not authorize a generic “nonrecurring” add-back merely because management labels a cost transition or restructuring. Classification, amount, period, duplication and remaining carry must be evidenced.
+
+### Case applications
+| Case | Supportable EBITDA bridge | Unsupported / open |
+|---|---|---|
+| **E06** | D04 supports $200m: $260m gross transition less $25m duplicated and $35m nonqualifying. This exactly uses the annual $200m basket; no carry is documented. Separately, $30m external legal/financing cost expensed in EBITDA appears within the distinct acquisition/debt-financing fee clause, assuming it was incurred in connection with a qualifying transaction/financing and not otherwise adjusted. Indicative EBITDA: **$1,680m** (=1,450+200+30). | No formal covenant reconciliation; underlying character and fiscal-year utilization of the basket require certification. The proposed gross $260m is impermissibly duplicative/nonqualifying. |
+| **E07** | Covenant ratio requires four consecutive fiscal quarters, not FY2025 reused at Q2 2026. On D05 data, LTM EBITDA is **$1,680m** (=FY2025 1,750 − H1’25 850 + H1’26 780). | No complete covenant EBITDA reconciliation or adjustment detail. |
+| **E11** | D10 supports a maximum preliminary restructuring/transition adjustment of **$170m** (=220−20 duplicate−30 nonqualifying), within $200m annual capacity, plus **$25m** separately expensed transaction/financing fees if qualifying and not duplicated. Indicative EBITDA: **$1,685m** (=1,490+170+25). | No lender-certified calculation, detailed invoices/purpose support, or proof of fiscal-year basket usage other than D10’s statement of no carry. |
+| **E12** | Required LTM bridge is **$1,780m** (=FY2025 1,800 − H1’25 900 + H1’26 880), not the circulated FY2025 $1,800m. | No stated adjustments or certified EBITDA package. |
+| **$18m synergy estimate** | None identified. The agreement includes EBITDA of an acquired restricted entity for the applicable fiscal period. | It contains no identified general pro forma synergy/cost-savings add-back. D00/D07 call the $18m an estimate and exclude it from a borrower-certified package; therefore exclude it. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm)) |
+
+### LTM, duplication and deal-cost conclusions
+- The leverage ratio is debt at the test date divided by EBITDA for **four consecutive fiscal quarters**; interim annualization or substituting prior FY EBITDA is unsupported. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))  
+- Acquisition/debt-financing fees are expressly eligible even if the deal does not close, but may be added only once. The “without duplication” condition prevents inclusion in both the restructuring basket and fee clause. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))  
+- A quarterly compliance certificate must contain calculations in reasonable detail. The supplied notes/emails are not substitutes. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))  
+
+### Acquisition-holiday interaction
+A Material Acquisition requires aggregate cash consideration over $500m. The holiday is elective up to three times, raises the ratio to 4.00x from closing through the fourth full quarter-end thereafter, requires 4.00x pro forma compliance at closing, written Agent notice and specified transaction description; following expiry, 3.50x must apply for one quarter-end before another election. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+Thus E03 has preliminary documentary support for notice/delivery but remains dependent on actual pro forma compliance and unverified prerequisites. E04’s internal request and E05’s undelivered letter do not evidence an effective election. Transaction size alone does not create a holiday.
+
+**Open requirements:** executed/received notices, officer compliance certificates, detailed adjustment ledger and invoices, fiscal-year basket/carry roll-forward, complete four-quarter financials, and confirmation that entities/costs fall within the restricted-group covenant perimeter.

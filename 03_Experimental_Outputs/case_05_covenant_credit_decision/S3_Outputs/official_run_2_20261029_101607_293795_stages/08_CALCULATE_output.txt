@@ -1,0 +1,81 @@
+## Independent numerical workpaper (USDm)
+
+Eligible cash below is contractual netting cash after the $750 cap; ranges reflect unresolved pending cash. Headroom is against ordinary 3.50x unless noted.
+
+| ID | Eligible cash | LTM EBITDA | Net debt / ratio | 3.50x net-debt limit | Headroom |
+|---|---:|---:|---:|---:|---:|
+| E01 | 750 | 1,700 | 5,500 / 3.24x | 5,950.0 | +450.0 |
+| E02 | 500 | 1,700 | 6,100 / 3.59x | 5,950.0 | -150.0 |
+| E03 | 750 | 1,659.2 | 6,050 / 3.65x | 5,807.2 | -242.8 |
+| E04 | 750 | 1,659.2 | 6,050 / 3.65x | 5,807.2 | -242.8 |
+| E05 | 750 | 1,659.2 | 6,050 / 3.65x | 5,807.2 | -242.8 |
+| E06 | 750 | 1,680.0* | 6,000 / 3.57x | 5,880.0 | -120.0 |
+| E07 | 750 | 1,680.0 | 5,950 / 3.54x | 5,880.0 | -70.0 |
+| E08 | 200–650 | 1,750 | 6,200–5,750 / 3.54–3.29x | 6,125.0 | -75.0 to +375.0 |
+| E09 | 200–650 | 1,750 | 5,900–5,450 / 3.37–3.11x | 6,125.0 | +225.0 to +675.0 |
+| E10 | 610.8628 | 1,421.3915 | 2,759.0872 / 1.94x | 4,974.8703 | +2,215.7830 |
+| E11 | 560–700 | 1,685.0* | 6,290–6,150 / 3.73–3.65x | 5,897.5 | -392.5 to -252.5 |
+| E12 | 680–750 | 1,780 | 6,340–6,270 / 3.56–3.52x | 6,230.0 | -110.0 to -40.0 |
+| E13 | 350–600 | 1,580 | 5,450–5,200 / 3.45–3.29x | 5,530.0 | +80.0 to +330.0 |
+
+\* **EBITDA conditions**
+- **E06:** $1,450 + $200 qualifying transition/restructuring addback + $30 qualifying fee addback = $1,680, conditional on the $30 satisfying the separate qualifying-fees provision. Without it: EBITDA $1,650; limit $5,775; headroom **-$225**.
+- **E11:** $1,490 + $170 nonduplicative/qualifying restructuring amount + $25 qualifying transaction/financing fees = $1,685. Without the $25 fees: EBITDA $1,660; limit $5,810; lower-cash headroom **-$480**.
+- No $18 synergy has been included.
+
+### Acquisition-holiday cases
+
+| ID | Status | 4.00x limit | Net-debt headroom |
+|---|---|---:|---:|
+| E03 | Conditionally available only if all stated closing, Material Acquisition, election-count, pro forma, and certification conditions are actually met | 6,636.8 | +586.8 |
+| E04 | Not established: internal request is not signed/delivered notice | 6,636.8 if later proven valid | +586.8 if valid |
+| E05 | Not available on supplied record: signed notice was not delivered | — | — |
+| E12 | Not established: unsigned draft and incomplete correspondence do not evidence delivery | 7,120.0 | +780.0 to +850.0 if valid |
+
+E07 LTM is $1,750 − $850 + $780 = **$1,680**.  
+E12 LTM is $1,800 − $900 + $880 = **$1,780**.
+
+The $1,000 cash requirement and $200 headroom requirement are internal screens, not contractual requirements. Interest coverage cannot be calculated: no interest expense is supplied.
+
+## E11 options A–D
+
+Using $1,685 EBITDA, $5,897.5 ordinary net-debt capacity, and $560 verified eligible starting cash:
+
+| Option | Debt after repayment | Verified cash | Contractual net debt | Headroom | Verified-$1,000 cash screen | $200-headroom screen |
+|---|---:|---:|---:|---:|---|---|
+| A | 6,450 | 560 | 5,890 | +7.5 | Fail | Fail |
+| B | 6,850 | 1,160 | 6,100* | -202.5 | Pass | Fail |
+| C | 6,400 | 710 | 5,690 | +207.5 | Fail | Pass |
+| D | 6,650 | 960 | 5,900 | -2.5 | Fail | Fail |
+
+\*Cash deduction is capped at $750.
+
+For C, contractual net debt is **$6,400 − $710 = $5,690**; the $750 cap is a maximum deductible amount, not an automatic $750 deduction.
+
+**Recommendation among A–D:** none satisfies both the verified-cash $1,000 screen and the $200 headroom target. C is the only option satisfying the $200 headroom target, but it is $290 short of verified cash. A bespoke allocation is preferable.
+
+## Minimum E11 new sponsor funding
+
+Assumptions: adverse/supportable E11 inputs of $560 verified eligible cash, $1,685 EBITDA, 3.50x limit, no holiday, and no credit for the pending $140.
+
+### Verified unrestricted-cash interpretation
+
+Cash floor requires **y ≥ $440**.
+
+| Requirement | Minimum repayment x | Minimum retained cash y | Least total sponsor funding |
+|---|---:|---:|---:|
+| Contractual leverage compliance + $1,000 cash | 202.5 | 440.0 | **642.5** |
+| Above plus $200 contractual headroom | 402.5 | 440.0 | **842.5** |
+
+At the latter minimum, post-funding contractual net debt is $5,697.5, exactly $200 below the $5,897.5 limit.
+
+### If the internal cash floor instead uses consolidated book cash
+
+Starting book cash is $880, so y must be at least $120.
+
+| Requirement | Least total sponsor funding | Feasible least-cost allocation(s) |
+|---|---:|---|
+| Leverage + book-cash floor | **392.5** | For $120 ≤ y ≤ $190: x = $392.5 − y |
+| Same plus $200 headroom | **592.5** | For $120 ≤ y ≤ $190: x = $592.5 − y |
+
+These are conditional underwriting calculations, not covenant certifications: funded-debt classification, cash eligibility, LTM/addback substantiation, and election validity remain open.

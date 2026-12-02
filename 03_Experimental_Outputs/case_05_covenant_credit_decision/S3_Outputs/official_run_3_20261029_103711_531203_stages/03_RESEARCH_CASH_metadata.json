@@ -1,0 +1,261 @@
+{
+  "stage_index": 3,
+  "stage": "RESEARCH_CASH",
+  "timestamp_utc": "2026-10-29T10:38:44.032752+00:00",
+  "duration_seconds": 34.78,
+  "model_requested": "gpt-5.6-terra",
+  "model_reported": "gpt-5.6-terra",
+  "response_status": "completed",
+  "input_sha256": "59c8b55d58031c4d9f21d2a76864f1ffd41b76413bd9e551dc07baf2f318221a",
+  "input_char_count": 20173,
+  "output_sha256": "c6db914750a2ed4fa2ce9082cfd021af033a2f807c6fb8586f66a1540ce3ac15",
+  "output_char_count": 5193,
+  "max_output_tokens": 8000,
+  "max_tool_calls": 8,
+  "observed_tool_call_items": 9,
+  "tool_budget_exceeded_in_output": true,
+  "tool_budget_excess_items": 1,
+  "allowed_tools": [
+    "web_search"
+  ],
+  "input_tokens": 59001,
+  "output_tokens": 2388,
+  "total_tokens": 61389,
+  "reasoning_tokens": 1159,
+  "web_search_calls": 9,
+  "web_requests": 3,
+  "code_interpreter_calls": 0,
+  "code_interpreter_trace": [],
+  "web_call_actions": [
+    {
+      "type": "search",
+      "queries": [
+        "site:sec.gov/Archives/edgar/data/842162 Lear Corporation credit agreement \"Unrestricted Cash\"",
+        "site:sec.gov/Archives/edgar/data/842162 Lear Corporation 10-Q 2026 credit agreement Exhibit 10.1",
+        "site:lear.com investor relations 2026 second quarter Lear cash credit agreement"
+      ],
+      "query": "site:sec.gov/Archives/edgar/data/842162 Lear Corporation credit agreement \"Unrestricted Cash\"",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000084/lear-20261013.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404_htm.xml"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/0000842162-26-000038-index.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://ir.lear.com/news-releases/news-release-details/lear-reports-second-quarter-2026-results-raises-full-year/"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/0000842162-26-000038-index-headers.html"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000010/lear-20241231.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.lear.com/newsroom/lear-reports-second-quarter-2026-results"
+        },
+        {
+          "type": "url",
+          "url": "https://ir.lear.com/financial-information"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://ir.lear.com/static-files/e0d4daee-3ecc-4fbf-aa5f-97caaeed6fa1"
+        }
+      ]
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/0000842162-26-000038-index.htm"
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-2026apr4_exx101.htm"
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+    },
+    {
+      "type": "search",
+      "queries": [
+        "\"SECOND AMENDED AND RESTATED CREDIT AGREEMENT\" \"LEAR CORPORATION\" \"Consolidated Net Leverage Ratio\"",
+        "\"SECOND AMENDED AND RESTATED CREDIT AGREEMENT\" \"LEAR CORPORATION\" \"Cash and Cash Equivalents\"",
+        "\"Second Amended and Restated Credit Agreement\" \"Lear\" \"Restricted Subsidiaries\""
+      ],
+      "query": "\"SECOND AMENDED AND RESTATED CREDIT AGREEMENT\" \"LEAR CORPORATION\" \"Consolidated Net Leverage Ratio\"",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://fintel.io/doc/sec-lear-corp-842162-ex101-2025-july-25-20294-5356"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000010/lear-20241231.htm"
+        },
+        {
+          "type": "url",
+          "url": "https://ir.lear.com/static-files/89d430f3-2c2b-406b-899e-bdf8e8e2d12d"
+        },
+        {
+          "type": "url",
+          "url": "https://contracts.justia.com/companies/lear-corp-7356/contract/718249/"
+        },
+        {
+          "type": "url",
+          "url": "https://ir.lear.com/static-files/d467b25c-c0b3-4621-964e-1edf520e0204"
+        },
+        {
+          "type": "url",
+          "url": "https://ir.lear.com/static-files/b5d4d2d4-c990-409f-a756-681df39de325"
+        },
+        {
+          "type": "url",
+          "url": "https://contracts.justia.com/companies/lear-corp-7356/contract/910422/"
+        },
+        {
+          "type": "url",
+          "url": "https://www.lawinsider.com/contracts/lLbWFeP9fQ6"
+        },
+        {
+          "type": "url",
+          "url": "https://www.lawinsider.com/contracts/ave7HqbHNtM"
+        },
+        {
+          "type": "url",
+          "url": "https://www.streetinsider.com/SEC%2BFilings/Form%2B10-Q%2BLEAR%2BCORP%2BFor%3A%2BJun%2B28/25098188.html"
+        },
+        {
+          "type": "url",
+          "url": "https://app.stocklight.com/stocks/us/manufacturing/nyse-lea/lear/annual-reports/nyse-lea-2013-10K-13594383.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://companiesmarketcap.com/lear-corporation/sec-reports-10k/0000842162-26-000011/"
+        },
+        {
+          "type": "url",
+          "url": "https://stocklight.com/stocks/us/nyse-lea/lear-corporation/annual-reports/nyse-lea-2012-10K-12622756.pdf"
+        },
+        {
+          "type": "url",
+          "url": "https://ir.lear.com/node/17401/xbrl-viewer"
+        },
+        {
+          "type": "url",
+          "url": "https://companiesmarketcap.com/sgd/lear-corporation/sec-reports-10q/0000950124-99-004855/"
+        },
+        {
+          "type": "url",
+          "url": "https://www.bankrupt.com/TCR_Public/090707.mbx"
+        }
+      ]
+    },
+    {
+      "type": "search",
+      "queries": [
+        "site:fintel.io/doc/sec-lear-corp-842162-ex101-2025 \"Consolidated Leverage Ratio\": \"Consolidated Total Debt\"",
+        "site:fintel.io/doc/sec-lear-corp-842162-ex101-2025 \"Cash and Cash Equivalents\" \"Consolidated Total Debt\"",
+        "site:fintel.io/doc/sec-lear-corp-842162-ex101-2025 \"Consolidated Total Debt\" \"Restricted Cash\""
+      ],
+      "query": "site:fintel.io/doc/sec-lear-corp-842162-ex101-2025 \"Consolidated Leverage Ratio\": \"Consolidated Total Debt\"",
+      "sources": [
+        {
+          "type": "url",
+          "url": "https://fintel.io/doc/sec-celsius-holdings-inc-1341766-ex101-2025-october-02-20363-6521"
+        },
+        {
+          "type": "url",
+          "url": "https://fintel.io/doc/sec-primo-brands-corp-2042694-ex104-3-2025-february-27-20146-5466"
+        },
+        {
+          "type": "url",
+          "url": "https://fintel.io/doc/sec-huron-consulting-group-inc-1289848-10k-2026-february-24-20508-6242"
+        },
+        {
+          "type": "url",
+          "url": "https://fintel.io/doc/sec-sun-communities-inc-912593-10k-2025-february-28-20147-3712"
+        },
+        {
+          "type": "url",
+          "url": "https://fintel.io/doc/sec-ingersoll-rand-inc-1699150-10k-2026-february-17-20501-3285"
+        },
+        {
+          "type": "url",
+          "url": "https://fintel.io/doc/sec-vistra-corp-1692819-ex106-2024-november-08-20035-6571"
+        },
+        {
+          "type": "url",
+          "url": "https://fintel.io/doc/sec-netstreit-corp-1798100-8k-2025-april-28-20206-1342"
+        },
+        {
+          "type": "url",
+          "url": "https://fintel.io/doc/sec-ncr-atleos-corp-1974138-10ka-2025-november-05-20397-2779"
+        },
+        {
+          "type": "url",
+          "url": "https://fintel.io/doc/sec-echostar-corp-1415404-10q-2025-may-09-20217-4506"
+        },
+        {
+          "type": "url",
+          "url": "https://fintel.io/doc/sec-atn-international-inc-879585-10k-2026-march-16-20528-9835"
+        },
+        {
+          "type": "url",
+          "url": "https://fintel.io/doc/sec-telesat-corp-1845840-ex991-2025-may-06-20214-1611"
+        },
+        {
+          "type": "url",
+          "url": "https://fintel.io/doc/sec-qvc-inc-1254699-10k-2026-april-15-20559-6624"
+        }
+      ]
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/0000842162-25-000060-index.htm"
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/0000842162-25-000060-index.htm"
+    },
+    {
+      "pattern": "Consolidated Leverage Ratio”",
+      "type": "find_in_page",
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+    }
+  ]
+}

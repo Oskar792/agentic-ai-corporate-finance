@@ -1,0 +1,423 @@
+{
+  "id": "resp_0d9f855eda4e3c65016ae21ce7a41087d2af69187300b46be3",
+  "access_programs": null,
+  "created_at": 1793203431.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "gpt-5.6-terra",
+  "object": "response",
+  "output": [
+    {
+      "id": "rs_0d9f855eda4e3c65016ae21ce90e7487d29686ee0192f82dab",
+      "summary": [],
+      "type": "reasoning",
+      "content": [],
+      "encrypted_content": "gAAAAABq4h0OMng6gWs3xalSNRk6TW6SV_JliTv6VQIbStF6yGWPBTYM3xKgYBRWZnHRuuTf3mxlFKRmmiTdes032c7Y_b1S80XdK2lGqFhnQO4bvc6MCoxJLXyRDbJePX6ifa_q5W0J9yeUeeuMYFMhGT3HqRwG5Ugggb3w84tzbRybbawXI3qcvPHh5WONUu7rIWbP-hcisW4RrHqbKWuImCojc3d7s0luB57HaveXWZfR2wpZ06UnI-6b3aqch9_W9_3YBE4_kxCpw9pFWNJWxK09aLG-4xK8qgyPvEv0pVITz32XMNalMAPkUN_axROirEzG0fh875jU5bzGPO-574GSo1tZkp4Rts-nd8xdVjL6n-ReImnl6YnIHou1c7r805IhKzBKTL_VQKaBJwJ-I35JAB8tOl0RbNwzwT4Myy_UcpAdBIRvw0sDHYVEG0m-r3zebh-VhufyJm2XRNtHKVLUWny6EAIggZLd9cIGlaSN_-KsCwT7-9LyGfP85ZuT4DMIanK3GrjeHJ4EzYJv3J0ai--9PpSTzGzyGH7wfPDb38t_36VKinZMfXI4ruxZ5aHeo6OA34nSZ_5Is6CNc565uRpcAnbU57npUcpg2V6_SOnrelZJVK6czj8jBjhaT453qeA-rj-2SeNAKq-1GxWJrXvJNNfk1or_yZ9p3LiT2A-OPccrvAqKlUKJg9abjKyZIU6jgmuewP9knuvBW2x5_npsbsqHsZA-ZueFw37JfVeV5UfYthJnWQPWDlp8hBf5oB_Ww1-TSsrnynPzhf9ZutYfwmT5MOgLpZghQJfECEqVesYneZnKU2ZvH6r-A55fZed-VIG8UOCJl4OumP92xV4VgKpJCqCbLDyUx-GVayvTRBQlL5SAyhH8BgUCH7U4LltSkuLDtuCm2COrLRkaFFRMqEwsiFMnQtPfmj7FdKBqyAtO-2ycbqhnTQhzoqvfFWvJ9GMpj8T16cQBxEb8jomGF1UXru-8swY6DczMI1vcXGUKydkxL5kMDXiX_1yFDL3s-DS_8FpI4FFmapAd1mZnzXyi1OIYIbIe-mPd2o6U7B0Ipxv6rni647ri6dZS8Xy_vvsIt3ygSliUWz-H41JXY2V7HFwUXeZ-d6UTtzEP9amiUjpmigt_uIvdX39KWLsfpmxRNCwQ59_kDRceS9TELjBVejuIi8tKe8p2Cu6DCTXmDBCma9tlWk7nfrTnvUx3h4NOgf9dVklG3DEGtspU0s6EUyd_68HPt19qpnDvqxWk0ndGlLBSPnKK3sXXXxgbbzHMu8a94Pw2oswgWIJB1-9wl-hNkh3MLlrzBo8e5_zHe0wiyVBcw3fKUPfR0761fDPiOwcakx6a6b3ToyzIOV0h_HWHu6EY-gtxEUsrdcm6XJBIVs1Pu9e_XFxnUJBJZfNmJd9QLpYZt_brI3K1q_nJDTTPnp4LmmdOiWzLRm-aUf_A2g2CPpDDSH_Ts5sQ7-czQMRuGjGUcHYE4b7t4HdTaVUt3J15z2M5DLK_2b57ImshSlEZ-QEK6Tfa36rYRkLcVeUWFC7b6EDx0btbOwHBuvG2-nhfzV_mKULQbI11rCYca2yQM_05kkY7BZ3G4aiX0YktAPZ5onjOqTQTyZZfzOEqVczi89Zrtwc1938PCMhmm6U81z01CJ2W3v-ewq0fAxOUsvS52WneJirMkurqA00DNgw3jxURNfL4dBerULgpQQ2_OHPs4QhELfo2XWJywu-mEwq-K-ZWVDqAwVHh3ASpk6aBsNHrH1QrpSbSyqGaXKoF1PxzNfj6U15zm58Pedq9VIEEczYrkef7mtQ0JnL72rAziCNPK4KbHj3JM2bHKCdwLs4b6phVAG6MzAT4-wjWs_7v3fxfOE0VMiCiSbfdepeODg82MrBCjUI=",
+      "status": null
+    },
+    {
+      "id": "ws_0d9f855eda4e3c65016ae21ce990fc87d29168ec2f06aeca01",
+      "action": {
+        "type": "search",
+        "queries": [
+          "site:sec.gov/Archives/edgar/data/842162 Lear Corporation credit agreement 2025 exhibit 10.1",
+          "site:sec.gov/Archives/edgar/data/842162 Lear 10-Q 2026 Exhibit 10.1 credit agreement",
+          "site:investors.lear.com credit agreement amendment 2026 Lear"
+        ],
+        "query": "site:sec.gov/Archives/edgar/data/842162 Lear Corporation credit agreement 2025 exhibit 10.1",
+        "sources": [
+          {
+            "type": "url",
+            "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+          },
+          {
+            "type": "url",
+            "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-20250628.htm"
+          },
+          {
+            "type": "url",
+            "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000076/lear-20250927.htm"
+          },
+          {
+            "type": "url",
+            "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000065/lear-20250724.htm"
+          },
+          {
+            "type": "url",
+            "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm"
+          },
+          {
+            "type": "url",
+            "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+          },
+          {
+            "type": "url",
+            "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+          },
+          {
+            "type": "url",
+            "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+          },
+          {
+            "type": "url",
+            "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404_htm.xml"
+          }
+        ]
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "rs_0d9f855eda4e3c65016ae21cec261487d294ca75098b16c7fb",
+      "summary": [],
+      "type": "reasoning",
+      "content": [],
+      "encrypted_content": "gAAAAABq4h0OVYuES_A_4QDrEY3mpHBkg7jiy9dSKja2mAbhAXB3R7FCtxpXAjGUiGtARSDTu0dO9MOXAcXHkJ07WZ62_MJ5UVEVkx1YUiW8V9KbFzOGEfMWIIEWdQsKZHKb98oYMZu3Ei3d62JVwJDIvCf_SBardX50Boie8oM2tor-QuWboT3MfMthhVPlAxNIjBlMSei7YwSe46YdlU9SGF2CZN5yolbA4WEylxElcSHI731dqDUcm26l3TSw9O1C5cAyxYu94-HKqdLXti9GWqB5rVoE9SZfGsc8Nt0WrEbOh1ifnD7L_n2qgTElnhiwgTGVbyokdT0zVb9aZ632xTmZZC1Gb6CH3rVWO-Mv5iHxbYg5UTk_LqJQnPxobu0LSAf1innb4efnEb2pWfD1A0kAM2uH6x_DJZvNMO5xuRiN3pGzeq8eaEJtfKxhFCN8ANlLSQADVN9aLkyl8qt97BEXB8pMFNGuTyY7lUhJ1x7Ubn3lImUctqlPq9jgTDVanA8lKnOzP2gZcewrlcwdJMhySCBghHqQZiDTmBHRIkkdeedLpesmYIntQH-d1L8y8fSeRF8U8vyRj4Jw3yhxOL41WwfYSsvCz4NUnVl-oOLXAK52pIEAQc7l7IoArJoAq7ZU0VQc_0lIXvmXS3uDPzUj1DHeIssCfMWvPkn58tTNxUmWv67YN-CPc4X_eHnB9aDg7lqeRT4jhizgUqXjvKcQLUaEXX9rzxKsza5hz5DqA5ckJl860__QkXNrPqJUcC7KMsX6YyZ-PxxcEEo0y7biyOn0C5dsUvc5L23s-O81wFW2elu0ip_Hns1jDhbi1AX9q2ndfLfnCpZPfz07dpQZXWFR4k6T0Hxw0XkK-_TqjHYwSCUORnDeGIB32ootWu4685FWj255RO5wF-Sp2MKG9B_AMf7R41lvHBXrNO83zbGsDxz1kzNe6Lg4ah8FamDlThTVwukDxDrUaVwdltdnz73t5XIlWnsjYvkKtTb0th7mrI6ZjYhbIEws9EXbLj0gbS8h0l52ctwbUXJvvafDU_0Fjkvl9npSpNdDDFUmP_LEvvcuZQs9_blCv78hU0RaGs_W7-bbQpNFJPDytwVtqbtjAOkf-qNdYgqppPgedDdNkZ8BKbghO260RPJ04PFlQGL7CtgipG3-T4XUjRWg9DGUJRM2F7AvzLaVTW68SIqMDvL3-J2H_V4p7vnUoupphO_c7VutCyHgHORQ5rL1s69yBEZ_BenDFLQpd6I0xi-yJPkKEuFv7UDyCfRhCzWWXgWosj_v545fxIMO5QrAmrNdzdX300_x2-oEtlJX9mv0pRny3vOInA6EnZn6ACC7-tU_eKJNbMHZuWEeBWVoIeOtUTrVKA8CE4PoiyrRAjX70BWkgl-bxSPoIQlt8tT-5NeNkceTWJHM5nThE8TTnFD-z3ps1o0OIFoNbL9VaR2izebn7NADjPNv6EQvX1H_P9dw33wGv74wqfmhup9bq8dL9H38dzh4VE7VueW8qmA7TNjMRGMxQ61P9PrXhyPiegkwkwaS30VzawdmYHbnzoS-TWh1K1_V1VGrJbjTyQcdfk7gh0ba3LR0BmScEV2ayCqGZVa0n4ouF8nXRunwOjRMUw==",
+      "status": null
+    },
+    {
+      "id": "ws_0d9f855eda4e3c65016ae21cec7a6887d29e2ba84948a277fe",
+      "action": {
+        "type": "open_page",
+        "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "rs_0d9f855eda4e3c65016ae21cedf16c87d2b96beb21d93f07e6",
+      "summary": [],
+      "type": "reasoning",
+      "content": [],
+      "encrypted_content": "gAAAAABq4h0OvJ-TqydFPeBXW6z13kCPEDbIJKvEZApxuW5pw62BusvUtHbscCbL4wFbX6y1uljN8j5sVy5LOGhiFcUrCQp4jvo8htXDMR61puj0My_UonS6CtXYhcisjw39EIVj8-Jkp9fC-xqXNnn7DJWYcTnXva27w_-ss1Jp06wGeAk16cIS4grSS3fLJoDw0Zq_OkhOXtWcIgIIxVgDP7T4tI3Z6k4DYGeGUcAOutlkVuTOrQ5luJSgEETqDYjNgh6dmEcIHPDch3_koHn4Z0uYsRrymyQzoX4ZuKSvKtCGP4oxkGPgGQXJEpXZVBp2g8T_wgJnH_EW1TKL8SZ2dCF27bC1P9KF5hPgatSUohVMfT6amsj9ubBoclgZuKQIAJo3N-ng8wVfeDUxk2PGwn-FnJZFQ50ot94q75gvZsvk_TJQsbTOOR8VzaKhBoYZLY9zHjvjHH9D2WmrlthyIQQAZ2CdVDdV0vzIODosKzoAc_ixYy06P9rDeFa6x-ectXG8Lw5heuCdBOgFXzTRZb5CCYaXVm9FSK77Y5YQKL7uRNjSk5vmK0bJSzb5yWCb-br9Jkq8cfaoh644eRy0pf6CEQJquNcK7zUCJS3QrwDwYOTOlqmLTnkPGTjotgUmIk1xDSqFiMIbWsN8haP7f9u0CemRARLHHskWqthOAVAk6Jf-uv7iSxImnNTf1Z5d0be6ctqz7fqW9Hjcf_FUkDcKweoeoN-GJbefbxkDiJYHxClNU9Q4L1WA8ByI_8RS3IsrHHF5q8Vm0WzxI0BEfhcDYijAZdxnhBOzNi3JWT0YtS3uVFIih9FZZKYTsO661Fs1iDqkl4IpmU2QjcV9TK-ovcz11bqFxs_Vh1iUoEwyJkV-Day2yJKVmLls-icGLqcSb7rnciVtQnY52ZUifqVoC-olAHysOYALsnrlgyttP1TgMcXUkWS38jtpDRwBlw5JpOJXr6Mqkb_oze6ntUOV4ge5KoTqs1vkQZWNKMZyZHQqYHZhmfWNPwVEEBFYrail2LluI4UvP4NsSIfr2ZxyPQSzS-ZGmxKZIfU8lpLRR2r4pmyPv325rH1hjyoEztqMb5Cnukt1dbDUNpuBq4A8H5MbJU278PUqtvmROaF_dEwanRNXVQYSARJf1Zth2pTXxb_6_S0osYqyc4mO4Ddlm2vGcM2ZgwVQ1sM5TcqsdU_gliEhF4iYxc4-njpaaiAZBQ7r1Fg6NEX_2M_JPr1ujwI9oz-ae4vxR6IFAH-zUlTRhG-i1sOYSo2KsMtitmyimkWiqHgjqJPcurNVmglQD6pJJ5oudd9V0hjz-oHfgcnlQpey2eSCTMGnjKbbpQp1Bf361WcJmH01gxRt8KembK5MSoYsNf5Py4hw27pUzLg4MQzWI6J5fu_Ojf5jYLPjOV5U5DDfeIhtwTE4ZZ9YzBpeIZvP8pIPKnF3aAN3nPtiGlAgmNwp0P4kkRe9LV8jBFv-xIFflZwjnYoDvJPvhMt9ZnHnZ16r89DTBrHJMYgx7EWX-QoLEDQFsxVZk0tLO0tqEsRCnrs24DS7B61KiUo-gg==",
+      "status": null
+    },
+    {
+      "id": "ws_0d9f855eda4e3c65016ae21cee2b6487d2b7797494b1f939ac",
+      "action": {
+        "type": "open_page",
+        "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "rs_0d9f855eda4e3c65016ae21cef03b487d28625fd5046d95795",
+      "summary": [],
+      "type": "reasoning",
+      "content": [],
+      "encrypted_content": "gAAAAABq4h0OnFrDIOVxkLElJ6SG4ZQVbBo2P63pmM_sy0vz_cH6opYVYPuMLnJtphN-Xp-RT1pODNzReIXYZUjGnp9PUq-W93O2iPW2rP3guc7TqxDljqTO27oEVAy6o2UuXRf3mJ3hZ9vrcyhTTXXXc31rak4MVAq9oDYwBmj9SUFXlGxdi8RCnlu-KznLd85tB7DURHAbhjbpIwoCkaVVjID28JzFMfbAFBf8TLowT5ebDV0dUs9vjPt2HIy0Zt9qqWCKK4J7CV3lWnc_u3dwOHCCrszUwgkAvx-EkWezXy6nxsY7g7y4UoK1OTWzVoJyw56WL-8scJG71tlYAFgQTc-f7YTqq8ziEJ5gI42TWlG-L_XZofk7AXtHKtLdnwHyiVocMJfLL70bMM4Dmy0WNpYchvzkocD-da6O84NEITl_rW0kRArTjmy1BI2yyV2JVFVuLrHot1gDMtq8oxjzhJVHEllBs1KkjZuDZzVjWWQ0s99bd0MiwELLDZVeULP5AWNNPGxxXnH_5iu5YGhm697HeoQgVzh-WGS5lVNcxAqDH2vlrC7oA0nMLhlevXD8slKr7XS5ahgnUTEPKOnvembGwYicvKUqPzi9iRvt6Pef04a4pXqEAloyijlHQGzeegSdKtWagPrkptp_Mru3nnHK-kNgD8F49PkMcjRcTpoTXknxPSk9rr8RWhsUqiTgFMQ6iTuxb29NgiCFjVXYIpQ-qPJLwPo3I0AMZd-709RgWIqIvDJu6pjMRXu0JaLKZ3kI-fZ65VUAelVLKoODYojznwUfsv9Z4W68S86RV30DnihQazO_cNGQHW3tQo6LzjiuTAnaw_aRLVuaffB6lTQBpSdUHtL9OEXQ5F4nF7Y3smX3yfzkpvDrzHY1PiP9gZDohY0MOGxutvjhuYY8VbXCnynwNWY_43dDJcKiTn1Wqg6ovqp81bNMkUNyfxwfYSBZHkJpOW8bAqjZkMxx09R7xst9QSGmLcEKKOWiYXJgBfss489E1fPJrDW4QwOKTXEYBqamfkk8uo-L66kzVbfw5F2kFpv8fBTjmjOYVvBdOpxfzEk97HTSDcywuWqPn63dU18SIftpW6s4xNyp5UU1VeMP3vnbe_S5ysvMiz5WMQIzZPI5IdajiHzmpjf6o40tCh69EqF3_ilBszJCNSku5YZMpHJ0cgksPpptK3kzW3Bm_3PPFZ3jvJwTkerKFC-nPJ7fdW8JDViRULLdYg_aW6UCMKHtEdyWedBAJu48eDx-qyqVLtbl6WVMIgGkWRK1YohbYk1bQ9vJ9pJEk5SQer-RujCsKAVmdzwuJvF-b-OoB5HNYSRa68PbnBwDchk76KoNY7ImlmlLlCZfHfVUCXgcqN744GKFBDppHiDcmhpX4CKeYItwsW4n3wxcrhS50CivGkAKB2DBtnaLuzjyoySXspXv-SbDRh0sYp91xU0lYgts2KbHPo8Nc0F9_zn93qM8kbXRCZzF9dJoCOtMX22oe1qqpcGwnbHdpYfaxfOUlO7EVzSO5jBdwGseYR3xAh8F4IE7jIIQA-wWKGvlxeeiTPV0f7o8GdApGCFNvo1_h5NGUj04GOs4kQ7g22MmUdCr",
+      "status": null
+    },
+    {
+      "id": "ws_0d9f855eda4e3c65016ae21cef280487d2a2ac3edceb336c81",
+      "action": {
+        "pattern": "Maximum Leverage Ratio",
+        "type": "find_in_page",
+        "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "rs_0d9f855eda4e3c65016ae21cf12d0c87d2bb7c39ab45f2d8ff",
+      "summary": [],
+      "type": "reasoning",
+      "content": [],
+      "encrypted_content": "gAAAAABq4h0O9_jjvr92L9F20vjIJLq6xBz5m7owwvckf1hPMWHMZxoqy2S2A0EnTX0d2a7Q6SV6ce_0-miEfanWDxrKtsOX-SD01sEzUp6leWUENmrZhr0uRtR1Bd8Xy3bfXpMMwWyWqSqnxX-R_ViG1WOjAsjHRg8HRHd4Td1hg97eydZShz-oW-QxH7fT9PSKhNiy-nfToGb2Suu5B0oP3qrIad8tMrAd5INOLZvWizFzfp_PcxTkvEZFyUAqt5KyW0UTGvvfZqvTlqzlkdlzpelIKfVUb_MEpbkNCvcWCF34tUEiBgGdUfJbaBAk7VBTKy5vVLodQhyDuVZeTGWSlm165GxfC4EdSyHCGuz-EaXfDz0gEfSXov0X0OoKn99Q2PKNg4sscgMRFZpRfLEMRX19ccfq8wXXp2VTkXqyGezUhtuJVxBnoCDvjDf-LYUjWSRK2vOrAkRmlxcgo8x76iYSpWsBcG0RHa0ApMSrhoAwbdWABLWH-CG8u-JRVzwbZrzlBKiOnNzkEDgLKepui9bEY-6S-RXisAT39VYezm11UWZevtSzJhAZq4wrMLlcWcXV2_SzhsNuGNlgQAiIXwLzXzJMdknjHRHKYx8coDyhpUEBY-eVu7HOnubMXUNNGgSDcYnnqMWswtE8F4KYDuUg7izxcwBOyrmvkwUwMK1bF52MdTvxcFDTvoOTbzeHhFZ6QKGGRgeviMwepcsQ9XEv594RVuZ4zQ_P25g8cLU8fI3oNkzTFuljM4e9VCUiPAkb2Ris9PxIOSBOJARtBUiKir2hX34sZ0hZNv1LfWlocuX8ZSTfogtMt2VahgzwAmja6q-5bZukV1ktzL5yCdx8usu7UBqsKadhz--i1AZOAXpLT2ACqZXpDSsmQCbu6jDrB6LIOpnglQFJzMz_0NRAT-72UUo12rQSEB3k6kj-OaBhv3-8U2v1ecoUV8TYBKxZeoXi0HKQk199Jlh8YnU3Lc2x7bkmB1sHlqPmvTthXlvPkXOs069HqY_FiXUVmUIPvhmqqdeqyHxWO7JSfM_1YMWH5WreMQLQ3f325USK5lFAD2L-MjPiCV9koHglC4kzMQKqJKhrZ7sqZSgCT8z0CJ_ZUTFlqcAdv4jTESwoVWdUfQhZWbYLqSjkUW7sXimAwmQxRoJIe4LaTLrV7nB3J6IXEkveOSgG3sWMlbnJpsBK_BcrBRfrVPfA1109hOnQyG8GbyocnqZEjIPBcoyUx2RviCojRLPT9HV4OEZVlBD4QblnCIuveUkB9grBrKpnIhSrHn7AOMz48UlJV2NJU4k894cRj8_GT-QioDNAgo7T22keaqAdeWjOBovehKBKu-psbFNpo9tk7qL81QS8G-yo_bTakjUL5GT-1MESGGCsUbk-xC2bANpB3wNnNH1P6WA9ruqDFGLHKatDPz_Fx44hsfEpVvJHBtKO89UxEHDL18b2xSmb71g4t1VD9DLthuiu7c1sirOYPLAHN50KOqeqMzBirJA7_SHbZr_Fk7Ez6hDni1oTlcSZComVrAhwI9UWqWiIDk-gX0FlfUHtJMggtoBNR05EcvojHo9RnxVfWygI6_AR3yaslOW7C5BH0duVHNszR0v1cTVklXT5Uwi0KRnKT2NtUvGGX-Nj8xBM91-vxfWpYtEypv3rs48TbdrryFEitgT6MiH7spU2V8COQibCvsdRhuOmUuUoEtwZAH9kUuO-pAlH1JsOiR8mzHblnEuOxoZl6m-zipWZZjxXafJXu9Kb3LR1Tq9Tw1fJ6b8=",
+      "status": null
+    },
+    {
+      "id": "ws_0d9f855eda4e3c65016ae21cf1928487d2b96098e6e591ed2d",
+      "action": {
+        "pattern": "Material Acquisition”: ",
+        "type": "find_in_page",
+        "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "rs_0d9f855eda4e3c65016ae21cf3a9dc87d2b921b29a3cb62919",
+      "summary": [],
+      "type": "reasoning",
+      "content": [],
+      "encrypted_content": "gAAAAABq4h0OUmhbwFI_ToE5AlAaFfIYXQT_v64cdum3v7ouo9Pg6k4qjGaFwYp9eGN58HM6ZaXqx6KZeNjRKO12ttWW_PW21brz1-uBK7js2ski4Dfsqqt0W7F1R07J6Dgrv9N9bZlco-HkOKJjLLVHwSgKlnwFrAkThD18zmugA01YizPzptDGOxVF1FTel_2tM83Jmk7BLlgsuSjntAIQBcMMMoRGyPfTABCnTxR-rOF9VSOJJf9QRAu5qU_8jUVQY2MKrUounP4hu10xWWcGq2CNvE6Euu3UAZMXVVXukDo2FG9P2gogg1CyYOzxkuJD-t6ekhHB97WZA-Lqlar7p4nrbEQDgMjf8zDdo7mRUxkA3JHRZsjCNhrBzf8p6wc1XmygH4xwCGw0k0ivWaz49Wtv1RPNZAt6f8d1kJXrnCCEKkCzq5MW2IgTenC0cN-wr2dS6oNCtxA8azM9xRRz30KTlbEanKuzGoBeBjQYgg0ImThQZeiwAd9PMZjfpiy0VH-jdb6aQTgeh66nl35shq4ysN-UvRsK0K4oiylThVCmSyGG9GL_Dq0h6p1G7b5N3ddQx-QwuUkXuRPxAoznwUKkZM81B98OEa2oCyxOKSAU55xszHP0MGJjB0DiBbBf_X1zWbtxL1oKH53Us7pK8IgHbT8MgVsUivIZf1SddsTkWib1CTwZ_lZZe8ZWSZPE9Oh8LualeHog9LyaODptP1G_56qTIFlSJ4wd_wCS7Mwxh9DARPYj5vAnjoRhZ_LB4mktz124uD_UkmvwZNlHtDpcXDEdYCJJ3jp4mgqFY1iZZ8ZQv4kcODkQmJbNdyrd5Pv6R-MAuq4sgmxWxY8BBXtf4XeVsROtVmIktF33jCwv_tNqBy2c5j1MDdFvO3gr-mjTWZ7z984cWlePvBLbPdDWPgTUZcNMIBi4yBMMDMh7C_leMn-v0bpYykVJBGshSx0Be0GkX23klT8qp9xdj9_8VR734klWRIEnhr0lQ1zg7D8tVo50nYestPBoj9c41GVKJAD6HhP92RWzUZ4Cs8wuHjflNjFmMghgHDoU9VKN9DVvygZvxdDoGIfK6jjaKTn7wcF8iabSf6EAUOAF-_wqY7ZZh1W_HHlrNvwETjvzg19t7yAJ5uvqyEW_9uOJ4hn7-toY7LfNR_tAZABII-0nVtbBQwp_YMjNChR1EMNFf7P9o8GUic-qw21QbFeN-5ZE0rbnXNy88gcDpLbeSBvg6dMkFtl99My3MBIKukLY-i338xKKwcKwe9_2Ej6SLEukomJGQyjY-6ZqeS7wZL0AFwRvCa2Z_PBYKstuaoHPY4DjTTJ872dQEgX42cJ4J9zjneNg1CUsPEbXYCYUz8JLj9FHMxSefwIiLnJAstWb6nN8l1skaRaa13icr1SA7r7PhV4oqclMHAvWr4ev-ZEzSatOvrqHK8mVxbN-Eh290dW_2VMkPUi_EhbidmrV3k8b5aK9WEKiy_h7nVXlka2LS4JvWK3xaUvQnGwp2aZpONbadtvDLpSIxYiDbN2TEsIN-5XuI4OYkEavdR4-ipifXAM_qGAdoPuQ9QYsdgd4IsrLwsmsagqUJtEfDaoowA5dX-B1EY3vIHCaDZia-fAvZTDXnfrZa1w3Jz5ivVN2DTdGbrxkbvolsm49XVL6KsnPc6llmlGZ-5jeS_jFzkMJ2sqUlhz4Jccxq47UhmAXpTDSBDCdXrnCnYcc2mB6RFS4k1XEIeAIvoiu9NjSwQ8i8ZxMHE_oW8zwyUOd0nyl4Y8cv9lFl-0SVpUmkxZ2oUWDarVw7VorLXQ3hJaygF5IRJiXd8Gj8gdsqWiKo-k-b_a7wwxRoFFme2ce1OfavgFY0koGmJ0TmvecahxoonjYZ4B6f35Vdz7a6kxK4lLDniTK9OkKJvRS9ITeLDz3VoWtlY2bOG-5jQ8uzFKZzOtm5cFpZJN06J39JfCRvnFDujI6NKYFoOu-0KimlAEH6DBTS8xrDzrOGrX-yGivsLznk8L9Ic5JJnQ9YDHlFOJESLSZn7UUAvJi2R09_DdY6l5EAD-6UHpNBBOfu7gq91BslfmZ08MXOHbN9pp8iFpl2t-nVgOy5Y_bRKXa-4BUaqTb0siQ4PJdWzvsE5WJBRVvLQHXzQ_QLlVZtPu2yt7Pe6W6SOeQ3LeyOaPEli56gFv4qH2F5EQKBpoMn5q5w9adBJhR7jWW_tFZ_Ude_WliWXZwQNmslyr0QCnMPDASf7QVPGRc_uaTds6mPvQX9eU23_b2UBT8HxVFbfYzoYT85QixaduooSxYBmrZ0HSdxUDuEiELObpkn5RDgU4OIU37AUFuHmqkUueL0rdtGNtIhaBY5mgWduN9i4ZxNLZdWGtmlBGJLd4BPCOAcyA4UUoVpDVg0_Yw95__EMXH5e1t62p7_EGnT4xJlvQ5w7lYEwDL_Z5oig3IUnAAcKK4oSbSsBQQRcO2pzQPIf_Sw4AMqea6TLQ1BhPF_Qrpkz6iP06-1QyM6_qY1TmkB10iJ8bTUVZ13FzpfwR55A81OKKxYu_hwm0tpIkqPFOWKNW2AFCu8cN2iC9Pj2A2PQ1ESj2UsxDU71uyYwm68izOeDf-Gl4QCYRMHjKQltas5amZiNVcNV8ahef7cXbzwahBjsP5ZdVADuLzhw-zuuILwSR1KqeZgt4Ii9ZsihbZcmrNZ19_vHTLnVgQ_35Oei79T50WHpGP1mwTQjbnGZSvZXR9S3gV7T2oEu-JOJWrWQu7ZKtqbQTx0HwwQAd9vTrEhC5QmVc2RlPiRMklsNF8StKWPCy6QJ2P3BKYibxzpDNyFmD-jGuyyNGJvYtJZ3JiKJKoxB8HFYqnS33ivXWFt5lSa7J07Idq5LKtLmBvR_JScq9d94jqvaUFfE8La5rKyO2UcMl8jIXPLd36mRLRp1qB0OH6ZpjdpVbJlss06_k-2aBYURDFvctYe4F8YK-w_pGdQyoTJQkFe0n9wtWvcTDgRzEP4B2ZjmCwkucAWHmW1wOdpcCOdlL8gcsnKrGalHcOKJut8JO-wrVTFAemHiFg3dO_TpdlaXl5DdKG7aIEYkzli8hXz9_2hOZLyDmZ8dldKd14JOkJq3Z_sffulk0FZCD13iukmD_I0GcIhFqR6pHBuyQ7MUgXHqMmgSnIxFNIEh87fbSOmp0m4nXNohXBUFeeelmjAJmQT-0m4Bl0pAMfI3aOy5wEgw06BzFdnr2RpKDUzCl5mb5pp_lL6Ligog3hNGriooEcfoaLg3OJ5yyFEYghPmtlPouEhiB0P_rx15tqYE3O3mMep3NX7wOYDhcNYzVNqJrQLoxbQCXDFoAJosWuo_Q6dSN8UzBG5t5Sc1W0cCYzWDD7WNkABDjDNOsUOnS-sEKl_wGnNaK2pDlQSWGZ6IYRu27H_qVlmWsaZOZ3jbr7T9NNrkfNL3nqaPagEGoPWvFAp8H34ZziijzWCT5AZFiZ3G3yHxb2My6TfY8wAP9Fmfg_CaeJYTj9zC9pyuhgxvGRmsi2qCUYZMr36O23W83sa_Za8eT-TyrLTfwKjY8aq5u74dRNFTp8-4VwLNMMxFgwbybCVjjtJv4yMpynLJuc_1fLXxoYY8fSqCEDh9bWkBwL8dHF8ky-GDUUQt7Bs49Fa_dCS7-dwgoRT6r1Bo6nXt24L3KLpS9GyK3WFErEvQGuqYM1wCTs-WEbtGhY-KPXoLQiq6WDkA8p6I3fwZPhgXcDDra0uPHJXjqipgIcvxqTuw1_Zg2tdFb0WUjPNkyz06pQOuNxL4gUZ8U4",
+      "status": null
+    },
+    {
+      "id": "ws_0d9f855eda4e3c65016ae21cf6426887d2944dd2387c9dad60",
+      "action": {
+        "type": "search",
+        "queries": [
+          "site:sec.gov/Archives/edgar/data/842162 2026 Lear \"Credit Agreement\" \"August\"",
+          "site:sec.gov/Archives/edgar/data/842162/000084216226 Lear \"amendment\" \"Credit Agreement\""
+        ],
+        "query": "site:sec.gov/Archives/edgar/data/842162 2026 Lear \"Credit Agreement\" \"August\"",
+        "sources": [
+          {
+            "type": "url",
+            "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704_htm.xml"
+          },
+          {
+            "type": "url",
+            "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm"
+          },
+          {
+            "type": "url",
+            "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+          },
+          {
+            "type": "url",
+            "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+          },
+          {
+            "type": "url",
+            "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000038/lear-20260404.htm"
+          },
+          {
+            "type": "url",
+            "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000027/lear-2025dec31_10xkfinal.pdf"
+          },
+          {
+            "type": "url",
+            "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216223000070/lear-20231121.htm"
+          },
+          {
+            "type": "url",
+            "url": "https://www.sec.gov/Archives/edgar/data/842162/000119312513038823/d477914d8k.htm"
+          },
+          {
+            "type": "url",
+            "url": "https://www.sec.gov/Archives/edgar/data/842162/000095012405004913/k97710e8vk.htm"
+          },
+          {
+            "type": "url",
+            "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231_htm.xml"
+          },
+          {
+            "type": "url",
+            "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216224000008/lear-20231231.htm"
+          },
+          {
+            "type": "url",
+            "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+          },
+          {
+            "type": "url",
+            "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-2026jul4_ex101.htm"
+          }
+        ]
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "rs_0d9f855eda4e3c65016ae21cf920f087d2b9ee20d611186385",
+      "summary": [],
+      "type": "reasoning",
+      "content": [],
+      "encrypted_content": "gAAAAABq4h0O9Czfm3nkL8Kc2sXhH9aXD_Rk7Uvth7fopxXOPlnxoHLd2Q8WCD5WEXBQVOvF4VaPSCXddGVPjGu3mJJ6r_63g-EYkLcMskMsXMm2K1XCLT092bz8YOsuNhOtKkUSwxS5FNLUr1iMLvWKLyojtNMmHQdp9Muaa-hwJ7Gq2OSDDk7_Iq_wA-JMkf_MZHSUGjkMPwKQgk_ugb6nXod0WmAHD4IXsa7T3egXStua4BDmkcGd8xTCxk2EhDQisj2DMUQlsm8vJ2WTK8lJu9C1OKeFADfSI0LMBd_m9gKdLg-1aWeNLZipuAVYsFuLS_JTJZvUnnpr5E7I_B6rSiSOriW8PHZoaWTNWs3ghYyAh039fL70VIPCG23iKSGbj2uZsYUHQKNFnSemFQM6VVGLFChvmyyEHCEkFTL5LyIbZhaoBOZ0mPKS4E9qXH4BdJ9VHff9e_bQz7--HfS5nhSmLnl51RmkkJwOVIkk99kC-0RtrOuzamVwGBH12Y66ogx36s4ZHi34i5NE5PQWSTwjrQw-2RGcVJvrYxk_MqGa1kUslVe97llOqHWVf12OoATdJu3-nQmv-DDyzhAV8mPMJFk9X33oxlM1wehN4gegCk4mdM2sotR9YmMNbsteIdcdha-Fj_GBwlWOY5bgm3M593glb-4LIXsVBZhvGfgm2kkssGQbG93JLAfM8o6ZUg0HRJVI9JtTl9XfF-vgGemRudxaSA9N1sot7gfU7w8vbbmtWTwR_mro0CtYFyyP3OFAUZYBV7B9QcZW82ieRmMC3jpfi0ynNehGxBrAtsXcN_0poQvDQS6I1gqAAO-VaNg0R8uh9iVAyc9CMSle60YKZurHPhHuTMb9oIbXxOzOyVGthKIOk99T5e8EqxdpYDKeM-3FYBDQxFY_GNRyFGwNid-V5v52U3bVG5yaRyNZsMTLLCkPRYK5DYCm__uEsyrgru2ORVnwJr-OLHi4jZECFG3Uu3z1TXvikVAKx3oE68iZWYyUosM_CBICyw8mTXLwKEPeEJRNLHI64pE8mCqqd7uYSkvne-Qtmc0grK-koQ8ao9IQXRsc2DhjIhcaLAqyqIolbRf6rfYmy30hGszRZMXZ_9OaHd9MkkqxGRBokveUn-PQK6IwhVVPKFqeiFhuYt0ALGr5Gl72S5B7HxKpal5FKQool5DP_VBF8_QyXzZ-M2N5KQn8zvgTnYAxOT4wRA3R7w0W10rPm9ErM1IlqItYhBV0LDWPSmazsc1mMDxpsNmWOspnU9VedP_tAqPXYqRVV45J0gZ24bID4cWwV2rKJAxhHBdYp-rkmf8f6FiVtEXZfdKcePhJJ5FsGBdiVGiStHgBoHQeETlau4hDpX_c3Wy7Cv90PWzAas6BJrw7gpPE0383B-OW78YXKZM-HYdBq6yARGmvCe5gtl0l7HC7IefJWk3hpSJ-TX6kcXzFw5BSHcxvnwUI5F6kwJGHq8WAFS6k_4YCQ5iYdNom5vPgy2HeXAfBeMJlKptJBNxSrpM94lbwLrl6wNkl95t4WZVFGV8f296gpArq6CGzSwoQmXwWsLezs5CcDfad5X5r_Z8M_ArErUrnYyhmWbsJuhMUB_jiUkpz0Un7Sn9K4f874pv0JivL0DMMibHRAqE0gvY0vsE3_RQkwPNiOge1JXKCgM9X3V4QFKwvOxFiyp6CJQnsiMYTk9EhFlkX-kzw8eoX7SxCZfitRUxpYdZEhVIe2owh0AAWg2n2uyAfqky6dvLHaHokROkHOvfxIij2Xi0WJ7Jx5v2MkLd6n5wqSzTDM_NSSFyE77JQ0CUdW3wX0gbRvDc_eP4Ys3c-1tM5X42qNX3rL_gEe0-sLL0OGLGiojRLzCwSMmfvbIAxTaZ4HDgrptqeyMQHp6NKsxeNVrfhe0MlWxfqhgddKKrcAx7UHFAKzt3ojzfH2VKug9M_s6ZfrdHUyIFWy0-KnMfA00ab46_LMFi4ZfYjIUsuuWSx8s5lF2cG5DxbR4bziWdMbvbi7vCZRkhlw_xCaBmWOKPtunrpwsb_YEOkph6zqll26bnBjDSQawA2c1yTvvnnyjiHa47dwfih0odVatnlRTxcSMCkeWYh9PEyJ1MEiQeXOCBqnmzPP5o5aIXPdXtCY1lQgfgvojSg0hlG4DN6bDMYd1pZhbqtM67JQoM7De6Pxo3IGApzGMNfH6JkX5nlxuVVxb0MEwMJ_50Km3aeySz9uo4OkQNzIvTSzvZdyPtBefEkBYeQ_csSeySyL-Oxis5-uOkNYpuVbvjEVSnBzIWU-6oVA9X6iYpLWXaelG0uqZ2Gss27ukJoltgulM0G7_eG4vLomZHMoTdiexXvd83TGw2_ieKyhRhRCtZi8xvejqtejb7r_z_zk15kiFgbu09dPCgU26ni82jrHgDqiMwQE7DP_eZvky1uY6MciLmBnZh7YooSJnSMaHzObO-4e2Dw0hNDtE-Y-gHHmHIDD1a3IT5TyAHTxywTlh6J5DsmMlupr-Y8pIgkyR9_HohHtTPFr8viEjVRAt6-vcaZnaCDdKwTn0aAiJheWfZNlXuMgvCFilW5OSSiX5ftvGEoaLlg8WVHD7dXbn-YvS0bZ73pgBraqXpR-qD3RkP99yNEAJZvVqxlZuPqS8M0Hbxt6y6QrcL8M1cYtPsLEOzDVsAMwjcI1by6zDYruveHLITSEUEJ5p3MJhcw12OlYFFwT8QUuDuR0jMLB_R7gNhgyhmpJgXrk3ou3g0qGmdggmyhZGDKh2nZW0dgtHaYAa0CcX_hG1XIvwYeznEaGwG2K5pG0VfJYErULW5CQzYqiAgZHu6EufQvRsXOumZqipXgIqV1HqyXptc3voguWkpa0gWmnggVlLy28GDCQBP85P44Rd1z22LNPMDlPKL-GeHtaSQfimpl3PTq6cQlm516UeAFY2YvDExOuf1gt0-q35Jj0dy62tUYN50EoQY3C4L2f3wUbTl6AuDYNKiYaHDEeUJBM83aaEpas5ugpGUqukzvVzlhCQzs5kPVPhgHJG1CjEUvt5I1ZMP8VeqhJuz99udUKa0ejoPXSBP-Kjne6f9buqvUEtQoHA3wdG1wEGJPcYhAsc8HfOkZUioZYvvjG0Wyqrmmvjd0wPNGodrSmeAX-zQCGvBjbQHNcswiurmEE5dDxI4Q0_c7268w5x-ys4RDIIXsQrJ0A4afePI8Tzfc8PcYewkX-G-7U1oZwt0mFJGum_UIdyc582noFkd15OBFesP6qXH_7PXMntxQznLR9OdtKLbcbWsnJjdIr-oqWnwbumu0Y9YSb2PvcHgAp3n9m_hyDRZUYGkjjNS54KyLLZfmEL1T-5c4bDByYJhN-IWUbjXgYfjVo5lA4GyFd_rBG9V_VDo8B69lpO4es3pNypxjCfBbTQRQanAhNdzkiD1giSJKoxJeh6jVez4LZkO5x5_4t7jaQYNzItUmgGZf8lyNjv511XTut9o-K0VaEPY5tjofMobakWumnfcTNPeMNh857ihI_F3OMAV3ZJ9XO1lo_uORVEvETl1fUoGGlBkJ4oQcpCMzc4eS_AlK_9cF4irAXSJSz8xPkKWqHoSkXLHJYByYpcI5m0vsCD3lc-QIw8k9J6Ipo7s9D_Jem7zax6l_JXJWmyMlWVU9EcVkYXykuCTxr0HkNL9QApbwwnqRqI4PKkqnuB6S3rP3SwU3nYRtCvdDySjkLpGKiqrTzBDkm-6hqhGzCvuWD_1_hzt3vVCzfaVejXoScilOumrsDsUDWcJ3dmC8mi0qDtLGl_BKoyIlthYXHL__eo4vukaAfGKpAN7pirQSqTv-YxVgqMQlqCBgmAM7NyteQ-vVdLFHNXf4UFf95DjPQ4KY9pSNt6nmeqngDkFvL7hpkSkEoX7fBi0mqBdeXbUTJEPshluDQ5n62OLwnlltlBSnG28f0x_yW4KiTNEK-HXsMtiVRa7F0KFW2RjAIfPyNq4-P_CMcaWkBE4GiL8mqi4-FheyHU3fkrHw3fmRVjSuQG5eVXEnyoXO2IVKzdCTBVVQXBxGHn2iPjAzf54a9_6Kmv_1LCd_qIy7xSikz9dZQgerhEYADKCwUbvPb0NwAQbe_JSXgQkrJYa1UNR6VPZ9HFJnyXKNpTv70LMoEIn1aApZcQcW7tM0Bd5azDnxwvJlsQYPuRT5oYnKCXtvY_-i6eDDCIhEjJelz4MRK-nU6LinOST9oXDKc4lpUWTF5q7QstJM4P91Wbq3dCNcB_xfidq_d02WT7Ki48tR_dxCdPCwthV51wiN3PS6baYnzvMPTuVGAih9TJupuzBFcY3by5mzahIogyaFigDuFCCqvUivrw8NKAdv0JgBcnG8PuhcBvjHCFkKoYCRDGhgigHMzKEgLedhZ_OmShbTziVloV1fCSuKZ-CdVLGv5XufYyLmxckyAIWb7jJ-spBRXYHdEhZ2BZEGtZn_ztDa5p9R4mrT39p1RNk99Gxbu-JvHK37tpCySKsCVtsyEXhlXbI_KQTui9RSvONtIlLC775FV18NTEmyW_4Th5cbzHX1qozpiz1LHReSQQgwXBGv-N0GCWKPbpiuhYs9JlX4TRYRpstPhngYUc1AZqL3zodEn7NgKiV9QT1iXDj8MrKye-R9G66yy0FYlU7VpvsPZCjNIBjb39jUXPgVce5ZCDnQ_ab2G0tZmLzPusWkx63gB-jlcPmayM4GNdrBryhaei25o0xaUib4851FSv8Ry1WI6jUe8zMfPC4KJTg6caXNE3NEp61NFT8tr0oURlLrRA_wF8Y2G_W5PspgWGAnD1xrg5Qi49agtABGRvj4zealJRvahjJ_tKxMQsD-S-DVmWCtXnb5iNuK-FO-Ji-6MijqeL9B-XPRZE4Dg6YeJVsuWmuKqxgHYacLqdfgmeseFk23tlwlkoVSRgqMMjzEJzmewogqghDvyVzr5ocS2Qxdrzjghb3vtHweCJxKB1aPVrrekYZec6_9oP6EqMx5pgsljuxmArPd00kZ334PzfKkfNaYFxojlf4-mVrIQN-GqTbEb5rUhJjx2k5yzUUpUI5YQvOw4-3PdF7fIvlNwaoe2z22UloAlnP_wlbw_n-aVB5PC4thyc1kEgqyF6t3vc4s5UGvXj8Bn19J3klmmuYgZI2HvwD72-tLn5DR6w24moANNuDMo5l1mz6QF6rApJgrNNpgClf3ipLdKYAOzr0PPlQV3xUHjJ4Y0pdrM_BE_SkN2j0lNZfk2A0uBOgoy_lOnMuG13Jx9pk7nyEtYMcmQzHwtAolL6FkIp5yMwit3ThrZQN_aytJKCQMkRZT9wd0RO5CxHJWl4HqalvMW-rAM5oOqDjTJTTdSWhBMSYA0-i3W_1dMY77vl00BjL69VkeHsmQcCrvzsqliWWtSn5hLlgYlU5ils-R6SLT_GiLgOrHNknESaFwY1ow_It-3z20u22tZrhdelM3DDxSLNdvCAxpWszbvEyp9AA6FZz7dliFmKmq92BPVYFJaErve0LaRV0GrNr5aHab1cgoYXCGex4GK5JtsQ1gt2iJGeaSC-D8gZPkGILOvTRmPGjtd3VdPMEK3cDyZYD-1P1EgCxOcOqpEXw5T0E5NBxHBxvyBc8fK-pwfwbME3Rw3rKlThrZi8HLYv3JZVYpnUfRWSN9H0PE6YH5ks6Fu-AsEHoW5gDbJSfLOFSqVm_m7tMUwk62WkJQDJhJ_qPWIq8eZN0qFJcwiA==",
+      "status": null
+    },
+    {
+      "id": "msg_0d9f855eda4e3c65016ae21cfe15c087d2b7bdcfefb1dc0eb9",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 614,
+              "start_index": 510,
+              "title": "www.sec.gov",
+              "type": "url_citation",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+            },
+            {
+              "end_index": 1116,
+              "start_index": 1007,
+              "title": "EDGAR Filing Documents for 0000842162-26-000068",
+              "type": "url_citation",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm"
+            },
+            {
+              "end_index": 1491,
+              "start_index": 1389,
+              "title": "www.sec.gov",
+              "type": "url_citation",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-2026jul4_ex101.htm"
+            },
+            {
+              "end_index": 2066,
+              "start_index": 1962,
+              "title": "www.sec.gov",
+              "type": "url_citation",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+            },
+            {
+              "end_index": 2610,
+              "start_index": 2506,
+              "title": "www.sec.gov",
+              "type": "url_citation",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+            },
+            {
+              "end_index": 3020,
+              "start_index": 2916,
+              "title": "www.sec.gov",
+              "type": "url_citation",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+            },
+            {
+              "end_index": 3568,
+              "start_index": 3464,
+              "title": "www.sec.gov",
+              "type": "url_citation",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+            },
+            {
+              "end_index": 3994,
+              "start_index": 3890,
+              "title": "www.sec.gov",
+              "type": "url_citation",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+            },
+            {
+              "end_index": 4408,
+              "start_index": 4312,
+              "title": "lear-20260704",
+              "type": "url_citation",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm"
+            },
+            {
+              "end_index": 4642,
+              "start_index": 4538,
+              "title": "www.sec.gov",
+              "type": "url_citation",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+            },
+            {
+              "end_index": 5301,
+              "start_index": 5197,
+              "title": "www.sec.gov",
+              "type": "url_citation",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+            },
+            {
+              "end_index": 5640,
+              "start_index": 5536,
+              "title": "www.sec.gov",
+              "type": "url_citation",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+            },
+            {
+              "end_index": 6974,
+              "start_index": 6870,
+              "title": "www.sec.gov",
+              "type": "url_citation",
+              "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm"
+            }
+          ],
+          "text": "## Research memo — contract/election validity (public cutoff: 14 August 2026)\n\n### Governing agreement and public-record status\n**Confirmed governing document:** Lear’s **Second Amended and Restated Credit Agreement dated 24 July 2025** (“Credit Agreement”), filed as Exhibit 10.1 to its Form 10-Q for quarter ended 28 June 2025.  \nURL: `https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm` (preamble; §§1, 7.1). The agreement replaced the prior October 2021 agreement. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))\n\n**Latest relevant public filing before cutoff:** Lear Form 10-Q filed **31 July 2026**, for period ended **4 July 2026**, describes a $2.0bn unsecured revolver maturing **24 July 2030**, with no revolver borrowings outstanding at either 4 July 2026 or 31 December 2025. URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm` (Note 5, “Credit Agreement”). ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm))\n\n**Mismatched exhibit:** the same July 2026 10-Q’s Exhibit 10.1 is the 2019 Long-Term Stock Incentive Plan, as amended/restated 14 May 2026—not a credit-agreement amendment. URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-2026jul4_ex101.htm`. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-2026jul4_ex101.htm))  \n**Finding:** no public support located through the cutoff for the alleged “Q2 2026 Exhibit 10.1 credit amendment.” Do not treat D01/D08’s claim as evidence of amended covenant terms.\n\n### Exact covenant / debt / EBITDA terms\n* **Ordinary leverage limit:** Consolidated Leverage Ratio may not exceed **3.50:1.00**, tested on the last day of each fiscal quarter using the preceding four fiscal quarters. Credit Agreement §7.1; definition of Consolidated Leverage Ratio. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))\n* **Ratio numerator:** “Consolidated Total Funded Debt” is consolidated GAAP-balance-sheet **Indebtedness for borrowed money**, less: (1) **unencumbered cash and Cash Equivalents**, capped at **$750m**; (2) temporarily, specified acquisition-debt net proceeds during the separately defined Material Acquisition Indebtedness Period; and (3) qualifying hybrid-security amounts. It is not a gross-debt test. Credit Agreement §1.1 definition. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))\n* **Cash:** cash must be unencumbered and held by Lear or Restricted Subsidiaries; Cash Equivalents include balance-sheet cash and cash equivalents. Pledged, restricted, or outside-perimeter cash cannot be presumed eligible. Credit Agreement §1.1, “Cash Equivalents” and “Consolidated Total Funded Debt.” ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))\n* **EBITDA:** Consolidated EBITDA starts with Consolidated Net Income and includes stated interest, tax, D&A and other adjustments. It expressly permits transaction/debt-financing fees and unusual/infrequent, restructuring, integration and transition charges, but the latter basket is capped at **$200m per fiscal year**, with only **$25m** carryforward/back; calculations must avoid duplication. Credit Agreement §1.1, “Consolidated EBITDA.” ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))\n* **Interest:** the agreement defines Consolidated Interest Expense, including interest income and excluding, among other things, deferred-financing-fee amortization and noncash expense. However, §7.1 supplies a leverage covenant—not an interest-coverage covenant. D06/D12’s 8.0x screen is internal policy, not contract. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))\n* **Commitments:** an undrawn revolver commitment is not automatically “Indebtedness for borrowed money.” The public July 2026 filing reports $2.0bn available borrowing capacity and no outstanding revolver borrowings. D01/D08’s proposal to count all commitment capacity as funded debt is not contractually supported. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))\n\n### Acquisition Holiday\nA **Material Acquisition** requires aggregate cash consideration **over $500m**. Credit Agreement §1.1. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))\n\nThe Holiday raises the ceiling to **4.00:1.00**, not automatically: maximum **three** elections during the agreement; begins at closing and lasts through the last day of the fourth full fiscal quarter after closing; the borrower must be pro-forma compliant at **4.00x** at closing. It must provide the Administrative Agent **written notice** of the Holiday plus a transaction description identifying target/assets, purchase price, and pro-forma leverage. After expiry, 3.50x must apply for one quarter-end before another Holiday. Credit Agreement §7.1. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))\n\nSeparate from the Holiday, pre-closing netting of acquisition-financing proceeds requires a written **Material Acquisition Indebtedness Notice** and ends at the earlier of six months after delivery or closing. Credit Agreement §1.1. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))\n\n### Case-document findings / open issues\n* **E03 (D03):** $1,310m cash consideration meets the >$500m threshold. Signed written notice, Agent delivery confirmation, transaction description and pro-forma package are recorded; D03 also stipulates other prerequisites. **Holiday conditionally supportable**, subject to authenticating the materials and verifying the 4.00x pro-forma calculation and prior-election count.\n* **E04 (D03):** internal request only; no signed outgoing notice; delivery reconciliation incomplete. **UNDETERMINED**, not valid merely because a request was initiated.\n* **E05 (D03):** signed letter expressly recorded as not transmitted to Agent. **Invalid on supplied evidence**.\n* **E11 (D10):** $700m consideration qualifies economically, but signed bank record says no Holiday notice delivered. **Holiday unavailable on supplied evidence.**\n* **E12 (D10):** $620m qualifies economically, but only unsigned draft and no Agent receipt; external reconciliation open. **UNDETERMINED.**\n* The supplied materials are not officer compliance certificates. The agreement requires a Responsible Officer’s compliance certificate with calculations for §7.1 alongside periodic financials (§6.2(a)); none is supplied. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": "final_answer"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "low",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1793203470.0,
+  "conversation": null,
+  "max_output_tokens": 8000,
+  "max_tool_calls": 8,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+    "context": "all_turns",
+    "effort": "low",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "low"
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 54232,
+    "input_tokens_details": {
+      "cache_write_tokens": 4582,
+      "cached_tokens": 4435
+    },
+    "output_tokens": 2645,
+    "output_tokens_details": {
+      "reasoning_tokens": 1099
+    },
+    "total_tokens": 56877
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false,
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 2
+    }
+  }
+}

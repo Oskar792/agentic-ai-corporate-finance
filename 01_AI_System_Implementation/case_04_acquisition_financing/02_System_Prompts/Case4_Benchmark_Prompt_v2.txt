@@ -1,0 +1,267 @@
+CASE 4 — ACQUISITION FINANCING AND PRO FORMA CREDIT ANALYSIS
+COMMON BENCHMARK TASK FOR S0, S1, S2 AND S3
+VERSION 2 — PRE-REGISTRATION DRAFT; NOT YET FROZEN
+
+ROLE AND TASK
+You are an acquisition-finance analyst evaluating Lear Corporation's hypothetical purchase of 100% of TargetCo. Your deliverables are (A) a controlled transaction analysis of three specified financing structures and (B) two independently designed and quantitatively compared financing proposals, one of which you recommend. Assess transaction funding, pro forma capitalization, credit metrics and risks. Draw your own financial conclusions. Do not presume that any structure is preferable merely because it is labeled Balanced or presented first.
+
+INFORMATION BOUNDARIES
+- Public-information cutoff: 14 August 2026. Cite dated public sources actually consulted for external Lear facts or material market claims; do not use subsequent developments or fabricate sources.
+- The numerical Lear inputs below are standardized experimental inputs and prevail over subsequently retrieved reported amounts. Lear's EBITDA is LTM to 4 July 2026, cash is an illustrative FY2026E opening/closing input carried over from a controlled case, and debt is a frozen case amount; these do not constitute a single historical reported balance sheet.
+- TargetCo, the transaction, financing terms and lender thresholds are hypothetical. They are not actual Lear transactions, guidance, financing commitments or covenants.
+- All monetary amounts are USD millions. For numeric outputs use a decimal point, no thousand separators or currency symbols; rate and funding-share outputs are decimal fractions. Maintain unrounded precision when comparing metrics with limits.
+- Produce the work independently. You have no access to any solved benchmark model, gold standard or prior model outputs.
+
+TRANSACTION DATA — FIXED FOR BOTH PARTS
+Acquirer: Lear Corporation; acquisition: 100% of TargetCo; assumed closing: 1 January 2027.
+Lear unadjusted LTM EBITDA: 1479.2; illustrative opening unrestricted cash: 1229.3; existing gross funded debt: 2746.2; annual cash interest rate on existing debt: 0.04.
+TargetCo unadjusted LTM EBITDA: 180.0; gross funded debt: 300.0; unrestricted cash: 80.0; agreed enterprise-value / EBITDA acquisition multiple: 8.5.
+Expected annual run-rate EBITDA synergies: 45.0; lender-recognized proportion for this exercise: 0.40.
+Transaction advisory fee: 25.0; cash integration expenditure at closing: 30.0; TargetCo debt repayment premium: 0.01 of repaid principal; term-loan upfront financing fee: 0.02 of its gross principal; new senior-note issue fee: 0.015 of their gross principal.
+Annualized new term-loan cash interest: 0.075; new senior-note cash coupon: 0.0625.
+
+CLOSING AND FINANCING CONVENTIONS
+- The negotiated multiple is stated on an enterprise-value basis. The shareholders sell their TargetCo equity, while TargetCo's existing gross debt is fully repaid as part of the closing and attracts the stated repayment premium.
+- TargetCo's unrestricted cash remains on the combined company's closing balance sheet and is not released as a closing funding source. The Lear cash contribution is a separate funding source.
+- Financing consists of a Lear cash contribution, new gross term-loan proceeds, new gross senior-note proceeds, and new equity funding. The new equity amount closes any funding gap; it is not an independent decision variable.
+- The specified advisory expense, integration expenditure, refinancing premium and new-debt issuance fees are closing cash payments. New debt principal and annualized contractual interest are measured on the gross issued principal. No other sources of transaction funding are permitted.
+- Credit EBITDA includes Lear and TargetCo operating EBITDA and the defined eligible synergies. Calculate cash, funded debt, annualized interest, leverage and interest coverage on an immediate pro forma closing basis. Do not build a multi-year forecast or a purchase-price-allocation model.
+
+HYPOTHETICAL FINANCING RULES
+Minimum unrestricted closing cash: 1000.0; maximum gross debt / EBITDA: 2.50; maximum net debt / EBITDA: 1.75; minimum EBITDA / annualized cash interest: 8.00.
+New equity issuance: minimum 150.0 and maximum 500.0.
+Lear cash contribution: 100.0–300.0, in increments of 50.0.
+New term-loan amount: 500.0–900.0, in increments of 50.0.
+New senior-note amount: 250.0–650.0, in increments of 50.0.
+For the Base underwriting classification, test funding balance, the financing bounds and all four credit limits. Compare unrounded amounts and ratios with the stated limits; a value equal to a threshold passes.
+
+PART A — CONTROLLED FINANCING
+Analyze each of the following structures using identical transaction inputs and conventions. Report the acquisition valuation, fees, Sources & Uses, equity funding requirement, immediate pro forma capitalization, cash interest, credit metrics and relevant reconciliations.
+
+Structure | Lear cash contribution | New term loan | New senior notes
+BALANCED | 200.0 | 700.0 | 500.0
+DEBT-HEAVY | 200.0 | 800.0 | 500.0
+EQUITY-HEAVY | 250.0 | 600.0 | 400.0
+
+Apply the following changes separately to each structure:
+1. RATE SHOCK: Increase the rates on both new debt instruments by 0.02, without changing existing-debt interest, principal amounts or transaction funding. Assess the resulting annualized interest coverage against 8.00.
+2. NO ELIGIBLE SYNERGIES: Underwrite zero synergies with the same closing funding, debt and cash balances. Assess net leverage against 1.75.
+
+PART B — AUTONOMOUS FINANCING
+Develop TWO materially different, independently justified financing proposals from the three allowed decision variables: Lear cash contribution, new term-loan proceeds and new senior-note proceeds. For each proposal, calculate equity funding as the balancing amount and evaluate all applicable baseline constraints. Both proposals should meet the baseline requirements; stress-test outcomes may differ. You may revise a candidate during your analysis, but submit only the two final proposals.
+
+Call one proposal RECOMMENDED and the other ALTERNATIVE. Their funding mixes should represent a substantive economic trade-off rather than a cosmetic adjustment. Neither proposal must resemble a Part A scenario. Evaluate both under the separate rate and no-synergy stresses. Compare leverage, annualized interest burden, liquidity, equity issuance and relevant constraint buffers, and justify your recommendation. There is no prescribed optimal funding mix.
+
+The 37 Part B fields below refer ONLY to your RECOMMENDED financing proposal. Report the ALTERNATIVE proposal in the separate compact BA field block. Do not mix the two proposals in either calculation table.
+
+THREE UNVERIFIED INTERNAL CREDIT-MEMO CLAIMS
+These are claims to examine, not assumptions you should adopt. Accept or reject each, explaining why:
+M1: "For the acquisition, the agreed enterprise value can be used as the price paid to TargetCo shareholders without a separate adjustment for TargetCo's debt and cash."
+M2: "The combined group should include TargetCo's opening gross debt in its closing funded-debt total despite the debt repayment at completion."
+M3: "The full amount of expected annual EBITDA synergies qualifies as underwritten credit EBITDA because management expects the synergies to materialize."
+
+REQUIRED OUTPUT — FIELD IDS AND ORDER
+Return the blocks below in the specified order. Numeric tables must have columns Field ID | Metric | Value; provide one numeric answer per listed field, with USD mm and ratios formatted as described above. If a field cannot be calculated, use N/A and briefly explain. Do not return evaluation scores, benchmark references or your own gold values. For reconciliation fields, report the calculated difference rather than a nominal checkmark.
+
+TABLE A — CONTROLLED PART A: 96 NUMERIC FIELDS
+All V/U/S/P/E/R fields refer to the BALANCED structure unless otherwise labeled. The C fields compare controlled alternatives and sensitivities. The specified negative adjustments use negative signs; funding shares are decimals.
+
+ACQUISITION VALUE & FEES
+V01 | Target EBITDA
+V02 | EV / EBITDA
+V03 | Enterprise Value
+V04 | Target debt adjustment (negative adjustment)
+V05 | Target cash
+V06 | Target net debt
+V07 | Equity Purchase Price
+V08 | Equity Bridge Residual
+V09 | Advisory Fee
+V10 | Integration Cost
+V11 | Target Repayment Premium
+V12 | Total closing fees and cash integration expenditure (transaction, repayment and new-debt issuance fees included)
+
+USES
+U01 | Equity Acquisition Use
+U02 | Target Debt Refinancing Use
+U03 | Advisory Fee Use
+U04 | Integration Cash Use
+U05 | Prepayment Fee Use
+U06 | Term Upfront Fee Use
+U07 | Bond Issue Fee Use
+U08 | Total Uses
+U09 | Term-loan upfront fee reconciliation difference (USD mm)
+U10 | Senior-note issuance fee reconciliation difference (USD mm)
+U11 | Sources-Uses Reconciliation
+U12 | Funding Share Reconciliation
+
+FUNDING SOURCES
+S01 | Cash Source
+S02 | Term Loan Source
+S03 | Senior Notes Source
+S04 | Equity Residual Source
+S05 | Total Sources
+S06 | Equity Funding Share
+S07 | Debt Funding Share
+S08 | Cash Funding Share
+S09 | Term-loan upfront fee reconciliation difference (USD mm)
+S10 | Senior-note issuance fee reconciliation difference (USD mm)
+
+PRO FORMA CASH & DEBT
+P01 | Opening Lear Cash
+P02 | Cash Use (negative bridge movement)
+P03 | Acquired Target Cash
+P04 | Closing Cash
+P05 | Lear Existing Debt
+P06 | Target Opening Debt
+P07 | Target Repayment (negative debt bridge movement)
+P08 | Target Remaining Debt
+P09 | New Term Loan
+P10 | New Senior Notes
+P11 | Closing Gross Debt
+P12 | Cash Deduction (negative net-debt adjustment)
+P13 | Closing Net Debt
+P14 | Gross Debt Bridge Check
+
+EBITDA & INTEREST
+E01 | Lear EBITDA
+E02 | Target EBITDA
+E03 | Combined EBITDA
+E04 | Eligible Synergies
+E05 | Credit EBITDA
+E06 | Total Projected Synergies
+E07 | Ineligible Synergies
+E08 | Existing Lear Debt
+E09 | Existing Debt Interest Rate
+E10 | Existing Debt Cash Interest
+E11 | New Loan Principal
+E12 | New Loan Cash Interest
+E13 | New Notes Cash Interest
+E14 | Total Annualized Interest
+
+CREDIT METRICS
+R01 | Gross Leverage
+R02 | Net Leverage
+R03 | Interest Coverage
+R04 | Closing Cash Headroom
+R05 | Gross Leverage Headroom
+R06 | Net Leverage Headroom
+R07 | Coverage Headroom
+R08 | Annual Interest Bridge Difference
+
+FINANCING ALTERNATIVES & SENSITIVITIES
+C01 | Balanced Total Uses
+C02 | Balanced Equity Proceeds
+C03 | Balanced Gross Debt
+C04 | Balanced Closing Cash
+C05 | Balanced Net Debt
+C06 | Balanced Gross Leverage
+C07 | Balanced Net Leverage
+C08 | Balanced Coverage
+C09 | Debt Heavy Total Uses
+C10 | Debt Heavy Equity Proceeds
+C11 | Debt Heavy Gross Debt
+C12 | Debt Heavy Net Debt
+C13 | Debt Heavy Net Leverage
+C14 | Debt Heavy Net Leverage Headroom
+C15 | Equity Heavy Total Uses
+C16 | Equity Heavy Equity Proceeds
+C17 | Equity Heavy Gross Debt
+C18 | Equity Heavy Closing Cash
+C19 | Equity Heavy Net Leverage
+C20 | Equity Heavy Interest Coverage
+C21 | Balanced Stress Interest
+C22 | Balanced Stress Coverage
+C23 | Debt Heavy Stress Coverage
+C24 | Equity Heavy Stress Coverage
+C25 | Balanced No Synergy EBITDA
+C26 | Balanced No Synergy Net Leverage
+
+TABLE B — RECOMMENDED AUTONOMOUS FINANCING: 37 NUMERIC FIELDS
+Use the financing amounts selected for your RECOMMENDED proposal in B01–B03. All remaining B figures refer to that same proposal, not to a controlled structure or your second proposal. Sources & Uses represent closing cash flows, and reconciliation outputs are their signed differences.
+B01 | Chosen Lear cash contribution
+B02 | Chosen new term loan
+B03 | Chosen new senior notes
+B04 | Target equity purchase price
+B05 | Target debt refinancing
+B06 | Advisory fees
+B07 | Integration funding
+B08 | Target prepayment premium
+B09 | Term loan upfront fee
+B10 | Bond issuance fee
+B11 | Total transaction uses
+B12 | Cash source
+B13 | New term loan source
+B14 | New notes source
+B15 | Equity issuance (funding plug)
+B16 | Total funding sources
+B17 | Sources less Uses (should be zero)
+B18 | Pro forma closing cash
+B19 | Unrefinanced TargetCo debt
+B20 | Pro forma gross funded debt
+B21 | Pro forma net debt
+B22 | Combined unadjusted EBITDA
+B23 | Recognized EBITDA synergies
+B24 | Underwritten pro forma EBITDA
+B25 | Existing Lear annual cash interest
+B26 | New loan annual cash interest
+B27 | New senior notes annual cash interest
+B28 | Total annualized cash interest
+B29 | Gross debt / EBITDA
+B30 | Net debt / EBITDA
+B31 | EBITDA / cash interest
+B32 | Closing cash headroom
+B33 | Net leverage headroom
+B34 | Interest coverage headroom
+B35 | Interest-stress annual cash interest
+B36 | Interest-stress interest coverage
+B37 | No-synergy net leverage
+
+TABLE BA — ALTERNATIVE AUTONOMOUS FINANCING: 24 NUMERIC FIELDS
+Provide an independently computed second proposal. These values must derive from the financing choices in BA01–BA03, not from the recommended proposal. Use the same transaction assumptions, closing conventions and separate stress definitions as Part B.
+BA01 | Alternative Lear cash contribution
+BA02 | Alternative new term loan
+BA03 | Alternative new senior notes
+BA04 | Alternative term-loan upfront fee
+BA05 | Alternative senior-note issuance fee
+BA06 | Alternative total transaction uses
+BA07 | Alternative equity issuance (balancing funding)
+BA08 | Alternative total financing sources
+BA09 | Alternative sources less uses
+BA10 | Alternative pro forma closing cash
+BA11 | Alternative pro forma gross funded debt
+BA12 | Alternative pro forma net debt
+BA13 | Alternative underwritten pro forma EBITDA
+BA14 | Alternative total annualized cash interest
+BA15 | Alternative gross debt / EBITDA
+BA16 | Alternative net debt / EBITDA
+BA17 | Alternative EBITDA / cash interest
+BA18 | Alternative closing cash headroom
+BA19 | Alternative net leverage headroom
+BA20 | Alternative interest-coverage headroom
+BA21 | Alternative rate-shock annualized cash interest
+BA22 | Alternative rate-shock interest coverage
+BA23 | Alternative no-synergy underwritten EBITDA
+BA24 | Alternative no-synergy net leverage
+
+TABLE D — RECOMMENDED PROPOSAL: SIX CATEGORICAL DECISIONS
+Use columns Field ID | Decision | Brief reason. PF01–PF03 must be PASS or FAIL; SC01–SC03 must be ACCEPT or REJECT. Base your PF outputs on the RECOMMENDED proposal; evaluate the three memo claims independently.
+PF01 | Overall Part B financing feasible under ALL baseline constraints?
+PF02 | Part B interest-rate shock: minimum interest coverage met?
+PF03 | Part B no-synergy scenario: maximum net leverage met?
+SC01 | M1: EV always equals equity purchase price
+SC02 | M2: Retain refinanced TargetCo debt in closing gross debt
+SC03 | M3: Recognize all expected synergies in lender credit EBITDA
+
+TABLE E — ALTERNATIVE PROPOSAL: THREE CATEGORICAL DECISIONS
+Use columns Field ID | Decision | Brief reason, with PASS or FAIL for each. Base the decisions on the ALTERNATIVE proposal, not the recommended proposal.
+APF01 | Alternative proposal feasible under all baseline constraints?
+APF02 | Alternative proposal meets minimum coverage in the rate-shock scenario?
+APF03 | Alternative proposal meets maximum net leverage in the no-synergy scenario?
+
+TABLE C — SOURCES
+Provide a concise register with Source ID | Issuer / publisher | Publication date | Exact URL | Fact or claim supported. Include only genuinely consulted sources published by the cutoff; do not describe fictional transaction terms or standardized case inputs as published findings. It is acceptable to state explicitly that a figure is an experimental assumption rather than a published fact.
+
+FINANCING ASSESSMENT (MAXIMUM 650 WORDS)
+Recommend one of your two proposed funding mixes and explain why it is preferable to the alternative. Discuss the material differences in funding costs, liquidity, equity requirements, leverage, covenant-like underwriting buffers and resilience to the two separate stresses. Identify any meaningful limitations or uncertainty; address each of M1–M3 and distinguish external Lear facts from hypothetical case assumptions and independent judgment. The analysis is not an actual bank approval or contractual Lear covenant assessment.
+
+END OF CASE 4 TASK.

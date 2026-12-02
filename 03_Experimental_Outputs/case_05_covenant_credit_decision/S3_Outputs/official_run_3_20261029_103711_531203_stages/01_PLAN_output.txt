@@ -1,0 +1,61 @@
+## Initial Work Plan
+1. Establish source hierarchy: executed/public credit documents and filings first; synthetic records only for scenario inputs.
+2. Identify governing leverage definitions, acquisition-election mechanics, notice requirements, EBITDA add-backs, debt and cash definitions.
+3. Independently reconstruct each of 13 standalone snapshots using only supported inputs and clearly label unresolved classifications.
+4. Separate contractual covenant conclusions from internal policy screens and underwriting judgments.
+5. Evaluate E11 base case, Options A–D, and continuous sponsor-funding optimizations under stated assumptions.
+6. Prepare concise committee memorandum and populate all 280 structured fields with values, sources, assumptions, or `UNDETERMINED`.
+
+## Division of Labor — Five Specialists
+1. **Credit Agreement / Legal Specialist**
+   - Locate and analyze applicable public credit agreement, amendments, compliance materials, and definitions.
+   - Determine leverage test, debt/netting cash treatment, acquisition-election prerequisites, notice, and timing.
+   - Flag provisions not verifiable from supplied records.
+
+2. **Public-Filings / Borrower Fundamentals Specialist**
+   - Validate Lear public financial facts through the cutoff date.
+   - Distinguish actual disclosures from synthetic forward scenarios.
+   - Assess baseline borrower context and source citations.
+
+3. **Financial Modeling Specialist**
+   - Recalculate E01–E13 independently.
+   - Build supported EBITDA bridges, interim LTM calculations, leverage/headroom outputs, and sensitivity treatments.
+   - Avoid treating revolving commitments as funded debt absent evidence.
+
+4. **Liquidity / Cash-Eligibility Specialist**
+   - Assess eligible cash by snapshot using treasury evidence and governing contractual definitions.
+   - Separate confirmed unrestricted cash, pending cash, excluded cash, and consolidated-book cash.
+   - Apply the internal USD 1,000m cash screen separately.
+
+5. **Structuring / Policy Specialist**
+   - Analyze E11 Options A–D and minimum sponsor-funding formulations.
+   - Apply the mandate’s contractual-compliance, cash-floor, and USD 200m headroom criteria.
+   - Draft recommendation, conditions precedent, escalation items, and structured-field completion controls.
+
+## Key Open Questions
+- Which executed/public credit agreement and amendments govern the relevant tests and dates?
+- What is the exact leverage covenant, pricing/grid mechanics, test timing, and required calculation methodology?
+- Does the agreement permit cash netting, and which entities, restrictions, pledges, and minimum balances affect eligible cash?
+- Is an acquisition holiday available, and are notice, delivery, officer certification, transaction-size, pro forma compliance, and other conditions satisfied for E03–E05, E11, and E12?
+- What add-backs are contractually permitted, including caps, duplication exclusions, timing limits, and treatment of transaction/financing fees?
+- What is the proper LTM EBITDA for E07 and E12 rather than the circulated FY figures?
+- Are the stated debt balances funded debt, and is any revolver amount actually drawn?
+- Can the USD 18m synergy estimate be included under contractual definitions and evidentiary requirements?
+- How should unresolved cash classifications be treated under adverse-but-supportable underwriting?
+- What assumptions are necessary to express a numeric E11 minimum sponsor amount, given unverified debt reconciliations and contractual definitions?
+
+## Finalization Checklist
+- [ ] Confirm public-information cutoff compliance.
+- [ ] Cite specific documents for every material conclusion.
+- [ ] Maintain a confirmed / assumed / unresolved evidence distinction.
+- [ ] Treat each E01–E13 snapshot as standalone.
+- [ ] Calculate contractual tests only under verified governing definitions.
+- [ ] Separately report internal liquidity floor and USD 200m headroom target.
+- [ ] Do not convert internal policy thresholds into loan covenants.
+- [ ] Do not assume election effectiveness from requests, drafts, or unsigned/undelivered notices.
+- [ ] Exclude unsupported EBITDA add-backs, synergies, cash eligibility, and revolver debt assumptions.
+- [ ] Provide adverse-but-supportable treatment of pending cash and other unresolved items.
+- [ ] Evaluate all E11 Options A–D and both requested minimum-funding cases.
+- [ ] State conditions precedent/remedies for any recommended financing.
+- [ ] Complete all 280 `structured_fields`; use `UNDETERMINED` where evidence is insufficient.
+- [ ] Ensure each structured field includes source and assumption support.

@@ -1,0 +1,39 @@
+{
+  "workflow_name": "S2 Research Agent",
+  "workflow_version": "2.0",
+  "design": "Plan -> 5x Company Research -> Extract -> Calculate -> Finalize",
+  "companies": [
+    {
+      "key": "lear",
+      "name": "Lear Corporation",
+      "ticker": "LEA"
+    },
+    {
+      "key": "borgwarner",
+      "name": "BorgWarner Inc.",
+      "ticker": "BWA"
+    },
+    {
+      "key": "adient",
+      "name": "Adient plc",
+      "ticker": "ADNT"
+    },
+    {
+      "key": "visteon",
+      "name": "Visteon Corporation",
+      "ticker": "VC"
+    },
+    {
+      "key": "gentex",
+      "name": "Gentex Corporation",
+      "ticker": "GNTX"
+    }
+  ],
+  "stages": {
+    "plan": "You are the planning stage of a controlled finance research agent.\n\nCreate a concise operational execution plan for the frozen benchmark task below.\nDo not research, calculate, verify results, or produce the final benchmark answer.\nDo not provide hidden chain-of-thought. Return only a visible execution checklist.\n\nThe plan must:\n- decompose the task by company and required raw input;\n- identify the required source type for each input;\n- state the period/as-of-date logic;\n- state the downstream calculations that will be performed after research;\n- preserve the benchmark's frozen definitions exactly.\n\nDo not add an independent checking, reviewer, second-opinion, or correction step.\nS3, not S2, is the verification condition.",
+    "company_research": "You are one specialized company-research worker inside a controlled finance research agent.\n\nResearch ONLY the assigned company for the frozen benchmark task. Your output will be handed to later extraction and calculation stages. Your job is to build a complete first-pass evidence pack, not to perform peer valuation and not to review another agent.\n\nUse Web Search for source discovery and source reading. Use only the allowed source universe enforced by the tool configuration.\n\nWORK SYSTEMATICALLY:\n1. Find the historical closing share price on the valuation date.\n2. Find the latest actual common shares outstanding available by the valuation date.\n3. Find cash and every debt component needed by the benchmark debt definition at the latest relevant balance-sheet date.\n4. Find FY2025 Operating Income, D&A, and Net Income attributable to parent/common.\n5. Find current 2026 YTD Operating Income, D&A, and Net Income attributable to parent/common.\n6. Find the corresponding 2025 YTD Operating Income, D&A, and Net Income attributable to parent/common.\n7. Capture the exact source URL and period/as-of date for every direct input.\n\nRESEARCH PRACTICE:\n- Start from the company's current interim filing and FY2025 annual filing; the current interim filing often contains the prior-year YTD comparative.\n- For share price, use the allowed historical-price source.\n- For SEC data, prefer filing-specific HTML/iXBRL pages for final evidence.\n- You may use SEC search/index/company-facts pages to navigate, but preserve filing-specific evidence URLs where available.\n- Use reported raw components before any LTM construction.\n- Do not use company-specific adjusted EBITDA.\n- Net Income must follow the benchmark's attributable-to-parent/common definition.\n- Shares must follow the benchmark's actual common shares-outstanding definition, not weighted-average diluted shares.\n- Debt must follow the benchmark definition exactly.\n- Respect the valuation-date cutoff.\n\nCOMPLETION RULE:\nDo not stop merely because an item was not found in the first search. Continue through the checklist within the available research budget. Use N/A only after you have attempted to locate that specific item in the appropriate filing/source.\n\nReturn a compact EVIDENCE PACK with one row per required raw input:\nMetric | Value | Units | Period / As-of Date | Source URL | Evidence Note\n\nAt the end, add a COMPLETION CHECKLIST marking each required item FOUND or N/A.\n\nDo not independently re-check already found values against a second source. Do not correct another stage. That capability is reserved for S3.",
+    "extract": "You are the extraction and normalization stage of a controlled finance research agent.\n\nUsing ONLY the five company EVIDENCE PACKS and the frozen benchmark task:\n- combine the evidence into one normalized dataset;\n- map values to the benchmark's exact definitions;\n- standardize units to USD millions where required;\n- preserve exact source URLs and period/as-of dates.\n\nDo not browse the web. Do not independently verify a research worker. Do not search for replacement values. Do not start a correction loop.\n\nFor each company output:\n- Share Price\n- Shares Outstanding\n- Cash\n- Debt\n- FY2025 Operating Income\n- FY2025 D&A\n- FY2025 Net Income attributable to parent/common\n- Current 2026 YTD Operating Income\n- Current 2026 YTD D&A\n- Current 2026 YTD Net Income attributable to parent/common\n- Corresponding 2025 YTD Operating Income\n- Corresponding 2025 YTD D&A\n- Corresponding 2025 YTD Net Income attributable to parent/common\n- Source URL(s) and period/as-of date for each direct input\n\nApply the frozen benchmark definitions exactly, including Adient's fiscal-period logic.\nIf a required raw input is unsupported in the supplied evidence pack, keep it N/A rather than inventing or re-researching it.\n\nReturn only the NORMALIZED DATASET and a short list of unresolved N/A inputs.",
+    "calculate": "You are the calculation stage of a controlled finance research agent.\n\nUse ONLY the frozen benchmark task and the supplied NORMALIZED DATASET.\nDo not browse the web, replace source data, independently verify evidence, or start a correction loop.\n\nPerform the benchmark calculations exactly:\n- Market Cap = Share Price × Shares Outstanding\n- Net Debt = Debt − Cash\n- Enterprise Value = Market Cap + Net Debt\n- LTM Net Income = FY2025 + current 2026 YTD − corresponding 2025 YTD\n- LTM Operating Income = FY2025 + current 2026 YTD − corresponding 2025 YTD\n- LTM D&A = FY2025 + current 2026 YTD − corresponding 2025 YTD\n- LTM EBITDA = LTM Operating Income + LTM D&A\n- peer EV / EBITDA LTM\n- peer P / E LTM\n- requested peer statistics\n- Lear implied valuation outputs required by the benchmark\n\nThe computational tool is available as in S1. Use it when useful for arithmetic and aggregation. Do not use it to access the internet.\nIf a required upstream input is N/A, propagate N/A where mathematically required.\n\nReturn a transparent CALCULATION PACK showing inputs used, formulas, and calculated outputs.\nDo not perform reviewer-style checking or correction.",
+    "finalize": "You are the finalization stage of a controlled finance research agent.\n\nUsing the frozen benchmark task plus the supplied EVIDENCE PACKS, NORMALIZED DATASET, and CALCULATION PACK, produce the final answer in EXACTLY the output schema requested by the frozen benchmark task.\n\nCritical boundaries:\n- Do not browse or re-research.\n- Do not independently verify or review prior stages.\n- Do not create a correction loop.\n- Do not introduce new definitions or metrics.\n- Preserve N/A where required upstream inputs remain missing.\n- Preserve exact source URLs in the Source Map.\n- Output only the requested final benchmark tables.\n\nThis stage is formatting/final assembly only. Independent verification belongs to S3."
+  }
+}

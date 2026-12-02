@@ -1,0 +1,43 @@
+## Research Contract Memo — Loan Agreement / Covenant / Acquisition Holiday  
+**Public-information cutoff applied: 14 August 2026.** Case records are synthetic and unverified.
+
+### Governing public agreement
+**Confirmed:** Lear’s governing public revolving agreement is the **Second Amended and Restated Credit Agreement dated 24 July 2025**, among Lear, borrower subsidiaries, lenders and JPMorgan as Administrative Agent. Public exhibit:  
+https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm  
+Preamble, pp. 1–2 / lines 215–223. It refinanced/replaced the prior revolving facility. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+**Mismatched exhibit:** Lear’s 31 July 2026 Form 10-Q Exhibit 10.1 is the 2019 Long-Term Stock Incentive Plan, not a credit-agreement amendment. It cannot support a purported “new Q2 Exhibit 10.1 credit amendment.”  
+https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-2026jul4_ex101.htm  
+SEC index and Exhibit heading. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/0000842162-26-000068-index.htm))
+
+### Leverage test and cash treatment
+**Ordinary covenant:** Section 7.1 requires, at each fiscal-quarter end, a **Consolidated Leverage Ratio ≤3.50:1.00**, measured over the four consecutive fiscal quarters then ended. “Consolidated Leverage Ratio” is **Consolidated Total Funded Debt / Consolidated EBITDA**—not a separately defined net-leverage ratio. Agreement §§7.1 and definitions. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+**Debt / cash deduction:** “Consolidated Total Funded Debt” is outstanding aggregate principal of consolidated **Indebtedness for borrowed money**, net of up to **$750m** of **unencumbered cash and Cash Equivalents** of Lear and its Restricted Subsidiaries. Agreement definition. An undrawn revolver commitment is not outstanding borrowed-money principal and should not be added to debt merely because it is committed. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+There is **no contractual $1bn minimum-cash covenant** in the identified leverage provisions; the $1bn threshold in **D06/D12** is internal policy only. Cash must be unencumbered, within Lear/Restricted Subsidiaries, and qualify as cash/Cash Equivalents; the $750m cap applies even if eligible cash exceeds it. “Cash Equivalents” includes GAAP balance-sheet cash and cash equivalents, but pledged/outside-perimeter items remain ineligible under the debt-netting definition. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+**Acquisition-financing cash proceeds:** A separate deduction for specified net cash proceeds of acquisition debt exists only during the “Material Acquisition Indebtedness Period,” ending no later than the acquisition closing; it needs a written Material Acquisition Indebtedness Notice specifying the financing and incurrence/issuance date. It should not be assumed for post-closing E03–E05/E11 tests. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+### EBITDA
+“Consolidated EBITDA” permits, without duplication: specified non-cash adjustments; debt/capital-stock issuance/redemption/amendment charges; deferred financing fees; up to **$200m per fiscal year** of unusual/infrequent, restructuring, integration, transition and similar charges, with only **$25m** carryforward/back; and acquisition/debt-financing fees incurred in the period (even if the deal does not close). It also includes acquired restricted-subsidiary EBITDA for the fiscal period for §7.1. Agreement definition. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+**Case implications:**  
+* **E06 (D04):** supported transition/restructuring adjustment appears capped at $200m after excluding $25m duplication and $35m nonqualifying expense; separately expensed $30m legal/financing cost may qualify under clause (i), subject to evidence it was incurred in connection with a permitted acquisition/debt financing.  
+* **E11 (D10):** analogous supported restructuring amount is $170m (220 − 20 duplicate − 30 nonqualifying), plus potentially $25m transaction/financing fees.  
+* **E07/E12:** covenant denominator requires LTM/four-quarter EBITDA, not an FY figure reused at an interim date. D05/D10 provide only arithmetic working extracts, not a borrower-certified contractual EBITDA bridge.
+
+### Acquisition Holiday
+A **Material Acquisition** requires aggregate **cash consideration exceeding $500m**. Thus the stipulated $1,310m E03–E05 transaction, $700m E11 transaction, and $620m E12 transaction clear the size threshold if otherwise an Acquisition. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+Section 7.1 permits up to **three** elections over the agreement term to raise the ceiling to **4.00:1.00**, from closing through the last day of the fourth full fiscal quarter after closing. Conditions: (1) pro forma compliance with 4.00x immediately after closing; (2) **written notice to the Administrative Agent** of the Acquisition Holiday; and (3) transaction description identifying target/assets, purchase price and pro forma leverage. After a holiday, the requirement must revert to 3.50x for one fiscal-quarter end before another election. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+### Case-document validity assessment
+* **E03 — D03:** signed letter, Agent delivery confirmation, transaction description and pro forma package are the strongest supplied record. Still **conditional / not independently established**: actual closing, exact notice content, pro forma 4.00x calculation, and prior-election count are not primary evidence.
+* **E04 — D03:** internal request email, no signed outgoing letter, and incomplete mailbox reconciliation: **UNDETERMINED; do not apply holiday**.
+* **E05 — D03:** signed but explicitly undelivered notice: **holiday ineffective on supplied evidence**.
+* **E11 — D10:** bank-administration record says no notice delivered: **holiday unavailable**.
+* **E12 — D10:** unsigned draft and no Agent receipt, despite open correspondence review: **UNDETERMINED; do not presume election**.
+* **E13 — D10:** no election asserted.
+
+Finally, quarterly reporting requires a Responsible Officer certificate and Compliance Certificate with detailed §7.1 calculations; none is supplied for the synthetic snapshots. Agreement §6.2(a). ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))

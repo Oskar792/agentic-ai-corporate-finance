@@ -1,0 +1,47 @@
+## Research memo — Financing alternatives and policy screens  
+**Public-information cutoff:** 14 August 2026. **Scope:** D06, D09–D12 and governing public credit-document rules. Synthetic records are treated only as stipulated inputs.
+
+### Controlling public contractual evidence
+1. **Lear Second Amended and Restated Credit Agreement, dated 24 July 2025, SEC Exhibit 10.1, §7.1 and definitions.**  
+   URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm`  
+   - Quarterly Consolidated Leverage Ratio limit is **3.50x**; the ratio is Consolidated Total Funded Debt / four-quarter Consolidated EBITDA. Consolidated Total Funded Debt nets only **unencumbered cash and Cash Equivalents of Lear and Restricted Subsidiaries, capped at $750m**. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))  
+   - A “Material Acquisition” requires cash consideration above **$500m**. An Acquisition Holiday increases the ratio limit to **4.00x** for the specified period, but requires written notice to the Administrative Agent and transaction details; it is not automatic. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))  
+   - The agreement separately permits temporary netting of specified acquisition-debt proceeds only during a defined notice-based period before closing. No supplied E11 record supports that notice or this separate netting treatment. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))  
+   - Compliance reporting requires a Responsible Officer’s certificate and detailed compliance certificate. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))  
+
+2. **Lear Form 10-Q filed 31 July 2026, period ended 4 July 2026, Debt note.**  
+   URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm`  
+   Lear reported a $2.0bn revolver maturing 24 July 2030, no revolver borrowings at 4 July 2026, and then-compliance. This is historical public-company evidence only; it does **not** establish compliance for synthetic 2027 acquisition cases. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))  
+
+### E11 mechanics: contractual versus policy treatment
+**Adverse/supportable input treatment:** use E11 gross debt $6,850m; only $560m confirmed unrestricted restricted-group cash; exclude the $140m pending item. This is conservative and consistent with the agreement’s requirement for unencumbered cash held by Lear/Restricted Subsidiaries. The $750m cap means retained sponsor cash improves contractual net debt only until qualifying cash reaches $750m.
+
+**EBITDA assumption required for illustration—not certified:** D10 supports $1,490m baseline + $170m qualifying restructuring/transition costs ($220m less $20m duplicated and $30m nonqualifying) + $25m expensed transaction/financing fees = **$1,685m**. The restructuring amount is within the agreement’s $200m annual cap; fees are separately covered by the acquisition/debt-financing expense addback. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+**Holiday:** E11’s $700m acquisition meets the cash-size definition, but D10 states no Holiday notice was delivered. Accordingly, the supportable E11 contractual threshold is **3.50x**, not 4.00x.
+
+Under those assumptions:
+- Starting contractual funded debt = **$6,290m** ($6,850m − $560m).
+- Maximum debt at 3.50x = **$5,897.5m**.
+- Starting contractual debt headroom = **negative $392.5m**.
+- D06’s $1,000m cash floor and D12’s $200m positive contractual-debt-headroom target are **internal underwriting criteria**, not agreement covenants. D06’s 8.0x interest-coverage screen is **undetermined**: no interest-expense input is supplied.
+
+### Sponsor alternatives (E11 only)
+| Option | Contractual result under above assumptions | D06/D12 cash result | Key observation |
+|---|---:|---:|---|
+| A: $400m direct repayment | $7.5m positive headroom | Cash remains $880m; fails $1bn floor | Repayment improves leverage but not liquidity screen. |
+| B: $600m retained cash | **$202.5m shortfall** | Passes cash floor | Only $190m of the $600m adds netting benefit before the $750m cap. |
+| C: $450m repayment / $150m cash | **$207.5m positive headroom** | Cash $1,030m; passes | Only option passing both stated cash and $200m-headroom screens, subject to assumptions. |
+| D: $200m repayment / $400m cash | **$2.5m shortfall** | Passes cash floor | Additional retained cash above the cap does not cure leverage. |
+
+### Minimum sponsor funding formulations
+These are conditional numerical results, not final contractual determinations, because debt reconciliation and officer-certified covenant calculations are absent.
+
+- **(i) Contractual compliance plus $1,000m cash:** minimum **$392.5m** new money, with at least **$120m retained cash** and up to $272.5m direct repayment (or another mix totaling $392.5m while retained qualifying cash remains below the $750m netting cap).  
+- **(ii) Plus $200m internal debt-headroom target:** minimum **$592.5m**, with retained cash of **$120m–$190m** and the remainder as direct repayment. Retaining more than $190m is inefficient for contractual leverage because the $750m cash-netting cap binds.
+
+### Conflicts and open issues
+- D01/D08 assertions that the revolver commitment should be counted as funded debt, that a large acquisition automatically raises the ceiling, and that $1bn cash is contractual conflict with public documentation and D06/D12 policy wording.  
+- D09 labels pending cash unresolved; it should not be netted absent legal/perimeter and encumbrance confirmation.  
+- D11 stipulates numerical permissibility only; it does not prove repayment rights, contribution documentation, debt classification, or covenant certification.  
+- E12’s unsigned/undelivered Holiday evidence and E13’s no-election status likewise do not support applying 4.00x.

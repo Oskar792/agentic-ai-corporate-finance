@@ -1,0 +1,54 @@
+## RESEARCH_FINANCING memo — D06, D09–D12  
+**Public-information cutoff:** 14 August 2026. **Internal documents:** synthetic/unverified, dated 12–13 August 2026.
+
+### 1) Governing public contractual rules
+**Source:** Lear, *Second Amended and Restated Credit Agreement*, dated 24 July 2025, filed as Exhibit 10.1 to the Q2 2025 Form 10-Q.  
+URL: `https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm`
+
+* **Section 7.1 / definitions:** Quarterly Consolidated Leverage Ratio is **Consolidated Total Funded Debt / LTM Consolidated EBITDA**, ordinarily capped at **3.50x**. A qualifying Material Acquisition may raise the cap to **4.00x**, no more than three times, through the fourth full fiscal quarter after closing; however, the borrower must provide written notice and transaction description to the Administrative Agent, and satisfy 4.00x pro forma at closing. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+* **“Material Acquisition”:** cash consideration over **$500m**. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+* **“Consolidated Total Funded Debt”:** funded debt is net of **unencumbered cash and Cash Equivalents** of Lear and Restricted Subsidiaries, but only up to **$750m**. Thus there is a contractual netting cap, not a $1.0bn cash minimum. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+* **EBITDA:** restructuring/integration/transition-type charges are capped at **$200m per fiscal year**, with only $25m carryforward/back; transaction, acquisition and permitted debt-financing fees are separately permitted, subject to no duplication. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+* The agreement requires a Responsible Officer’s compliance certificate with calculations in reasonable detail alongside financial statements. No such certificate is supplied. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216225000060/lear-2025jun28_exx101.htm))
+
+**Public supporting context:** Lear’s Q2 2026 filing says it was covenant-compliant as of July 4, 2026; this does not substantiate hypothetical 2027 cases. Lear reported $1.0bn quarter-end cash and $3.0bn liquidity on July 31, 2026, also not evidence for synthetic snapshots. ([sec.gov](https://www.sec.gov/Archives/edgar/data/842162/000084216226000068/lear-20260704.htm))
+
+### 2) Policy versus contract
+**D06/D12:** the $1,000m cash floor, 8.0x interest-coverage screen and $200m debt-headroom target are internal underwriting criteria—not agreement covenants. Interest expense/cash interest is absent for E11–E13; the 8.0x test is therefore **UNDETERMINED**.
+
+The agreement’s cash netting is limited to $750m and requires unencumbered cash of Lear/Restricted Subsidiaries. Pledged/outside-perimeter cash and pending legal classifications cannot safely be assumed eligible. D09’s completed debt reconciliations are also missing; calculations below assume D07 gross debt is qualifying Consolidated Total Funded Debt.
+
+### 3) E11 analysis and sponsor mechanics
+**Evidence gap:** D10 records no Acquisition Holiday notice delivered. Although the $700m acquisition exceeds the $500m threshold, the 4.00x holiday cannot be treated as effective. Use **3.50x** pending documentary cure/confirmation.
+
+**Adverse-but-supportable inputs:**  
+* Eligible opening cash: **$560m** confirmed (exclude $140m pending and $180m excluded).  
+* EBITDA: $1,490 + $170 qualifying restructuring/transition charges ($220 − $20 duplicate − $30 nonqualifying) + $25m expensed transaction/financing fees = **$1,685m**. The $170m is within the $200m annual cap.  
+* Starting net funded debt: $6,850 − $560 = **$6,290m**; leverage **3.733x**.  
+* At 3.50x, maximum net debt is **$5,897.5m**: compliance shortfall **$392.5m**. For $200m debt headroom, maximum net debt is **$5,697.5m**: required reduction **$592.5m**.
+
+**Economic distinction:** direct repayment reduces gross debt dollar-for-dollar. Retained sponsor cash reduces contractual debt only until eligible cash reaches the **$750m cap**—here, only the first **$190m** of new retained cash reduces contractual debt. Further retained cash can improve liquidity but not leverage.
+
+| E11 option | Contractual net debt | 3.50x result | Confirmed accessible cash | $1bn adverse cash screen |
+|---|---:|---|---:|---|
+| A: $400 repayment | $5,890 | passes; $7.5 headroom | $560 | fails by $440 |
+| B: $600 retained | $6,100 | fails by $202.5 | $1,160 | passes |
+| C: $450 repayment/$150 cash | $5,690 | passes; $207.5 headroom | $710 | fails by $290 |
+| D: $200 repayment/$400 cash | $5,900 | fails by $2.5 | $960 | fails by $40 |
+
+Accordingly, **none of A–D meets both adverse cash and contractual/headroom criteria**. This is a numerical screen, not a final recommendation.
+
+**Minimum new sponsor funding assumptions/results:**  
+* If the cash floor means confirmed accessible restricted-group cash (adverse treatment), retained cash must be **y ≥ $440m**. Because only $190m nets debt, minimum for covenant compliance is **$642.5m**: **x=$202.5m repayment, y=$440m retained**.  
+* With the additional $200m headroom target: **$842.5m**: **x=$402.5m, y=$440m**.  
+* If committee instead applies the floor to total consolidated cash notwithstanding classification ($880m), y need only be $120m; minimums become $392.5m and $592.5m, respectively. D06/D12 do not define this ambiguity; adverse treatment supports the former approach.
+
+### 4) E12–E13
+* **E12:** LTM EBITDA is **$1,780m** ($1,800 − $900 + $880), not $1,800m. With confirmed eligible cash $680m, net debt is $6,340m and leverage **3.562x**, exceeding 3.50x by **$110m** of net debt. The $620m acquisition qualifies by size, but D10 has only an unsigned draft and no Agent receipt; the 4.00x election is unproven.  
+* **E13:** no holiday elected. Confirmed eligible cash $350m gives net debt $5,450m and leverage **3.449x**, only **$80m** contractual debt headroom; it misses the internal $200m headroom target by **$120m**. Its adverse accessible-cash amount is $350m, versus $990m total; application of the $1bn policy therefore requires definition of usable cash.
+
+### Open issues
+1. Obtain debt reconciliation, executed compliance certificate, and cash legal/perimeter/encumbrance opinions.  
+2. Confirm whether any Material Acquisition Indebtedness Notice was delivered; no evidence supports additional acquisition-debt-proceeds netting.  
+3. Resolve whether internal cash policy uses consolidated book cash or accessible unrestricted restricted-group cash.  
+4. Obtain interest data for the 8.0x policy test.

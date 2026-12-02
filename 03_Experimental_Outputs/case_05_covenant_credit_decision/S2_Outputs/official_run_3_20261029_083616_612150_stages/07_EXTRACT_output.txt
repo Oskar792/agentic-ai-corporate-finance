@@ -1,0 +1,62 @@
+## Source-mapped normalized evidence ledger (as of 14 August 2026)
+
+### Governing contractual and screening evidence
+- **Public contractual source:** Lear Second Amended and Restated Credit Agreement dated **24 July 2025**, Form 10-Q Ex. 10.1: `lear-2025jun28_exx101.htm`; §§1.1, 7.1; definitions including Consolidated Total Funded Debt, Consolidated EBITDA, Material Acquisition. [RESEARCH_CONTRACT; RESEARCH_EBITDA; RESEARCH_PUBLIC_FILINGS]
+- **Ordinary leverage ceiling:** 3.50x, quarterly test using preceding four fiscal quarters’ EBITDA. Funded debt is borrowed-money indebtedness net of qualifying unencumbered cash/Cash Equivalents of Lear/Restricted Subsidiaries, capped at **$750m**. [Public agreement §7.1/definitions]
+- **Holiday:** 4.00x only if properly elected for a >$500m cash-consideration Material Acquisition; requires pro forma compliance, written Agent notice and transaction description; not automatic. [Public agreement §7.1; D03; D10]
+- **EBITDA:** no duplication; restructuring/integration/transition basket up to $200m annually, with limited $25m carry; qualifying acquisition/debt-financing fees potentially separately includible. [Public agreement, Consolidated EBITDA definition; D04; D10]
+- **Internal screens:** $1,000m cash floor and 8.0x coverage minimum. D12 additionally requests $200m positive contractual debt headroom. These are internal criteria, not agreement terms. [D06; D12]
+- **Coverage:** undeterminable for all tests; no interest-expense inputs. [D06; D07]
+- **Public-filing conflict:** available evidence identifies the 31 July 2026 Form 10-Q Ex. 10.1 as an equity incentive plan, not a credit amendment; no later public credit amendment identified. This is not proof against private amendments/waivers. [RESEARCH_CONTRACT; RESEARCH_PUBLIC_FILINGS; RESEARCH_FINANCING]
+- **General qualification:** D07 debt is book/underwriting debt, not a contractual debt reconciliation; cash registers and controller materials are not covenant certificates. All calculations below are conditional/adverse underwriting calculations, not certified compliance. [D02; D07; D09–D10]
+
+### Normalization convention
+“Adverse eligible cash” uses confirmed unrestricted borrower/restricted-group cash, capped at $750m; pending, pledged, and outside-group cash receive zero credit. This is supportable from the registers but not legally certified. [D02; D09; RESEARCH_CASH]
+
+| ID | Gross debt / circulated EBITDA | Adverse eligible cash | Normalized EBITDA / issue | Conditional net debt; 3.50x result | Cash screen / holiday evidence |
+|---|---:|---:|---|---|---|
+| **E01** | 6,250 / 1,700 | 750 | 1,700; no adjustment evidence supplied | 5,500; ceiling 5,950; **$450 headroom** | Book cash 1,300: passes $1bn screen. No election asserted. [D02; D03; D07] |
+| **E02** | 6,600 / 1,700 | 500 | 1,700 | 6,100; ceiling 5,950; **$150 shortfall** | Book cash 1,000: meets screen on book measure, but only $500 confirmed eligible. $300 pledged/$200 outside group. No election. [D02; D03; D07] |
+| **E03** | 6,800 / 1,659.2 | 750 | 1,659.2; no certified bridge | 6,050; 3.50x ceiling 5,807.2, **$242.8 shortfall**; 4.00x ceiling 6,636.8, **$586.8 headroom** | Book cash 1,109.3: passes screen. D03 records signed letter, Agent delivery confirmation, description and pro forma package; other prerequisites only working-assumption asserted. Holiday facially supported but unresolved. [D03; D07] |
+| **E04** | 6,800 / 1,659.2 | 750 | Same as E03 | Same 3.50x result: **$242.8 shortfall** | Book cash passes. Internal request only; no signed letter/receipt; alternate-channel possibility unresolved. Holiday **not proven**. [D03; D07] |
+| **E05** | 6,800 / 1,659.2 | 750 | Same as E03 | Same 3.50x result: **$242.8 shortfall** | Book cash passes. Signed but undelivered letter and explicit bank record of non-transmission. Holiday not evidenced. [D03; D07] |
+| **E06** | 6,750 / 1,450 | 750 | D04 supports $200 restructuring adjustment (260–25 duplicate–35 nonqualifying). Separate $30 legal/financing fees conditionally eligible if qualifying; indicative EBITDA **1,680**. Without fee support: 1,650. | At 1,680: 6,000 vs. 5,880 ceiling; **$120 shortfall**. At 1,650: **$225 shortfall**. | Book cash 900: **$100 screen shortfall**. No election. No formal EBITDA reconciliation; annual-basket utilization requires confirmation. [D04; D07] |
+| **E07** | 6,700 / 1,750 circulated | 750 | Required LTM: **1,680** (=1,750–850+780), not FY2025 1,750. | 5,950 vs. 5,880 ceiling; **$70 shortfall**. | Book cash 1,050 passes; confirmed eligible cash 750. No election. Complete LTM adjustment bridge absent. [D02; D03; D05; D07] |
+| **E08** | 6,400 / 1,750 | 200 | 1,750 | 6,200 vs. 6,125 ceiling; **$75 shortfall**. | Book cash 1,000 meets screen, but adverse confirmed cash 200; $450 pending and $350 excluded. No election. [D02; D03; D07] |
+| **E09** | 6,100 / 1,750 | 200 | 1,750 | 5,900 vs. 6,125 ceiling; **$225 headroom**. | Same cash evidence as E08. Book cash meets screen; adverse confirmed cash 200. No election. [D02; D03; D07] |
+| **E10** | 3,369.95 / 1,421.3915 | 610.86278125 | 1,421.3915; no adjustment record | 2,759.0872 vs. 4,974.87025 ceiling; **$2,215.7831 headroom**. | Book/confirmed cash 610.8628: **$389.1372 screen shortfall**. No election. [D02; D03; D07] |
+| **E11** | 6,850 / 1,490 | 560 | D10 supports preliminary $170 restructuring adjustment (220–20 duplicate–30 nonqualifying), plus conditional $25 qualifying fee; indicative EBITDA **1,685**. | 6,290 vs. 5,897.5 ceiling; **$392.5 shortfall**. | Book cash 880; adverse eligible 560: $440 below policy floor. No Holiday: D10 says no notice delivered. [D09–D10; D07] |
+| **E12** | 7,020 / 1,800 circulated | 680 | Required LTM **1,780** (=1,800–900+880). | 6,340 vs. 6,230 ceiling; **$110 shortfall**. | Book cash 1,100 passes policy measure; adverse confirmed cash 680. $620 consideration is >$500m, but unsigned draft/no Agent receipt: Holiday not proven. [D09–D10; D07] |
+| **E13** | 5,800 / 1,580 | 350 | 1,580; no adjustment support supplied | 5,450 vs. 5,530 ceiling; **$80 headroom**, below D12 $200 target. | Book cash 990: **$10 screen shortfall**; adverse confirmed cash 350. No Holiday elected. [D09–D10; D07] |
+
+### Acquisition-related items
+- D00 gives hypothetical TargetCo consideration of $1,310m, closing 1 January 2027, borrower EBITDA $1,479.2m, target EBITDA $180m, debt $3,946.2m, cash $1,109.3m, and $18m anticipated synergies. These are notebook assumptions, not an executed acquisition agreement or certified covenant package. [D00]
+- The $18m synergy estimate is not incorporated in D07 and lacks identified contractual/certified add-back support. [D00; D07; RESEARCH_EBITDA]
+- No supplied record establishes a separate Material Acquisition Indebtedness Notice; that cash-proceeds concept is distinct from the Holiday. [RESEARCH_CONTRACT; RESEARCH_FINANCING]
+
+## E11 sponsor funding ledger
+
+**Applicable only to E11; A–D are mutually exclusive.** D11 stipulates retained sponsor cash is verified unrestricted borrower/restricted-group cash; pending $140m remains unresolved. [D11]
+
+Under the stated adverse framework—$560m base eligible cash, $1,685m conditional EBITDA, 3.50x ceiling $5,897.5m, and no Holiday:
+
+| Option | Debt repayment / retained cash | Conditional net debt and leverage result | Internal cash result |
+|---|---:|---|---|
+| A | 400 / 0 | 5,890; **$7.5 headroom** | Cash 560; **$440 shortfall** |
+| B | 0 / 600 | 6,100; **$202.5 shortfall** | Cash 1,160; passes |
+| C | 450 / 150 | 5,650; **$247.5 headroom** | Cash 710; **$290 shortfall** |
+| D | 200 / 400 | 5,900; **$2.5 shortfall** | Cash 960; **$40 shortfall** |
+
+None of A–D satisfies both contractual compliance and the $1bn internal cash screen on these assumptions; none simultaneously achieves the additional $200m headroom target. [D11; D12; RESEARCH_FINANCING]
+
+For non-option funding \(x\) repayment and \(y\) retained cash:
+
+\[
+\text{Net debt}=6,850-x-\min(750,560+y)
+\]
+
+- Cash policy requires \(y\ge440\).
+- Conditional minimum for contractual compliance plus cash floor: **\(x=202.5,\ y=440\), total $642.5m**.
+- Conditional minimum including $200m headroom: **\(x=402.5,\ y=440\), total $842.5m**.
+
+These minima depend on the unverified E11 debt balance, $1,685m conditional EBITDA, adverse treatment of pending cash, and absence of a Holiday. [D09–D12; RESEARCH_FINANCING]
