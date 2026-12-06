@@ -1,5 +1,3 @@
-# run_s0.py — Case 2 v2 (100 fields); architecture and logging unchanged
-
 from openai import OpenAI
 from pathlib import Path
 import json
@@ -148,8 +146,6 @@ def run_s0(run_number):
 
     return result
 
-
-# Pass 1, 2 or 3 as the first terminal argument. Defaults to Run 1.
 run_number = int(sys.argv[1]) if len(sys.argv) > 1 else 1
 if run_number not in (1, 2, 3):
     raise ValueError("Run number must be 1, 2 or 3")

@@ -1,15 +1,4 @@
-#!/usr/bin/env python3
-"""CASE 4 S0: one stateless Responses API call with Web Search only.
 
-Commands:
-  python Case4_S0_Run.py --mode check
-  python Case4_S0_Run.py --mode pilot --run 1
-  python Case4_S0_Run.py --mode official --run 1
-
-The agent receives ONLY the frozen text prompt; no workbook, gold solution,
-previous run outputs, or S1/S2/S3 results are passed to the model.
-An official result is never overwritten. A pilot is never an official run.
-"""
 from __future__ import annotations
 
 import argparse

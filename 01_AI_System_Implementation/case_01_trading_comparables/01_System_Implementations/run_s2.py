@@ -38,8 +38,6 @@ CODE_TOOL = {
     "container": {"type": "auto"},
 }
 
-# v2: one modest research budget per company.
-# This is deliberately larger than v1's single 12-call research bottleneck.
 COMPANY_RESEARCH_MAX_TOOL_CALLS = 8
 CALCULATE_MAX_TOOL_CALLS = 4
 MAX_OUTPUT_TOKENS = 8000

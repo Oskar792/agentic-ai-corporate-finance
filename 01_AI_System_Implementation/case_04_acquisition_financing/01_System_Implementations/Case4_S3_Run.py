@@ -1,18 +1,4 @@
-#!/usr/bin/env python3
-"""Case 4 — S3: EXACT S2 first-pass pipeline + independent review + ONE correction.
 
-Dependency: Case4_S2_Run.py (the unchanged S2 recovery script), frozen S2
-stage file & benchmark, plus S3 stage instructions and reviewer field map.
-
-    python Case4_S3_Run.py --mode check
-    python Case4_S3_Run.py --mode pilot --run 1
-    python Case4_S3_Run.py --mode official --run 1
-    python Case4_S3_Run.py --mode official --run 1 --resume-from 'outputs S3/...technical_failure....json'
-
-No golden answers, score files, prior completed experiments or evaluation workbooks
-are consulted by this experiment script. An S3 run is an INDEPENDENT new first pass
-plus independent verification and exactly one correction; NOT an S2 replay.
-"""
 from __future__ import annotations
 
 import argparse

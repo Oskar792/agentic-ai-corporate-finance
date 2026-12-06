@@ -1,14 +1,4 @@
-#!/usr/bin/env python3
-"""Case 5 V5.2 official S2, 9 independent Responses API invocations.
 
-PLAN -> 5 independently specialized RESEARCH WORKERS -> EXTRACT -> CALCULATE -> FINALIZE.
-No reviewer, no iterative review, no correction/retry. Final response is not repaired.
-
-Usage:
-  python Case5_V52_S2_Official_Run.py --mode check
-  python Case5_V52_S2_Official_Run.py --mode smoke
-  python Case5_V52_S2_Official_Run.py --mode official --run 1
-"""
 from __future__ import annotations
 import argparse
 import hashlib

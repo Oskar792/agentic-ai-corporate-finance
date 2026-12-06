@@ -9,9 +9,6 @@ from datetime import datetime
 
 client = OpenAI()
 
-# ------------------------------------------------------------
-# Frozen model/config carried over from S2 v2
-# ------------------------------------------------------------
 MODEL = "gpt-5.6-terra"
 REASONING_EFFORT = "low"
 TEXT_VERBOSITY = "low"
@@ -25,7 +22,6 @@ FIELD_MAP_PATH = BASE_DIR / "prompts" / "S3 Reviewer Field Map.json"
 
 OUTPUT_DIR = BASE_DIR / "outputs S3"
 
-# Exact frozen hashes from the final S2 v2 experiment configuration.
 EXPECTED_TASK_SHA256 = "80101687c9fbfd73390b20ad0f9906ec0754843783f21ee80e578b77d2d7007e"
 EXPECTED_S2_STAGE_SHA256 = "1ce7ba0af82725fb849b9dd046280087e9c3b2a669d5c411e709282d0db4bf1a"
 
@@ -46,7 +42,7 @@ FIELD_MAP_SHA256 = hashlib.sha256(FIELD_MAP_PATH.read_bytes()).hexdigest()
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 # ------------------------------------------------------------
-# Same tool definitions used in S2 v2
+# Same tool definitions used in S2
 # ------------------------------------------------------------
 WEB_TOOL = {
     "type": "web_search",
@@ -453,7 +449,7 @@ def run_s3(run_number, official=False):
 
     try:
         # --------------------------------------------------------
-        # S2 v2 ANALYST PIPELINE — intentionally unchanged
+        # S2 v2 ANALYST PIPELINE — unchanged
         # --------------------------------------------------------
 
         # 1) PLAN

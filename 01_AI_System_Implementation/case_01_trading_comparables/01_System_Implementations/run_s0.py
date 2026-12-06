@@ -1,5 +1,3 @@
-# run_s0.py
-
 from openai import OpenAI
 from pathlib import Path
 import json

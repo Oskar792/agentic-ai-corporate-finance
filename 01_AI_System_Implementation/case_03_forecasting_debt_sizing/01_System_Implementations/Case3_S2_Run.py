@@ -1,15 +1,4 @@
-#!/usr/bin/env python3
-"""Case 3 — S2: Case-1/2-style staged Research Agent (Case-2 S2 v2 topology).
 
-Nine stateless model invocations: Plan; five topic-specific web research workers;
-Extract/normalize; calculate using Code Interpreter; first-pass Finalize.
-NO reviewer, no correction loop, no gold/evaluation/prior-run file access.
-
-Usage:
-    python Case3_S2_Run.py --mode check
-    python Case3_S2_Run.py --mode pilot --run 1
-    python Case3_S2_Run.py --mode official --run 1
-"""
 from __future__ import annotations
 
 import argparse

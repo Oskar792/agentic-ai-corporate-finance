@@ -1,14 +1,3 @@
-#!/usr/bin/env python3
-"""Case 3 — S0: one stateless model call with Web Search.
-
-Usage:
-    python Case3_S0_Run.py --mode check
-    python Case3_S0_Run.py --mode pilot --run 1
-    python Case3_S0_Run.py --mode official --run 1
-
-The script NEVER loads a gold standard or an evaluation workbook.
-It saves the model's answer and API usage as JSON, like Cases 1 and 2.
-"""
 
 from __future__ import annotations
 

@@ -1,8 +1,4 @@
-#!/usr/bin/env python3
-"""Case 5 V5.2 S3: frozen S2 nine-stage preliminary + independent REVIEW + one CORRECT + RECONCILE.
 
-No evaluator/gold data; no reuse across official runs; no invisible response repair or retries.
-"""
 from __future__ import annotations
 import argparse
 import hashlib

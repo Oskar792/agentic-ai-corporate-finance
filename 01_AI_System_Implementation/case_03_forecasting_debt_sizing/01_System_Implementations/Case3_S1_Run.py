@@ -1,18 +1,3 @@
-#!/usr/bin/env python3
-"""Case 3 — S1: single stateless Responses API call with Web Search + Code Interpreter.
-
-Experimental contrast with Case 3 S0:
-    ONLY the additional Code Interpreter tool is enabled.
-    The frozen benchmark prompt and all other S0 inference settings are unchanged.
-
-Commands:
-    python Case3_S1_Run.py --mode check
-    python Case3_S1_Run.py --mode pilot --run 1
-    python Case3_S1_Run.py --mode official --run 1
-
-This script reads NO gold standard, spreadsheet, reference solution or prior run.
-The model receives ONLY the frozen benchmark prompt and the two built-in tools.
-"""
 
 from __future__ import annotations
 

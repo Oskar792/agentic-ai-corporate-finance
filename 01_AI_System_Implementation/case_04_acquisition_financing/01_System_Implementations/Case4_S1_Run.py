@@ -1,12 +1,4 @@
-#!/usr/bin/env python3
-"""Case 4 S1: single stateless Responses request, Web Search + Code Interpreter.
 
-Frozen paired comparison with Case4 S0 v2. ONLY the tool list differs.
-No task-file uploads, gold standard, previous run, evaluation workbook, or
-additional system/developer instructions. Model autonomously chooses its tools.
-
-Usage: python Case4_S1_Run.py --mode check|pilot|official --run 1|2|3
-"""
 from __future__ import annotations
 
 import argparse

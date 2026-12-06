@@ -1,16 +1,7 @@
-# run_s1.py — Case 2 v2: 100 fields, same S1 architecture as Case 1
-#
 # S1 – Tool-Augmented LLM
-# Controlled difference vs. S0:
+# Difference vs. S0:
 #   S0 tools: web search
 #   S1 tools: web search + Code Interpreter
-#
-# IMPORTANT:
-# - Reuses the EXACT frozen S0 prompt.
-# - Same model, reasoning, verbosity, source domains, max_tool_calls,
-#   max_output_tokens, and stateless request setup as S0.
-# - No explicit planning/orchestration and no reviewer/correction loop.
-# - Use --official only after the technical smoke test succeeds.
 
 from openai import OpenAI
 from pathlib import Path
@@ -160,8 +151,6 @@ def run_s1(run_number: int, official: bool = False):
         "status": response.status,
         "incomplete_reason": incomplete_reason,
 
-        # A poor-but-completed official answer remains eligible.
-        # Only non-official tests or technically incomplete responses are excluded.
         "eligible_for_evaluation": bool(official and completed),
 
         "prompt_file": str(PROMPT_PATH),

@@ -1,8 +1,4 @@
-#!/usr/bin/env python3
-"""Case 5 V5.2 expanded S0. Single independent API call per official run.
-Usage: python Case5_V52_S0_Official_Run.py --mode check
-       python Case5_V52_S0_Official_Run.py --mode official --run 1
-"""
+
 from __future__ import annotations
 import argparse,hashlib,json,os,sys,time
 from pathlib import Path
