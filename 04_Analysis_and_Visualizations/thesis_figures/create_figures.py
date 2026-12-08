@@ -1,12 +1,4 @@
-#!/usr/bin/env python3
-"""Reproduce Figures 1–14 of the thesis, including the added S3 reviewer figure.
 
-Data are transcribed or reconstructed from the published thesis draft, not raw
-run files. See DATA_NOTES.md. Figure 12 uses Table 11 and the first Case 5
-S3 run accuracy reported in Section 4.4.2 of the 2026-11-30 thesis PDF.
-No internet access or external data needed.
-Usage: python recreate_figures.py [--outdir figures] [--formats png svg] [--dpi 600]
-"""
 from pathlib import Path
 import argparse
 import numpy as np
