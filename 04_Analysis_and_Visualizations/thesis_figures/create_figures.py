@@ -12,7 +12,10 @@ from matplotlib.lines import Line2D
 SYSTEMS = ['S0', 'S1', 'S2', 'S3']
 SYSTEM_COLORS = {'S0':'#1f77b4','S1':'#ff7f0e','S2':'#2ca02c','S3':'#d62728'}
 COLORS = [SYSTEM_COLORS[s] for s in SYSTEMS]
-# Retain original Matplotlib palette and viridis heatmaps; use paper typography.
+POSITIVE_COLOR = '#36846B'
+NEGATIVE_COLOR = '#B9544D'
+NEUTRAL_TEXT = '#333333'
+
 plt.rcParams.update({
     'font.family': 'DejaVu Sans', 'font.size': 9, 'axes.labelsize': 9,
     'axes.titlesize': 10, 'xtick.labelsize': 8.5, 'ytick.labelsize': 8.5,
@@ -131,70 +134,401 @@ def heatmap(data, rows, title, clabel, vmax, size, ticks=None, xlabel='AI config
     cb.set_label(clabel)
     return fig
 
-
 def architecture():
-    """Figure 1: editable vector schematic, simplified icons but same topology."""
-    fig,ax=plt.subplots(figsize=(12,5.65),layout='constrained')
-    ax.set(xlim=(0,12),ylim=(0,5.65)); ax.axis('off')
-    navy='#293e53'; pale='#d5e5f1'; purple='#e5e0f1'; edge='#7890a2'
-    def box(x,y,w,h,t,fc='white',ec=edge,fs=9,tc='#18232c',bold=False):
-        p=FancyBboxPatch((x,y),w,h,boxstyle='round,pad=0.025,rounding_size=0.055',
-                         facecolor=fc,edgecolor=ec,linewidth=.7)
-        ax.add_patch(p); ax.text(x+w/2,y+h/2,t,ha='center',va='center',fontsize=fs,
-                                  color=tc,weight='bold' if bold else 'normal')
-    def arrow(x1,y1,x2,y2,both=False):
-        ax.add_patch(FancyArrowPatch((x1,y1),(x2,y2),arrowstyle='<|-|>' if both else '-|>',
-                                    mutation_scale=9,color=navy,linewidth=.9,shrinkA=1,shrinkB=1))
-    heads=['S0 – Single-Pass\nSearch-Augmented LLM','S1 – Tool-Augmented LLM',
-           'S2 – Research Agent with\nStructured Workflow','S3 – Verified Research Agent']
-    notes=[['Single model invocation','Access: Web Search','No predefined workflow'],
-           ['Single model invocation','Access: Web Search + Code Interpreter','No predefined workflow'],
-           ['Multi-stage workflow (9 invocations)','Specialized stages: planning, research,','extraction, calculation, finalization','Access: Web Search + Code Interpreter'],
-           ['Structured workflow + separate verification','Reviewer: ACCEPT / REJECT','One correction step for rejected outputs','Access: Web Search + Code Interpreter']]
-    for i in range(4):
-        x=.07+3*i
-        box(x,.70,2.86,4.82,'',fc='#fbfcfd',ec='#d8e0e7')
-        box(x,5.00,2.86,.54,heads[i],fc=navy,ec=navy,tc='white',fs=10.8,bold=True)
-        ax.plot([x+.15,x+2.71],[1.65,1.65],color='#c4cdd5',lw=.7)
-        for j,t in enumerate(notes[i]):
-            prefix='  ' if i==2 and j==2 else '▪ '
-            ax.text(x+.17,1.46-.20*j,prefix+t,fontsize=7.8,va='center',color='#18232c')
-    for i in [0,1]:
-        x=.07+3*i
-        box(x+.10,3.40,.58,.48,'Task',fs=8.5)
-        box(x+.91,3.23,1.02,.82,'LM\n(gpt-5.6-terra)',fc=pale,fs=8.0,bold=True)
-        box(x+2.17,3.40,.58,.48,'Result',fs=8.5)
-        arrow(x+.68,3.64,x+.91,3.64); arrow(x+1.93,3.64,x+2.17,3.64)
-        tool='Web Search' if i==0 else 'Web Search\nCode Interpreter (Python)'
-        box(x+.59,2.23,1.66,.55,tool,fc='#e9f1f7',fs=8.5)
-        arrow(x+1.42,2.78,x+1.42,3.23,True)
-    x=6.07; cx=x+1.18
-    steps=[('Task',4.63,.30),('Planning',4.13,.31),('Research (×5)',3.70,.31),
-           ('Normalization & Extraction',3.27,.31),('Calculation',2.84,.31),
-           ('Finalization',2.41,.31),('Result',1.83,.31)]
-    for j,(t,y,h) in enumerate(steps):
-        w=1.80 if j not in [0,6] else 1.03
-        box(cx-w/2,y,w,h,t,fc=pale if j not in [0,6] else 'white',fs=8.3)
-        if j: arrow(cx,steps[j-1][1],cx,y+h)
-    ax.plot([x+2.16,x+2.22,x+2.22,x+2.16],[4.44,4.44,2.40,2.40],color=edge,lw=.8)
-    ax.text(x+2.27,3.42,'Predefined\nworkflow\n(9 calls)',ha='left',va='center',fontsize=7.6)
-    x=9.07; cx=x+1.35
-    box(cx-.53,4.63,1.06,.30,'Task',fs=8.3)
-    box(cx-.91,4.00,1.82,.48,'Analyst workflow\n(standard architecture, as in S2)',fc=pale,fs=8.3,bold=True)
-    box(cx-.91,3.42,1.82,.41,'Review\n(ACCEPT / REJECT)',fc=purple,fs=8.5)
-    box(x+1.02,2.70,1.48,.47,'Correction\n(recalculate\naffected outputs)',fc=pale,fs=7.4)
-    box(cx-.91,2.23,1.82,.32,'Finalization',fc=pale,fs=8.5)
-    box(cx-.53,1.80,1.06,.30,'Result',fs=8.5)
-    arrow(cx,4.63,cx,4.43); arrow(cx,4.03,cx,3.83)
-    arrow(x+1.76,3.42,x+1.76,3.17); ax.text(x+1.81,3.30,'REJECT',fontsize=7,va='center')
-    arrow(x+.44,3.42,x+.44,2.55); ax.text(x+.36,3.02,'ACCEPT',fontsize=7,ha='right')
-    arrow(x+1.76,2.70,x+1.76,2.55); arrow(cx,2.23,cx,2.10)
-    ax.text(x+2.65,4.0,'12 calls',fontsize=8.1,ha='center',rotation=90,va='center')
-    arrow(.22,.49,11.76,.49)
-    ax.text(6,.30,'Increasing architectural complexity (S0 → S3)',ha='center',fontsize=9,style='italic')
-    ax.text(6,.06,'LM: Language model  |  Web Search: external information retrieval  |  Code Interpreter: numerical computation (Python)',ha='center',fontsize=8.0)
-    return fig
+    
 
+    fig, ax = plt.subplots(figsize=(11.5, 5.8))
+    fig.subplots_adjust(left=0.01, right=0.99, top=0.99, bottom=0.01)
+
+    ax.set_xlim(0, 12)
+    ax.set_ylim(0, 5.8)
+    ax.axis('off')
+
+    # Color palette
+    navy = '#293e53'
+    pale = '#d5e5f1'
+    purple = '#e5e0f1'
+    tool_color = '#e9f1f7'
+    edge = '#7890a2'
+    panel_color = '#f8fafc'
+    panel_edge = '#d8e0e7'
+    text_color = '#18232c'
+
+    # Store text elements for automatic size adjustment
+    text_elements = []
+
+
+    def box(x, y, w, h, text='',
+            fc='white', ec=edge, fs=10,
+            tc=text_color, bold=False):
+
+        patch = FancyBboxPatch(
+            (x, y), w, h,
+            boxstyle='round,pad=0.015,rounding_size=0.045',
+            facecolor=fc,
+            edgecolor=ec,
+            linewidth=0.8
+        )
+
+        ax.add_patch(patch)
+
+        if text:
+            label = ax.text(
+                x + w / 2,
+                y + h / 2,
+                text,
+                ha='center',
+                va='center',
+                fontsize=fs,
+                fontfamily='DejaVu Sans',
+                color=tc,
+                weight='bold' if bold else 'normal',
+                linespacing=1.15
+            )
+
+            text_elements.append((label, w - 0.16, h - 0.08))
+
+        return patch
+
+    def arrow(x1, y1, x2, y2, both=False):
+
+        ax.add_patch(
+            FancyArrowPatch(
+                (x1, y1),
+                (x2, y2),
+                arrowstyle='<|-|>' if both else '-|>',
+                mutation_scale=10,
+                color=navy,
+                linewidth=0.9,
+                shrinkA=1.5,
+                shrinkB=1.5
+            )
+        )
+
+    def center_box(cx, cy, w, h, text, **kwargs):
+
+        return box(
+            cx - w / 2,
+            cy - h / 2,
+            w,
+            h,
+            text,
+            **kwargs
+        )
+
+
+    panel_width = 2.86
+    panel_positions = [0.07, 3.07, 6.07, 9.07]
+
+    headers = [
+        'S0 – Single-Pass\nSearch-Augmented LLM',
+        'S1 – Tool-Augmented\nLLM',
+        'S2 – Research Agent with\nStructured Workflow',
+        'S3 – Verified\nResearch Agent'
+    ]
+
+    # Shortened descriptions to avoid overflowing the panels
+    notes = [
+        [
+            'Single model invocation',
+            'Web Search',
+            'No predefined workflow'
+        ],
+        [
+            'Single model invocation',
+            'Web Search + Code Interpreter',
+            'No predefined workflow'
+        ],
+        [
+            'Standard workflow: 9 calls',
+            'Specialized research stages',
+            'Web Search + Code Interpreter'
+        ],
+        [
+            'Standard workflow: 12 calls',
+            'Separate review and correction',
+            'Web Search + Code Interpreter'
+        ]
+    ]
+
+    for i, x in enumerate(panel_positions):
+
+        # Panel background
+        box(
+            x, 0.78, panel_width, 4.85,
+            fc=panel_color,
+            ec=panel_edge
+        )
+
+        # Panel header
+        box(
+            x, 5.02, panel_width, 0.61,
+            headers[i],
+            fc=navy,
+            ec=navy,
+            tc='white',
+            fs=11.5,
+            bold=True
+        )
+
+        # Separator above the descriptions
+        ax.plot(
+            [x + 0.15, x + panel_width - 0.15],
+            [1.65, 1.65],
+            color='#c4cdd5',
+            linewidth=0.75
+        )
+
+        # Descriptions
+        for j, note in enumerate(notes[i]):
+
+            label = ax.text(
+                x + 0.17,
+                1.43 - j * 0.24,
+                '• ' + note,
+                fontsize=9.2,
+                fontfamily='DejaVu Sans',
+                va='center',
+                ha='left',
+                color=text_color
+            )
+
+            text_elements.append(
+                (label, panel_width - 0.34, 0.22)
+            )
+
+    for i in [0, 1]:
+
+        x = panel_positions[i]
+        cx = x + panel_width / 2
+
+        # Task
+        box(
+            x + 0.10, 3.45, 0.59, 0.48,
+            'Task',
+            fs=9.5
+        )
+
+        # Language model
+        box(
+            x + 0.86, 3.29, 1.14, 0.80,
+            'LLM',
+            fc=pale,
+            fs=11,
+            bold=True
+        )
+
+        # Result
+        box(
+            x + 2.17, 3.45, 0.59, 0.48,
+            'Result',
+            fs=9.5
+        )
+
+        # Main workflow
+        arrow(x + 0.69, 3.69, x + 0.86, 3.69)
+        arrow(x + 2.00, 3.69, x + 2.17, 3.69)
+
+        # Available tools
+        tool_text = (
+            'Web Search'
+            if i == 0
+            else 'Web Search\nCode Interpreter (Python)'
+        )
+
+        center_box(
+            cx, 2.52, 2.35, 0.65,
+            tool_text,
+            fc=tool_color,
+            fs=10
+        )
+
+        # Bidirectional tool interaction
+        arrow(
+            cx, 2.845,
+            cx, 3.29,
+            both=True
+        )
+
+
+    x = panel_positions[2]
+    cx = x + panel_width / 2
+
+    steps = [
+        ('Task',                       4.76, 1.15, 'white'),
+        ('Planning',                   4.30, 2.30, pale),
+        ('Research (×5)',              3.84, 2.30, pale),
+        ('Normalization & Extraction', 3.38, 2.30, pale),
+        ('Calculation',                2.92, 2.30, pale),
+        ('Finalization',               2.46, 2.30, pale),
+        ('Result',                     2.00, 1.15, 'white')
+    ]
+
+    step_height = 0.34
+
+    for j, (label, cy, width, color) in enumerate(steps):
+
+        center_box(
+            cx, cy,
+            width, step_height,
+            label,
+            fc=color,
+            fs=10
+        )
+
+        if j > 0:
+
+            previous_y = steps[j - 1][1]
+
+            arrow(
+                cx, previous_y - step_height / 2,
+                cx, cy + step_height / 2
+            )
+
+
+    x = panel_positions[3]
+    cx = x + panel_width / 2
+
+    center_box(
+        cx, 4.76, 1.15, 0.34,
+        'Task',
+        fs=10
+    )
+
+    center_box(
+        cx, 4.16, 2.35, 0.66,
+        'Analyst workflow\n(Standard architecture\nas in S2)',
+        fc=pale,
+        fs=10,
+        bold=True
+    )
+
+    center_box(
+        cx, 3.40, 2.35, 0.44,
+        'Review\n(ACCEPT / REJECT)',
+        fc=purple,
+        fs=10
+    )
+
+    box(
+        x + 1.10, 2.58, 1.52, 0.44,
+        'Correction\n& recalculation',
+        fc=pale,
+        fs=9.5
+    )
+
+    center_box(
+        cx, 2.25, 2.35, 0.34,
+        'Finalization',
+        fc=pale,
+        fs=10
+    )
+
+    center_box(
+        cx, 1.84, 1.15, 0.28,
+        'Result',
+        fs=9.5
+    )
+
+    arrow(cx, 4.59, cx, 4.49)
+    arrow(cx, 3.83, cx, 3.62)
+
+    accept_x = x + 0.48
+
+    arrow(
+        accept_x, 3.18,
+        accept_x, 2.42
+    )
+
+    ax.text(
+        accept_x + 0.07,
+        2.87,
+        'ACCEPT',
+        ha='left',
+        va='center',
+        fontsize=8,
+        color=navy
+    )
+
+    reject_x = x + 1.86
+
+    arrow(
+        reject_x, 3.18,
+        reject_x, 3.02
+    )
+
+    ax.text(
+        reject_x + 0.09,
+        3.10,
+        'REJECT',
+        ha='left',
+        va='center',
+        fontsize=8,
+        color=navy
+    )
+
+    arrow(reject_x, 2.58, reject_x, 2.42)
+    arrow(cx, 2.08, cx, 1.98)
+
+
+    arrow(0.20, 0.60, 11.80, 0.60)
+
+    ax.text(
+        6, 0.43,
+        'Increasing architectural complexity (S0 → S3)',
+        ha='center',
+        va='center',
+        fontsize=10,
+        fontstyle='italic',
+        color=navy
+    )
+
+    ax.text(
+        6, 0.23,
+        'Common underlying language model: gpt-5.6-terra',
+        ha='center',
+        va='center',
+        fontsize=9,
+        color=text_color
+    )
+
+    ax.text(
+        6, 0.07,
+        'Standard architectures shown; implementation deviations '
+        'are documented in the thesis.',
+        ha='center',
+        va='center',
+        fontsize=8.5,
+        color='#555555'
+    )
+
+    fig.canvas.draw()
+    renderer = fig.canvas.get_renderer()
+
+    origin = ax.transData.transform((0, 0))
+
+    for label, max_width, max_height in text_elements:
+
+        target = ax.transData.transform(
+            (max_width, max_height)
+        )
+
+        available_width = abs(target[0] - origin[0])
+        available_height = abs(target[1] - origin[1])
+
+        for _ in range(20):
+
+            bbox = label.get_window_extent(renderer=renderer)
+
+            if (
+                bbox.width <= available_width
+                and bbox.height <= available_height
+            ):
+                break
+
+            label.set_fontsize(label.get_fontsize() * 0.96)
+
+    return fig
 
 def fig5():
     fig,ax=axes((6.6,3.2)); x=np.arange(2); bottom=np.zeros(2)
@@ -243,28 +577,31 @@ def fig12():
     """Net change in correct fields across the nine audited S3 executions."""
     labels = ['Case 1 – Runs 1–3', 'Case 2 – Runs 1–3',
               'Case 5 – Run 1', 'Case 5 – Runs 2–3']
-    # Colors encode the sign of the change, not the AI architecture.
-    fig,ax=plt.subplots(figsize=(7.4,3.25))
-    y=np.arange(len(labels))
-    colors=['#36846B' if v > 0 else '#B9544D' for v in REVIEW_NET]
-    ax.barh(y,REVIEW_NET,height=.56,color=colors,zorder=3)
-    ax.set(yticks=y,yticklabels=labels,xlim=(-55,55),
-           xticks=np.arange(-50,51,10),xlabel='Net change in correct fields')
+    fig,ax = axes((7.2,3.5))
+    y = np.arange(len(labels))
+    colors = [POSITIVE_COLOR if v > 0 else NEGATIVE_COLOR for v in REVIEW_NET]
+
+    bars = ax.barh(y, REVIEW_NET, height=.56, color=colors, zorder=3)
+    ax.set(yticks=y, yticklabels=labels, xlim=(-55,55),
+           xticks=np.arange(-50,51,10), xlabel='Net change in correct fields')
     ax.invert_yaxis()
-    ax.axvline(0,color='#4B4B4B',linewidth=1,zorder=4)
+    ax.axvline(0, color='#4B4B4B', linewidth=1.0, zorder=4)
     ax.grid(axis='x')
-    ax.tick_params(axis='y',length=0,pad=9)
+    ax.tick_params(axis='y', length=0, pad=9)
     ax.spines['left'].set_visible(False)
-    for i,v in enumerate(REVIEW_NET):
-        label=f'+{v}' if v > 0 else f'−{abs(v)}'
-        ax.annotate(label,(v,i),xytext=(5 if v>0 else -5,0),
-                    textcoords='offset points',va='center',
-                    ha='left' if v>0 else 'right',fontsize=9,weight='semibold')
-    fig.subplots_adjust(left=.29,right=.97,top=.95,bottom=.29)
-    fig.text(.29,.095,
-             f'All nine audited runs: {REVIEW_TOTAL:+d} fields  |  '
-             f'Excluding Case 5 Run 1: {REVIEW_OTHER_RUNS:+d} fields',
-             fontsize=8.5,color='#333333')
+
+    for bar, v in zip(bars, REVIEW_NET):
+        y_mid = bar.get_y() + bar.get_height()/2
+        x_pos = v + 1.3 if v > 0 else v - 1.3
+        label = f'+{v}' if v > 0 else f'−{abs(v)}'
+        ax.text(x_pos, y_mid, label, va='center',
+                ha='left' if v > 0 else 'right', fontsize=8.8, weight='semibold',
+                color=NEUTRAL_TEXT)
+
+    summary = (f'All nine audited runs: {REVIEW_TOTAL:+d} fields   |   '
+               f'Excluding Case 5 Run 1: {REVIEW_OTHER_RUNS:+d} fields')
+    ax.text(0.5, -0.18, summary, transform=ax.transAxes, ha='center', va='top',
+            fontsize=8.4, color=NEUTRAL_TEXT)
     return fig
 
 
@@ -288,8 +625,6 @@ def fig14():
     ax.set(xlim=(1,5),ylim=(1,5),xticks=np.arange(1,6),yticks=np.arange(1,6),xlabel='Automation Opportunity Index (1–5)',ylabel='Review Requirement Index (1–5)'); ax.grid(); return fig
 
 
-
-
 def fig6_dotplot():
     fig,ax=axes((6.8,3.2))
     categories=['Part A: Structured accuracy','Part B: Derived accuracy','Part B: Categorical accuracy']
@@ -307,7 +642,7 @@ def fig6_dotplot():
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--outdir',type=Path,default=Path(__file__).resolve().parent/'figures')
-    p.add_argument('--formats',nargs='+',choices=['png','svg','pdf'],default=['png','svg','pdf'])
+    p.add_argument('--formats',nargs='+',choices=['png','svg','pdf'],default=['svg'], help='Output format(s). Default: svg')
     p.add_argument('--dpi',type=int,default=600)
     p.add_argument('--full-scale',action='store_true',help='Retained for compatibility; Figure 6 now uses a zero baseline by default.')
     a=p.parse_args(); a.outdir.mkdir(parents=True,exist_ok=True)
@@ -331,7 +666,7 @@ def main():
         for fmt in a.formats:
             fig.savefig(a.outdir/f'figure_{name}.{fmt}',dpi=a.dpi,bbox_inches='tight',pad_inches=.08)
         plt.close(fig)
-        print(f'Created Figure {name[:2]}: {name[3:]}')
+        print(f'Created Figure {name[:2]}: {name[3:]} -> {', '.join(a.formats)}')
 
 if __name__=='__main__':
     main()
